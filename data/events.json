@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-29",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "US aircraft disabled the Palau-flagged Pacific Archer after it left Bandar Abbas on Nov 26; CENTCOM says it has turned back 158 ships and disabled six.[^372][^373] A Khamenei adviser says Iran will neither reopen Hormuz nor accept the blockade.[^372] Kuwait says Iranian drones killed two Italian technicians on Nov 26; Iran denies it.[^366][^367] Iran's conditions for talks stand.[^346]",
+      "standing": "Iran's envoy to Pakistan warned of \"more surprises\" if large US attacks resume; CENTCOM denies Iranian claims of retaking tankers or hitting a US carrier.[^377] Iran's navy says a tanker hit a mine near Hormuz on Nov 28 (unverified).[^379] Saudi Arabia and the Houthis now trade strikes on Riyadh and Sanaa.[^377][^378] Indirect talks via Pakistan and Qatar have slowed.[^377] CENTCOM says it has turned back 158 ships.[^372]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it can wait and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
@@ -15,8 +15,8 @@
       },
       "watch": [
         {
-          "date": "2026-11-30",
-          "what": "Whether Iran and Oman formally approve a Hormuz shipping corridor"
+          "date": "2026-12-15",
+          "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
         },
         {
           "date": "2026-11-30",
@@ -24,7 +24,7 @@
         },
         {
           "date": "2026-12-06",
-          "what": "Whether Houthi fire on Saudi Red Sea ports such as Jeddah causes real damage"
+          "what": "Whether Saudi-Houthi strikes on Riyadh and Sanaa widen into a renewed war in Yemen"
         },
         {
           "date": "2026-12-11",
@@ -214,7 +214,10 @@
         366,
         367,
         372,
-        373
+        373,
+        377,
+        378,
+        379
       ]
     },
     {
@@ -223,7 +226,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russia launched 155 drones overnight into Nov 27, cutting power in six regions; Ukraine struck a Tula-region chemical plant it links to missile fuel.[^374][^375] EU leaders ended a Nov 26 summit without a budget deal; 24 states back a €45B loan for Ukraine, and leaders return Dec 17-18.[^368] Estonia closes its border crossings on Dec 1.[^344] An agreed prisoner swap has not yet begun.[^322]",
+      "standing": "Russia launched 140 drones overnight into Nov 29, killing at least three people; Moscow says it downed over 1,000 Ukrainian drones.[^380] ISW reports no front-line advances on Nov 28 as Ukraine hit Russian refineries.[^381] EU leaders return Dec 17-18 on a €45B Ukraine loan.[^368] Estonia closes its border crossings on Dec 1.[^344] An agreed prisoner swap has not yet begun.[^322]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -412,7 +415,9 @@
         354,
         368,
         374,
-        375
+        375,
+        380,
+        381
       ]
     },
     {
@@ -421,20 +426,24 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "US envoy Kushner said Israel must drop its \"wartime mindset\"; he says Hamas disarmament and Israeli pullback have not begun and Israel's election slowed the plan.[^369][^371] Gaza hospital officials say strikes killed 10 overnight into Nov 26; Israel says it killed Hamas official Khaled Abu Nada.[^366] Gaza declared a meningitis alert.[^356] Eisenkot's deadline to form a government is Dec 6.[^358]",
+      "standing": "Netanyahu offered Eisenkot the first turn as PM in a unity government; they met for two hours on Nov 29 with no result announced.[^382][^383] Eisenkot's deadline is Dec 6.[^384] Israel's security cabinet weighs steps on the Trump plan as the Board of Peace threatens to quit.[^385] MSF says an Israeli strike killed two clinic guards; Israel says they were Hamas members.[^386]",
       "heading": {
-        "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for Israel's election and a new government before pushing the next phase.",
+        "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
         "unlikely": "In the near term, either a full return to large-scale war or a quick political settlement on Palestinian statehood. Both remain conceivable, but neither side appears to be moving that way now."
       },
       "watch": [
+        {
+          "date": "2026-11-30",
+          "what": "Board of Peace envoy Mladenov briefs the UN Security Council amid threats to quit"
+        },
         {
           "date": "2026-12-31",
           "what": "Whether Israel approves Gaza's civilian police and lets the transitional committee work"
         },
         {
           "date": "2026-12-06",
-          "what": "Eisenkot's deadline to form a government, with a possible two-week extension"
+          "what": "Eisenkot's deadline to form a government; Netanyahu's rotation offer is on the table"
         },
         {
           "date": "2026-12-31",
@@ -592,7 +601,12 @@
         358,
         366,
         369,
-        371
+        371,
+        382,
+        383,
+        384,
+        385,
+        386
       ]
     },
     {
@@ -781,7 +795,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "The FCC licensed SpaceX to launch up to a million AI data-centre satellites by 2040.[^370] Bloomberg says Huawei will describe a rival to Korean AI memory chips in February; US rules bar sales of such memory to China.[^376] Reuters sources say US limits on renting chips abroad are delaying Chinese models.[^365] Nvidia paused AI server shipments to four Southeast Asian countries.[^364] Huang testifies to the Senate next week.[^363]",
+      "standing": "Export-banned Nvidia Blackwell racks were found in a Shanghai data centre, one used as loan collateral, Bloomberg reports, before Huang testifies to the Senate on Dec 3.[^387][^363] Nvidia paused AI server shipments to four Southeast Asian countries.[^364] The FCC licensed SpaceX to launch up to a million AI data-centre satellites.[^370] Huawei plans to show a rival AI memory chip in February.[^376]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -993,11 +1007,16 @@
         364,
         365,
         370,
-        376
+        376,
+        387
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "Weekly review: all five events kept, with no status changes. Congo's Ebola outbreak was re-tested: over 12,000 cases and about 5,900 deaths reported; WHO rates risk very high in Congo but low for most countries, so it stays out.[^389][^388]"
+    },
     {
       "date": "2026-11-22",
       "text": "Weekly review: all five events kept, with no status changes. Russian missiles landing in Poland and an AI-led market sell-off were folded into existing events. Congo's Ebola outbreak was re-tested; no new data this week, so it stays out."
@@ -3846,6 +3865,110 @@
       "title": "Huawei teases next-gen AI memory chip to take on Samsung, Hynix",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/27/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
       "date": "2026-11-27",
+      "singleSource": false
+    },
+    {
+      "id": 377,
+      "outlet": "Gulf News",
+      "title": "Middle East tensions: Saudi Arabia, Houthis trade strikes targeting capitals, US blockade and Iran claims",
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 378,
+      "outlet": "CBS News",
+      "title": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 379,
+      "outlet": "APA (citing Iran International)",
+      "title": "Iran navy says oil tanker hit mine, caught fire near Strait of Hormuz",
+      "url": "https://en.apa.az/asia/iran-navy-says-oil-tanker-hit-mine-caught-fire-near-strait-of-hormuz-539164",
+      "date": "2026-11-29",
+      "singleSource": true
+    },
+    {
+      "id": 380,
+      "outlet": "WSB-TV (AP)",
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+      "url": "https://www.wsbtv.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/",
+      "date": "2026-11-29",
+      "singleSource": false
+    },
+    {
+      "id": 381,
+      "outlet": "Institute for the Study of War",
+      "title": "Russian Offensive Campaign Assessment, November 28, 2026",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 382,
+      "outlet": "The Times of Israel",
+      "title": "Fearing he'll lose power, Netanyahu offers Eisenkot first turn as PM in unity government",
+      "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 383,
+      "outlet": "The Times of Israel",
+      "title": "Eisenkot-Netanyahu meeting on potential unity government ends after some 2 hours",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours",
+      "date": "2026-11-29",
+      "singleSource": false
+    },
+    {
+      "id": 384,
+      "outlet": "Al Jazeera",
+      "title": "Israel unity government talks stall: What happens now?",
+      "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 385,
+      "outlet": "HNGN",
+      "title": "Israel's Cabinet to Weigh Gaza Plan Steps as Board of Peace Threatens Exit",
+      "url": "https://www.hngn.com/articles/273984/20261128/israels-cabinet-weigh-gaza-plan-steps-board-peace-threatens-exit.htm",
+      "date": "2026-11-28",
+      "singleSource": true
+    },
+    {
+      "id": 386,
+      "outlet": "Yahoo News (AFP)",
+      "title": "Gaza strike kills two Doctors Without Borders staff, Israel links to Hamas",
+      "url": "https://www.yahoo.com/news/world/articles/gaza-strike-kills-two-doctors-120345216.html",
+      "date": "2026-11-28",
+      "singleSource": false
+    },
+    {
+      "id": 387,
+      "outlet": "Tom's Hardware (citing Bloomberg)",
+      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "date": "2026-11-28",
+      "singleSource": true
+    },
+    {
+      "id": 388,
+      "outlet": "World Health Organization",
+      "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+      "date": "2026-11-20",
+      "singleSource": false
+    },
+    {
+      "id": 389,
+      "outlet": "Common Dreams",
+      "title": "Congo's Ebola Cases Top 12,000 as Fighting Forces Some Health Workers to Evacuate",
+      "url": "https://www.commondreams.org/news/ebola-congo-outbreak",
+      "date": "2026-11-26",
       "singleSource": false
     }
   ]

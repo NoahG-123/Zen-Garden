@@ -1,58 +1,75 @@
 {
-  "date": "2026-11-28",
-  "summary": "Chinese stocks post their best day in two years after Beijing promises state buying, and Huawei hints at a memory chip to rival South Korea's.",
+  "date": "2026-11-29",
+  "summary": "Chinese shoppers turn away from pricey down jackets, Xpeng plans to put its humanoid robot in showrooms, and the Guangzhou auto show opens amid steep discounts.",
   "body": [
-    "Chinese stocks jumped on Friday after a cabinet meeting chaired by Premier Li Qiang said state-backed investors, known as the \"national team\", would do more to steady markets. Chinese state media says it was the first time the phrase appeared in such a statement.[^2] Central Huijin, a state investment company, will act as a kind of stabilisation fund that buys when markets panic.[^1][^2] The Shanghai Composite rose 3.7% and the tech-heavy STAR 50 index 15%, their best days since October 2024, after falling from July on weak consumer spending, a long property slump and a global sell-off in AI stocks.[^1][^2] Saxo Bank's Charu Chanana cautioned that a policy-driven bounce is not the same as a recovery in the economy itself.[^1] My read: many Chinese families hold savings in shares, so falling markets hurt confidence and spending, which is why Beijing cares.",
-    "In technology, Bloomberg reports that Huawei will present a paper in February describing high-bandwidth memory (HBM), the fast memory stacked beside AI chips, with twice the data connections per area of chips mass-produced by Samsung and SK Hynix.[^3][^4] US rules bar Samsung, SK Hynix and Micron from selling HBM to Chinese buyers, so a home-grown version would ease a key bottleneck for China's AI chips. Conference papers often describe designs rather than finished products, and Huawei did not comment.[^3][^4]"
+    "As winter arrives, Chinese shoppers are snapping up down jackets under 500 yuan (about US$69) while pricier ones sit unsold, Reuters reports. A 399-yuan jacket made for Peking University sold out online after going viral, and Alibaba says Uniqlo, whose light down jacket costs about 500 yuan, topped Singles' Day jacket sales. A Bosideng jacket priced at about 2,278 yuan sold 16 units in a month on its Tmall store.[^1] Reuters links the caution to a long property slump, weak wage growth and job worries, though the very top end is holding up: Canada Goose's Greater China revenue rose 32.5% last quarter.[^1]",
+    "Carmaker Xpeng says it will start producing its IRON humanoid robot in January, and that early next year the robots will work as \"trainee\" sales assistants in its Chinese showrooms. CEO He Xiaopeng said robots in homes may come around 2029 or later.[^2] A year ago Xpeng aimed for mass production by late 2026, so the plan has slipped.[^3]",
+    "The Guangzhou auto show runs to December 6 with 1,106 vehicles on display, about 64% of them electric or plug-in hybrid.[^4] New launches came with heavy year-end deals: Nio's budget brand Onvo, whose October deliveries fell by half from a year earlier, is offering perks worth over 50,000 yuan on its L60 SUV,[^6] and Geely's Zeekr launched a 2027 7X SUV with limited-time perks and charging from 10% to 80% in ten minutes.[^5] My read: the price war that has squeezed China's carmakers is not over."
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China stocks surge most in two years as Beijing vows stronger market support",
-      "outlet": "Yahoo Finance (Reuters)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/china-stocks-surge-most-two-081045333.html",
-      "kind": "news",
-      "summary": "How Beijing's 'national team' works, how far Chinese stocks had fallen since July, and why analysts doubt one big day marks the bottom."
+      "title": "Think your EV holds its value? China has some bad news for you",
+      "outlet": "Rest of World",
+      "url": "https://restofworld.org/2026/china-used-ev-depreciation-five-year-battery-warranty-dealers/",
+      "kind": "analysis",
+      "summary": "Why used electric cars in China lose value so fast, and what that says about a market racing through new models and price cuts."
     },
     {
-      "title": "Huawei teases an AI memory chip to take on Samsung and SK Hynix",
-      "outlet": "The Next Web",
-      "url": "https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc",
+      "title": "China home prices seen falling again in 2027, Reuters poll shows",
+      "outlet": "Investing.com (Reuters)",
+      "url": "https://www.investing.com/news/economy-news/china-home-prices-seen-falling-again-in-2027-reuters-poll-shows-5040631",
       "kind": "news",
-      "summary": "What Huawei's planned memory-chip paper claims, why HBM matters for AI, and how US export rules shape China's chip race."
+      "summary": "Economists expect China's home prices to keep falling into 2027, the backdrop to cautious spending on everything from cars to coats."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Yahoo Finance (Reuters)",
-      "title": "China stocks surge most in two years as Beijing vows stronger market support",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/china-stocks-surge-most-two-081045333.html",
+      "outlet": "KFGO (Reuters)",
+      "title": "China's premium puffer jacket push meets consumer resistance",
+      "url": "https://kfgo.com/2026/11/27/chinas-premium-puffer-jacket-push-meets-consumer-resistance/",
       "date": "2026-11-27",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "WIFC (Reuters)",
-      "title": "China cabinet calls for greater role by 'national team' investors to steady sinking markets",
-      "url": "https://wifc.com/2026/11/27/china-to-strengthen-defense-against-imported-risks-in-capital-markets/",
-      "date": "2026-11-27",
-      "singleSource": false
+      "outlet": "TechNode",
+      "title": "XPeng plans January production of IRON humanoid robot, with showroom deployment to follow",
+      "url": "https://technode.com/2026/11/26/xpeng-plans-january-production-of-iron-humanoid-robot-with-showroom-deployment-to-follow/",
+      "date": "2026-11-26",
+      "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "The Star (Bloomberg)",
-      "title": "Huawei teases next-gen AI memory chip to take on Samsung, Hynix",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/27/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
-      "date": "2026-11-27",
+      "outlet": "TechNode",
+      "title": "XPeng unveils new IRON humanoid robot with full-solid-state battery and AI brain",
+      "url": "https://technode.com/2025/11/05/xpeng-unveils-new-iron-humanoid-robot-with-full-solid-state-battery-and-ai-brain/",
+      "date": "2025-11-05",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "The Next Web",
-      "title": "Huawei teases an AI memory chip to take on Samsung and SK Hynix",
-      "url": "https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc",
-      "date": "2026-11-26",
+      "outlet": "CnEVPost",
+      "title": "2026 Guangzhou Auto Show to kick off on November 27 with 1,106 vehicles on display",
+      "url": "https://cnevpost.com/2026/11/17/2026-guangzhou-auto-show-kick-off-nov-27-1106-vehicles/",
+      "date": "2026-11-17",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "CnEVPost",
+      "title": "Zeekr updates mainstay SUV 7X with new 85-kWh battery option and limited-time perks",
+      "url": "https://cnevpost.com/2026/11/27/zeekr-launches-2027-7x/",
+      "date": "2026-11-27",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "CnEVPost",
+      "title": "Nio Onvo launches updated L60 Black Knight edition starting at $31,430",
+      "url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/",
+      "date": "2026-11-27",
       "singleSource": false
     }
   ]

@@ -1,6 +1,15 @@
 {
   "reads": [
     {
+      "date": "2026-11-29",
+      "title": "World Energy Outlook 2026 – Executive summary",
+      "outlet": "International Energy Agency",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
+      "kind": "analysis",
+      "minutes": 25,
+      "summary": "The IEA's yearly outlook calls this year's Hormuz disruption the largest energy supply shock on record and traces how it pushes countries toward energy security and electrification. Dense; the IEA's view."
+    },
+    {
       "date": "2026-11-22",
       "title": "The Gaza Plan: Delivered, Stalled, Reversed",
       "outlet": "Middle East Institute",
@@ -35,15 +44,6 @@
       "kind": "analysis",
       "minutes": 20,
       "summary": "A chart-rich walk through the UN's latest emissions gap report: why warming will pass 1.5C for a while, where current policies lead, and what cuts would change it. Good context for COP31."
-    },
-    {
-      "date": "2026-10-25",
-      "title": "How to Increase America's AI Lead Over China",
-      "outlet": "Institute for Progress",
-      "url": "https://ifp.org/how-to-increase-americas-ai-lead-over-china/",
-      "kind": "paper",
-      "minutes": 40,
-      "summary": "A US think tank's detailed estimate of China's AI computing power, how much depends on US chips, and its policy proposals. Read it as one side's argument."
     }
   ]
 }

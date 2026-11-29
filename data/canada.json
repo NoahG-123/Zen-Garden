@@ -1,84 +1,68 @@
 {
-  "date": "2026-11-28",
-  "summary": "The Supreme Court upholds most of Quebec's Bill 21 and says the notwithstanding clause has few limits; Ottawa fast-tracks the Mackenzie Valley Highway.",
+  "date": "2026-11-29",
+  "summary": "Carney says Liberal MPs must back his major-projects bill, Ottawa's deficit shrinks, and the CRTC orders Bell, Rogers and Telus to drop banned phone fees.",
   "body": [
-    "The Supreme Court of Canada on Friday upheld almost all of Quebec's Bill 21, which bars many public employees in positions of authority, including teachers, police officers and government lawyers, from wearing religious symbols such as hijabs or turbans at work.[^1][^4] Quebec protected the law with the notwithstanding clause (section 33 of the Charter), which lets a legislature override some rights for five years at a time. Chief Justice Richard Wagner wrote that the clause has no limits beyond its own text, and that Quebec used it validly.[^2][^4] All seven judges struck down one part: a rule that members of the National Assembly must uncover their faces, which breaks the Charter's democratic rights, something the clause cannot override.[^1][^4]",
-    "The court split on a quieter but important point. Four of seven judges said courts can still formally declare that a law violates Charter rights even when the clause keeps it in force; three said they cannot. The court did not make such a declaration here.[^3] Two judges wrote that the law's burden falls \"most heavily on Muslim women\".[^2] Reaction divided along familiar lines: Alberta Premier Danielle Smith called it \"a win for provincial rights\", while the National Council of Canadian Muslims called it a dark moment and vowed to keep fighting.[^4] Before the ruling, Quebec Premier Paul St-Pierre Plamondon had called the clause an essential democratic tool.[^5] My read: provinces now know the courts will not stop them using it, so the debate moves to voters.",
-    "In Yellowknife, Prime Minister Mark Carney listed the Mackenzie Valley Highway as a \"project of national interest\" under the Building Canada Act, the first in the North. The planned 800 km all-season road would link Wrigley to the Dempster Highway, give about 1,900 Sahtu residents year-round road access, and cut the drive from Yellowknife to Inuvik from about 38 to 23 hours.[^6] The federal budget sets aside $3.1 billion over five years.[^7] Conservative MP Bob Zimmer called it \"another photo op\", saying Northerners are still waiting for a road.[^7]"
+    "Prime Minister Mark Carney says Liberal MPs will be required to vote for Bill C-39, the Building Canada Strong Act. The 232-page bill would speed up federal approvals for major projects, aiming for a decision within a year, and change federal labour law.[^1][^2] A day earlier, House Leader Steven MacKinnon had said a whipped vote was not needed; Carney called the bill \"the most important economic legislation that we have\". With 173 seats and every opposition party opposed, the Liberals need almost all their MPs.[^1] Conservative Leader Pierre Poilievre calls it \"economic authoritarianism\", and environmental and labour groups and some Indigenous leaders say it weakens safeguards and limits the right to strike.[^1]",
+    "Ottawa reported a deficit of $10.5 billion for April to September, down from $16.1 billion a year earlier, as income tax and GST revenue rose; interest on the federal debt grew to $30.2 billion.[^3] Separately, the CRTC, which regulates telecoms, ruled that Bell, Rogers and Telus broke its ban on activation-type fees, including $40 device setup charges at Bell and Rogers and a $15 SIM fee at Telus. They must stop charging them by December 27. The companies disagree and are considering next steps.[^4]",
+    "Canada-US trade talks resume this week after the American Thanksgiving pause. Poilievre makes his first official trip to Washington on Thursday and says he will coordinate with the government.[^5]"
   ],
-  "differences": "Supporters, including Quebec's government and Alberta's premier, say elected legislatures should have the final say; critics, including the NCCM and the World Sikh Organization, say the ruling lets governments strip minorities of religious freedom.[^4][^5]",
+  "differences": "MacKinnon says today's approval process is \"onerous, too long, duplicative\" and that C-39 fixes it.[^2] Every opposition party, along with environmental, labour and Indigenous critics, says the bill rushes approvals and erodes rights.[^1]",
   "reads": [
     {
-      "title": "SCC rules Quebec's Bill 21 is valid, legislatures face few limits in use of notwithstanding clause",
-      "outlet": "Canadian Lawyer",
-      "url": "https://www.canadianlawyermag.com/news/general/scc-rules-quebecs-bill-21-is-valid-legislatures-face-few-limits-in-use-of-notwithstanding-clause/394979",
+      "title": "CRTC says Bell, Telus and Rogers violated its ban on junk fees",
+      "outlet": "BNN Bloomberg (The Canadian Press)",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/crtc-says-bell-telus-and-rogers-violated-its-ban-on-junk-fees/",
       "kind": "news",
-      "summary": "A clear legal breakdown of the Bill 21 ruling: how the judges split on the notwithstanding clause, and what courts can still say about laws it protects."
+      "summary": "Which phone fees were ruled illegal, the penalties carriers face, and a separate ruling on Bell locking new phones. Useful if you pay for your own plan."
     },
     {
-      "title": "Mackenzie Valley Highway listed as a 'project of national interest'",
-      "outlet": "Yellowknifer",
-      "url": "https://yellowknifer.com/2026/11/27/mackenzie-valley-highway-listed-as-a-project-of-national-interest/",
+      "title": "One day after MacKinnon called Bill C-39 a 'slam dunk,' PM Carney says he will whip votes",
+      "outlet": "CP24 (CTV News)",
+      "url": "https://www.cp24.com/news/canada/2026/11/27/pm-carney-says-he-will-whip-vote-over-bill-c-39-one-day-after-house-leader-calls-it-a-slam-dunk/",
       "kind": "news",
-      "summary": "Northern reporting on the Mackenzie Valley Highway: the money, the timeline, worker shortages and the Conservative criticism."
+      "summary": "What is in the major-projects bill, why the vote is tight, and what supporters and critics say."
     }
   ],
   "sources": [
     {
       "id": 1,
       "outlet": "CP24 (CTV News)",
-      "title": "Supreme Court of Canada upholds Quebec's secularism law",
-      "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/",
+      "title": "One day after MacKinnon called Bill C-39 a 'slam dunk,' PM Carney says he will whip votes",
+      "url": "https://www.cp24.com/news/canada/2026/11/27/pm-carney-says-he-will-whip-vote-over-bill-c-39-one-day-after-house-leader-calls-it-a-slam-dunk/",
       "date": "2026-11-27",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Al Jazeera",
-      "title": "Canada's top court largely upholds Quebec's religious symbols ban",
-      "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban",
-      "date": "2026-11-27",
+      "outlet": "CP24 (CTV News)",
+      "title": "'Onerous, too long, duplicative': House leader insists project approvals must change",
+      "url": "https://www.cp24.com/news/canada/2026/11/29/onerous-too-long-duplicative-house-leader-insists-project-approvals-must-change/",
+      "date": "2026-11-29",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Canadian Lawyer",
-      "title": "SCC rules Quebec's Bill 21 is valid, legislatures face few limits in use of notwithstanding clause",
-      "url": "https://www.canadianlawyermag.com/news/general/scc-rules-quebecs-bill-21-is-valid-legislatures-face-few-limits-in-use-of-notwithstanding-clause/394979",
+      "outlet": "BNN Bloomberg (The Canadian Press)",
+      "title": "Ottawa says first-half deficit at $10.5B, improved from last year",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/11/27/ottawa-says-first-half-deficit-at-105b-improved-from-last-year/",
       "date": "2026-11-27",
-      "singleSource": false
+      "singleSource": true
     },
     {
       "id": 4,
-      "outlet": "Yahoo News Canada",
-      "title": "Supreme Court ruling on Quebec's Bill 21 sparks fierce reaction across Canada: 'Dark day' or 'win for provincial rights'?",
-      "url": "https://ca.news.yahoo.com/supreme-court-ruling-on-quebecs-bill-21-sparks-fierce-reaction-across-canada-dark-day-or-win-for-provincial-rights-202614722.html",
+      "outlet": "BNN Bloomberg (The Canadian Press)",
+      "title": "CRTC says Bell, Telus and Rogers violated its ban on junk fees",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/crtc-says-bell-telus-and-rogers-violated-its-ban-on-junk-fees/",
       "date": "2026-11-27",
-      "singleSource": false
+      "singleSource": true
     },
     {
       "id": 5,
-      "outlet": "Global News (The Canadian Press)",
-      "title": "Premiers await Supreme Court ruling on Quebec's secularism law",
-      "url": "https://globalnews.ca/news/12168617/supreme-court-secularism-law-ruling/",
+      "outlet": "CP24 (CTV News)",
+      "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue",
+      "url": "https://www.cp24.com/news/canada/2026/11/27/poilievre-to-visit-washington-as-canada-us-trade-talks-continue/",
       "date": "2026-11-27",
-      "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "Prime Minister of Canada",
-      "title": "Prime Minister Carney lists the Mackenzie Valley Highway as a project of national interest to connect and transform Canada's North",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/27/prime-minister-carney-lists-mackenzie-valley-highway-project-national",
-      "date": "2026-11-27",
-      "singleSource": false
-    },
-    {
-      "id": 7,
-      "outlet": "Yellowknifer",
-      "title": "Mackenzie Valley Highway listed as a 'project of national interest'",
-      "url": "https://yellowknifer.com/2026/11/27/mackenzie-valley-highway-listed-as-a-project-of-national-interest/",
-      "date": "2026-11-27",
-      "singleSource": false
+      "singleSource": true
     }
   ]
 }
