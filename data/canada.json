@@ -1,67 +1,59 @@
 {
-  "date": "2026-11-29",
-  "summary": "Carney says Liberal MPs must back his major-projects bill, Ottawa's deficit shrinks, and the CRTC orders Bell, Rogers and Telus to drop banned phone fees.",
+  "date": "2026-11-30",
+  "summary": "Canada-US trade talks resume this week with autos and steel still unresolved, Ottawa backs a highway in the North, and health-care advocates rally in Ottawa.",
   "body": [
-    "Prime Minister Mark Carney says Liberal MPs will be required to vote for Bill C-39, the Building Canada Strong Act. The 232-page bill would speed up federal approvals for major projects, aiming for a decision within a year, and change federal labour law.[^1][^2] A day earlier, House Leader Steven MacKinnon had said a whipped vote was not needed; Carney called the bill \"the most important economic legislation that we have\". With 173 seats and every opposition party opposed, the Liberals need almost all their MPs.[^1] Conservative Leader Pierre Poilievre calls it \"economic authoritarianism\", and environmental and labour groups and some Indigenous leaders say it weakens safeguards and limits the right to strike.[^1]",
-    "Ottawa reported a deficit of $10.5 billion for April to September, down from $16.1 billion a year earlier, as income tax and GST revenue rose; interest on the federal debt grew to $30.2 billion.[^3] Separately, the CRTC, which regulates telecoms, ruled that Bell, Rogers and Telus broke its ban on activation-type fees, including $40 device setup charges at Bell and Rogers and a $15 SIM fee at Telus. They must stop charging them by December 27. The companies disagree and are considering next steps.[^4]",
-    "Canada-US trade talks resume this week after the American Thanksgiving pause. Poilievre makes his first official trip to Washington on Thursday and says he will coordinate with the government.[^5]"
+    "Canada-US trade talks resume this week after the American Thanksgiving pause. US Trade Representative Jamieson Greer said the talks are stuck on steel, aluminum and autos, but that any change to those tariffs \"would have to\" include something that accommodates Canada.[^1][^2] He set a condition: any deal must first work for the US, and he criticised Canada's tariff cuts on Chinese electric vehicles, steel and aluminum.[^2] Trade Minister Dominic LeBlanc said progress has been made but Canada is not about to sign.[^2] The stakes are concrete for Ontario's car plants: Canadian-built vehicles face a 25% US tariff, and Trump has said tariffs on Canadian cars, parts and steel will rise to 50% on January 1, 2027.[^2] Greer said Trump and Prime Minister Mark Carney will have several chances to meet before the G20 summit in December.[^1]",
+    "Carney named the Mackenzie Valley Highway in the Northwest Territories the first major project of national interest in Canada's North. The government says the proposed 800-km road would improve access for more than 10,000 people and give 2,000 people in three communities year-round road access.[^3]",
+    "On Saturday, more than a thousand demonstrators from Ontario and Quebec gathered in Ottawa to urge the federal government to push back against growing privatisation in public health care, CTV reports.[^4]"
   ],
-  "differences": "MacKinnon says today's approval process is \"onerous, too long, duplicative\" and that C-39 fixes it.[^2] Every opposition party, along with environmental, labour and Indigenous critics, says the bill rushes approvals and erodes rights.[^1]",
+  "differences": "Greer says the US wants North American trade in autos and steel to benefit the US first.[^1] Auto-parts industry leader Flavio Volpe says Greer's word \"accommodate\" shows the talks need not be zero-sum, though every point is still in dispute.[^1][^2]",
   "reads": [
     {
-      "title": "CRTC says Bell, Telus and Rogers violated its ban on junk fees",
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/crtc-says-bell-telus-and-rogers-violated-its-ban-on-junk-fees/",
-      "kind": "news",
-      "summary": "Which phone fees were ruled illegal, the penalties carriers face, and a separate ruling on Bell locking new phones. Useful if you pay for your own plan."
+      "title": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
+      "outlet": "The Hub",
+      "url": "https://thehub.ca/2026/11/26/greer-signals-room-for-canada-in-any-change-to-u-s-auto-and-steel-tariffs/",
+      "kind": "analysis",
+      "summary": "A clear rundown of every tariff now hitting Canadian cars and steel, what each side wants, and the January 1 deadline that tests the talks."
     },
     {
-      "title": "One day after MacKinnon called Bill C-39 a 'slam dunk,' PM Carney says he will whip votes",
-      "outlet": "CP24 (CTV News)",
-      "url": "https://www.cp24.com/news/canada/2026/11/27/pm-carney-says-he-will-whip-vote-over-bill-c-39-one-day-after-house-leader-calls-it-a-slam-dunk/",
+      "title": "U.S. trade deal must 'accommodate' Canada, says Trump's representative",
+      "outlet": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/25/us-trade-deal-must-accommodate-canada-says-trumps-representative/",
       "kind": "news",
-      "summary": "What is in the major-projects bill, why the vote is tight, and what supporters and critics say."
+      "summary": "What the US trade chief said about Canada, China and the EU, and why Canadian industry heard a hopeful note in one word."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CP24 (CTV News)",
-      "title": "One day after MacKinnon called Bill C-39 a 'slam dunk,' PM Carney says he will whip votes",
-      "url": "https://www.cp24.com/news/canada/2026/11/27/pm-carney-says-he-will-whip-vote-over-bill-c-39-one-day-after-house-leader-calls-it-a-slam-dunk/",
-      "date": "2026-11-27",
+      "outlet": "BNN Bloomberg",
+      "title": "U.S. trade deal must 'accommodate' Canada, says Trump's representative",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/25/us-trade-deal-must-accommodate-canada-says-trumps-representative/",
+      "date": "2026-11-25",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CP24 (CTV News)",
-      "title": "'Onerous, too long, duplicative': House leader insists project approvals must change",
-      "url": "https://www.cp24.com/news/canada/2026/11/29/onerous-too-long-duplicative-house-leader-insists-project-approvals-must-change/",
-      "date": "2026-11-29",
+      "outlet": "The Hub",
+      "title": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
+      "url": "https://thehub.ca/2026/11/26/greer-signals-room-for-canada-in-any-change-to-u-s-auto-and-steel-tariffs/",
+      "date": "2026-11-26",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "title": "Ottawa says first-half deficit at $10.5B, improved from last year",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/11/27/ottawa-says-first-half-deficit-at-105b-improved-from-last-year/",
+      "outlet": "CTV News",
+      "title": "Mackenzie Valley Highway becomes first major project of national interest in Canada's North",
+      "url": "https://www.ctvnews.ca/politics/article/mackenzie-valley-highway-becomes-first-major-project-of-national-interest-in-canadas-north/",
       "date": "2026-11-27",
       "singleSource": true
     },
     {
       "id": 4,
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "title": "CRTC says Bell, Telus and Rogers violated its ban on junk fees",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/crtc-says-bell-telus-and-rogers-violated-its-ban-on-junk-fees/",
-      "date": "2026-11-27",
-      "singleSource": true
-    },
-    {
-      "id": 5,
-      "outlet": "CP24 (CTV News)",
-      "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue",
-      "url": "https://www.cp24.com/news/canada/2026/11/27/poilievre-to-visit-washington-as-canada-us-trade-talks-continue/",
-      "date": "2026-11-27",
+      "outlet": "CTV News",
+      "title": "Demonstrators call on the prime minister to stand up for the Canada Health Act",
+      "url": "https://www.ctvnews.ca/politics/article/demonstrators-call-on-the-prime-minister-to-stand-up-for-the-canada-health-act/",
+      "date": "2026-11-28",
       "singleSource": true
     }
   ]

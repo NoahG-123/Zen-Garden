@@ -1,363 +1,368 @@
 {
- "date": "2026-11-29",
- "summary": "Spain votes with the far right near power, Netanyahu offers Eisenkot the first turn as PM, a strike kills two MSF workers in Gaza, and El Niño floods Peru and Ecuador.",
+ "date": "2026-11-30",
+ "summary": "Spain's right wins a majority, Israel's unity talks stall as it approves a pilot Gaza force, Hormuz mine claims clash, Myanmar strikes kill dozens, and Duterte goes on trial.",
  "topics": [
   {
-   "id": "spain-snap-election",
-   "heading": "Spain votes in a snap election that could bring the far right into government",
+   "id": "spain-right-wins-election",
+   "heading": "Spain's conservatives and the far-right Vox win a majority; Sánchez concedes",
    "date": "2026-11-29",
-   "status": "developing",
-   "summary": "Spaniards vote today in an early election called after parliament rejected the government's housing decrees.[^2] Polls put the centre-right People's Party slightly ahead of Prime Minister Pedro Sánchez's Socialists, with far-right Vox third; results come this afternoon, Toronto time.[^1][^2]",
+   "status": "confirmed",
+   "summary": "Spain's centre-right People's Party and far-right Vox together won more than the 176 seats needed for a majority in Sunday's snap election.[^1][^2] Prime Minister Pedro Sánchez conceded; PP leader Alberto Núñez Feijóo is expected to become prime minister if the two parties agree a deal.[^1]",
    "lead": {
-    "title": "Spain heads to polls with far right in sight of power",
-    "outlet": "Yahoo News (Reuters)",
-    "url": "https://www.yahoo.com/news/articles/spain-heads-polls-far-sight-000504281.html",
+    "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+    "outlet": "PBS NewsHour (AP)",
+    "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
     "date": "2026-11-29"
    },
    "alsoReported": [
     {
-     "title": "Spain's snap election: why it matters and who might win",
-     "outlet": "Yahoo News (Reuters)",
-     "url": "https://www.yahoo.com/news/articles/explainer-spains-snap-election-why-160027747.html"
-    },
-    {
-     "title": "Spain's 2026 election explained in maps and charts",
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+     "title": "Spain's Right Wins Election as Vox Surges, Ending Sánchez's 8-Year Rule",
+     "outlet": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/91581"
     }
    ],
    "eventId": null,
    "article": [
-    "Polls in Spain are open from 9am to 8pm local time, which is 3am to 2pm in Toronto. An exit survey comes at closing, and first official results about an hour later.[^1] About 38.7 million people can vote.[^3] Prime Minister Pedro Sánchez of the Socialist party (PSOE), in power since 2018, called the early vote after parliament rejected his decrees on rents and evictions on October 2, amid large protests over housing costs.[^2]",
-    "Before the vote, polls put the centre-right People's Party (PP), led by Alberto Núñez Feijóo, near 31%, the Socialists close to 30%, and Vox, a far-right party led by Santiago Abascal, around 18%. Parties further left, including a new Broad Front led by Ada Colau, together polled about 10%.[^2][^3] A majority in the 350-seat Congress takes 176 seats. Nearly every poll showed a PP-Vox coalition as the only clear path there, though some late polls showed the Socialists closing the gap.[^1][^2]",
-    "Why it matters: if Vox entered government, it would be the first time the far right has held national power in Spain since the dictator Francisco Franco died in 1975.[^2][^3] The result also matters beyond Spain. Sánchez has resisted US pressure for much higher military spending and refused the US use of Spanish airspace for the war on Iran.[^2] A new government could change those positions.",
-    "The campaign was shaped by housing costs, corruption investigations, deadly train crashes, a migration crisis in the enclave of Ceuta and a nationwide power cut.[^1][^2] Sánchez points to strong growth, a higher minimum wage and the lowest unemployment in almost two decades, and he called a PP-Vox coalition a \"regression\".[^1]",
-    "What comes next: the new parliament meets on December 23. If no candidate wins a confidence vote within two months of the first attempt, Spain votes again.[^2] My read: tonight's numbers may be only the start, because the key question is whether Vox joins a cabinet or supports a PP minority government from outside.[^1]"
+    "Spain voted on Sunday in an early election that Prime Minister Pedro Sánchez called in October, after right-wing parties voted down his housing measures.[^1] With 99.8% of votes counted, AP's figures reported by the Kyiv Post give the People's Party (PP) 132 seats and Vox 52, up from 33 at the last election, for 184 of the 350 seats. Sánchez's Socialists won 116.[^2] Turnout was 79.52%, close to Spain's modern record of 79.97% set in 1982.[^2]",
+    "Sánchez, in power since 2018, conceded in a short speech, calling it \"a sad day for our country\", and said he had phoned PP leader Alberto Núñez Feijóo to congratulate him.[^1] He stays in charge of an interim government until a new one takes office.[^2] Feijóo said the PP would \"try to govern for everyone\". Vox leader Santiago Abascal told supporters: \"Mission complete!\"[^1]",
+    "Why it matters: if Vox joins the cabinet, it would be the first far-right nationalist party in a Spanish government since the dictator Francisco Franco died in 1975.[^1] Immigration and the cost of living dominated the campaign. Vox campaigned on mass deportations and putting Spanish citizens first for welfare, and both PP and Vox criticised the legalisation of nearly 1.2 million undocumented immigrants.[^2]",
+    "Reactions abroad split along political lines. US President Donald Trump said Sánchez \"deserves to lose\", while Italy's Prime Minister Giorgia Meloni and European Commission President Ursula von der Leyen congratulated the winners.[^1][^2]",
+    "What comes next: the new parliament meets next month and votes on a prime minister. A candidate needs 176 votes in the first round.[^1] My read: the numbers are now clear, but the shape of the government is not. The key question is whether Vox demands cabinet posts or backs a PP government from outside, and how much its immigration plans change Spanish policy."
    ],
    "differences": null
   },
   {
-   "id": "netanyahu-offers-eisenkot-rotation",
-   "heading": "Netanyahu offers rival Gadi Eisenkot the first turn as Israel's prime minister",
-   "date": "2026-11-28",
+   "id": "eisenkot-netanyahu-talks-no-deal",
+   "heading": "Eisenkot plays down a unity government after talks with Netanyahu end without a deal",
+   "date": "2026-11-29",
    "status": "developing",
-   "summary": "Facing the loss of power after October's election, Benjamin Netanyahu offered rival Gadi Eisenkot the first turn as prime minister in a unity government.[^4][^5] The two met for about two hours on Sunday; no result had been announced.[^7]",
+   "summary": "Gadi Eisenkot and Benjamin Netanyahu met for two hours on Sunday to discuss a unity government but reached no agreement, and Eisenkot's spokesperson says no further meetings are planned.[^3][^5] Eisenkot has until December 6 to form a government.[^4]",
    "lead": {
-    "title": "Fearing he'll lose power, Netanyahu offers Eisenkot first turn as PM in unity government",
-    "outlet": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
-    "date": "2026-11-28"
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "outlet": "Al Jazeera (Reuters)",
+    "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+    "date": "2026-11-29"
    },
    "alsoReported": [
     {
-     "title": "Netanyahu willing to let Eisenkot serve first as PM in unity government",
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+     "outlet": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
     },
     {
-     "title": "Israel unity government talks stall: What happens now?",
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+     "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+     "outlet": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/middle-east/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu-3014462"
     }
    ],
    "eventId": "gaza",
    "article": [
-    "Israel held a general election on October 27, and Prime Minister Benjamin Netanyahu's coalition lost its majority. His Likud party won 27 seats and former army chief Gadi Eisenkot's Yashar party won 21. Eisenkot's four-party bloc holds 48 seats and Netanyahu's bloc 53; a government needs 61 of the Knesset's 120.[^4][^5] President Isaac Herzog gave Eisenkot the task of forming a government on November 8, after 67 lawmakers recommended him.[^4]",
-    "On Saturday Netanyahu proposed a rotation: Eisenkot would serve first as prime minister, with Netanyahu as \"alternate prime minister\", and they would later swap. Netanyahu called it a concession made \"in the national interest\".[^4][^5] The alternate post would let him stay in government while his criminal trial continues.[^5] Eisenkot, who says Likud refused talks for nearly three weeks, gave the party 24 hours to show the offer was genuine.[^4]",
-    "The two met on Sunday at military headquarters in Tel Aviv, starting with a security briefing, and the meeting ended after about two hours.[^6][^7] Israeli news site Ynet reported a condition that Netanyahu stay prime minister for an open-ended period to manage a possible \"security incident\" with Iran, which Eisenkot rejected.[^6]",
-    "Why it matters: whoever leads Israel's next government will shape the stalled Gaza peace plan, the confrontation with Iran and relations with Washington. Eisenkot has until December 6, with a possible 14-day extension he has said he will not use. If he fails, Herzog can give another lawmaker, including Netanyahu, 28 days; if that also fails, Israel votes again.[^8]",
-    "My read: the offer changes the bargaining but does not settle it. Watch whether Eisenkot's allies would accept any deal that keeps Netanyahu in a senior role."
+    "Israel's October 27 election left neither bloc with the 61 seats needed in the 120-seat Knesset. President Isaac Herzog gave former army chief Gadi Eisenkot, leader of the Yashar party, the first chance to form a government.[^4] Eisenkot and his partners hold 48 seats; Netanyahu's Likud and its far-right and ultra-Orthodox allies hold 53.[^5]",
+    "On Saturday Netanyahu offered to let Eisenkot serve first as prime minister in a rotation. The two met in Tel Aviv on Sunday. Their joint statement called the talks \"businesslike\", with both sides trying to bridge \"substantial differences\".[^3][^4] Israel's Channel 12 reported that Eisenkot told Netanyahu he was committed to his partners in the opposition bloc and that Likud could join after a government is formed.[^3][^5]",
+    "Eisenkot has accused Netanyahu of dragging out talks to force another election.[^3] After the meeting he held talks with Naftali Bennett, whose party has not yet signed a coalition deal.[^5] Other open questions include whether Arab-led parties, which won a record 19 seats, can be part of a government, and military service for ultra-Orthodox men.[^3][^4] Joint List leader Yousef Jabareen says he is ready to support an Eisenkot-led coalition.[^3]",
+    "What comes next: Eisenkot's deadline is December 6, with a possible 14-day extension. If he fails, Netanyahu gets the next chance, and new elections are possible if he also fails.[^4][^5] Al Jazeera notes Eisenkot might try a minority government.[^3]",
+    "Why it matters: Israel's next government will decide how far the Gaza plan moves, how to handle Iran, and whether a state inquiry into the October 7, 2023 attack goes ahead.[^4] My read: with unity talks stalled, this week's test is whether Eisenkot can build a narrow majority without Netanyahu."
    ],
-   "differences": "Netanyahu presents the offer as a sacrifice for national unity.[^4] Opposition leaders Yair Lapid, Yair Golan and Avigdor Liberman called it a ploy, Naftali Bennett said \"prove it\", and far-right leader Bezalel Smotrich welcomed it.[^4][^5]"
+   "differences": "Netanyahu presented his rotation offer as a concession for national unity; Eisenkot's camp questions whether he is willing to compromise.[^3] Bennett welcomed the offer, while Yair Lapid called it a scam, according to AP.[^4]"
   },
   {
-   "id": "gaza-strike-kills-msf-workers",
-   "heading": "Israeli strike kills two Doctors Without Borders workers at a Gaza City clinic",
-   "date": "2026-11-28",
+   "id": "israel-approves-gaza-force-pilot",
+   "heading": "Israel approves a pilot deployment of the international force meant to disarm Hamas",
+   "date": "2026-11-29",
+   "status": "developing",
+   "summary": "Israel's cabinet approved an initial pilot of the International Stabilisation Force entering Gaza, a step the US-backed Board of Peace called \"critical and meaningful\".[^6][^7] Israel says no rebuilding will start until Hamas is disarmed.[^6]",
+   "lead": {
+    "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+    "date": "2026-11-29"
+   },
+   "alsoReported": [
+    {
+     "title": "Nov. 29: Ministers approve pilot entry of foreign troops tasked with supporting Hamas disarmament",
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+    },
+    {
+     "title": "Board of Peace threatens to quit Gaza role over Israeli delays",
+     "outlet": "Arab News (Asharq Al-Awsat)",
+     "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537"
+    }
+   ],
+   "eventId": "gaza",
+   "article": [
+    "Under the US peace plan behind the October 2025 ceasefire, an International Stabilisation Force (ISF) of foreign troops is meant to help secure Gaza and disarm Hamas, overseen by the US-led Board of Peace.[^6][^8] The force has not deployed so far.[^8]",
+    "On Sunday, Israel's foreign ministry said the cabinet had approved a first pilot of the ISF entering Gaza. It said Israel's goal \"has not changed: the disarmament of Hamas\", called Hamas the only obstacle to progress, and said no reconstruction would begin before the whole Strip is demilitarised. It gave no numbers or nationalities for the troops.[^6]",
+    "Nickolay Mladenov, the Board of Peace's high representative, said the step \"paves the way for the initial deployment\".[^6][^7] A board official told Israeli reporters to expect \"a lot of progress in the next few days\", but said the board is still waiting for Israel to let Gazan police recruits train in Egypt and a Palestinian technocratic committee enter Gaza.[^7]",
+    "The decision follows open pressure. The board had warned it could give up its Gaza mandate unless Israel kept its ceasefire commitments, and an adviser to the board publicly asked Netanyahu to \"stop obstructing\" these steps.[^6][^8] Asharq Al-Awsat reports that hundreds of Moroccan soldiers have trained for the force.[^8]",
+    "Why it matters: Gaza's ceasefire has been stuck between its first and second phases for a year. My read: a small, limited deployment is a real but early step; the hard parts, disarmament and an Israeli pullback, are still ahead."
+   ],
+   "differences": "Israel says Hamas is the only obstacle to progress.[^6] The Board of Peace's recent report said both Israel and Hamas were failing to meet commitments, and it has pressed Israel on approvals it says it is withholding.[^6][^8]"
+  },
+  {
+   "id": "hormuz-mine-claims",
+   "heading": "US says it destroyed an Iranian mine-laying drone boat as Iran claims tankers hit mines",
+   "date": "2026-11-29",
    "status": "disputed",
-   "summary": "Doctors Without Borders (MSF) says an Israeli strike killed two of its watchmen at a marked clinic in Gaza City.[^9] Israel's military says both men belonged to Hamas, which MSF denies.[^10]",
+   "summary": "The US military says it destroyed an Iranian sea drone trying to lay mines in the Strait of Hormuz on Sunday.[^9] Iran's Revolutionary Guards say two tankers hit mines the same day; neither claim has been independently confirmed.[^10]",
    "lead": {
-    "title": "Gaza strike kills two Doctors Without Borders staff, Israel links to Hamas",
-    "outlet": "Yahoo News (AFP)",
-    "url": "https://www.yahoo.com/news/world/articles/gaza-strike-kills-two-doctors-120345216.html",
-    "date": "2026-11-28"
+    "title": "US says struck Iranian vessel laying sea mines in Hormuz",
+    "outlet": "The Korea Times (AFP)",
+    "url": "https://koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
+    "date": "2026-11-30"
    },
    "alsoReported": [
     {
-     "title": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders",
-     "outlet": "The Times of Israel (AFP)",
-     "url": "https://timesofisrael.com/un-chief-pans-idf-killing-of-2-alleged-terrorists-who-worked-for-doctors-without-borders"
+     "title": "Iran says 2 'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz",
+     "outlet": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996"
+    },
+    {
+     "title": "Strait of Hormuz will remain closed, Iran's navy chief says",
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202611298145"
     }
    ],
-   "eventId": "gaza",
+   "eventId": "iran-war",
    "article": [
-    "MSF, an international medical aid group, says an Israeli strike on Friday night hit its clinic in Gaza City directly, killing two men who worked there as watchmen. It says the site was clearly marked and known to the Israeli military.[^9][^10] The deaths bring the number of MSF staff killed in Gaza to 17.[^9]",
-    "The Israeli military named the men as Ahmed Abu Hasira, whom it called a \"terror operative\", and Muath Subh, whom it called a Hamas artillery cell commander. It said Hamas was \"embedding itself within international organizations\" and that no medical facility was damaged.[^10] MSF says it has never knowingly employed members of armed groups, and a relative described Abu Hasira as an unarmed civilian.[^10] Neither account has been independently verified.",
-    "UN Secretary-General António Guterres said he was \"shocked and saddened\", and the head of the World Health Organization, Tedros Adhanom Ghebreyesus, called attacks on health workers unacceptable.[^9][^10]",
-    "Background: a ceasefire has held in Gaza since October 2025, but it is fragile. AFP, using Gaza health ministry figures, counts more than 1,650 Palestinians killed since it began; Israel reports seven soldiers and one contractor killed. The ministry puts the toll for the whole war at more than 74,700.[^9]",
-    "Why it matters: aid groups say they need protection to keep clinics open in a territory where health care is scarce, and Israel says armed groups hide among civilians. My read: cases like this test how far each side's account is trusted, and independent investigations of them are rare."
+    "The Strait of Hormuz, between Iran and Oman, normally carries about a fifth of the world's oil. Since the US-Israeli war on Iran began in February, Iran has demanded that ships use a route it controls, and the US has blockaded Iranian ports and escorts tankers.[^9][^10]",
+    "US Central Command (CENTCOM), which runs US forces in the Middle East, said that on Sunday it saw Iran's Islamic Revolutionary Guard Corps (IRGC) launch an uncrewed sea drone. It says a US aircraft destroyed it with a precision munition before any mines were laid.[^9]",
+    "The same day, the IRGC navy said two \"violating\" tankers struck mines. It says one, a supertanker carrying more than 2 million barrels of crude, exploded north of Oman's Khasab port, and the other caught fire leaving the strait. It named no ships and warned crews not to rely on \"false promises\" from US commanders.[^10] Iran's navy chief, Shahram Irani, said the strait will stay closed until Iran's adversaries respect the country.[^11]",
+    "Neither account has been confirmed by shipping authorities or other independent sources, and neither report mentions the other.[^9][^10]",
+    "Why it matters: mines are cheap to lay and slow to clear, and fear of them alone can keep tankers away and oil prices high. My read: each side is using its account to show it controls the strait, which makes careful sourcing especially important here."
    ],
-   "differences": "MSF says the men were civilian guards at a protected medical site, and a relative says the same.[^9][^10] The Israeli military says both were Hamas members and that no medical infrastructure was damaged.[^10]"
+   "differences": "CENTCOM says it stopped mine-laying before any mines were placed.[^9] The IRGC says mines hit two tankers and presents the strait as under Iranian control.[^10][^11]"
   },
   {
-   "id": "falklands-drilling-tribunal-ruling",
-   "heading": "Sea-law tribunal rejects Argentina's bid to halt oil drilling near the Falklands",
-   "date": "2026-11-28",
-   "status": "confirmed",
-   "summary": "The International Tribunal for the Law of the Sea voted 18-3 against Argentina's request to stop a British-licensed oil project off the Falkland Islands.[^11][^12] Argentina says the ruling is not the last word.[^11]",
+   "id": "myanmar-airstrikes-70-killed",
+   "heading": "Myanmar military airstrikes kill more than 70 people, opposition groups say",
+   "date": "2026-11-29",
+   "status": "disputed",
+   "summary": "Opposition groups and rescue officials say military airstrikes on villages in Shan, Rakhine and Magway killed more than 70 people, including children.[^12][^13] State media says one strike hit a resistance training ceremony and denies civilian deaths.[^12]",
    "lead": {
-    "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+    "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
     "outlet": "ABC News (AP)",
-    "url": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
-    "date": "2026-11-28"
+    "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
+    "date": "2026-11-29"
    },
    "alsoReported": [
     {
-     "title": "Tribunal rejects Argentina's bid to halt oil drilling off Falkland Islands (Malvinas)",
-     "outlet": "UN News",
-     "url": "https://news.un.org/en/story/2026/11/1168895"
+     "title": "Myanmar air raids kill at least 70 civilians, including children",
+     "outlet": "Al Jazeera (AP)",
+     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
     }
    ],
    "eventId": null,
    "article": [
-    "The International Tribunal for the Law of the Sea, a court in Hamburg that settles disputes under the UN treaty on the oceans, rejected Argentina's request for emergency measures to stop oil drilling near the Falkland Islands. The vote was 18 to 3.[^11][^12] Argentina, which calls the islands the Malvinas, claims them; Britain has ruled them since 1833.[^11]",
-    "The project, called Sea Lion, is a $2.1 billion development about 480 km east of Argentina, run by the companies Navitas Petroleum and Rockhopper.[^11] The tribunal said it could not rule on Argentina's claims without first deciding who owns the islands, a question the ocean treaty does not cover.[^11][^12] It also noted Britain's commitments: no drilling before March 21, 2027, no extraction before March 2028, and no new licences.[^12]",
-    "The British government welcomed the ruling as a vindication. The office of Argentina's President Javier Milei said it \"is not the last word\" and that Argentina will pursue full arbitration. Argentina has also opened sanctions proceedings against five people or companies and sent warning letters to 180 companies and individuals in 30 countries.[^11]",
-    "Background: Argentina and Britain fought a 74-day war over the islands in 1982 that killed 649 Argentine troops, 255 British troops and three islanders. In a 2013 referendum, more than 99% of islanders voted to remain British.[^11]",
-    "Why it matters: this was a preliminary step, and the main case goes on. My read: the ruling makes it easier for the oil project to move ahead, but it leaves the sovereignty dispute exactly where it was."
+    "Myanmar's military seized power in a 2021 coup and has fought armed resistance groups since. A military-backed government took office in April after elections earlier this year that critics called flawed, and the military is the only side with fighter jets.[^13]",
+    "According to opposition officials, a fighter jet hit a wedding venue on Saturday in Le Kyi Lone village in Shan State, near a school and camps for displaced people, killing 21 civilians including children.[^12] In Mrauk-U in Rakhine State, held by the Arakan Army rebel group since February 2024, a rescue official said strikes on two residential areas killed at least 24 people.[^12]",
+    "On Thursday, strikes hit a school and monastery compound in In Yone village in Magway. The opposition National Unity Government says about 20 civilians, including teachers and children, and nine resistance fighters were killed.[^12][^13] State broadcaster MRTV acknowledged that strike but said it hit a military training ceremony of resistance fighters and caused no civilian casualties.[^12]",
+    "The figures come from opposition groups, local officials and media, and have not been independently verified.[^12] The military describes resistance forces as terrorists and says it attacks only legitimate targets.[^12][^13]",
+    "Why it matters: the strikes came a week after the International Court of Justice found that Myanmar committed genocide against the Rohingya in 2017.[^12] My read: the elections have not ended the war, and civilians remain most exposed to air power."
    ],
-   "differences": "Britain says the ruling backs its position; Argentina says it is not final and maintains that the islands and the seabed around them are Argentine.[^11]"
+   "differences": "Opposition groups and rescue officials say the dead were civilians.[^12][^13] Myanmar state media says the In Yone strike targeted resistance fighters and killed no civilians.[^12]"
   },
   {
-   "id": "uganda-mrna-bundibugyo-ebola-trial",
-   "heading": "Uganda starts Africa's first trial of an mRNA vaccine for the Bundibugyo Ebola strain",
+   "id": "duterte-icc-trial-opens",
+   "heading": "Former Philippine president Duterte's crimes-against-humanity trial opens at the ICC",
+   "date": "2026-11-30",
+   "status": "developing",
+   "summary": "The trial of Rodrigo Duterte over killings in his \"war on drugs\" opens today at the International Criminal Court in The Hague.[^14][^15] He faces three counts of crimes against humanity covering 2011 to 2019.[^14]",
+   "lead": {
+    "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
+    "outlet": "Local10 (AP)",
+    "url": "https://www.local10.com/news/world/2026/11/30/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown/",
+    "date": "2026-11-30"
+   },
+   "alsoReported": [
+    {
+     "title": "ICC: Trial of Philippine Ex-President Duterte Opens",
+     "outlet": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens"
+    }
+   ],
+   "eventId": null,
+   "article": [
+    "Rodrigo Duterte was mayor of Davao City and then president of the Philippines from 2016 to 2022. His \"war on drugs\" brought many killings that families of victims and rights groups say were unlawful; his supporters say it was a fight against crime. The International Criminal Court (ICC) in The Hague tries individuals for the gravest crimes, as a court of last resort.[^14]",
+    "His trial opens at 10 a.m. Monday in The Hague, which was 4 a.m. in Toronto.[^14] Prosecutors will argue that killings in the drug crackdown amounted to crimes against humanity.[^15] He faces three counts, murder and attempted murder as crimes against humanity, for acts allegedly committed from November 2011 to March 2019.[^14] These are allegations; he has not been convicted, and a court hearing in September dealt with his health and fitness to stand trial.[^14]",
+    "Human Rights Watch, which has documented the killings, called the trial a testament to the courage of victims' families. Its researcher Lian Buan said the court shows that \"no one, no matter how powerful, is above the law\", and accused the US of putting unjustified pressure on the court.[^14]",
+    "Why it matters: few former heads of state have stood trial at the ICC, and the court is under pressure from governments including the US. My read: this trial will take a long time, and its value will be judged by the evidence it puts on the record as much as by the verdict."
+   ],
+   "differences": null
+  },
+  {
+   "id": "world-above-2c-for-a-week",
+   "heading": "Global temperature stays more than 2C above pre-industrial levels for a full week",
    "date": "2026-11-27",
    "status": "confirmed",
-   "summary": "Researchers in Uganda began testing an mRNA vaccine against the Bundibugyo strain of Ebola, which is driving Congo's outbreak, and for the first time it will be tested in children.[^13] No approved vaccine exists for this strain.[^14]",
+   "summary": "Copernicus, the EU climate service, says the global average temperature was more than 2C above the 1850-1900 level for seven straight days, November 18 to 24, a first on record.[^16] A record El Niño is adding to long-term warming.[^16][^17]",
    "lead": {
-    "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
-    "outlet": "Yahoo News (Reuters)",
-    "url": "https://www.yahoo.com/news/science/articles/uganda-launches-africas-first-trial-160854919.html",
+    "title": "Global temperatures top pre-industrial levels by 2 degrees for a week",
+    "outlet": "Yahoo News (dpa)",
+    "url": "https://www.yahoo.com/news/science/articles/global-temperatures-top-pre-industrial-050325373.html",
     "date": "2026-11-27"
    },
-   "alsoReported": [
-    {
-     "title": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
-     "outlet": "Africanews",
-     "url": "https://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/"
-    }
-   ],
-   "eventId": null,
-   "article": [
-    "Ebola is a severe and often deadly viral disease. The outbreak declared in the Democratic Republic of the Congo in May is caused by a strain called Bundibugyo, for which no vaccine has been approved.[^13][^14]",
-    "On Friday the Uganda Virus Research Institute launched a trial of an mRNA vaccine made by Moderna and backed by CEPI, an international fund for new vaccines. An mRNA vaccine gives the body instructions to make a harmless piece of the virus so the immune system learns to recognise it. The trial aims to enrol 224 volunteers and is the first to test this vaccine in children, from age one; it checks safety and immune response.[^13] The first human trial began in Canada in August, in adults aged 18 to 65.[^13][^14]",
-    "The outbreak is the second-largest Ebola outbreak on record. WHO figures reported by Africanews put it at more than 11,000 cases and over 5,700 confirmed deaths.[^14] Uganda contained 20 imported cases, two of them fatal, and was declared free of Ebola in August.[^14] A rival vaccine from Oxford and the Serum Institute of India will also be tested in Congo, and the vaccine alliance Gavi has pre-bought 1.5 million doses.[^13][^14]",
-    "CEPI's chief executive, Richard Hatchett, said children are \"too often the last to benefit from new vaccines\".[^13] Because this stage tests safety and immune response rather than protection, it will take time to know whether the vaccine actually prevents infection.[^13]",
-    "Why it matters: a working vaccine could help health workers contain this outbreak and future ones. My read: having two different vaccines in trials within months is fast by the usual standards of vaccine research."
-   ],
-   "differences": null
-  },
-  {
-   "id": "el-nino-floods-peru-ecuador",
-   "heading": "A powerful El Niño brings deadly floods to Peru and Ecuador",
-   "date": "2026-11-28",
-   "status": "developing",
-   "summary": "Record rain from a strong El Niño has flooded northern Peru and parts of Ecuador, where at least 34 people have died since late August.[^15][^16] Forecasters expect conditions could worsen from December to February.[^15][^16]",
-   "lead": {
-    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
-    "date": "2026-11-28"
-   },
-   "alsoReported": [
-    {
-     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
-    }
-   ],
-   "eventId": null,
-   "article": [
-    "El Niño is a natural climate pattern that begins when the surface of the tropical Pacific Ocean warms, shifting rain and temperatures around the world.[^15] This year's was classed as a \"super\" El Niño in September and could become the strongest on record. Sea surface temperatures in the eastern tropical Pacific are about 5C above average.[^15][^16]",
-    "In Piura, in northern Peru, 143 mm of rain fell in 24 hours, a record and more than 100 times the usual November daily average. About 400 people were rescued and roughly a dozen remained trapped. Peru's President Keiko Fujimori warned of \"a mega Niño\".[^15][^16]",
-    "In Ecuador, at least 34 people have died and 47,000 have been affected since late August, including two killed in a mudslide on Friday. More than 50 sections of road are damaged, among them the highway from Quito to the coast.[^15][^16] Ecuador moved its local elections from February to today to avoid the expected peak of the rains.[^15][^16]",
-    "The costs go beyond the floods themselves. Peru's central bank expects El Niño to cut nearly one percentage point from economic growth, and inflation in Lima passed 5% in October.[^15][^16] Conditions are forecast to stay extraordinary until February.[^15][^16]",
-    "Why it matters: El Niño years test roads, farms and emergency services across the Pacific coast of South America. My read: the next three months, the usual peak, will show how well the region's preparations hold up."
-   ],
-   "differences": null
-  },
-  {
-   "id": "united-fidelity-bank-failure",
-   "heading": "US regulators shut a $6 billion Indiana bank, the biggest failure in over two years",
-   "date": "2026-11-27",
-   "status": "confirmed",
-   "summary": "US regulators closed United Fidelity Bank, saying it was in \"unsafe or unsound condition\", and First Citizens took over its deposits.[^17] The FDIC says insured depositors keep all their money.[^17]",
-   "lead": {
-    "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-    "outlet": "ABC7 Chicago (CNN)",
-    "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/",
-    "date": "2026-11-28"
-   },
    "alsoReported": [],
-   "eventId": "us-politics-economy",
+   "eventId": null,
    "article": [
-    "On Friday the Office of the Comptroller of the Currency, which supervises national banks in the US, closed United Fidelity Bank of Indiana, saying it was in \"unsafe or unsound condition\". The bank had $5.9 billion in assets, $5.4 billion in deposits and 22 branches in four states and the US Virgin Islands.[^17]",
-    "The Federal Deposit Insurance Corporation (FDIC), which guarantees bank deposits up to a limit, arranged for First Citizens Bank to take over $4.5 billion of deposits and $3.1 billion of loans, bought at a $2.6 billion discount. Branches reopened on Saturday under First Citizens, and the FDIC estimates the failure will cost its insurance fund $1.83 billion.[^17]",
-    "It is the largest US bank failure since Republic First in April 2024, but far smaller than Silicon Valley Bank and First Republic in 2023, which each held more than $200 billion. Seven US banks have failed in 2026, compared with two last year.[^17] So far only one outlet's detailed report could be checked for this brief.",
-    "Why it matters: one small failure is not a crisis, and the deposit guarantee worked as designed. My read: the rising number of failures is still worth watching while interest rates stay high, because high rates can lower the value of the bonds and loans banks hold."
+    "Scientists compare today's temperatures with the average from 1850 to 1900, before large-scale burning of fossil fuels. The Paris Agreement aims to keep long-term warming well below 2C and ideally to 1.5C, measured over decades, not days.[^16]",
+    "Copernicus told the German news agency dpa that the global average stayed more than 2C above that baseline from November 18 to 24. Before this month, single days above 2C had happened only six times: twice in November 2023 and four times in February 2024.[^16]",
+    "Two things are behind the heat: long-term warming from greenhouse gases and an exceptionally strong El Niño, the Pacific warming pattern that also brought floods to Peru and Ecuador.[^16] In October, sea temperatures in the key El Niño region of the Pacific hit an all-time high, above the peaks of the strong El Niños of 1982-83, 1997-98 and 2015-16.[^17] Copernicus says 2026 is virtually certain to be warmer than 1.5C above pre-industrial levels for the year.[^17]",
+    "Samantha Burgess of Copernicus said a seven-day run is \"not the same\" as crossing the Paris 2C limit, but called it a preview of where the climate is heading. She added that El Niño will come and go, while greenhouse-gas warming will not unless emissions fall.[^16]",
+    "Why it matters: a week is weather, but the trend under it is climate. My read: El Niño explains why this week was so extreme; it does not explain why the baseline keeps rising."
    ],
    "differences": null
   }
  ],
  "question": {
-  "type": "how-do-we-know",
-  "text": "Israel and MSF give opposite accounts of who the two men killed at the Gaza clinic were. When neither claim can be checked independently, what would make you trust one account more than the other, and what would change your mind?"
+  "type": "other-side",
+  "text": "Many Spanish voters chose parties promising much tougher immigration policies. Without assuming they are simply wrong, what worries or experiences might lead a reasonable person there to vote that way, and what would you want to ask them?"
  },
  "read": {
-  "title": "Spain's snap election: why it matters and who might win",
-  "outlet": "Yahoo News (Reuters)",
-  "url": "https://www.yahoo.com/news/articles/explainer-spains-snap-election-why-160027747.html",
-  "kind": "analysis",
-  "minutes": 6,
-  "summary": "A short Reuters explainer on why Spain is voting early, what the polls show, why a PP-Vox coalition would be a first since Franco, and how Spain forms a government after the results."
+  "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+  "outlet": "PBS NewsHour (AP)",
+  "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+  "kind": "news",
+  "minutes": 7,
+  "summary": "AP's account of Spain's election night: who won, what Sánchez, Feijóo and Abascal said, why Vox in government would be a first since Franco, and how a new prime minister is chosen."
  },
  "weeklyRead": null,
  "sources": [
   {
    "id": 1,
-   "outlet": "Yahoo News (Reuters)",
-   "title": "Spain heads to polls with far right in sight of power",
-   "url": "https://www.yahoo.com/news/articles/spain-heads-polls-far-sight-000504281.html",
+   "outlet": "PBS NewsHour (AP)",
+   "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+   "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
    "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 2,
-   "outlet": "Yahoo News (Reuters)",
-   "title": "Spain's snap election: why it matters and who might win",
-   "url": "https://www.yahoo.com/news/articles/explainer-spains-snap-election-why-160027747.html",
-   "date": "2026-11-26",
+   "outlet": "Kyiv Post",
+   "title": "Spain's Right Wins Election as Vox Surges, Ending Sánchez's 8-Year Rule",
+   "url": "https://www.kyivpost.com/post/91581",
+   "date": "2026-11-30",
    "singleSource": false
   },
   {
    "id": 3,
-   "outlet": "Al Jazeera",
-   "title": "Spain's 2026 election explained in maps and charts",
-   "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
-   "date": "2026-11-27",
+   "outlet": "Al Jazeera (Reuters)",
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+   "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 4,
-   "outlet": "The Times of Israel",
-   "title": "Fearing he'll lose power, Netanyahu offers Eisenkot first turn as PM in unity government",
-   "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
-   "date": "2026-11-28",
+   "outlet": "PBS NewsHour (AP)",
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+   "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+   "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 5,
-   "outlet": "Euronews",
-   "title": "Netanyahu willing to let Eisenkot serve first as PM in unity government",
-   "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-   "date": "2026-11-28",
+   "outlet": "Arab News (Reuters)",
+   "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+   "url": "https://www.arabnews.com/middle-east/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu-3014462",
+   "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 6,
-   "outlet": "The Times of Israel",
-   "title": "Eisenkot-Netanyahu meeting on potential unity government to be held at IDF HQ, begin with security update",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-to-be-held-at-idf-hq-begin-with-security-update",
+   "outlet": "The National",
+   "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
    "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 7,
    "outlet": "The Times of Israel",
-   "title": "Eisenkot-Netanyahu meeting on potential unity government ends after some 2 hours",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours",
+   "title": "Nov. 29: Ministers approve pilot entry of foreign troops tasked with supporting Hamas disarmament",
+   "url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
    "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 8,
-   "outlet": "Al Jazeera",
-   "title": "Israel unity government talks stall: What happens now?",
-   "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
-   "date": "2026-11-28",
+   "outlet": "Arab News (Asharq Al-Awsat)",
+   "title": "Board of Peace threatens to quit Gaza role over Israeli delays",
+   "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537",
+   "date": "2026-11-30",
    "singleSource": false
   },
   {
    "id": 9,
-   "outlet": "Yahoo News (AFP)",
-   "title": "Gaza strike kills two Doctors Without Borders staff, Israel links to Hamas",
-   "url": "https://www.yahoo.com/news/world/articles/gaza-strike-kills-two-doctors-120345216.html",
-   "date": "2026-11-28",
-   "singleSource": false
+   "outlet": "The Korea Times (AFP)",
+   "title": "US says struck Iranian vessel laying sea mines in Hormuz",
+   "url": "https://koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
+   "date": "2026-11-30",
+   "singleSource": true
   },
   {
    "id": 10,
-   "outlet": "The Times of Israel (AFP)",
-   "title": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders",
-   "url": "https://timesofisrael.com/un-chief-pans-idf-killing-of-2-alleged-terrorists-who-worked-for-doctors-without-borders",
+   "outlet": "Anadolu Agency",
+   "title": "Iran says 2 'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz",
+   "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996",
+   "date": "2026-11-29",
+   "singleSource": true
+  },
+  {
+   "id": 11,
+   "outlet": "Iran International",
+   "title": "Strait of Hormuz will remain closed, Iran's navy chief says",
+   "url": "https://www.iranintl.com/en/202611298145",
    "date": "2026-11-29",
    "singleSource": false
   },
   {
-   "id": 11,
-   "outlet": "ABC News (AP)",
-   "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
-   "url": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
-   "date": "2026-11-28",
-   "singleSource": false
-  },
-  {
    "id": 12,
-   "outlet": "UN News",
-   "title": "Tribunal rejects Argentina's bid to halt oil drilling off Falkland Islands (Malvinas)",
-   "url": "https://news.un.org/en/story/2026/11/1168895",
-   "date": "2026-11-28",
+   "outlet": "ABC News (AP)",
+   "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+   "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
+   "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 13,
-   "outlet": "Yahoo News (Reuters)",
-   "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
-   "url": "https://www.yahoo.com/news/science/articles/uganda-launches-africas-first-trial-160854919.html",
-   "date": "2026-11-27",
+   "outlet": "Al Jazeera (AP)",
+   "title": "Myanmar air raids kill at least 70 civilians, including children",
+   "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
+   "date": "2026-11-29",
    "singleSource": false
   },
   {
    "id": 14,
-   "outlet": "Africanews",
-   "title": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
-   "url": "https://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
-   "date": "2026-11-28",
+   "outlet": "Human Rights Watch",
+   "title": "ICC: Trial of Philippine Ex-President Duterte Opens",
+   "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
+   "date": "2026-11-30",
    "singleSource": false
   },
   {
    "id": 15,
-   "outlet": "Al Jazeera",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "url": "https://www.aljazeera.com/amp/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
-   "date": "2026-11-28",
+   "outlet": "Local10 (AP)",
+   "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
+   "url": "https://www.local10.com/news/world/2026/11/30/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown/",
+   "date": "2026-11-30",
    "singleSource": false
   },
   {
    "id": 16,
-   "outlet": "Euronews",
-   "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-   "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-   "date": "2026-11-28",
-   "singleSource": false
+   "outlet": "Yahoo News (dpa)",
+   "title": "Global temperatures top pre-industrial levels by 2 degrees for a week",
+   "url": "https://www.yahoo.com/news/science/articles/global-temperatures-top-pre-industrial-050325373.html",
+   "date": "2026-11-27",
+   "singleSource": true
   },
   {
    "id": 17,
-   "outlet": "ABC7 Chicago (CNN)",
-   "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-   "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/",
-   "date": "2026-11-28",
-   "singleSource": true
+   "outlet": "Copernicus Climate Change Service",
+   "title": "Copernicus: Warmest October on record with 2026 virtually certain to exceed 1.5°C",
+   "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
+   "date": "2026-11-05",
+   "singleSource": false
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-11-30",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's envoy to Pakistan warned of \"more surprises\" if large US attacks resume; CENTCOM denies Iranian claims of retaking tankers or hitting a US carrier.[^377] Iran's navy says a tanker hit a mine near Hormuz on Nov 28 (unverified).[^379] Saudi Arabia and the Houthis now trade strikes on Riyadh and Sanaa.[^377][^378] Indirect talks via Pakistan and Qatar have slowed.[^377] CENTCOM says it has turned back 158 ships.[^372]",
+      "standing": "CENTCOM says it destroyed an Iranian sea drone trying to lay mines in Hormuz on Nov 29.[^390] The IRGC says two tankers hit mines the same day; neither claim is independently confirmed.[^391] Saudi Arabia and the Houthis trade strikes on Riyadh and Sanaa.[^377][^378] Indirect talks via Pakistan and Qatar have slowed.[^377] CENTCOM says it has turned back 158 ships.[^372]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it can wait and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
@@ -217,7 +217,9 @@
         373,
         377,
         378,
-        379
+        379,
+        390,
+        391
       ]
     },
     {
@@ -426,7 +428,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Netanyahu offered Eisenkot the first turn as PM in a unity government; they met for two hours on Nov 29 with no result announced.[^382][^383] Eisenkot's deadline is Dec 6.[^384] Israel's security cabinet weighs steps on the Trump plan as the Board of Peace threatens to quit.[^385] MSF says an Israeli strike killed two clinic guards; Israel says they were Hamas members.[^386]",
+      "standing": "Israel's cabinet approved a pilot deployment of the International Stabilisation Force; the Board of Peace called it a \"critical and meaningful step\".[^392] Netanyahu-Eisenkot unity talks ended with no deal and no further meetings planned; Eisenkot's deadline is Dec 6.[^393] MSF says an Israeli strike killed two clinic guards; Israel says they were Hamas members.[^386]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -439,7 +441,7 @@
         },
         {
           "date": "2026-12-31",
-          "what": "Whether Israel approves Gaza's civilian police and lets the transitional committee work"
+          "what": "Whether the first ISF troops actually enter Gaza, and whether Israel lets police recruits train in Egypt"
         },
         {
           "date": "2026-12-06",
@@ -606,7 +608,9 @@
         383,
         384,
         385,
-        386
+        386,
+        392,
+        393
       ]
     },
     {
@@ -3969,6 +3973,38 @@
       "title": "Congo's Ebola Cases Top 12,000 as Fighting Forces Some Health Workers to Evacuate",
       "url": "https://www.commondreams.org/news/ebola-congo-outbreak",
       "date": "2026-11-26",
+      "singleSource": false
+    },
+    {
+      "id": 390,
+      "outlet": "The Korea Times (AFP)",
+      "title": "US says struck Iranian vessel laying sea mines in Hormuz",
+      "url": "https://koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
+      "date": "2026-11-30",
+      "singleSource": true
+    },
+    {
+      "id": 391,
+      "outlet": "Anadolu Agency",
+      "title": "Iran says 2 'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996",
+      "date": "2026-11-29",
+      "singleSource": true
+    },
+    {
+      "id": 392,
+      "outlet": "The National",
+      "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
+      "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+      "date": "2026-11-29",
+      "singleSource": false
+    },
+    {
+      "id": 393,
+      "outlet": "Al Jazeera (Reuters)",
+      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+      "date": "2026-11-29",
       "singleSource": false
     }
   ]

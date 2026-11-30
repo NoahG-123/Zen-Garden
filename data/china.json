@@ -1,76 +1,51 @@
 {
-  "date": "2026-11-29",
-  "summary": "Chinese shoppers turn away from pricey down jackets, Xpeng plans to put its humanoid robot in showrooms, and the Guangzhou auto show opens amid steep discounts.",
+  "date": "2026-11-30",
+  "summary": "China's factories shrink again in November as home demand stays weak, and universities hand out free AI computing to every student.",
   "body": [
-    "As winter arrives, Chinese shoppers are snapping up down jackets under 500 yuan (about US$69) while pricier ones sit unsold, Reuters reports. A 399-yuan jacket made for Peking University sold out online after going viral, and Alibaba says Uniqlo, whose light down jacket costs about 500 yuan, topped Singles' Day jacket sales. A Bosideng jacket priced at about 2,278 yuan sold 16 units in a month on its Tmall store.[^1] Reuters links the caution to a long property slump, weak wage growth and job worries, though the very top end is holding up: Canada Goose's Greater China revenue rose 32.5% last quarter.[^1]",
-    "Carmaker Xpeng says it will start producing its IRON humanoid robot in January, and that early next year the robots will work as \"trainee\" sales assistants in its Chinese showrooms. CEO He Xiaopeng said robots in homes may come around 2029 or later.[^2] A year ago Xpeng aimed for mass production by late 2026, so the plan has slipped.[^3]",
-    "The Guangzhou auto show runs to December 6 with 1,106 vehicles on display, about 64% of them electric or plug-in hybrid.[^4] New launches came with heavy year-end deals: Nio's budget brand Onvo, whose October deliveries fell by half from a year earlier, is offering perks worth over 50,000 yuan on its L60 SUV,[^6] and Geely's Zeekr launched a 2027 7X SUV with limited-time perks and charging from 10% to 80% in ten minutes.[^5] My read: the price war that has squeezed China's carmakers is not over."
+    "China's official factory index, the manufacturing PMI, was 49.4 in November, up slightly from 49.3 but still below 50, the line between growth and shrinking, Reuters reports. It is the fourth contraction in five months. New orders, including export orders, fell for a second month, and services and construction were also slightly below 50.[^1][^2] Reuters says weak spending at home and high production costs are weighing on manufacturers, though the economy is on track for the government's 4.5% to 5% growth target. Trade frictions are a risk: the EU has just put temporary limits on imports of hybrid cars from China and other countries, and the US has proposed new tariffs on 14 trading partners including China.[^2]",
+    "On campuses, AI is becoming as basic as the library. Yicai reported this month that the University of Science and Technology of China gives every student and staff member 100 million free AI tokens a day (the units AI models use to measure text), covering models such as DeepSeek and Alibaba's Qwen; Tongji University in Shanghai gives 100 million a week, and Beijing University of Posts and Telecommunications set up free computing accounts for nearly 10,000 new students.[^3] My read: for Chinese students, using AI for study is quickly becoming a default rather than a choice."
   ],
   "differences": null,
   "reads": [
     {
-      "title": "Think your EV holds its value? China has some bad news for you",
-      "outlet": "Rest of World",
-      "url": "https://restofworld.org/2026/china-used-ev-depreciation-five-year-battery-warranty-dealers/",
-      "kind": "analysis",
-      "summary": "Why used electric cars in China lose value so fast, and what that says about a market racing through new models and price cuts."
+      "title": "Chinese Universities Hand Out Free Tokens as AI Becomes Campus Essential",
+      "outlet": "Yicai Global",
+      "url": "https://www.yicaiglobal.com/news/chinese-universities-hand-out-free-tokens-as-ai-becomes-campus-essential",
+      "kind": "news",
+      "summary": "How Chinese universities are treating AI computing like a library or lab, and which schools give students free access to large AI models."
     },
     {
-      "title": "China home prices seen falling again in 2027, Reuters poll shows",
-      "outlet": "Investing.com (Reuters)",
-      "url": "https://www.investing.com/news/economy-news/china-home-prices-seen-falling-again-in-2027-reuters-poll-shows-5040631",
+      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+      "outlet": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
       "kind": "news",
-      "summary": "Economists expect China's home prices to keep falling into 2027, the backdrop to cautious spending on everything from cars to coats."
+      "summary": "The November factory and services numbers, and the trade pressures from the EU and US hanging over China's economy."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "KFGO (Reuters)",
-      "title": "China's premium puffer jacket push meets consumer resistance",
-      "url": "https://kfgo.com/2026/11/27/chinas-premium-puffer-jacket-push-meets-consumer-resistance/",
-      "date": "2026-11-27",
+      "outlet": "WHBL (Reuters)",
+      "title": "China's factory activity remains in contraction in November",
+      "url": "https://whbl.com/2026/11/29/chinas-factory-activity-remains-in-contraction-in-november/",
+      "date": "2026-11-30",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "TechNode",
-      "title": "XPeng plans January production of IRON humanoid robot, with showroom deployment to follow",
-      "url": "https://technode.com/2026/11/26/xpeng-plans-january-production-of-iron-humanoid-robot-with-showroom-deployment-to-follow/",
-      "date": "2026-11-26",
-      "singleSource": true
+      "outlet": "Business Recorder (Reuters)",
+      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+      "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
+      "date": "2026-11-30",
+      "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "TechNode",
-      "title": "XPeng unveils new IRON humanoid robot with full-solid-state battery and AI brain",
-      "url": "https://technode.com/2025/11/05/xpeng-unveils-new-iron-humanoid-robot-with-full-solid-state-battery-and-ai-brain/",
-      "date": "2025-11-05",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "CnEVPost",
-      "title": "2026 Guangzhou Auto Show to kick off on November 27 with 1,106 vehicles on display",
-      "url": "https://cnevpost.com/2026/11/17/2026-guangzhou-auto-show-kick-off-nov-27-1106-vehicles/",
-      "date": "2026-11-17",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "CnEVPost",
-      "title": "Zeekr updates mainstay SUV 7X with new 85-kWh battery option and limited-time perks",
-      "url": "https://cnevpost.com/2026/11/27/zeekr-launches-2027-7x/",
-      "date": "2026-11-27",
-      "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "CnEVPost",
-      "title": "Nio Onvo launches updated L60 Black Knight edition starting at $31,430",
-      "url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/",
-      "date": "2026-11-27",
-      "singleSource": false
+      "outlet": "Yicai Global",
+      "title": "Chinese Universities Hand Out Free Tokens as AI Becomes Campus Essential",
+      "url": "https://www.yicaiglobal.com/news/chinese-universities-hand-out-free-tokens-as-ai-becomes-campus-essential",
+      "date": "2026-11-03",
+      "singleSource": true
     }
   ]
 }
