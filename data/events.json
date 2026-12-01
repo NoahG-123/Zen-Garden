@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-30",
+  "reviewed": "2026-12-01",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "CENTCOM says it destroyed an Iranian sea drone trying to lay mines in Hormuz on Nov 29.[^390] The IRGC says two tankers hit mines the same day; neither claim is independently confirmed.[^391] Saudi Arabia and the Houthis trade strikes on Riyadh and Sanaa.[^377][^378] Indirect talks via Pakistan and Qatar have slowed.[^377] CENTCOM says it has turned back 158 ships.[^372]",
+      "standing": "Shipping monitors count 17 tankers struck near Hormuz since early November; a Washington Institute analyst counts at least 28 attacks on ships.[^394] Iranian security official Mohsen Rezaei warned of the \"greatest economic crisis of the century\" if the US restarts the war, as the rial hit a record low.[^395] Trump says Israel should not strike Iran before its new government forms.[^395][^396] Saudi Arabia and the Houthis still trade strikes; indirect talks have slowed.[^377]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it can wait and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
@@ -15,24 +15,20 @@
       },
       "watch": [
         {
-          "date": "2026-12-15",
-          "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
-        },
-        {
-          "date": "2026-11-30",
-          "what": "November count of attacks on ships near Hormuz, already a record for the war"
-        },
-        {
           "date": "2026-12-06",
           "what": "Whether Saudi-Houthi strikes on Riyadh and Sanaa widen into a renewed war in Yemen"
         },
         {
           "date": "2026-12-11",
-          "what": "US funding deadline; some Democrats want to block money for the Iran war in the spending bill"
+          "what": "US funding deadline; Senate Democrats want offensive Iran operations to need Congress's approval"
+        },
+        {
+          "date": "2026-12-15",
+          "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
         },
         {
           "date": "2026-12-31",
-          "what": "Whether Trump orders renewed strikes after saying he may wait until the new year"
+          "what": "Whether Trump orders renewed strikes, or Israel acts once its new government forms"
         }
       ],
       "connects": [
@@ -219,7 +215,10 @@
         378,
         379,
         390,
-        391
+        391,
+        394,
+        395,
+        396
       ]
     },
     {
@@ -228,7 +227,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russia launched 140 drones overnight into Nov 29, killing at least three people; Moscow says it downed over 1,000 Ukrainian drones.[^380] ISW reports no front-line advances on Nov 28 as Ukraine hit Russian refineries.[^381] EU leaders return Dec 17-18 on a €45B Ukraine loan.[^368] Estonia closes its border crossings on Dec 1.[^344] An agreed prisoner swap has not yet begun.[^322]",
+      "standing": "Zelenskyy says Ukraine is ready to stop fighting at current lines and negotiate; Trump called that positive.[^397] Russia hit energy sites again on Nov 30, and ISW reports small advances by both sides near Hulyaipole.[^397][^398] Estonia shut its road crossings with Russia for at least six months; Moscow called it a \"new Iron Curtain\".[^399][^400] No sign yet that the prisoner swap agreed in Abu Dhabi has happened.[^322] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -236,16 +235,16 @@
       },
       "watch": [
         {
-          "date": "2026-12-01",
-          "what": "Estonia closes its border crossings with Russia; whether Moscow retaliates beyond words"
-        },
-        {
-          "date": "2026-11-30",
-          "what": "Whether the agreed prisoner exchange actually takes place, and how many are freed"
-        },
-        {
           "date": "2026-12-18",
           "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "Whether the prisoner swap agreed in Abu Dhabi on Nov 11 actually takes place"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "Whether Russia responds to Kyiv's offer to stop at current lines"
         },
         {
           "date": "2026-12-31",
@@ -419,7 +418,11 @@
         374,
         375,
         380,
-        381
+        381,
+        397,
+        398,
+        399,
+        400
       ]
     },
     {
@@ -428,7 +431,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Israel's cabinet approved a pilot deployment of the International Stabilisation Force; the Board of Peace called it a \"critical and meaningful step\".[^392] Netanyahu-Eisenkot unity talks ended with no deal and no further meetings planned; Eisenkot's deadline is Dec 6.[^393] MSF says an Israeli strike killed two clinic guards; Israel says they were Hamas members.[^386]",
+      "standing": "Board of Peace envoy Mladenov told the UN Security Council that Israel signed the deal letting the stabilisation force in, and that Morocco, Kosovo and Albania will send troops.[^401] He urged Israel to stop strikes not tied to an immediate threat, and Hamas to disarm.[^401] OCHA counts 1,679 Palestinians killed since the ceasefire.[^402] Eisenkot has 36 of the 61 seats he needs by Dec 6, a deadline that can be extended to Dec 20.[^403][^404]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -436,16 +439,12 @@
       },
       "watch": [
         {
-          "date": "2026-11-30",
-          "what": "Board of Peace envoy Mladenov briefs the UN Security Council amid threats to quit"
+          "date": "2026-12-06",
+          "what": "Eisenkot's deadline to form a government; the president can extend it to Dec 20"
         },
         {
           "date": "2026-12-31",
-          "what": "Whether the first ISF troops actually enter Gaza, and whether Israel lets police recruits train in Egypt"
-        },
-        {
-          "date": "2026-12-06",
-          "what": "Eisenkot's deadline to form a government; Netanyahu's rotation offer is on the table"
+          "what": "Whether the first ISF troops (Morocco, Kosovo, Albania) actually enter Gaza"
         },
         {
           "date": "2026-12-31",
@@ -610,7 +609,11 @@
         385,
         386,
         392,
-        393
+        393,
+        401,
+        402,
+        403,
+        404
       ]
     },
     {
@@ -619,7 +622,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "October PCE inflation rose to 3.8% (core 3.3%), and Q3 growth was revised to a 4.3% annual rate; Fed officials have mostly settled on a Dec 9 rate hike.[^359][^360] USTR proposed tariffs of 15% to 40% on 14 economies, including China and the EU; hearings are in January.[^362] Sullivan conceded Alaska's Senate race to Peltola.[^361] Funding runs out Dec 11.[^327] The US trade chief says a Canada deal is close.[^328]",
+      "standing": "Funding runs out Dec 11; Senate Democrats say they will withhold votes unless Trump gets Congress's approval for offensive Iran operations.[^405] Senate Democrats choose between Schumer and Van Hollen as leader on Dec 1.[^406] October PCE inflation was 3.8%, and a Dec 9 Fed rate hike is widely expected.[^359][^360] USTR proposed tariffs of 15% to 40% on 14 economies.[^362] The US trade chief says a Canada deal is close.[^328]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -790,7 +793,9 @@
         359,
         360,
         361,
-        362
+        362,
+        405,
+        406
       ]
     },
     {
@@ -799,7 +804,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Export-banned Nvidia Blackwell racks were found in a Shanghai data centre, one used as loan collateral, Bloomberg reports, before Huang testifies to the Senate on Dec 3.[^387][^363] Nvidia paused AI server shipments to four Southeast Asian countries.[^364] The FCC licensed SpaceX to launch up to a million AI data-centre satellites.[^370] Huawei plans to show a rival AI memory chip in February.[^376]",
+      "standing": "Huang faced a closed-door House session on Dec 1 and testifies publicly to the Senate Banking Committee on Dec 3, after banned Blackwell racks turned up in Shanghai.[^407][^387] Nvidia says it will hire a chief compliance officer and require chip-tracking software.[^407] Three chip-export bills were added to the Senate defence bill.[^407] The EU's ban on AI \"nudification\" tools applies from Dec 2.[^408] The FCC licensed SpaceX for up to a million AI data-centre satellites.[^370]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -807,20 +812,20 @@
       },
       "watch": [
         {
-          "date": "2026-12-02",
-          "what": "EU AI Act: scheduled ban on AI that makes sexual abuse or non-consensual intimate images; labelling rules"
-        },
-        {
           "date": "2026-12-03",
-          "what": "Senate Banking hearing on chip exports with Huang, now back as Nvidia CEO"
+          "what": "Huang testifies in a televised Senate Banking hearing on chip exports"
         },
         {
-          "date": "2027-02-17",
-          "what": "End of the 90-day window for overseas data centres to get US licences for Chinese customers"
+          "date": "2026-12-31",
+          "what": "Whether the Chip Security Act and two other chip-export bills survive in the final defence bill"
         },
         {
           "date": "2026-12-31",
           "what": "Whether the SEC review of Nvidia leads to any formal action or restated results"
+        },
+        {
+          "date": "2027-02-17",
+          "what": "End of the 90-day window for overseas data centres to get US licences for Chinese customers"
         }
       ],
       "connects": [
@@ -1012,7 +1017,9 @@
         365,
         370,
         376,
-        387
+        387,
+        407,
+        408
       ]
     }
   ],
@@ -4006,6 +4013,126 @@
       "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
       "date": "2026-11-29",
       "singleSource": false
+    },
+    {
+      "id": 394,
+      "outlet": "IBTimes Australia",
+      "title": "Strait of Hormuz Still Choked as US Destroys Iranian Mine-Laying Drone and 17 Tankers Are Hit in One Month",
+      "url": "https://www.ibtimes.com.au/strait-hormuz-traffic-restricted-amid-us-iran-tensions-1879647",
+      "date": "2026-12-01",
+      "singleSource": true
+    },
+    {
+      "id": 395,
+      "outlet": "CBS News",
+      "title": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 396,
+      "outlet": "The National Desk",
+      "title": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
+      "url": "https://thenationaldesk.com/news/americas-news-now/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 397,
+      "outlet": "RFE/RL",
+      "title": "Russia Hits Ukrainian Energy Sites After Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress'",
+      "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 398,
+      "outlet": "Kyiv Post (ISW)",
+      "title": "ISW Russian Offensive Campaign Assessment, November 30, 2026",
+      "url": "https://www.kyivpost.com/post/91683",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 399,
+      "outlet": "ERR News",
+      "title": "Estonia closes land border crossing points with Russia",
+      "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 400,
+      "outlet": "ABC News (Australia)",
+      "title": "Estonia closes land borders with Russia after sabotage attack",
+      "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 401,
+      "outlet": "Al Jazeera",
+      "title": "Board of Peace officials brief Trump on Gaza stabilisation force",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 402,
+      "outlet": "UN News",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "url": "https://news.un.org/en/story/2026/11/1168899",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 403,
+      "outlet": "Reuters (via Investing.com)",
+      "title": "Explainer-Is Israel's Eisenkot close to forming a government?",
+      "url": "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 404,
+      "outlet": "Jewish Telegraphic Agency",
+      "title": "Eisenkot pushes to meet Dec. 6 deadline to form government as Netanyahu unity talks falter",
+      "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+      "date": "2026-11-29",
+      "singleSource": false
+    },
+    {
+      "id": 405,
+      "outlet": "HNGN",
+      "title": "Congress Returns to Dec. 11 Shutdown Deadline, Iran War Fight",
+      "url": "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
+      "date": "2026-11-30",
+      "singleSource": true
+    },
+    {
+      "id": 406,
+      "outlet": "CBS News",
+      "title": "Senate Democrats set to select leaders as Van Hollen takes on Schumer",
+      "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 407,
+      "outlet": "NPR (via WCBE)",
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "url": "https://www.wcbe.org/npr-news/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 408,
+      "outlet": "AI Brief",
+      "title": "EU ban on AI nudify apps and sexual deepfakes applies from 2 December",
+      "url": "https://dailyaibrief.com/news/eu-bans-ai-nudification-systems-december-2-H3MRPQTF",
+      "date": "2026-12-01",
+      "singleSource": true
     }
   ]
 }

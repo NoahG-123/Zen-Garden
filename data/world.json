@@ -1,368 +1,311 @@
 {
- "date": "2026-11-30",
- "summary": "Spain's right wins a majority, Israel's unity talks stall as it approves a pilot Gaza force, Hormuz mine claims clash, Myanmar strikes kill dozens, and Duterte goes on trial.",
- "topics": [
-  {
-   "id": "spain-right-wins-election",
-   "heading": "Spain's conservatives and the far-right Vox win a majority; Sánchez concedes",
-   "date": "2026-11-29",
-   "status": "confirmed",
-   "summary": "Spain's centre-right People's Party and far-right Vox together won more than the 176 seats needed for a majority in Sunday's snap election.[^1][^2] Prime Minister Pedro Sánchez conceded; PP leader Alberto Núñez Feijóo is expected to become prime minister if the two parties agree a deal.[^1]",
-   "lead": {
-    "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
-    "outlet": "PBS NewsHour (AP)",
-    "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-    "date": "2026-11-29"
-   },
-   "alsoReported": [
+  "date": "2026-12-01",
+  "summary": "An AI lab slows itself down, Estonia shuts its Russian border, Kim visits Xi, Trump tells Israel to wait on Iran, Ebola deaths pass 6,000, and a Chinese-born cancer drug beats Keytruda.",
+  "topics": [
     {
-     "title": "Spain's Right Wins Election as Vox Surges, Ending Sánchez's 8-Year Rule",
-     "outlet": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/91581"
-    }
-   ],
-   "eventId": null,
-   "article": [
-    "Spain voted on Sunday in an early election that Prime Minister Pedro Sánchez called in October, after right-wing parties voted down his housing measures.[^1] With 99.8% of votes counted, AP's figures reported by the Kyiv Post give the People's Party (PP) 132 seats and Vox 52, up from 33 at the last election, for 184 of the 350 seats. Sánchez's Socialists won 116.[^2] Turnout was 79.52%, close to Spain's modern record of 79.97% set in 1982.[^2]",
-    "Sánchez, in power since 2018, conceded in a short speech, calling it \"a sad day for our country\", and said he had phoned PP leader Alberto Núñez Feijóo to congratulate him.[^1] He stays in charge of an interim government until a new one takes office.[^2] Feijóo said the PP would \"try to govern for everyone\". Vox leader Santiago Abascal told supporters: \"Mission complete!\"[^1]",
-    "Why it matters: if Vox joins the cabinet, it would be the first far-right nationalist party in a Spanish government since the dictator Francisco Franco died in 1975.[^1] Immigration and the cost of living dominated the campaign. Vox campaigned on mass deportations and putting Spanish citizens first for welfare, and both PP and Vox criticised the legalisation of nearly 1.2 million undocumented immigrants.[^2]",
-    "Reactions abroad split along political lines. US President Donald Trump said Sánchez \"deserves to lose\", while Italy's Prime Minister Giorgia Meloni and European Commission President Ursula von der Leyen congratulated the winners.[^1][^2]",
-    "What comes next: the new parliament meets next month and votes on a prime minister. A candidate needs 176 votes in the first round.[^1] My read: the numbers are now clear, but the shape of the government is not. The key question is whether Vox demands cabinet posts or backs a PP government from outside, and how much its immigration plans change Spanish policy."
-   ],
-   "differences": null
-  },
-  {
-   "id": "eisenkot-netanyahu-talks-no-deal",
-   "heading": "Eisenkot plays down a unity government after talks with Netanyahu end without a deal",
-   "date": "2026-11-29",
-   "status": "developing",
-   "summary": "Gadi Eisenkot and Benjamin Netanyahu met for two hours on Sunday to discuss a unity government but reached no agreement, and Eisenkot's spokesperson says no further meetings are planned.[^3][^5] Eisenkot has until December 6 to form a government.[^4]",
-   "lead": {
-    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-    "outlet": "Al Jazeera (Reuters)",
-    "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
-    "date": "2026-11-29"
-   },
-   "alsoReported": [
-    {
-     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-     "outlet": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
+      "id": "anthropic-delays-model-14-day-wait",
+      "heading": "Anthropic delays its next AI model and sets a 14-day wait on AI improving its successor",
+      "date": "2026-11-30",
+      "status": "confirmed",
+      "summary": "Anthropic CEO Dario Amodei says the company will push back training of its next model by at least six weeks, to January, to strengthen security and safety.[^1] It will also wait 14 days before using a new frontier model to help improve future models, though Amodei says 60 to 90 days may be better.[^2][^3]",
+      "lead": {
+        "title": "Anthropic delays the training of its latest AI model over safety concerns",
+        "outlet": "PBS NewsHour (AP)",
+        "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
+          "outlet": "Yahoo Finance (Moneywise, Reuters)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-recommends-60-day-193000171.html"
+        },
+        {
+          "title": "Anthropic's new models will wait 14 days before training their successors",
+          "outlet": "AIN.ua",
+          "url": "https://en.ain.ua/2026/12/01/anthropics-new-models-will-wait-14-days-before-training-their-successors/"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "Anthropic, the company that makes the Claude AI models, said on Monday it will delay \"pretraining\", the first and largest stage of building a new model, from November to January. CEO Dario Amodei said the delay could be extended if safety work is not ready, and that no specific security incident caused it.[^1][^2]",
+        "The second step targets what researchers call recursive self-improvement: AI systems helping to build their own, more capable successors. For the first 14 days after a new frontier model is trained, Anthropic says it will not use that model for research aimed at improving the next one, though safety testing can go ahead.[^3] Amodei said 60 to 90 days might be best for the whole industry and that Anthropic may lengthen its own wait.[^2][^3]",
+        "Background: in early November the independent research group METR, invited in by Anthropic, estimated that the company's models are improving about twice as fast as a year earlier, and judged that AI itself is a major reason.[^1][^4] Amodei says today's models cannot yet build their successors without people, but may soon be able to.[^2]",
+        "In a long essay, Amodei also called for mandatory testing of advanced models by government agencies or licensed third parties, while writing that a full pause is \"both infeasible and undesirable\".[^1] He noted that US labs are rarely more than a few months apart, which is why he called six weeks \"substantial\".[^1]",
+        "Why it matters: this is one of the first times a leading AI company has publicly slowed its own work for safety reasons rather than because of a rule. My read: the key question is whether rivals and governments follow. A speed limit that only one company observes may mostly shift who is ahead."
+      ],
+      "differences": null
     },
     {
-     "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-     "outlet": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/middle-east/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu-3014462"
-    }
-   ],
-   "eventId": "gaza",
-   "article": [
-    "Israel's October 27 election left neither bloc with the 61 seats needed in the 120-seat Knesset. President Isaac Herzog gave former army chief Gadi Eisenkot, leader of the Yashar party, the first chance to form a government.[^4] Eisenkot and his partners hold 48 seats; Netanyahu's Likud and its far-right and ultra-Orthodox allies hold 53.[^5]",
-    "On Saturday Netanyahu offered to let Eisenkot serve first as prime minister in a rotation. The two met in Tel Aviv on Sunday. Their joint statement called the talks \"businesslike\", with both sides trying to bridge \"substantial differences\".[^3][^4] Israel's Channel 12 reported that Eisenkot told Netanyahu he was committed to his partners in the opposition bloc and that Likud could join after a government is formed.[^3][^5]",
-    "Eisenkot has accused Netanyahu of dragging out talks to force another election.[^3] After the meeting he held talks with Naftali Bennett, whose party has not yet signed a coalition deal.[^5] Other open questions include whether Arab-led parties, which won a record 19 seats, can be part of a government, and military service for ultra-Orthodox men.[^3][^4] Joint List leader Yousef Jabareen says he is ready to support an Eisenkot-led coalition.[^3]",
-    "What comes next: Eisenkot's deadline is December 6, with a possible 14-day extension. If he fails, Netanyahu gets the next chance, and new elections are possible if he also fails.[^4][^5] Al Jazeera notes Eisenkot might try a minority government.[^3]",
-    "Why it matters: Israel's next government will decide how far the Gaza plan moves, how to handle Iran, and whether a state inquiry into the October 7, 2023 attack goes ahead.[^4] My read: with unity talks stalled, this week's test is whether Eisenkot can build a narrow majority without Netanyahu."
-   ],
-   "differences": "Netanyahu presented his rotation offer as a concession for national unity; Eisenkot's camp questions whether he is willing to compromise.[^3] Bennett welcomed the offer, while Yair Lapid called it a scam, according to AP.[^4]"
-  },
-  {
-   "id": "israel-approves-gaza-force-pilot",
-   "heading": "Israel approves a pilot deployment of the international force meant to disarm Hamas",
-   "date": "2026-11-29",
-   "status": "developing",
-   "summary": "Israel's cabinet approved an initial pilot of the International Stabilisation Force entering Gaza, a step the US-backed Board of Peace called \"critical and meaningful\".[^6][^7] Israel says no rebuilding will start until Hamas is disarmed.[^6]",
-   "lead": {
-    "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
-    "outlet": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
-    "date": "2026-11-29"
-   },
-   "alsoReported": [
-    {
-     "title": "Nov. 29: Ministers approve pilot entry of foreign troops tasked with supporting Hamas disarmament",
-     "outlet": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+      "id": "estonia-closes-russia-border",
+      "heading": "Estonia closes its road border with Russia for six months over an alleged sabotage plot",
+      "date": "2026-11-30",
+      "status": "developing",
+      "summary": "Estonia shut its road and pedestrian crossings with Russia on Monday evening for at least six months, after a foiled arson plot against a drone factory that it blames on Russian military intelligence.[^5][^6] Russia denies involvement and calls the closure a \"new Iron Curtain\".[^5]",
+      "lead": {
+        "title": "Estonia prepares to close Russian border crossings, deepening rift",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Estonia closes road border crossings with Russia over alleged arson plot",
+          "outlet": "Yahoo News (UPI)",
+          "url": "https://www.yahoo.com/news/world/articles/estonia-closes-road-brder-crossings-092737952.html"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Estonia, a NATO and EU country of 1.3 million people, closed its five road crossings with Russia, including the one at Narva, at 7 p.m. local time on Monday. The closure lasts at least six months; rail freight continues for now.[^5][^6]",
+        "Estonia says Russia's military intelligence agency, the GRU, commissioned a plot to set fire to a facility of the drone maker Threod Systems near Tallinn. Eight Latvian nationals were detained on November 14.[^6] Prime Minister Kristen Michal said Russia \"steps up its attacks in Estonia and across Europe\" and told Reuters that rail traffic could also be shut.[^5] Interior Minister Igor Taro said the border will reopen only if Russia ends its war in Ukraine and its hostile actions against Europe.[^5]",
+        "Russia denies the plot. Its foreign ministry calls the move a \"new Iron Curtain\" and warned of a growing risk of \"open war\". Moscow also accuses Estonia of letting Ukrainian drones use its airspace and of mistreating Russian speakers, which Tallinn rejects.[^5][^6]",
+        "Background: since Finland closed its border in December 2023, Estonia has been one of the last overland links between Russia and the EU, with about 760,000 crossings this year.[^5] In Narva, where more than 95% of the 50,000 residents speak Russian, many families rely on the crossing to visit relatives.[^5] The Institute for the Study of War says the Kremlin is stepping up sabotage against European firms that supply Ukraine.[^6]",
+        "Why it matters: the war in Ukraine is reshaping Europe's eastern edge, not just the front line. My read: the closure raises costs for ordinary people on both sides, and what to watch is whether other border states follow, as Michal suggested they might.[^5]"
+      ],
+      "differences": "Estonia says the GRU ordered the arson plot and calls the closure a security measure that also protects Europe.[^5][^6] Russia denies any role, calls the move a \"new Iron Curtain\" and says Estonia is pushing toward open conflict.[^5][^6]"
     },
     {
-     "title": "Board of Peace threatens to quit Gaza role over Israeli delays",
-     "outlet": "Arab News (Asharq Al-Awsat)",
-     "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537"
-    }
-   ],
-   "eventId": "gaza",
-   "article": [
-    "Under the US peace plan behind the October 2025 ceasefire, an International Stabilisation Force (ISF) of foreign troops is meant to help secure Gaza and disarm Hamas, overseen by the US-led Board of Peace.[^6][^8] The force has not deployed so far.[^8]",
-    "On Sunday, Israel's foreign ministry said the cabinet had approved a first pilot of the ISF entering Gaza. It said Israel's goal \"has not changed: the disarmament of Hamas\", called Hamas the only obstacle to progress, and said no reconstruction would begin before the whole Strip is demilitarised. It gave no numbers or nationalities for the troops.[^6]",
-    "Nickolay Mladenov, the Board of Peace's high representative, said the step \"paves the way for the initial deployment\".[^6][^7] A board official told Israeli reporters to expect \"a lot of progress in the next few days\", but said the board is still waiting for Israel to let Gazan police recruits train in Egypt and a Palestinian technocratic committee enter Gaza.[^7]",
-    "The decision follows open pressure. The board had warned it could give up its Gaza mandate unless Israel kept its ceasefire commitments, and an adviser to the board publicly asked Netanyahu to \"stop obstructing\" these steps.[^6][^8] Asharq Al-Awsat reports that hundreds of Moroccan soldiers have trained for the force.[^8]",
-    "Why it matters: Gaza's ceasefire has been stuck between its first and second phases for a year. My read: a small, limited deployment is a real but early step; the hard parts, disarmament and an Israeli pullback, are still ahead."
-   ],
-   "differences": "Israel says Hamas is the only obstacle to progress.[^6] The Board of Peace's recent report said both Israel and Hamas were failing to meet commitments, and it has pressed Israel on approvals it says it is withholding.[^6][^8]"
-  },
-  {
-   "id": "hormuz-mine-claims",
-   "heading": "US says it destroyed an Iranian mine-laying drone boat as Iran claims tankers hit mines",
-   "date": "2026-11-29",
-   "status": "disputed",
-   "summary": "The US military says it destroyed an Iranian sea drone trying to lay mines in the Strait of Hormuz on Sunday.[^9] Iran's Revolutionary Guards say two tankers hit mines the same day; neither claim has been independently confirmed.[^10]",
-   "lead": {
-    "title": "US says struck Iranian vessel laying sea mines in Hormuz",
-    "outlet": "The Korea Times (AFP)",
-    "url": "https://koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
-    "date": "2026-11-30"
-   },
-   "alsoReported": [
-    {
-     "title": "Iran says 2 'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz",
-     "outlet": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996"
+      "id": "kim-jong-un-state-visit-china",
+      "heading": "Kim Jong Un meets Xi Jinping in Beijing on his first formal state visit to China",
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "summary": "North Korean leader Kim Jong Un arrived in Beijing by private train and was welcomed by Xi Jinping at the Great Hall of the People, Chinese state media said.[^7] It is the first state visit to China by a North Korean leader since 1982.[^8]",
+      "lead": {
+        "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+        "outlet": "ABC News (AP)",
+        "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "North Korea's Kim Jong Un travels to China for first state visit",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Kim left Pyongyang on Monday evening with senior officials, including Foreign Minister Choe Son Hui, and is expected to spend two days in Beijing.[^8] China's state broadcaster CCTV said Xi held a welcome ceremony at the Great Hall of the People, followed by talks.[^7] A \"state visit\" is the highest level of diplomatic visit, and Xinhua says it is the first by a North Korean leader since Kim's grandfather, Kim Il Sung, in 1982.[^8]",
+        "Background: China is North Korea's main economic lifeline, with about 98% of its recorded foreign trade in 2025.[^7][^8] In recent years Kim has leaned toward Russia, sending troops and ammunition for its war against Ukraine.[^7][^8] Analyst Rachel Minyoung Lee told Al Jazeera that Pyongyang values China for its economy and Russia for security, and may use Beijing to avoid relying too much on Moscow.[^8]",
+        "Kim has also vowed to expand his nuclear program. Analyst Leif-Eric Easley told AP that China is unlikely to push the nuclear issue, given \"little will in Moscow or Beijing\" to restart disarmament talks.[^7]",
+        "The United States is in the background. Donald Trump has said he wants to meet Kim again; Kim has not publicly answered.[^7][^8] Some analysts told AP that Xi could use closer ties with Kim as leverage with Trump, or help pass messages toward a Trump-Kim meeting.[^7]",
+        "Why it matters: the visit shows how North Korea is balancing between its two big neighbours as the Ukraine war continues. My read: the public statements are likely to be about friendship; the real signals will be in any trade deals and in whether China says anything about nuclear weapons."
+      ],
+      "differences": null
     },
     {
-     "title": "Strait of Hormuz will remain closed, Iran's navy chief says",
-     "outlet": "Iran International",
-     "url": "https://www.iranintl.com/en/202611298145"
-    }
-   ],
-   "eventId": "iran-war",
-   "article": [
-    "The Strait of Hormuz, between Iran and Oman, normally carries about a fifth of the world's oil. Since the US-Israeli war on Iran began in February, Iran has demanded that ships use a route it controls, and the US has blockaded Iranian ports and escorts tankers.[^9][^10]",
-    "US Central Command (CENTCOM), which runs US forces in the Middle East, said that on Sunday it saw Iran's Islamic Revolutionary Guard Corps (IRGC) launch an uncrewed sea drone. It says a US aircraft destroyed it with a precision munition before any mines were laid.[^9]",
-    "The same day, the IRGC navy said two \"violating\" tankers struck mines. It says one, a supertanker carrying more than 2 million barrels of crude, exploded north of Oman's Khasab port, and the other caught fire leaving the strait. It named no ships and warned crews not to rely on \"false promises\" from US commanders.[^10] Iran's navy chief, Shahram Irani, said the strait will stay closed until Iran's adversaries respect the country.[^11]",
-    "Neither account has been confirmed by shipping authorities or other independent sources, and neither report mentions the other.[^9][^10]",
-    "Why it matters: mines are cheap to lay and slow to clear, and fear of them alone can keep tankers away and oil prices high. My read: each side is using its account to show it controls the strait, which makes careful sourcing especially important here."
-   ],
-   "differences": "CENTCOM says it stopped mine-laying before any mines were placed.[^9] The IRGC says mines hit two tankers and presents the strait as under Iranian control.[^10][^11]"
-  },
-  {
-   "id": "myanmar-airstrikes-70-killed",
-   "heading": "Myanmar military airstrikes kill more than 70 people, opposition groups say",
-   "date": "2026-11-29",
-   "status": "disputed",
-   "summary": "Opposition groups and rescue officials say military airstrikes on villages in Shan, Rakhine and Magway killed more than 70 people, including children.[^12][^13] State media says one strike hit a resistance training ceremony and denies civilian deaths.[^12]",
-   "lead": {
-    "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-    "outlet": "ABC News (AP)",
-    "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
-    "date": "2026-11-29"
-   },
-   "alsoReported": [
+      "id": "trump-israel-hold-off-iran-strike",
+      "heading": "Trump says Israel should not strike Iran again until a new Israeli government is formed",
+      "date": "2026-11-30",
+      "status": "developing",
+      "summary": "President Trump told Axios that Israel should not launch new strikes on Iran before a new government takes office, and that he has not given caretaker Prime Minister Benjamin Netanyahu a green light.[^9][^10] US forces remain on heightened readiness, and no decision has been announced.[^9]",
+      "lead": {
+        "title": "Trump says he doesn't support an Israeli strike on Iran until new government in place",
+        "outlet": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Trump opposes Israeli strikes on Iran before new government is formed",
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202611302249"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "The US and Israel went to war with Iran on February 28. A June agreement to end the fighting quickly fell apart, the US reimposed a naval blockade on Iranian ports in July, and clashes around the Strait of Hormuz continue.[^9]",
+        "On Monday Trump told the news site Axios: \"You have to find out who the government is before you go on a strike against Iran.\" He said he had not approved a new Israeli operation and questioned how urgent Iran's alleged chemical weapons work is.[^9][^10] The White House has told US Central Command to stay ready for possible operations, but Trump has not decided.[^9]",
+        "The timing links to Israeli politics. Netanyahu leads a caretaker government while his rival Gadi Eisenkot tries to form one without him. Israeli media reported that Netanyahu told Eisenkot he would step aside only after he \"finishes the job\" in Iran; his office called these reports \"totally false\". Eisenkot's Yashar party publicly backed Trump's position.[^9]",
+        "Iran is under heavy economic strain. Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN that the US is looking for a pretext for war, admitted soaring prices but blamed Washington, and threatened US-linked data centres in the region if fighting resumes.[^10]",
+        "Why it matters: a new round of strikes could again disrupt shipping and oil through Hormuz. My read: Trump's comments tie the next military decision to Israel's coalition talks, so Eisenkot's December 6 deadline matters beyond Israel."
+      ],
+      "differences": "Trump says Israel should wait for a new government and doubts Iran's chemical threat is imminent.[^9][^10] Netanyahu's office denies reports that he wants to finish an Iran operation before leaving office.[^9] Iran's Rezaei says Washington is seeking a pretext for war.[^10]"
+    },
     {
-     "title": "Myanmar air raids kill at least 70 civilians, including children",
-     "outlet": "Al Jazeera (AP)",
-     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
-    }
-   ],
-   "eventId": null,
-   "article": [
-    "Myanmar's military seized power in a 2021 coup and has fought armed resistance groups since. A military-backed government took office in April after elections earlier this year that critics called flawed, and the military is the only side with fighter jets.[^13]",
-    "According to opposition officials, a fighter jet hit a wedding venue on Saturday in Le Kyi Lone village in Shan State, near a school and camps for displaced people, killing 21 civilians including children.[^12] In Mrauk-U in Rakhine State, held by the Arakan Army rebel group since February 2024, a rescue official said strikes on two residential areas killed at least 24 people.[^12]",
-    "On Thursday, strikes hit a school and monastery compound in In Yone village in Magway. The opposition National Unity Government says about 20 civilians, including teachers and children, and nine resistance fighters were killed.[^12][^13] State broadcaster MRTV acknowledged that strike but said it hit a military training ceremony of resistance fighters and caused no civilian casualties.[^12]",
-    "The figures come from opposition groups, local officials and media, and have not been independently verified.[^12] The military describes resistance forces as terrorists and says it attacks only legitimate targets.[^12][^13]",
-    "Why it matters: the strikes came a week after the International Court of Justice found that Myanmar committed genocide against the Rohingya in 2017.[^12] My read: the elections have not ended the war, and civilians remain most exposed to air power."
-   ],
-   "differences": "Opposition groups and rescue officials say the dead were civilians.[^12][^13] Myanmar state media says the In Yone strike targeted resistance fighters and killed no civilians.[^12]"
-  },
-  {
-   "id": "duterte-icc-trial-opens",
-   "heading": "Former Philippine president Duterte's crimes-against-humanity trial opens at the ICC",
-   "date": "2026-11-30",
-   "status": "developing",
-   "summary": "The trial of Rodrigo Duterte over killings in his \"war on drugs\" opens today at the International Criminal Court in The Hague.[^14][^15] He faces three counts of crimes against humanity covering 2011 to 2019.[^14]",
-   "lead": {
-    "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
-    "outlet": "Local10 (AP)",
-    "url": "https://www.local10.com/news/world/2026/11/30/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown/",
-    "date": "2026-11-30"
-   },
-   "alsoReported": [
+      "id": "congo-ebola-deaths-pass-6000",
+      "heading": "Ebola deaths in Congo pass 6,000 as attacks and fighting slow the response",
+      "date": "2026-11-29",
+      "status": "confirmed",
+      "summary": "Congo's government says 6,025 people have died and 12,254 have been infected since mid-May, making this the country's deadliest Ebola outbreak.[^11][^12] The Bundibugyo strain has no approved vaccine or treatment, and a health centre was attacked on Sunday.[^11]",
+      "lead": {
+        "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
+        "outlet": "PBS NewsHour (AP)",
+        "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
+          "outlet": "Al Jazeera (Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Ebola is a severe viral disease spread through contact with the body fluids of sick people or the dead. The Democratic Republic of Congo declared this outbreak, its 17th, on May 15. Most cases are in the eastern provinces of Ituri and North Kivu, and infections have also been reported in Uganda, Kenya and Nigeria.[^12]",
+        "Health ministry figures put deaths at 6,025 among 12,254 infections across eight provinces.[^11][^12] Only the 2014-2016 West African epidemic, which killed more than 11,000 people, was deadlier.[^12] Reuters reports that satellite images of two hard-hit areas suggest the true toll could be much higher.[^12]",
+        "This outbreak is caused by the Bundibugyo virus, for which no vaccine or specific treatment is approved. Most deaths happen outside treatment centres, often because people seek care late.[^11][^12] Uganda has started trials of an experimental Moderna mRNA vaccine, and a candidate from Oxford and the Serum Institute of India was due to begin trials in Congo this week.[^12]",
+        "Insecurity makes everything harder. On Sunday a group attacked a health centre in Beni soon after Ebola workers visited, and fighting in Ituri kept teams from some communities.[^11] The WHO's emergency committee says insecurity is making \"every aspect of the response more difficult\", and Doctors Without Borders says some hotspots are being overlooked.[^11]",
+        "Why it matters: outbreaks spread fastest where trust and security are weakest. My read: vaccine trials offer real hope, but the near-term fight depends on whether health teams can safely reach people and earn their trust."
+      ],
+      "differences": null
+    },
     {
-     "title": "ICC: Trial of Philippine Ex-President Duterte Opens",
-     "outlet": "Human Rights Watch",
-     "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens"
+      "id": "ivonescimab-beats-keytruda-trial",
+      "heading": "Lung cancer drug first developed in China beats Keytruda in a global head-to-head trial",
+      "date": "2026-11-30",
+      "status": "developing",
+      "summary": "Summit Therapeutics says its drug ivonescimab, licensed from China's Akeso, cut the risk of cancer progression or death by 30% compared with Merck's Keytruda in a trial in the US and Europe.[^13][^14] It has not yet shown that patients live longer, which US regulators want to see.[^14]",
+      "lead": {
+        "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+        "outlet": "STAT",
+        "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+        "date": "2026-11-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Summit's Lung Cancer Drug Beats Merck's Keytruda Head-To-Head",
+          "outlet": "Yahoo Finance (Moby)",
+          "url": "https://finance.yahoo.com/healthcare/articles/summit-lung-cancer-drug-beats-142823967.html"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Keytruda, made by Merck, is one of the world's best-selling medicines. It is an immunotherapy: it blocks a protein called PD-1 that cancers use to hide from the immune system.[^13][^14] Ivonescimab blocks PD-1 and also VEGF, a signal tumours use to grow blood vessels.[^14]",
+        "In the HARMONi-3 trial, about 600 people with squamous non-small cell lung cancer got either ivonescimab or Keytruda, each with chemotherapy.[^14] Summit says ivonescimab lowered the risk of the cancer worsening or death by 30% and delayed progression by about four months on average, with no new safety concerns.[^13][^14] Summit calls it the first head-to-head win over Keytruda in a lung cancer study outside China.[^13]",
+        "There are important limits. The result is for progression-free survival, how long before the disease worsens, not for overall survival, how long patients live. On survival the company reports only a \"favorable trend\" at an interim look.[^14] Earlier in November the US Food and Drug Administration rejected the drug, citing the lack of a proven survival benefit and too many patients from China in the earlier study.[^14] Full data have not yet been published.[^13]",
+        "Why it matters: the drug was first developed in China, and a win against the market leader in Western patients is a sign of how fast China's drug industry is moving.[^13][^14] My read: this is encouraging but not settled; a larger trial in about 1,000 patients could report in the first half of 2027.[^14]"
+      ],
+      "differences": null
     }
-   ],
-   "eventId": null,
-   "article": [
-    "Rodrigo Duterte was mayor of Davao City and then president of the Philippines from 2016 to 2022. His \"war on drugs\" brought many killings that families of victims and rights groups say were unlawful; his supporters say it was a fight against crime. The International Criminal Court (ICC) in The Hague tries individuals for the gravest crimes, as a court of last resort.[^14]",
-    "His trial opens at 10 a.m. Monday in The Hague, which was 4 a.m. in Toronto.[^14] Prosecutors will argue that killings in the drug crackdown amounted to crimes against humanity.[^15] He faces three counts, murder and attempted murder as crimes against humanity, for acts allegedly committed from November 2011 to March 2019.[^14] These are allegations; he has not been convicted, and a court hearing in September dealt with his health and fitness to stand trial.[^14]",
-    "Human Rights Watch, which has documented the killings, called the trial a testament to the courage of victims' families. Its researcher Lian Buan said the court shows that \"no one, no matter how powerful, is above the law\", and accused the US of putting unjustified pressure on the court.[^14]",
-    "Why it matters: few former heads of state have stood trial at the ICC, and the court is under pressure from governments including the US. My read: this trial will take a long time, and its value will be judged by the evidence it puts on the record as much as by the verdict."
-   ],
-   "differences": null
+  ],
+  "question": {
+    "type": "how-do-we-know",
+    "text": "Several stories today rest on numbers we must partly take on trust: a company's own trial results, an AI lab's progress data that outside testers saw only in part, and an Ebola toll that may be undercounted. For each, what evidence would make you more confident?"
   },
-  {
-   "id": "world-above-2c-for-a-week",
-   "heading": "Global temperature stays more than 2C above pre-industrial levels for a full week",
-   "date": "2026-11-27",
-   "status": "confirmed",
-   "summary": "Copernicus, the EU climate service, says the global average temperature was more than 2C above the 1850-1900 level for seven straight days, November 18 to 24, a first on record.[^16] A record El Niño is adding to long-term warming.[^16][^17]",
-   "lead": {
-    "title": "Global temperatures top pre-industrial levels by 2 degrees for a week",
-    "outlet": "Yahoo News (dpa)",
-    "url": "https://www.yahoo.com/news/science/articles/global-temperatures-top-pre-industrial-050325373.html",
-    "date": "2026-11-27"
-   },
-   "alsoReported": [],
-   "eventId": null,
-   "article": [
-    "Scientists compare today's temperatures with the average from 1850 to 1900, before large-scale burning of fossil fuels. The Paris Agreement aims to keep long-term warming well below 2C and ideally to 1.5C, measured over decades, not days.[^16]",
-    "Copernicus told the German news agency dpa that the global average stayed more than 2C above that baseline from November 18 to 24. Before this month, single days above 2C had happened only six times: twice in November 2023 and four times in February 2024.[^16]",
-    "Two things are behind the heat: long-term warming from greenhouse gases and an exceptionally strong El Niño, the Pacific warming pattern that also brought floods to Peru and Ecuador.[^16] In October, sea temperatures in the key El Niño region of the Pacific hit an all-time high, above the peaks of the strong El Niños of 1982-83, 1997-98 and 2015-16.[^17] Copernicus says 2026 is virtually certain to be warmer than 1.5C above pre-industrial levels for the year.[^17]",
-    "Samantha Burgess of Copernicus said a seven-day run is \"not the same\" as crossing the Paris 2C limit, but called it a preview of where the climate is heading. She added that El Niño will come and go, while greenhouse-gas warming will not unless emissions fall.[^16]",
-    "Why it matters: a week is weather, but the trend under it is climate. My read: El Niño explains why this week was so extreme; it does not explain why the baseline keeps rising."
-   ],
-   "differences": null
-  }
- ],
- "question": {
-  "type": "other-side",
-  "text": "Many Spanish voters chose parties promising much tougher immigration policies. Without assuming they are simply wrong, what worries or experiences might lead a reasonable person there to vote that way, and what would you want to ask them?"
- },
- "read": {
-  "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
-  "outlet": "PBS NewsHour (AP)",
-  "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-  "kind": "news",
-  "minutes": 7,
-  "summary": "AP's account of Spain's election night: who won, what Sánchez, Feijóo and Abascal said, why Vox in government would be a first since Franco, and how a new prime minister is chosen."
- },
- "weeklyRead": null,
- "sources": [
-  {
-   "id": 1,
-   "outlet": "PBS NewsHour (AP)",
-   "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
-   "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-   "date": "2026-11-29",
-   "singleSource": false
+  "read": {
+    "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+    "outlet": "METR",
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+    "kind": "paper",
+    "minutes": 15,
+    "summary": "The outside study behind Anthropic's slowdown. Read the summary and key findings: how METR estimated that progress roughly doubled, why it thinks AI is the main cause, and the limits on what it could check."
   },
-  {
-   "id": 2,
-   "outlet": "Kyiv Post",
-   "title": "Spain's Right Wins Election as Vox Surges, Ending Sánchez's 8-Year Rule",
-   "url": "https://www.kyivpost.com/post/91581",
-   "date": "2026-11-30",
-   "singleSource": false
-  },
-  {
-   "id": 3,
-   "outlet": "Al Jazeera (Reuters)",
-   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 4,
-   "outlet": "PBS NewsHour (AP)",
-   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-   "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 5,
-   "outlet": "Arab News (Reuters)",
-   "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-   "url": "https://www.arabnews.com/middle-east/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu-3014462",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 6,
-   "outlet": "The National",
-   "title": "Israel to allow pilot of International Stabilisation Force in Gaza",
-   "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 7,
-   "outlet": "The Times of Israel",
-   "title": "Nov. 29: Ministers approve pilot entry of foreign troops tasked with supporting Hamas disarmament",
-   "url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 8,
-   "outlet": "Arab News (Asharq Al-Awsat)",
-   "title": "Board of Peace threatens to quit Gaza role over Israeli delays",
-   "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537",
-   "date": "2026-11-30",
-   "singleSource": false
-  },
-  {
-   "id": 9,
-   "outlet": "The Korea Times (AFP)",
-   "title": "US says struck Iranian vessel laying sea mines in Hormuz",
-   "url": "https://koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
-   "date": "2026-11-30",
-   "singleSource": true
-  },
-  {
-   "id": 10,
-   "outlet": "Anadolu Agency",
-   "title": "Iran says 2 'violating' oil tankers hit sea mines, catch fire in Strait of Hormuz",
-   "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996",
-   "date": "2026-11-29",
-   "singleSource": true
-  },
-  {
-   "id": 11,
-   "outlet": "Iran International",
-   "title": "Strait of Hormuz will remain closed, Iran's navy chief says",
-   "url": "https://www.iranintl.com/en/202611298145",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 12,
-   "outlet": "ABC News (AP)",
-   "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-   "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 13,
-   "outlet": "Al Jazeera (AP)",
-   "title": "Myanmar air raids kill at least 70 civilians, including children",
-   "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
-   "date": "2026-11-29",
-   "singleSource": false
-  },
-  {
-   "id": 14,
-   "outlet": "Human Rights Watch",
-   "title": "ICC: Trial of Philippine Ex-President Duterte Opens",
-   "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
-   "date": "2026-11-30",
-   "singleSource": false
-  },
-  {
-   "id": 15,
-   "outlet": "Local10 (AP)",
-   "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
-   "url": "https://www.local10.com/news/world/2026/11/30/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown/",
-   "date": "2026-11-30",
-   "singleSource": false
-  },
-  {
-   "id": 16,
-   "outlet": "Yahoo News (dpa)",
-   "title": "Global temperatures top pre-industrial levels by 2 degrees for a week",
-   "url": "https://www.yahoo.com/news/science/articles/global-temperatures-top-pre-industrial-050325373.html",
-   "date": "2026-11-27",
-   "singleSource": true
-  },
-  {
-   "id": 17,
-   "outlet": "Copernicus Climate Change Service",
-   "title": "Copernicus: Warmest October on record with 2026 virtually certain to exceed 1.5°C",
-   "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
-   "date": "2026-11-05",
-   "singleSource": false
-  }
- ]
+  "weeklyRead": null,
+  "sources": [
+    {
+      "id": 1,
+      "outlet": "PBS NewsHour (AP)",
+      "title": "Anthropic delays the training of its latest AI model over safety concerns",
+      "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 2,
+      "outlet": "Yahoo Finance (Moneywise, Reuters)",
+      "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-recommends-60-day-193000171.html",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "AIN.ua",
+      "title": "Anthropic's new models will wait 14 days before training their successors",
+      "url": "https://en.ain.ua/2026/12/01/anthropics-new-models-will-wait-14-days-before-training-their-successors/",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "METR",
+      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+      "date": "2026-11-05",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Al Jazeera",
+      "title": "Estonia prepares to close Russian border crossings, deepening rift",
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "Yahoo News (UPI)",
+      "title": "Estonia closes road border crossings with Russia over alleged arson plot",
+      "url": "https://www.yahoo.com/news/world/articles/estonia-closes-road-brder-crossings-092737952.html",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 7,
+      "outlet": "ABC News (AP)",
+      "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+      "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 8,
+      "outlet": "Al Jazeera",
+      "title": "North Korea's Kim Jong Un travels to China for first state visit",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 9,
+      "outlet": "The Times of Israel",
+      "title": "Trump says he doesn't support an Israeli strike on Iran until new government in place",
+      "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 10,
+      "outlet": "Iran International",
+      "title": "Trump opposes Israeli strikes on Iran before new government is formed",
+      "url": "https://www.iranintl.com/en/202611302249",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 11,
+      "outlet": "PBS NewsHour (AP)",
+      "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
+      "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 12,
+      "outlet": "Al Jazeera (Reuters)",
+      "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+      "date": "2026-11-29",
+      "singleSource": false
+    },
+    {
+      "id": 13,
+      "outlet": "STAT",
+      "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+      "date": "2026-11-30",
+      "singleSource": false
+    },
+    {
+      "id": 14,
+      "outlet": "Yahoo Finance (Moby)",
+      "title": "Summit's Lung Cancer Drug Beats Merck's Keytruda Head-To-Head",
+      "url": "https://finance.yahoo.com/healthcare/articles/summit-lung-cancer-drug-beats-142823967.html",
+      "date": "2026-11-30",
+      "singleSource": false
+    }
+  ]
 }

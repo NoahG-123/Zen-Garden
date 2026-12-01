@@ -1,51 +1,68 @@
 {
-  "date": "2026-11-30",
-  "summary": "China's factories shrink again in November as home demand stays weak, and universities hand out free AI computing to every student.",
+  "date": "2026-12-01",
+  "summary": "A private survey finds China's factories still growing but more slowly, US limits on overseas computing slow Chinese AI labs, and pupils swap banned phones for paper \"short dramas\".",
   "body": [
-    "China's official factory index, the manufacturing PMI, was 49.4 in November, up slightly from 49.3 but still below 50, the line between growth and shrinking, Reuters reports. It is the fourth contraction in five months. New orders, including export orders, fell for a second month, and services and construction were also slightly below 50.[^1][^2] Reuters says weak spending at home and high production costs are weighing on manufacturers, though the economy is on track for the government's 4.5% to 5% growth target. Trade frictions are a risk: the EU has just put temporary limits on imports of hybrid cars from China and other countries, and the US has proposed new tariffs on 14 trading partners including China.[^2]",
-    "On campuses, AI is becoming as basic as the library. Yicai reported this month that the University of Science and Technology of China gives every student and staff member 100 million free AI tokens a day (the units AI models use to measure text), covering models such as DeepSeek and Alibaba's Qwen; Tongji University in Shanghai gives 100 million a week, and Beijing University of Posts and Telecommunications set up free computing accounts for nearly 10,000 new students.[^3] My read: for Chinese students, using AI for study is quickly becoming a default rather than a choice."
+    "A second look at China's factories gives a slightly brighter picture than yesterday's official numbers. The RatingDog manufacturing PMI, a private survey compiled by S&P Global that leans toward smaller and export-focused firms, was 51.6 in November, down from 52.0 but still above 50, the line between growth and shrinking, Reuters reports. New orders grew at their slowest pace in three months, factories cut jobs for the first time since May, and they lowered their selling prices at the fastest rate since July 2025, though firms stayed hopeful about the year ahead.[^1][^2] My read: the two surveys disagree on direction, but both point to softer demand and pressure on prices.",
+    "In AI, Chinese labs are feeling new US limits. Since November 19, a US Commerce Department rule requires licences before Chinese companies can rent large amounts of computing power on advanced US chips in data centres outside China, a route many used because the chips themselves cannot be shipped to China. Reuters, citing people familiar with the matter, reports that Z.AI has delayed its next flagship model and that Moonshot AI's next Kimi model could slip to around mid-2027. US firms are also blocking \"distillation\", training a model on another model's answers; Anthropic said in September it had seen nearly 200 million exchanges with its Claude models linked to suspected Chinese distillation efforts.[^3]",
+    "In schools, a 2025 Education Ministry rule bans phones in classrooms, so primary pupils have found a workaround: \"paper short dramas\", fold-out printouts shaped like a phone that tell a short online drama in screenshots and dialogue. They sell for about 1 to 5 yuan. Many copy popular dramas without permission and carry adult themes, so parents and a lawyer quoted by Shanghai media are asking whether they should be regulated as publications rather than toys.[^4][^5]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "Chinese Universities Hand Out Free Tokens as AI Becomes Campus Essential",
-      "outlet": "Yicai Global",
-      "url": "https://www.yicaiglobal.com/news/chinese-universities-hand-out-free-tokens-as-ai-becomes-campus-essential",
+      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
+      "outlet": "Sixth Tone",
+      "url": "https://www.sixthtone.com/news/1019331",
       "kind": "news",
-      "summary": "How Chinese universities are treating AI computing like a library or lab, and which schools give students free access to large AI models."
+      "summary": "How a nationwide classroom phone ban gave rise to cheap fold-out paper versions of online short dramas, and why parents worry about what is in them."
     },
     {
-      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "outlet": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
+      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+      "outlet": "Daily Maverick (Reuters)",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/",
       "kind": "news",
-      "summary": "The November factory and services numbers, and the trade pressures from the EU and US hanging over China's economy."
+      "summary": "Why new US rules on overseas computing and tighter guards against distillation could slow China's AI labs, and which companies are most exposed."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "WHBL (Reuters)",
-      "title": "China's factory activity remains in contraction in November",
-      "url": "https://whbl.com/2026/11/29/chinas-factory-activity-remains-in-contraction-in-november/",
-      "date": "2026-11-30",
+      "outlet": "WTAQ (Reuters)",
+      "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+      "url": "https://wtaq.com/2026/11/30/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Business Recorder (Reuters)",
-      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
-      "date": "2026-11-30",
+      "outlet": "Investing.com (Reuters)",
+      "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+      "url": "https://www.investing.com/news/economy-news/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows-5057262",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Yicai Global",
-      "title": "Chinese Universities Hand Out Free Tokens as AI Becomes Campus Essential",
-      "url": "https://www.yicaiglobal.com/news/chinese-universities-hand-out-free-tokens-as-ai-becomes-campus-essential",
-      "date": "2026-11-03",
+      "outlet": "Daily Maverick (Reuters)",
+      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/",
+      "date": "2026-11-26",
       "singleSource": true
+    },
+    {
+      "id": 4,
+      "outlet": "Sixth Tone",
+      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
+      "url": "https://www.sixthtone.com/news/1019331",
+      "date": "2026-11-26",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Shine (Shanghai Daily)",
+      "title": "Paper Short Dramas Catch On Among Pupils, Raising Copyright Concerns",
+      "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/paper-short-dramas-catch-on-among-pupils-raising-copyright-concerns-ekdqp6om",
+      "date": "2026-11-24",
+      "singleSource": false
     }
   ]
 }
