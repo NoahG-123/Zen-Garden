@@ -1,85 +1,60 @@
 {
-  "date": "2026-12-01",
-  "summary": "Canada's economy grew faster than expected in the summer, raising odds of a Bank of Canada rate hike on December 9, and Ottawa says hackers using AI tools got into federal networks.",
+  "date": "2026-12-02",
+  "summary": "Ottawa says an AI-assisted hack exposed about 125,000 export-permit files, and Ontario's auditor general finds record ad spending and childhood vaccination rates still below pre-pandemic levels.",
   "body": [
-    "Statistics Canada said Monday the economy grew at a 2.2% annualized pace in the third quarter (the rate it would grow over a full year at that speed), down from 4.1% in the spring.[^1] Government spending on buildings such as hospitals and universities, mostly in Ontario and Quebec, did much of the lifting, along with home renovations and car purchases; exports and imports both fell as the trade dispute with the US flared again.[^1] Output dipped 0.3% in September, but an early estimate points to a 0.2% rebound in October.[^1][^2]",
-    "That matters because the Bank of Canada announces its next interest-rate decision on December 9. Several bank economists now expect a quarter-point hike from the current 2.5%, which would make loans and mortgages a little costlier and savings accounts pay a little more.[^2]",
-    "Separately, the federal government's chief information officer said on November 30 that it had found unauthorized activity on federal networks over several weeks that \"appears to be\" the work of attackers using AI-enabled tools. Some public web pages may go offline briefly while fixes are applied, and anyone whose information was affected will be notified.[^3][^4] No one has been publicly blamed.[^4]",
-    "On trade, Minister Dominic LeBlanc said he expected talks with Washington to resume early this week; US Trade Representative Jamieson Greer calls the sides \"fairly close,\" though Ottawa has given little sign a deal is imminent.[^5] Conservative Leader Pierre Poilievre visits Washington on December 3 to argue for tariff-free trade.[^6] And six federal byelections are set for December 7, including Scarborough North in Toronto and Brantford-Brant South.[^7]"
+    "Prime Minister Mark Carney said Tuesday that \"some data\" was compromised in the cyberattack on federal networks first disclosed on Monday, and warned that AI-enabled attacks are a growing national security threat.[^1] Foreign Affairs Minister Anita Anand said about 125,000 documents in NEXCOL, Global Affairs Canada's online system for export permits, were compromised, affecting roughly 4,600 people and organizations, who have been contacted. Defence Minister David McGuinty said \"a few\" departments were hit, including National Defence, and would not say whether Canadians' personal data was taken. No attacker has been named.[^1][^2] Anand plans to raise cyber threats at Wednesday's NATO foreign ministers' meeting.[^2]",
+    "At Queen's Park, Ontario's auditor general, Shelley Spence, released her annual report. Among seven-year-olds, vaccination against meningococcal disease, rubella and polio is about 10 percentage points lower than in 2018-19, and coverage across the 14 routine childhood vaccines ranges from 69% to 86%. Ontario has no coverage targets, unlike Alberta and B.C.; the province says it is waiting for federal guidance.[^3]",
+    "The report also found the government spent a record $114.8 million on public advertising, 39% of which would have been rejected as partisan under rules the province loosened in 2015. Minister Andrea Khanjin defended the ads, saying \"silence is not an effective communication strategy\" during US tariffs. The auditor also found that routes and stations for a new subway line were chosen with no apparent meeting records, which Metrolinx's CEO disputes.[^4]"
   ],
-  "differences": "Economists read the same numbers differently. CIBC's Andrew Grantham says the data fit \"another 25-basis-point rate hike.\" David Rosenberg of Rosenberg Research says the economy weakened as the quarter went on and job data are soft, so a hike is not needed.[^2]",
+  "differences": "On the subway findings, the auditor general says Metrolinx did not keep consistent, documented analysis; Metrolinx CEO Michael Lindsay says this \"gives a false impression\" of how much analysis was done.[^4]",
   "reads": [
     {
-      "title": "Bank of Canada gets a 'green light' for December hike on strong GDP, economists say",
-      "outlet": "Financial Post",
-      "url": "https://ca.finance.yahoo.com/news/bank-canada-gets-green-light-174641376.html",
-      "kind": "analysis",
-      "summary": "How economists from CIBC, National Bank and Rosenberg Research read the GDP numbers, and why they disagree about raising rates next week."
+      "title": "Childhood immunization rates down from pre-pandemic levels in Ontario: auditor",
+      "outlet": "CP24 (The Canadian Press)",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/01/childhood-immunization-rates-down-from-pre-pandemic-levels-in-ontario-auditor/",
+      "kind": "news",
+      "summary": "What Ontario's auditor general found about falling childhood vaccination rates, why the lack of targets matters, and what the province plans to do."
     },
     {
-      "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity",
-      "outlet": "Treasury Board of Canada Secretariat",
-      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+      "outlet": "BNN Bloomberg (CTV News)",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
       "kind": "news",
-      "summary": "The government's own short statement on the network intrusion: what it found, why AI tools speed up attacks, and what happens next."
+      "summary": "The fullest account so far of what was hit in the federal cyberattack, what ministers will and will not say, and why officials think AI tools were used."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "title": "Economy grew 2.2% annualized in Q3 despite September decline: StatCan",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/11/30/economy-grew-22-annualized-in-q3-despite-september-decline-statcan/",
-      "date": "2026-11-30",
+      "outlet": "ABC News (AP)",
+      "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat",
+      "url": "https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Financial Post",
-      "title": "Bank of Canada gets a 'green light' for December hike on strong GDP, economists say",
-      "url": "https://ca.finance.yahoo.com/news/bank-canada-gets-green-light-174641376.html",
-      "date": "2026-11-30",
+      "outlet": "BNN Bloomberg (CTV News)",
+      "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Treasury Board of Canada Secretariat",
-      "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity",
-      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-      "date": "2026-11-30",
+      "outlet": "CP24 (The Canadian Press)",
+      "title": "Childhood immunization rates down from pre-pandemic levels in Ontario: auditor",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/01/childhood-immunization-rates-down-from-pre-pandemic-levels-in-ontario-auditor/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "BNN Bloomberg",
-      "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/",
-      "date": "2026-11-30",
+      "outlet": "CHCH",
+      "title": "AG report: Ford government sets new ad-spending record of $114.8M",
+      "url": "https://www.chch.com/chch-news/ag-report-ford-government-sets-new-ad-spending-record-of-114-8m/",
+      "date": "2026-12-01",
       "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "Buffalo Toronto Public Media",
-      "title": "Trade talks expected to continue as Canada, US move closer to another tariff deadline",
-      "url": "https://www.btpm.org/ontario-news/2026-11-30/trade-talks-expected-to-continue-as-canada-us-move-closer-to-another-tariff-deadline",
-      "date": "2026-11-30",
-      "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "The Chronicle-Journal (The Canadian Press)",
-      "title": "Poilievre heading to Washington next week as Canada-U.S. trade talks continue",
-      "url": "https://www.chroniclejournal.com/news/national/poilievre-heading-to-washington-next-week-as-canada-u-s-trade-talks-continue/article_a148a147-9637-52d1-9a95-cb8ea948e764.html",
-      "date": "2026-11-27",
-      "singleSource": true
-    },
-    {
-      "id": 7,
-      "outlet": "Global News",
-      "title": "Carney calls 6 byelections for December in Ontario, Quebec and Saskatchewan",
-      "url": "https://globalnews.ca/news/12129143/canada-byelections-december-2026/",
-      "date": "2026-11-01",
-      "singleSource": true
     }
   ]
 }

@@ -1,311 +1,319 @@
 {
-  "date": "2026-12-01",
-  "summary": "An AI lab slows itself down, Estonia shuts its Russian border, Kim visits Xi, Trump tells Israel to wait on Iran, Ebola deaths pass 6,000, and a Chinese-born cancer drug beats Keytruda.",
+  "date": "2026-12-02",
+  "summary": "Iran says three tankers hit mines near Hormuz, Spain's right wins a majority, a UN report accuses Israel and Hezbollah, Russia strikes Kyiv by day, and AI finds a crack in future encryption.",
   "topics": [
     {
-      "id": "anthropic-delays-model-14-day-wait",
-      "heading": "Anthropic delays its next AI model and sets a 14-day wait on AI improving its successor",
-      "date": "2026-11-30",
-      "status": "confirmed",
-      "summary": "Anthropic CEO Dario Amodei says the company will push back training of its next model by at least six weeks, to January, to strengthen security and safety.[^1] It will also wait 14 days before using a new frontier model to help improve future models, though Amodei says 60 to 90 days may be better.[^2][^3]",
+      "id": "iran-says-three-tankers-hit-mines-hormuz",
+      "heading": "Iran says three tankers hit mines leaving the Strait of Hormuz; oil prices jump",
+      "date": "2026-12-01",
+      "status": "disputed",
+      "summary": "Iran's Revolutionary Guards say three oil tankers struck mines and caught fire on Tuesday while leaving the Strait of Hormuz by a route Iran calls unauthorised; there is no independent confirmation yet.[^1] Brent crude rose nearly 4% to about $93 a barrel.[^2]",
       "lead": {
-        "title": "Anthropic delays the training of its latest AI model over safety concerns",
-        "outlet": "PBS NewsHour (AP)",
-        "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
-        "date": "2026-11-30"
+        "title": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+        "outlet": "Insurance Journal (Reuters)",
+        "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
+        "date": "2026-12-01"
       },
       "alsoReported": [
         {
-          "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
-          "outlet": "Yahoo Finance (Moneywise, Reuters)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-recommends-60-day-193000171.html"
+          "title": "Oil prices surge after IRGC says three tankers hit mines in Hormuz",
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
         },
         {
-          "title": "Anthropic's new models will wait 14 days before training their successors",
-          "outlet": "AIN.ua",
-          "url": "https://en.ain.ua/2026/12/01/anthropics-new-models-will-wait-14-days-before-training-their-successors/"
-        }
-      ],
-      "eventId": "ai-race",
-      "article": [
-        "Anthropic, the company that makes the Claude AI models, said on Monday it will delay \"pretraining\", the first and largest stage of building a new model, from November to January. CEO Dario Amodei said the delay could be extended if safety work is not ready, and that no specific security incident caused it.[^1][^2]",
-        "The second step targets what researchers call recursive self-improvement: AI systems helping to build their own, more capable successors. For the first 14 days after a new frontier model is trained, Anthropic says it will not use that model for research aimed at improving the next one, though safety testing can go ahead.[^3] Amodei said 60 to 90 days might be best for the whole industry and that Anthropic may lengthen its own wait.[^2][^3]",
-        "Background: in early November the independent research group METR, invited in by Anthropic, estimated that the company's models are improving about twice as fast as a year earlier, and judged that AI itself is a major reason.[^1][^4] Amodei says today's models cannot yet build their successors without people, but may soon be able to.[^2]",
-        "In a long essay, Amodei also called for mandatory testing of advanced models by government agencies or licensed third parties, while writing that a full pause is \"both infeasible and undesirable\".[^1] He noted that US labs are rarely more than a few months apart, which is why he called six weeks \"substantial\".[^1]",
-        "Why it matters: this is one of the first times a leading AI company has publicly slowed its own work for safety reasons rather than because of a rule. My read: the key question is whether rivals and governments follow. A speed limit that only one company observes may mostly shift who is ahead."
-      ],
-      "differences": null
-    },
-    {
-      "id": "estonia-closes-russia-border",
-      "heading": "Estonia closes its road border with Russia for six months over an alleged sabotage plot",
-      "date": "2026-11-30",
-      "status": "developing",
-      "summary": "Estonia shut its road and pedestrian crossings with Russia on Monday evening for at least six months, after a foiled arson plot against a drone factory that it blames on Russian military intelligence.[^5][^6] Russia denies involvement and calls the closure a \"new Iron Curtain\".[^5]",
-      "lead": {
-        "title": "Estonia prepares to close Russian border crossings, deepening rift",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-        "date": "2026-11-30"
-      },
-      "alsoReported": [
-        {
-          "title": "Estonia closes road border crossings with Russia over alleged arson plot",
-          "outlet": "Yahoo News (UPI)",
-          "url": "https://www.yahoo.com/news/world/articles/estonia-closes-road-brder-crossings-092737952.html"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "Estonia, a NATO and EU country of 1.3 million people, closed its five road crossings with Russia, including the one at Narva, at 7 p.m. local time on Monday. The closure lasts at least six months; rail freight continues for now.[^5][^6]",
-        "Estonia says Russia's military intelligence agency, the GRU, commissioned a plot to set fire to a facility of the drone maker Threod Systems near Tallinn. Eight Latvian nationals were detained on November 14.[^6] Prime Minister Kristen Michal said Russia \"steps up its attacks in Estonia and across Europe\" and told Reuters that rail traffic could also be shut.[^5] Interior Minister Igor Taro said the border will reopen only if Russia ends its war in Ukraine and its hostile actions against Europe.[^5]",
-        "Russia denies the plot. Its foreign ministry calls the move a \"new Iron Curtain\" and warned of a growing risk of \"open war\". Moscow also accuses Estonia of letting Ukrainian drones use its airspace and of mistreating Russian speakers, which Tallinn rejects.[^5][^6]",
-        "Background: since Finland closed its border in December 2023, Estonia has been one of the last overland links between Russia and the EU, with about 760,000 crossings this year.[^5] In Narva, where more than 95% of the 50,000 residents speak Russian, many families rely on the crossing to visit relatives.[^5] The Institute for the Study of War says the Kremlin is stepping up sabotage against European firms that supply Ukraine.[^6]",
-        "Why it matters: the war in Ukraine is reshaping Europe's eastern edge, not just the front line. My read: the closure raises costs for ordinary people on both sides, and what to watch is whether other border states follow, as Michal suggested they might.[^5]"
-      ],
-      "differences": "Estonia says the GRU ordered the arson plot and calls the closure a security measure that also protects Europe.[^5][^6] Russia denies any role, calls the move a \"new Iron Curtain\" and says Estonia is pushing toward open conflict.[^5][^6]"
-    },
-    {
-      "id": "kim-jong-un-state-visit-china",
-      "heading": "Kim Jong Un meets Xi Jinping in Beijing on his first formal state visit to China",
-      "date": "2026-12-01",
-      "status": "confirmed",
-      "summary": "North Korean leader Kim Jong Un arrived in Beijing by private train and was welcomed by Xi Jinping at the Great Hall of the People, Chinese state media said.[^7] It is the first state visit to China by a North Korean leader since 1982.[^8]",
-      "lead": {
-        "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
-        "outlet": "ABC News (AP)",
-        "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
-        "date": "2026-11-30"
-      },
-      "alsoReported": [
-        {
-          "title": "North Korea's Kim Jong Un travels to China for first state visit",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Kim left Pyongyang on Monday evening with senior officials, including Foreign Minister Choe Son Hui, and is expected to spend two days in Beijing.[^8] China's state broadcaster CCTV said Xi held a welcome ceremony at the Great Hall of the People, followed by talks.[^7] A \"state visit\" is the highest level of diplomatic visit, and Xinhua says it is the first by a North Korean leader since Kim's grandfather, Kim Il Sung, in 1982.[^8]",
-        "Background: China is North Korea's main economic lifeline, with about 98% of its recorded foreign trade in 2025.[^7][^8] In recent years Kim has leaned toward Russia, sending troops and ammunition for its war against Ukraine.[^7][^8] Analyst Rachel Minyoung Lee told Al Jazeera that Pyongyang values China for its economy and Russia for security, and may use Beijing to avoid relying too much on Moscow.[^8]",
-        "Kim has also vowed to expand his nuclear program. Analyst Leif-Eric Easley told AP that China is unlikely to push the nuclear issue, given \"little will in Moscow or Beijing\" to restart disarmament talks.[^7]",
-        "The United States is in the background. Donald Trump has said he wants to meet Kim again; Kim has not publicly answered.[^7][^8] Some analysts told AP that Xi could use closer ties with Kim as leverage with Trump, or help pass messages toward a Trump-Kim meeting.[^7]",
-        "Why it matters: the visit shows how North Korea is balancing between its two big neighbours as the Ukraine war continues. My read: the public statements are likely to be about friendship; the real signals will be in any trade deals and in whether China says anything about nuclear weapons."
-      ],
-      "differences": null
-    },
-    {
-      "id": "trump-israel-hold-off-iran-strike",
-      "heading": "Trump says Israel should not strike Iran again until a new Israeli government is formed",
-      "date": "2026-11-30",
-      "status": "developing",
-      "summary": "President Trump told Axios that Israel should not launch new strikes on Iran before a new government takes office, and that he has not given caretaker Prime Minister Benjamin Netanyahu a green light.[^9][^10] US forces remain on heightened readiness, and no decision has been announced.[^9]",
-      "lead": {
-        "title": "Trump says he doesn't support an Israeli strike on Iran until new government in place",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/",
-        "date": "2026-11-30"
-      },
-      "alsoReported": [
-        {
-          "title": "Trump opposes Israeli strikes on Iran before new government is formed",
-          "outlet": "Iran International",
-          "url": "https://www.iranintl.com/en/202611302249"
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "outlet": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/2048447/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "The US and Israel went to war with Iran on February 28. A June agreement to end the fighting quickly fell apart, the US reimposed a naval blockade on Iranian ports in July, and clashes around the Strait of Hormuz continue.[^9]",
-        "On Monday Trump told the news site Axios: \"You have to find out who the government is before you go on a strike against Iran.\" He said he had not approved a new Israeli operation and questioned how urgent Iran's alleged chemical weapons work is.[^9][^10] The White House has told US Central Command to stay ready for possible operations, but Trump has not decided.[^9]",
-        "The timing links to Israeli politics. Netanyahu leads a caretaker government while his rival Gadi Eisenkot tries to form one without him. Israeli media reported that Netanyahu told Eisenkot he would step aside only after he \"finishes the job\" in Iran; his office called these reports \"totally false\". Eisenkot's Yashar party publicly backed Trump's position.[^9]",
-        "Iran is under heavy economic strain. Mohsen Rezaei, head of Iran's Supreme National Security Council, told CNN that the US is looking for a pretext for war, admitted soaring prices but blamed Washington, and threatened US-linked data centres in the region if fighting resumes.[^10]",
-        "Why it matters: a new round of strikes could again disrupt shipping and oil through Hormuz. My read: Trump's comments tie the next military decision to Israel's coalition talks, so Eisenkot's December 6 deadline matters beyond Israel."
+        "On Tuesday the navy of Iran's Islamic Revolutionary Guard Corps (IRGC) said three oil tankers hit naval mines while trying to leave the Strait of Hormuz, the narrow channel between Iran and Oman that carries a large share of the world's oil. It said the third ship caught fire north of Oman's Musandam peninsula. The Guards did not name the ships, their flags, or say whether anyone was hurt, and Reuters reported no independent confirmation.[^1]",
+        "Background: Iran closed the strait after the US and Israel attacked it in late February. The US has since blockaded Iranian ports. Iran says it will not reopen the strait to normal traffic until Washington lifts that blockade and ends the war, and it warns ships away from lanes it has not approved.[^1] The Guards described the route these tankers used as US-backed, and an IRGC navy official said Iran could respond to the blockade with military measures against US interests.[^2]",
+        "Markets reacted quickly. Brent crude, the main global oil benchmark, rose nearly 4% to about $93 a barrel on Tuesday afternoon, according to Middle East Eye.[^2] Fighting nearby also escalated: three Yemeni military sources told AFP that a Houthi missile strike overnight killed 60 Yemeni government soldiers and wounded more than 150 at a base just inside Saudi Arabia. AFP could not independently confirm the figures.[^3]",
+        "Why it matters: oil prices feed into the cost of fuel, food and transport everywhere, including Canada. My read: the key unknown is whether these were really mines, which would mean a more lasting danger to every ship, or other kinds of attack. Maritime security agencies often report fewer incidents than the Guards claim, so their reports in the coming days are worth watching.[^1]"
       ],
-      "differences": "Trump says Israel should wait for a new government and doubts Iran's chemical threat is imminent.[^9][^10] Netanyahu's office denies reports that he wants to finish an Iran operation before leaving office.[^9] Iran's Rezaei says Washington is seeking a pretext for war.[^10]"
+      "differences": "Only Iran's Revolutionary Guards have described these three incidents so far. Reuters notes that maritime security agencies usually report lower numbers than the Guards and often describe attacks as \"unknown projectiles\" rather than mines.[^1]"
     },
     {
-      "id": "congo-ebola-deaths-pass-6000",
-      "heading": "Ebola deaths in Congo pass 6,000 as attacks and fighting slow the response",
+      "id": "spain-election-pp-vox-majority",
+      "heading": "Spain's conservatives and the far-right Vox win a majority; Sánchez concedes",
       "date": "2026-11-29",
       "status": "confirmed",
-      "summary": "Congo's government says 6,025 people have died and 12,254 have been infected since mid-May, making this the country's deadliest Ebola outbreak.[^11][^12] The Bundibugyo strain has no approved vaccine or treatment, and a health centre was attacked on Sunday.[^11]",
+      "summary": "In Spain's snap election the conservative People's Party (PP) was projected to win 134 seats and the far-right Vox 52, together above the 176 needed in the 350-seat parliament.[^4] Prime Minister Pedro Sánchez conceded; the two parties have now begun first contacts on a government.[^4][^5]",
       "lead": {
-        "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
-        "outlet": "PBS NewsHour (AP)",
-        "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
-        "date": "2026-11-30"
+        "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election",
+        "outlet": "Al Jazeera (Reuters)",
+        "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+        "date": "2026-11-29"
       },
       "alsoReported": [
         {
-          "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
-          "outlet": "Al Jazeera (Reuters)",
-          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+          "title": "Will Vox join Feijóo's government? How many ministries it could get and what regional deals suggest",
+          "outlet": "El Constitucional",
+          "url": "https://www.elconstitucional.es/en/ecm/find/will-vox-join-feijoo-government-spain-ministries_11133_102.html"
         }
       ],
       "eventId": null,
       "article": [
-        "Ebola is a severe viral disease spread through contact with the body fluids of sick people or the dead. The Democratic Republic of Congo declared this outbreak, its 17th, on May 15. Most cases are in the eastern provinces of Ituri and North Kivu, and infections have also been reported in Uganda, Kenya and Nigeria.[^12]",
-        "Health ministry figures put deaths at 6,025 among 12,254 infections across eight provinces.[^11][^12] Only the 2014-2016 West African epidemic, which killed more than 11,000 people, was deadlier.[^12] Reuters reports that satellite images of two hard-hit areas suggest the true toll could be much higher.[^12]",
-        "This outbreak is caused by the Bundibugyo virus, for which no vaccine or specific treatment is approved. Most deaths happen outside treatment centres, often because people seek care late.[^11][^12] Uganda has started trials of an experimental Moderna mRNA vaccine, and a candidate from Oxford and the Serum Institute of India was due to begin trials in Congo this week.[^12]",
-        "Insecurity makes everything harder. On Sunday a group attacked a health centre in Beni soon after Ebola workers visited, and fighting in Ituri kept teams from some communities.[^11] The WHO's emergency committee says insecurity is making \"every aspect of the response more difficult\", and Doctors Without Borders says some hotspots are being overlooked.[^11]",
-        "Why it matters: outbreaks spread fastest where trust and security are weakest. My read: vaccine trials offer real hope, but the near-term fight depends on whether health teams can safely reach people and earn their trust."
+        "Spain voted on Sunday, November 29, in an early general election. With almost all votes counted, the Interior Ministry projected 134 seats for the People's Party (PP), 116 for Prime Minister Pedro Sánchez's Socialists and 52 for Vox, a party that wants stricter immigration controls and priority for Spanish citizens in housing. Turnout was about 79%. Sánchez conceded and called PP leader Alberto Núñez Feijóo to congratulate him.[^4]",
+        "Background: Sánchez has led fragile minority governments since 2018. His government raised the minimum wage and unemployment fell to its lowest level in almost two decades, but a housing crisis and corruption investigations involving people close to him weighed on him. Housing anger, sparked partly by the eviction of an 87-year-old pensioner, fed into the early vote.[^4]",
+        "The PP falls short of a majority alone, so Feijóo needs Vox's votes. Vox could join the cabinet or back him from outside under a written deal. Vox leader Santiago Abascal has framed his conditions as \"national priority, deregulation and remigration.\" Parliament first sits on December 23, and the vote to confirm a new prime minister follows after that.[^5]",
+        "Why it matters: if Vox enters government, it would be the first time the far right has held a national role in Spain since the dictator Franco died in 1975.[^4] The PP and Vox already govern together in several regions, where Vox has held a deputy premiership and some departments.[^5] My read: Spain is one of Europe's larger economies and has been among its more welcoming countries on migration, so how this coalition handles migrants and housing will be watched across the EU."
+      ],
+      "differences": "Sánchez argued during the campaign that migrants have helped drive Spain's economic growth, while Feijóo and Abascal argued that immigration adds pressure on housing and public services.[^4]"
+    },
+    {
+      "id": "un-report-lebanon-war-crimes",
+      "heading": "UN rights office says Israel and Hezbollah may have committed war crimes in Lebanon",
+      "date": "2026-12-01",
+      "status": "disputed",
+      "summary": "A 188-page UN human rights report on March to June 2026 finds \"reasonable grounds to believe\" Israel committed war crimes and possibly crimes against humanity in Lebanon, and that Hezbollah attacks on civilians may be war crimes.[^6][^9] Israel rejects it as biased.[^8]",
+      "lead": {
+        "title": "UN investigation says Israel committed war crimes in Lebanon",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
+        "date": "2026-12-01"
+      },
+      "alsoReported": [
+        {
+          "title": "Israel rejects report on possible war crimes in Lebanon as 'UN slop' that encourages terror",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-rejects-report-on-possible-war-crimes-in-lebanon-as-un-slop-that-encourages-terror"
+        },
+        {
+          "title": "UN says Israel likely behind 'war crimes' in Lebanon",
+          "outlet": "RTÉ",
+          "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "On Tuesday the UN Human Rights Office (OHCHR) published a 188-page report on the war between Israel and Hezbollah in Lebanon, covering March to June 2026. Investigators interviewed more than 350 people. They found \"reasonable grounds to believe\" Israel committed war crimes, and that some acts, including forced mass displacement and persecution of Shia Muslims, may be crimes against humanity. It recommends criminal investigations of Israeli military personnel.[^6][^7]",
+        "\"Reasonable grounds to believe\" is a lower bar than proof in court; it means investigators think there is enough evidence for prosecutors to look further. The report says Israeli strikes deliberately killed identifiable rescue workers and journalists. It counts at least 3,798 people killed by Israeli attacks in those months; Lebanon's government says more than 4,300 have died since March.[^6]",
+        "The report also looked at Hezbollah. It found reasonable grounds to believe Hezbollah deliberately aimed attacks at civilians and civilian sites, which would be war crimes.[^9] UN rights chief Volker Türk said the people of Lebanon \"and in northern Israel\" had suffered unbearably, and said Israel did not respond to repeated requests for access and comment.[^7]",
+        "Israel's Foreign Ministry called the report biased, said \"Hezbollah terrorists get a free pass,\" and said it harms efforts toward an Israel-Lebanon peace deal.[^8] Israel says its strikes targeted Hezbollah fighters and infrastructure and that its evacuation orders were legally required.[^7]",
+        "What next: the report is not legally binding, but prosecutors could use it.[^6] The UN peacekeeping force in southern Lebanon ends its mandate on December 31 with no clear replacement.[^6]"
+      ],
+      "differences": "The UN says its findings rest on more than 350 interviews and that Israel did not answer requests for access.[^7] Israel's Foreign Ministry calls the report biased and says it lets Hezbollah off lightly; the report itself does also accuse Hezbollah of likely war crimes.[^8][^9]"
+    },
+    {
+      "id": "russia-daytime-strike-kyiv",
+      "heading": "Russia hits Kyiv in a rare daytime missile attack, killing at least five",
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "summary": "Russia fired about 40 missiles and nearly 100 drones in a rare daytime attack on Tuesday, killing at least five people in Kyiv and damaging energy sites in seven regions and a bridge over the Dnipro River.[^10][^11]",
+      "lead": {
+        "title": "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted",
+        "outlet": "The Kyiv Independent",
+        "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+        "date": "2026-12-01"
+      },
+      "alsoReported": [
+        {
+          "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+          "outlet": "The Star (Reuters)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/01/russian-missile-and-drone-strikes-kill-four-in-kyiv"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Most Russian air attacks on Ukraine come at night. On Tuesday morning, Russia launched a large daytime strike instead. President Volodymyr Zelenskyy said it used 40 cruise and ballistic missiles and nearly 100 drones.[^11] At least five people were killed in Kyiv and more than 60 injured, according to Ukrainian officials. A hospital, a university and homes were damaged, and the British ambassador's residence was hit by fragments, with staff safe.[^10]",
+        "Kyiv police closed all the city's bridges after a warning that they could be targets. A road bridge on a highway across the Dnipro in Cherkasy region was struck. Ukraine's prime minister said energy sites in seven regions were damaged, disrupting power, heat and water in parts of Kyiv.[^10][^11]",
+        "Zelenskyy said Russia wants \"to break Ukraine\" before winter by cutting the country along the Dnipro and making cities hard to live in. He asked partners to deliver more US-made Patriot interceptors, the only weapon Ukraine has that can stop ballistic missiles.[^11] The Ukrainian air force said none of the four ballistic missiles in the morning wave were reported shot down.[^10]",
+        "Why it matters: the attack came as diplomacy continues. Hours earlier Zelenskyy met NATO's top commander and EU officials about security guarantees, and Kyiv and Moscow both expect another round of US-brokered talks before the year ends.[^10][^11] My read: each side is trying to strengthen its hand before those talks, so more strikes on energy and transport are likely this winter."
       ],
       "differences": null
     },
     {
-      "id": "ivonescimab-beats-keytruda-trial",
-      "heading": "Lung cancer drug first developed in China beats Keytruda in a global head-to-head trial",
-      "date": "2026-11-30",
-      "status": "developing",
-      "summary": "Summit Therapeutics says its drug ivonescimab, licensed from China's Akeso, cut the risk of cancer progression or death by 30% compared with Merck's Keytruda in a trial in the US and Europe.[^13][^14] It has not yet shown that patients live longer, which US regulators want to see.[^14]",
+      "id": "ai-finds-theoretical-flaw-quantum-safe-encryption",
+      "heading": "AI-assisted research finds a theoretical weakness in \"quantum-safe\" encryption",
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "summary": "Anthropic published papers, produced with unreleased Claude models, describing a quantum algorithm that in theory attacks the maths behind new lattice-based encryption standards.[^12][^13] Outside experts say it is far from practical and current systems are safe for now.[^12][^14]",
       "lead": {
-        "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-        "outlet": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
-        "date": "2026-11-30"
+        "title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "outlet": "OPB (NPR)",
+        "url": "https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/",
+        "date": "2026-12-01"
       },
       "alsoReported": [
         {
-          "title": "Summit's Lung Cancer Drug Beats Merck's Keytruda Head-To-Head",
-          "outlet": "Yahoo Finance (Moby)",
-          "url": "https://finance.yahoo.com/healthcare/articles/summit-lung-cancer-drug-beats-142823967.html"
+          "title": "Anthropic's Claude finds theoretical way to crack complex data encryption",
+          "outlet": "Euronews (AFP)",
+          "url": "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption"
+        },
+        {
+          "title": "Answering your questions about Anthropic's lattice cryptography results",
+          "outlet": "Trail of Bits",
+          "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/"
         }
       ],
-      "eventId": null,
+      "eventId": "ai-race",
       "article": [
-        "Keytruda, made by Merck, is one of the world's best-selling medicines. It is an immunotherapy: it blocks a protein called PD-1 that cancers use to hide from the immune system.[^13][^14] Ivonescimab blocks PD-1 and also VEGF, a signal tumours use to grow blood vessels.[^14]",
-        "In the HARMONi-3 trial, about 600 people with squamous non-small cell lung cancer got either ivonescimab or Keytruda, each with chemotherapy.[^14] Summit says ivonescimab lowered the risk of the cancer worsening or death by 30% and delayed progression by about four months on average, with no new safety concerns.[^13][^14] Summit calls it the first head-to-head win over Keytruda in a lung cancer study outside China.[^13]",
-        "There are important limits. The result is for progression-free survival, how long before the disease worsens, not for overall survival, how long patients live. On survival the company reports only a \"favorable trend\" at an interim look.[^14] Earlier in November the US Food and Drug Administration rejected the drug, citing the lack of a proven survival benefit and too many patients from China in the earlier study.[^14] Full data have not yet been published.[^13]",
-        "Why it matters: the drug was first developed in China, and a win against the market leader in Western patients is a sign of how fast China's drug industry is moving.[^13][^14] My read: this is encouraging but not settled; a larger trial in about 1,000 patients could report in the first half of 2027.[^14]"
+        "Much of the internet's security is moving to new \"post-quantum\" encryption, designed to resist future quantum computers. A leading family is lattice-based cryptography, which hides data inside very high-dimensional mathematical grids. On Monday night, the AI company Anthropic, which makes the Claude models, released papers describing a quantum algorithm that in theory solves some of the hard problems these schemes rely on.[^12][^13]",
+        "The company says unreleased Claude models helped produce the method, and that it shared drafts with outside cryptographers and the US government first.[^13] Anthropic says the results \"lower our long-term confidence\" in two post-quantum standards, but have no real-world effect on today's systems.[^13] The method works only for key sizes far larger than those actually used.[^13][^14]",
+        "Independent experts agree it is not an immediate threat. Three researchers told NPR it is possible in theory but completely impractical. MIT's Vinod Vaikuntanathan called it \"very, very theoretical\", while Scott Aaronson of the University of Texas said cryptography is in \"a period of enormous volatility\".[^12] The security firm Trail of Bits says it does not break the new standards as written, nor affect older methods like RSA, and advises no immediate action, though the standards' security estimates should be reassessed.[^14]",
+        "Why it matters: this shows AI being used for new mathematical research, not just writing or coding. My read: the bigger lesson may be about preparing for surprises. Experts recommend systems that can switch encryption methods quickly and that combine different kinds of maths, so one discovery cannot unlock everything.[^12][^14]"
+      ],
+      "differences": null
+    },
+    {
+      "id": "schumer-reelected-senate-democratic-leader",
+      "heading": "Senate Democrats keep Chuck Schumer as leader, rejecting a challenge from the left",
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "summary": "In a secret ballot on Tuesday, Senate Democrats re-elected Chuck Schumer as their leader over Chris Van Hollen, in the party's first contested leadership race in decades.[^15] Schumer will lead the new Democratic Senate majority from January.[^15]",
+      "lead": {
+        "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+        "outlet": "OPB (AP)",
+        "url": "https://www.opb.org/article/2026/12/01/schumer-reelected-democratic-leader-defeating-challenge-van-hollen/",
+        "date": "2026-12-01"
+      },
+      "alsoReported": [],
+      "eventId": "us-politics-economy",
+      "article": [
+        "Democrats won control of the US Senate in the November 3 midterm elections. On Tuesday, the party's senators met behind closed doors and re-elected Chuck Schumer of New York, leader for a decade, as their head. The vote total was not released. Before the vote, more than 15 senators had publicly backed Schumer and six, including Bernie Sanders, backed Chris Van Hollen of Maryland.[^15]",
+        "Van Hollen, supported by progressive groups, argued the party needed new leadership. He wanted to end the filibuster, a Senate rule that lets a minority block most bills unless 60 of 100 senators agree. He backed broad AI legislation next year and suggested Democrats might need to force a government shutdown over the Iran war.[^15]",
+        "Schumer's allies said the result endorses the strategy that won the majority. His plan for the first 100 days includes passing bipartisan bills on health care and tariffs quickly. Van Hollen said he did not expect a big disagreement over that agenda.[^15]",
+        "Why it matters: from January, Democrats will control both houses of Congress while Donald Trump is president, so Schumer will shape which bills reach Trump's desk and how hard Congress pushes on tariffs and the Iran war. My read: keeping a long-serving leader signals Senate Democrats are choosing stability over a sharp change in tactics, at least for now."
       ],
       "differences": null
     }
   ],
   "question": {
-    "type": "how-do-we-know",
-    "text": "Several stories today rest on numbers we must partly take on trust: a company's own trial results, an AI lab's progress data that outside testers saw only in part, and an Ebola toll that may be undercounted. For each, what evidence would make you more confident?"
+    "type": "other-side",
+    "text": "Pick one story today where two sides read the same events very differently: the UN report on Lebanon, or Spain's vote. What is the strongest case the side you find less convincing would make, and what evidence would change your mind?"
   },
   "read": {
-    "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-    "outlet": "METR",
-    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
-    "kind": "paper",
-    "minutes": 15,
-    "summary": "The outside study behind Anthropic's slowdown. Read the summary and key findings: how METR estimated that progress roughly doubled, why it thinks AI is the main cause, and the limits on what it could check."
+    "title": "Answering your questions about Anthropic's lattice cryptography results",
+    "outlet": "Trail of Bits",
+    "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+    "kind": "analysis",
+    "minutes": 12,
+    "summary": "A security firm's plain Q&A on what the new encryption result does and does not break, why experts advise no panic, and why systems should be able to switch encryption methods quickly."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "PBS NewsHour (AP)",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
-      "date": "2026-11-30",
-      "singleSource": false
-    },
-    {
-      "id": 2,
-      "outlet": "Yahoo Finance (Moneywise, Reuters)",
-      "title": "Anthropic CEO recommends 60-day AI safety wait but adopts just 14 days as self-improving models loom",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-recommends-60-day-193000171.html",
-      "date": "2026-11-30",
-      "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "AIN.ua",
-      "title": "Anthropic's new models will wait 14 days before training their successors",
-      "url": "https://en.ain.ua/2026/12/01/anthropics-new-models-will-wait-14-days-before-training-their-successors/",
+      "outlet": "Insurance Journal (Reuters)",
+      "title": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
       "date": "2026-12-01",
       "singleSource": false
     },
     {
+      "id": 2,
+      "outlet": "Middle East Eye",
+      "title": "Oil prices surge after IRGC says three tankers hit mines in Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+      "date": "2026-12-01",
+      "singleSource": true
+    },
+    {
+      "id": 3,
+      "outlet": "Dawn (AFP)",
+      "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+      "url": "https://www.dawn.com/news/2048447/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+      "date": "2026-12-02",
+      "singleSource": true
+    },
+    {
       "id": 4,
-      "outlet": "METR",
-      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
-      "date": "2026-11-05",
+      "outlet": "Al Jazeera (Reuters)",
+      "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election",
+      "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+      "date": "2026-11-29",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera",
-      "title": "Estonia prepares to close Russian border crossings, deepening rift",
-      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-      "date": "2026-11-30",
+      "outlet": "El Constitucional",
+      "title": "Will Vox join Feijóo's government? How many ministries it could get and what regional deals suggest",
+      "url": "https://www.elconstitucional.es/en/ecm/find/will-vox-join-feijoo-government-spain-ministries_11133_102.html",
+      "date": "2026-12-02",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Yahoo News (UPI)",
-      "title": "Estonia closes road border crossings with Russia over alleged arson plot",
-      "url": "https://www.yahoo.com/news/world/articles/estonia-closes-road-brder-crossings-092737952.html",
+      "outlet": "Al Jazeera",
+      "title": "UN investigation says Israel committed war crimes in Lebanon",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
       "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "ABC News (AP)",
-      "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
-      "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
-      "date": "2026-11-30",
+      "outlet": "RTÉ",
+      "title": "UN says Israel likely behind 'war crimes' in Lebanon",
+      "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Al Jazeera",
-      "title": "North Korea's Kim Jong Un travels to China for first state visit",
-      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+      "outlet": "The Times of Israel",
+      "title": "Israel rejects report on possible war crimes in Lebanon as 'UN slop' that encourages terror",
+      "url": "https://www.timesofisrael.com/liveblog_entry/israel-rejects-report-on-possible-war-crimes-in-lebanon-as-un-slop-that-encourages-terror",
       "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "The Times of Israel",
-      "title": "Trump says he doesn't support an Israeli strike on Iran until new government in place",
-      "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/",
-      "date": "2026-11-30",
+      "outlet": "Human Rights Watch",
+      "title": "Lebanon: UN Finds Serious Crimes During Hostilities",
+      "url": "https://www.hrw.org/news/2026/12/02/lebanon-un-finds-serious-crimes-during-hostilities",
+      "date": "2026-12-02",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Iran International",
-      "title": "Trump opposes Israeli strikes on Iran before new government is formed",
-      "url": "https://www.iranintl.com/en/202611302249",
-      "date": "2026-11-30",
+      "outlet": "The Kyiv Independent",
+      "title": "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted",
+      "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "PBS NewsHour (AP)",
-      "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
-      "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
-      "date": "2026-11-30",
+      "outlet": "The Star (Reuters)",
+      "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+      "url": "https://www.thestar.com.my/news/world/2026/12/01/russian-missile-and-drone-strikes-kill-four-in-kyiv",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "Al Jazeera (Reuters)",
-      "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
-      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
-      "date": "2026-11-29",
+      "outlet": "OPB (NPR)",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "STAT",
-      "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
-      "date": "2026-11-30",
+      "outlet": "Euronews (AFP)",
+      "title": "Anthropic's Claude finds theoretical way to crack complex data encryption",
+      "url": "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption",
+      "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 14,
-      "outlet": "Yahoo Finance (Moby)",
-      "title": "Summit's Lung Cancer Drug Beats Merck's Keytruda Head-To-Head",
-      "url": "https://finance.yahoo.com/healthcare/articles/summit-lung-cancer-drug-beats-142823967.html",
-      "date": "2026-11-30",
+      "outlet": "Trail of Bits",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "date": "2026-12-01",
       "singleSource": false
+    },
+    {
+      "id": 15,
+      "outlet": "OPB (AP)",
+      "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+      "url": "https://www.opb.org/article/2026/12/01/schumer-reelected-democratic-leader-defeating-challenge-van-hollen/",
+      "date": "2026-12-01",
+      "singleSource": true
     }
   ]
 }

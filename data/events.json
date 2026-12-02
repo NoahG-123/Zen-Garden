@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-02",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Shipping monitors count 17 tankers struck near Hormuz since early November; a Washington Institute analyst counts at least 28 attacks on ships.[^394] Iranian security official Mohsen Rezaei warned of the \"greatest economic crisis of the century\" if the US restarts the war, as the rial hit a record low.[^395] Trump says Israel should not strike Iran before its new government forms.[^395][^396] Saudi Arabia and the Houthis still trade strikes; indirect talks have slowed.[^377]",
+      "standing": "Iran's Revolutionary Guards say three tankers hit mines leaving Hormuz on Dec 1, unconfirmed by others; Brent rose nearly 4% to about $93.[^409][^411] Yemeni military sources told AFP a Houthi strike killed 60 Yemeni soldiers at a base inside Saudi Arabia.[^410] Trump says Israel should not strike Iran before its new government forms.[^395][^396] Indirect talks have slowed.[^377]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it can wait and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
@@ -218,7 +218,10 @@
         391,
         394,
         395,
-        396
+        396,
+        409,
+        410,
+        411
       ]
     },
     {
@@ -227,7 +230,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Zelenskyy says Ukraine is ready to stop fighting at current lines and negotiate; Trump called that positive.[^397] Russia hit energy sites again on Nov 30, and ISW reports small advances by both sides near Hulyaipole.[^397][^398] Estonia shut its road crossings with Russia for at least six months; Moscow called it a \"new Iron Curtain\".[^399][^400] No sign yet that the prisoner swap agreed in Abu Dhabi has happened.[^322] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "A rare daytime Russian barrage of about 40 missiles and nearly 100 drones on Dec 1 killed at least five in Kyiv, hit a Dnipro bridge and damaged energy sites in seven regions.[^412][^413] Zelenskyy says Russia wants to \"break\" Ukraine and asks for Patriots.[^413] Both sides expect another round of US-brokered talks before year-end.[^413] Estonia has shut its Russian border crossings.[^399] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -422,7 +425,9 @@
         397,
         398,
         399,
-        400
+        400,
+        412,
+        413
       ]
     },
     {
@@ -431,7 +436,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Board of Peace envoy Mladenov told the UN Security Council that Israel signed the deal letting the stabilisation force in, and that Morocco, Kosovo and Albania will send troops.[^401] He urged Israel to stop strikes not tied to an immediate threat, and Hamas to disarm.[^401] OCHA counts 1,679 Palestinians killed since the ceasefire.[^402] Eisenkot has 36 of the 61 seats he needs by Dec 6, a deadline that can be extended to Dec 20.[^403][^404]",
+      "standing": "Board of Peace envoy Mladenov told the UN Security Council that Israel signed the deal letting the stabilisation force in, with Morocco, Kosovo and Albania sending troops.[^401] OCHA counts 1,679 Palestinians killed since the ceasefire.[^402] Eisenkot signed a deal with Bennett on Dec 1; his bloc has 48 of the 61 seats needed and rejected a unity offer from Netanyahu. His deadline is Dec 6, extendable to Dec 20.[^414]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -613,7 +618,8 @@
         401,
         402,
         403,
-        404
+        404,
+        414
       ]
     },
     {
@@ -622,7 +628,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Funding runs out Dec 11; Senate Democrats say they will withhold votes unless Trump gets Congress's approval for offensive Iran operations.[^405] Senate Democrats choose between Schumer and Van Hollen as leader on Dec 1.[^406] October PCE inflation was 3.8%, and a Dec 9 Fed rate hike is widely expected.[^359][^360] USTR proposed tariffs of 15% to 40% on 14 economies.[^362] The US trade chief says a Canada deal is close.[^328]",
+      "standing": "Senate Democrats re-elected Chuck Schumer as leader on Dec 1, defeating Chris Van Hollen.[^415] Funding runs out Dec 11; Senate Democrats want Congress's approval required for offensive Iran operations.[^405] October PCE inflation was 3.8%, and a Dec 9 Fed rate hike is widely expected.[^359][^360] USTR proposed tariffs of 15% to 40% on 14 economies.[^362] The US trade chief says a Canada deal is close.[^328]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -795,7 +801,8 @@
         361,
         362,
         405,
-        406
+        406,
+        415
       ]
     },
     {
@@ -804,7 +811,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Huang faced a closed-door House session on Dec 1 and testifies publicly to the Senate Banking Committee on Dec 3, after banned Blackwell racks turned up in Shanghai.[^407][^387] Nvidia says it will hire a chief compliance officer and require chip-tracking software.[^407] Three chip-export bills were added to the Senate defence bill.[^407] The EU's ban on AI \"nudification\" tools applies from Dec 2.[^408] The FCC licensed SpaceX for up to a million AI data-centre satellites.[^370]",
+      "standing": "Huang testifies publicly to the Senate Banking Committee on Dec 3 after banned Blackwell racks turned up in Shanghai.[^407][^387] Anthropic published AI-assisted work showing a theoretical, impractical attack on lattice-based encryption.[^416] China will require licences to export advanced legged robots from Dec 29.[^417] The EU's ban on AI \"nudification\" tools applies from Dec 2.[^408]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -822,6 +829,10 @@
         {
           "date": "2026-12-31",
           "what": "Whether the SEC review of Nvidia leads to any formal action or restated results"
+        },
+        {
+          "date": "2026-12-29",
+          "what": "China's export licences for advanced legged robots and robot parts take effect"
         },
         {
           "date": "2027-02-17",
@@ -1019,7 +1030,9 @@
         376,
         387,
         407,
-        408
+        408,
+        416,
+        417
       ]
     }
   ],
@@ -4133,6 +4146,78 @@
       "url": "https://dailyaibrief.com/news/eu-bans-ai-nudification-systems-december-2-H3MRPQTF",
       "date": "2026-12-01",
       "singleSource": true
+    },
+    {
+      "id": 409,
+      "outlet": "Insurance Journal (Reuters)",
+      "title": "Iran Says Three Tankers Hit Naval Mines Near the Strait of Hormuz",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 410,
+      "outlet": "Dawn (AFP)",
+      "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+      "url": "https://www.dawn.com/news/2048447/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+      "date": "2026-12-02",
+      "singleSource": true
+    },
+    {
+      "id": 411,
+      "outlet": "Middle East Eye",
+      "title": "Oil prices surge after IRGC says three tankers hit mines in Hormuz",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+      "date": "2026-12-01",
+      "singleSource": true
+    },
+    {
+      "id": 412,
+      "outlet": "The Kyiv Independent",
+      "title": "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted",
+      "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 413,
+      "outlet": "The Star (Reuters)",
+      "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+      "url": "https://www.thestar.com.my/news/world/2026/12/01/russian-missile-and-drone-strikes-kill-four-in-kyiv",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 414,
+      "outlet": "Yahoo News (Al Jazeera)",
+      "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
+      "url": "https://www.yahoo.com/news/politics/articles/eisenkot-inks-deal-bennett-form-142405548.html",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 415,
+      "outlet": "OPB (AP)",
+      "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+      "url": "https://www.opb.org/article/2026/12/01/schumer-reelected-democratic-leader-defeating-challenge-van-hollen/",
+      "date": "2026-12-01",
+      "singleSource": true
+    },
+    {
+      "id": 416,
+      "outlet": "OPB (NPR)",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 417,
+      "outlet": "Fast Company (AP)",
+      "title": "Why China is tightening export controls on advanced robots",
+      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
+      "date": "2026-12-01",
+      "singleSource": false
     }
   ]
 }

@@ -1,68 +1,52 @@
 {
-  "date": "2026-12-01",
-  "summary": "A private survey finds China's factories still growing but more slowly, US limits on overseas computing slow Chinese AI labs, and pupils swap banned phones for paper \"short dramas\".",
+  "date": "2026-12-02",
+  "summary": "Beijing will require licences to export its most capable legged robots and key robot parts from December 29, and China's football body unveils a plan to make youth football about learning, not winning.",
   "body": [
-    "A second look at China's factories gives a slightly brighter picture than yesterday's official numbers. The RatingDog manufacturing PMI, a private survey compiled by S&P Global that leans toward smaller and export-focused firms, was 51.6 in November, down from 52.0 but still above 50, the line between growth and shrinking, Reuters reports. New orders grew at their slowest pace in three months, factories cut jobs for the first time since May, and they lowered their selling prices at the fastest rate since July 2025, though firms stayed hopeful about the year ahead.[^1][^2] My read: the two surveys disagree on direction, but both point to softer demand and pressure on prices.",
-    "In AI, Chinese labs are feeling new US limits. Since November 19, a US Commerce Department rule requires licences before Chinese companies can rent large amounts of computing power on advanced US chips in data centres outside China, a route many used because the chips themselves cannot be shipped to China. Reuters, citing people familiar with the matter, reports that Z.AI has delayed its next flagship model and that Moonshot AI's next Kimi model could slip to around mid-2027. US firms are also blocking \"distillation\", training a model on another model's answers; Anthropic said in September it had seen nearly 200 million exchanges with its Claude models linked to suspected Chinese distillation efforts.[^3]",
-    "In schools, a 2025 Education Ministry rule bans phones in classrooms, so primary pupils have found a workaround: \"paper short dramas\", fold-out printouts shaped like a phone that tell a short online drama in screenshots and dialogue. They sell for about 1 to 5 yuan. Many copy popular dramas without permission and carry adult themes, so parents and a lawyer quoted by Shanghai media are asking whether they should be regulated as publications rather than toys.[^4][^5]"
+    "China's Commerce Ministry and customs agency announced on Monday that from December 29, exporters will need a licence to sell high-performance legged robots abroad, such as robot dogs that are heavy, fast, or can work in extreme heat or cold. The rules also cover powerful joint modules, four kinds of robot software and ten areas of technology, such as dexterous hands and motion control.[^1][^2] Beijing cites national security and possible military uses like reconnaissance and bomb disposal. Most two-legged humanoid robots are exempt.[^1][^2]",
+    "China leads this industry: officials said in July that Chinese-made four-legged robots make up nearly 70% of global sales. Analysts quoted by AP see the rules as part of a wider pattern of Beijing controlling technologies where it leads, and Brookings' Kyle Chan says they seem designed to let ordinary robots keep selling while holding back the best. Unitree, which earns over 40% of its revenue abroad, saw its shares fall more than 8% on Tuesday. The US, for its part, banned new foreign-made advanced robots in July.[^1] My read: export controls now run in both directions between the two countries.",
+    "In daily life, the Chinese Football Association has released a 251-page \"Red Print\" for youth football, with set match formats, goal sizes and ball sizes for nine age groups. Its priorities include \"development over results\" and \"learning over winning\". China had about 109,200 registered youth players in January, against nearly 637,000 in Japan at the end of 2025. One commentator wrote that changing the win-now mindset of coaches and parents will be harder than writing the plan.[^3]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
-      "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019331",
-      "kind": "news",
-      "summary": "How a nationwide classroom phone ban gave rise to cheap fold-out paper versions of online short dramas, and why parents worry about what is in them."
+      "title": "Why China is tightening export controls on advanced robots",
+      "outlet": "Fast Company (AP)",
+      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
+      "kind": "analysis",
+      "summary": "What China's new robot export licences cover, why Beijing says it needs them, and how analysts and companies like Unitree and UBTech read the move."
     },
     {
-      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "outlet": "Daily Maverick (Reuters)",
-      "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/",
+      "title": "Ball Sizes to Match Rules, China Pitches New Youth Football Plan",
+      "outlet": "Sixth Tone",
+      "url": "https://www.sixthtone.com/news/1019339",
       "kind": "news",
-      "summary": "Why new US rules on overseas computing and tighter guards against distillation could slow China's AI labs, and which companies are most exposed."
+      "summary": "How China's football association wants to change youth football, from age-based match rules to lifelong player records, and why the old win-first culture is the hard part."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "WTAQ (Reuters)",
-      "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
-      "url": "https://wtaq.com/2026/11/30/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows/",
+      "outlet": "Fast Company (AP)",
+      "title": "Why China is tightening export controls on advanced robots",
+      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
       "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Investing.com (Reuters)",
-      "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
-      "url": "https://www.investing.com/news/economy-news/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows-5057262",
+      "outlet": "Interesting Engineering",
+      "title": "China to limit exports of advanced humanoid robots and their core technologies",
+      "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports",
       "date": "2026-12-01",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Daily Maverick (Reuters)",
-      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/",
-      "date": "2026-11-26",
-      "singleSource": true
-    },
-    {
-      "id": 4,
       "outlet": "Sixth Tone",
-      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
-      "url": "https://www.sixthtone.com/news/1019331",
-      "date": "2026-11-26",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "Shine (Shanghai Daily)",
-      "title": "Paper Short Dramas Catch On Among Pupils, Raising Copyright Concerns",
-      "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/paper-short-dramas-catch-on-among-pupils-raising-copyright-concerns-ekdqp6om",
-      "date": "2026-11-24",
-      "singleSource": false
+      "title": "Ball Sizes to Match Rules, China Pitches New Youth Football Plan",
+      "url": "https://www.sixthtone.com/news/1019339",
+      "date": "2026-12-01",
+      "singleSource": true
     }
   ]
 }
