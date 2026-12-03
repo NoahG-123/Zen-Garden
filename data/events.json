@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-02",
+  "reviewed": "2026-12-03",
   "events": [
     {
       "id": "iran-war",
@@ -7,9 +7,9 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Revolutionary Guards say three tankers hit mines leaving Hormuz on Dec 1, unconfirmed by others; Brent rose nearly 4% to about $93.[^409][^411] Yemeni military sources told AFP a Houthi strike killed 60 Yemeni soldiers at a base inside Saudi Arabia.[^410] Trump says Israel should not strike Iran before its new government forms.[^395][^396] Indirect talks have slowed.[^377]",
+      "standing": "Iran's parliament speaker says Iran will act to block Gulf oil exports if the US blockade continues; Trump says the US no longer needs an agreement, while Qatar says contacts go on.[^418] Iran's Guards say three tankers hit mines leaving Hormuz on Dec 1, unconfirmed by others.[^409] Yemeni military sources told AFP a Houthi strike killed 60 soldiers at a base inside Saudi Arabia.[^410]",
       "heading": {
-        "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it can wait and indirect talks stall.",
+        "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
         "unlikely": "A quick, complete peace that fully restores pre-war shipping and settles Iran's nuclear programme within weeks. Every deal so far has broken down over the strait and the details."
       },
@@ -221,7 +221,8 @@
         396,
         409,
         410,
-        411
+        411,
+        418
       ]
     },
     {
@@ -230,7 +231,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "A rare daytime Russian barrage of about 40 missiles and nearly 100 drones on Dec 1 killed at least five in Kyiv, hit a Dnipro bridge and damaged energy sites in seven regions.[^412][^413] Zelenskyy says Russia wants to \"break\" Ukraine and asks for Patriots.[^413] Both sides expect another round of US-brokered talks before year-end.[^413] Estonia has shut its Russian border crossings.[^399] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "At NATO talks in Brussels on Dec 2, Rubio said it would not be controversial for Poland to down Russian missiles over Ukraine; Rutte says allies have no consensus.[^419][^420] A new round of US-mediated talks would include Europeans for the first time.[^419] A rare daytime barrage on Dec 1 killed at least five in Kyiv.[^412][^413] Estonia has shut its Russian border crossings.[^399] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -252,6 +253,10 @@
         {
           "date": "2026-12-31",
           "what": "Whether NATO sends more air-defence assets to Poland beyond the AWACS plane"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "Whether NATO allies agree on Poland's idea to intercept Russian missiles over Ukraine"
         }
       ],
       "connects": [
@@ -427,7 +432,9 @@
         399,
         400,
         412,
-        413
+        413,
+        419,
+        420
       ]
     },
     {
@@ -811,7 +818,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Huang testifies publicly to the Senate Banking Committee on Dec 3 after banned Blackwell racks turned up in Shanghai.[^407][^387] Anthropic published AI-assisted work showing a theoretical, impractical attack on lattice-based encryption.[^416] China will require licences to export advanced legged robots from Dec 29.[^417] The EU's ban on AI \"nudification\" tools applies from Dec 2.[^408]",
+      "standing": "Huang faced nearly 12 hours of closed-door House questions on Dec 1 and testifies publicly to the Senate Banking Committee on Dec 3, as lawmakers in both parties question Nvidia's controls on chips reaching China.[^421] DeepSeek open-sourced code to run its models on Huawei's Ascend chips.[^422] China will require licences to export advanced legged robots from Dec 29.[^417]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1032,7 +1039,9 @@
         407,
         408,
         416,
-        417
+        417,
+        421,
+        422
       ]
     }
   ],
@@ -4217,6 +4226,46 @@
       "title": "Why China is tightening export controls on advanced robots",
       "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
       "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 418,
+      "outlet": "Al Jazeera (Reuters)",
+      "title": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "date": "2026-12-02",
+      "singleSource": true
+    },
+    {
+      "id": 419,
+      "outlet": "Euronews",
+      "title": "Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
+      "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
+      "date": "2026-12-02",
+      "singleSource": false
+    },
+    {
+      "id": 420,
+      "outlet": "Euromaidan Press",
+      "title": "After Russian missiles crash in Poland, Rubio backs Warsaw's right to down them over Ukraine",
+      "url": "https://euromaidanpress.com/2026/12/02/after-russian-missiles-crash-in-poland-rubio-backs-warsaws-right-to-down-them-over-ukraine-likely-in-coordination-with-kyiv-nato-allies-remain-split/",
+      "date": "2026-12-02",
+      "singleSource": false
+    },
+    {
+      "id": 421,
+      "outlet": "Al Jazeera",
+      "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 422,
+      "outlet": "Caixin Global",
+      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+      "date": "2026-12-02",
       "singleSource": false
     }
   ]

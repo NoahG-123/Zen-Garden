@@ -1,52 +1,44 @@
 {
-  "date": "2026-12-02",
-  "summary": "Beijing will require licences to export its most capable legged robots and key robot parts from December 29, and China's football body unveils a plan to make youth football about learning, not winning.",
+  "date": "2026-12-03",
+  "summary": "DeepSeek publishes the code that runs its AI service on Huawei chips, a step toward Chinese AI that does not depend on Nvidia. A quiet day otherwise.",
   "body": [
-    "China's Commerce Ministry and customs agency announced on Monday that from December 29, exporters will need a licence to sell high-performance legged robots abroad, such as robot dogs that are heavy, fast, or can work in extreme heat or cold. The rules also cover powerful joint modules, four kinds of robot software and ten areas of technology, such as dexterous hands and motion control.[^1][^2] Beijing cites national security and possible military uses like reconnaissance and bomb disposal. Most two-legged humanoid robots are exempt.[^1][^2]",
-    "China leads this industry: officials said in July that Chinese-made four-legged robots make up nearly 70% of global sales. Analysts quoted by AP see the rules as part of a wider pattern of Beijing controlling technologies where it leads, and Brookings' Kyle Chan says they seem designed to let ordinary robots keep selling while holding back the best. Unitree, which earns over 40% of its revenue abroad, saw its shares fall more than 8% on Tuesday. The US, for its part, banned new foreign-made advanced robots in July.[^1] My read: export controls now run in both directions between the two countries.",
-    "In daily life, the Chinese Football Association has released a 251-page \"Red Print\" for youth football, with set match formats, goal sizes and ball sizes for nine age groups. Its priorities include \"development over results\" and \"learning over winning\". China had about 109,200 registered youth players in January, against nearly 637,000 in Japan at the end of 2025. One commentator wrote that changing the win-now mindset of coaches and parents will be harder than writing the plan.[^3]"
+    "The Chinese AI lab DeepSeek has published, free for anyone to use, the production code it uses to run its DeepSeek V4.1 Flash model on Huawei's Ascend chips. The package, called DeepInfer, covers the low-level software that schedules work, moves data and manages memory on the chips, and is released under an open Apache 2.0 licence. It also supports Nvidia's Blackwell chips.[^1][^2] DeepSeek first open-sourced an earlier version of DeepInfer in October.[^1]",
+    "DeepSeek says the system already carries large amounts of real user traffic on Huawei's Ascend 950. In a two-hour snapshot it shared, the first piece of a reply arrived after a median of 277 milliseconds, and text was produced at about 138 tokens (word pieces) per second. These are DeepSeek's own figures, not independent tests.[^1][^2]",
+    "Why it matters: the US restricts sales of advanced AI chips to China, and since November 16 has required licences for some shipments to overseas data centres serving Chinese companies.[^1] Caixin says the stated aim is to help Chinese developers run AI on home-grown chips as those controls tighten.[^1] My read: sharing working software lowers the cost for other Chinese firms of switching to Huawei, which weakens one of the main levers of US export controls. It comes the same week Nvidia's chief faces the US Congress over chips reaching China (see World)."
   ],
   "differences": null,
   "reads": [
     {
-      "title": "Why China is tightening export controls on advanced robots",
-      "outlet": "Fast Company (AP)",
-      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
-      "kind": "analysis",
-      "summary": "What China's new robot export licences cover, why Beijing says it needs them, and how analysts and companies like Unitree and UBTech read the move."
+      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+      "outlet": "Caixin Global",
+      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+      "kind": "news",
+      "summary": "What DeepSeek released, why software matters for making Chinese chips usable, and how it ties to tightening US export rules."
     },
     {
-      "title": "Ball Sizes to Match Rules, China Pitches New Youth Football Plan",
-      "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019339",
+      "title": "DeepSeek opens production inference code for Huawei Ascend chips",
+      "outlet": "TechNode",
+      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
       "kind": "news",
-      "summary": "How China's football association wants to change youth football, from age-based match rules to lifelong player records, and why the old win-first culture is the hard part."
+      "summary": "A short technical rundown of DeepInfer: what the code does, which chips it runs on, and DeepSeek's own speed figures."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Fast Company (AP)",
-      "title": "Why China is tightening export controls on advanced robots",
-      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
-      "date": "2026-12-01",
+      "outlet": "Caixin Global",
+      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+      "date": "2026-12-02",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Interesting Engineering",
-      "title": "China to limit exports of advanced humanoid robots and their core technologies",
-      "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports",
-      "date": "2026-12-01",
+      "outlet": "TechNode",
+      "title": "DeepSeek opens production inference code for Huawei Ascend chips",
+      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
+      "date": "2026-12-02",
       "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "Sixth Tone",
-      "title": "Ball Sizes to Match Rules, China Pitches New Youth Football Plan",
-      "url": "https://www.sixthtone.com/news/1019339",
-      "date": "2026-12-01",
-      "singleSource": true
     }
   ]
 }
