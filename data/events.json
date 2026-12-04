@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-04",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's parliament speaker says Iran will act to block Gulf oil exports if the US blockade continues; Trump says the US no longer needs an agreement, while Qatar says contacts go on.[^418] Iran's Guards say three tankers hit mines leaving Hormuz on Dec 1, unconfirmed by others.[^409] Yemeni military sources told AFP a Houthi strike killed 60 soldiers at a base inside Saudi Arabia.[^410]",
+      "standing": "Iran's parliament speaker says Iran will act to block Gulf oil exports if the US blockade continues; Trump says the US no longer needs a deal.[^418] Iran's Guards say another tanker hit a mine leaving Hormuz on Dec 3, unconfirmed by others.[^430] Debris from a Houthi missile hit a Riyadh office tower on Dec 3, injuring four, as the Saudi-Houthi war widens.[^427]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, like the Bahrain strike claim, triggers renewed major US strikes.",
@@ -15,8 +15,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-06",
-          "what": "Whether Saudi-Houthi strikes on Riyadh and Sanaa widen into a renewed war in Yemen"
+          "date": "2026-12-10",
+          "what": "Whether Houthi strikes on Saudi cities and Saudi air strikes in Yemen keep escalating"
         },
         {
           "date": "2026-12-11",
@@ -231,7 +231,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "At NATO talks in Brussels on Dec 2, Rubio said it would not be controversial for Poland to down Russian missiles over Ukraine; Rutte says allies have no consensus.[^419][^420] A new round of US-mediated talks would include Europeans for the first time.[^419] A rare daytime barrage on Dec 1 killed at least five in Kyiv.[^412][^413] Estonia has shut its Russian border crossings.[^399] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "Russian strikes on Dec 2 killed at least 24 across Ukraine and damaged Germany's embassy in Kyiv; Berlin summoned Russia's envoy.[^424][^425] Rubio says interceptor deliveries via Europe may come soon.[^425] French, British and German advisers met US envoys Witkoff and Kushner in Washington on Dec 3.[^425] NATO allies remain split on downing Russian missiles over Ukraine.[^419] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -252,7 +252,7 @@
         },
         {
           "date": "2026-12-31",
-          "what": "Whether NATO sends more air-defence assets to Poland beyond the AWACS plane"
+          "what": "Whether the US approves Patriot interceptors for Ukraine, directly or from European stocks"
         },
         {
           "date": "2026-12-31",
@@ -443,7 +443,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Board of Peace envoy Mladenov told the UN Security Council that Israel signed the deal letting the stabilisation force in, with Morocco, Kosovo and Albania sending troops.[^401] OCHA counts 1,679 Palestinians killed since the ceasefire.[^402] Eisenkot signed a deal with Bennett on Dec 1; his bloc has 48 of the 61 seats needed and rejected a unity offer from Netanyahu. His deadline is Dec 6, extendable to Dec 20.[^414]",
+      "standing": "Board of Peace envoy Mladenov told the UN Security Council that Israel signed the deal letting the stabilisation force in.[^401] OCHA counts 1,679 Palestinians killed since the ceasefire.[^402] In Israel, Bennett on Dec 3 ruled out a minority government relying on the Joint List, leaving Eisenkot's bloc at 48 of 61 seats needed before his Dec 6 deadline.[^426][^414]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -818,7 +818,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Huang faced nearly 12 hours of closed-door House questions on Dec 1 and testifies publicly to the Senate Banking Committee on Dec 3, as lawmakers in both parties question Nvidia's controls on chips reaching China.[^421] DeepSeek open-sourced code to run its models on Huawei's Ascend chips.[^422] China will require licences to export advanced legged robots from Dec 29.[^417]",
+      "standing": "At a Dec 3 Senate hearing, Huang conceded systems with Nvidia chips were smuggled to China but denied Nvidia knowingly sold to diverters.[^423] The NSA and major AI firms urged a fast move to post-quantum encryption after AI-assisted maths discoveries.[^428] Tencent, Alibaba and ByteDance reportedly plan to shift part of 2027 Nvidia budgets to Chinese chips.[^429]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -826,12 +826,12 @@
       },
       "watch": [
         {
-          "date": "2026-12-03",
-          "what": "Huang testifies in a televised Senate Banking hearing on chip exports"
+          "date": "2026-12-31",
+          "what": "Whether Congress passes chip-tracking rules such as the Chip Security Act before year's end"
         },
         {
           "date": "2026-12-31",
-          "what": "Whether the Chip Security Act and two other chip-export bills survive in the final defence bill"
+          "what": "Whether more details emerge on the AI-related encryption findings behind the NSA warning"
         },
         {
           "date": "2026-12-31",
@@ -4267,6 +4267,70 @@
       "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
       "date": "2026-12-02",
       "singleSource": false
+    },
+    {
+      "id": 423,
+      "outlet": "KOMO News (TNND/AP)",
+      "title": "Jensen Huang concedes systems with Nvidia's chips were smuggled to China",
+      "url": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 424,
+      "outlet": "SBS News (AFP)",
+      "title": "German embassy in Kyiv hit as Russian strikes on Ukraine leave 24 dead",
+      "url": "https://www.sbs.com.au/news/article/russian-strikes-on-ukraine-leave-24-dead-german-embassy-hit/oruxggyrt",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 425,
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 426,
+      "outlet": "Al Jazeera",
+      "title": "Israel's Bennett rejects an Eisenkot government backed by Arab parties",
+      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+      "date": "2026-12-03",
+      "singleSource": true
+    },
+    {
+      "id": 427,
+      "outlet": "Al Jazeera (AFP)",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 428,
+      "outlet": "BNN Bloomberg (AP)",
+      "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 429,
+      "outlet": "TechNode (Reuters)",
+      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
+      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
+      "date": "2026-12-03",
+      "singleSource": true
+    },
+    {
+      "id": 430,
+      "outlet": "Yahoo News (Reuters)",
+      "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+      "url": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html",
+      "date": "2026-12-03",
+      "singleSource": true
     }
   ]
 }

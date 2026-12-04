@@ -1,256 +1,278 @@
 {
-  "date": "2026-12-03",
-  "summary": "Iran threatens Gulf oil as Trump drops talk of a deal, NATO splits over downing Russian missiles, the UAE quits Sudan talks, Earth logs its first 2°C month, and Warren Buffett dies.",
+  "date": "2026-12-04",
+  "summary": "Nvidia's chief concedes chips reached China, Russian strikes hit Kyiv's centre, Israel's coalition math tightens, Houthi strikes reach Riyadh, and security agencies urge new encryption.",
   "question": {
-    "type": "second-order",
-    "text": "Poland wants NATO to be able to shoot down Russian missiles over Ukraine before they cross the border. If allies agreed, what might happen next, step by step? Which of those effects would be hardest to undo, and who would feel them first?"
+    "type": "how-do-we-know",
+    "text": "Several of today's stories rest on claims we cannot check ourselves: a tanker Iran says hit a mine, a briefing tech firms say they cannot share, rival death tolls. How do you decide how much to believe a claim before anyone confirms it, and what would change your mind?"
   },
   "read": {
-    "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
+    "title": "Tech giants urge shift to post-quantum encryption after US gov't warning",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+    "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
     "kind": "analysis",
-    "minutes": 8,
-    "summary": "A clear explainer on why Nvidia's chief is before the US Senate, what lawmakers want to know, and how the answer could change the rules on selling AI chips to China."
+    "minutes": 7,
+    "summary": "A clear explainer on what encryption is, why quantum computers and AI threaten older methods, what the NSA asked for, and why experts disagree on how urgent it is."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "iran-threatens-gulf-oil-trump-no-deal",
-      "heading": "Iran threatens Gulf oil exports as Trump says he no longer needs a deal",
-      "date": "2026-12-01",
-      "status": "developing",
-      "summary": "Iran's parliament speaker says Iran will act to block Gulf oil exports if the US naval blockade of its ports continues.[^5] President Trump said the US no longer needs an agreement, while mediator Qatar says contacts between the parties continue.[^5]",
-      "lead": {
-        "title": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
-        "outlet": "Al Jazeera (Reuters)",
-        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-        "date": "2026-12-02"
-      },
-      "alsoReported": [],
-      "eventId": "iran-war",
-      "article": [
-        "On Tuesday, Mohammad Bagher Ghalibaf, the speaker of Iran's parliament and its chief negotiator, told a news conference in Tehran that Iran would move to block oil exports from Gulf countries if the US keeps up its naval blockade of Iranian ports. He said Iran would not start a war first, but called the blockade a form of war and said Iran aims to make it too costly for Washington to continue.[^5]",
-        "The same day in Washington, President Donald Trump said \"we don't think we need an agreement any longer\" and that the US was not seeking one. He said military action is not needed for now, but that a suspected nuclear site known as Pickaxe Mountain would be a target if the US did strike.[^5]",
-        "Background: Iran still keeps most ships out of the Strait of Hormuz, the narrow channel that carries much of the Gulf's oil. The US imposed its blockade in April, lifted it briefly in June after a draft understanding, and restored it on July 14 when that deal collapsed. Iran says it could reopen the strait within two days if the US meets seven conditions, including lifting the blockade and sanctions and releasing frozen Iranian funds.[^5] Iran's economy is under heavy strain, with inflation near 89% in October and the rial past 3 million to the US dollar, Al Jazeera reports.[^5]",
-        "Why it matters: a threat to all Gulf exports, not just Iran's, puts far more of the world's oil at risk, and oil prices feed into fuel and food costs everywhere, including Canada. My read: each side is betting time is on its side. Washington expects economic pressure to force Iran to give way; Tehran is threatening to raise the cost for the whole region. Qatar, a mediator, says there are \"ongoing communications among all parties\", so diplomacy is not over.[^5] Worth watching: any confirmed attack on Gulf shipping, or a new offer passed through Qatar."
-      ],
-      "differences": "Iran calls the US blockade a war crime and a form of war; the US says the pressure is meant to make Iran lift its shipping restrictions. Each side says the other must move first.[^5]"
-    },
-    {
-      "id": "nato-split-poland-shoot-down-russian-missiles",
-      "heading": "NATO ministers split over Poland's idea to shoot down Russian missiles over Ukraine",
-      "date": "2026-12-02",
-      "status": "developing",
-      "summary": "At NATO foreign ministers' talks in Brussels, US Secretary of State Marco Rubio said it would not be controversial for Poland to down threatening Russian missiles over Ukraine.[^3] NATO chief Mark Rutte says the 32 allies have no consensus on it.[^3][^4]",
-      "lead": {
-        "title": "Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
-        "outlet": "Euronews",
-        "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
-        "date": "2026-12-02"
-      },
-      "alsoReported": [
-        {
-          "title": "After Russian missiles crash in Poland, Rubio backs Warsaw's right to down them over Ukraine, likely in coordination with Kyiv. NATO allies remain split",
-          "outlet": "Euromaidan Press",
-          "url": "https://euromaidanpress.com/2026/12/02/after-russian-missiles-crash-in-poland-rubio-backs-warsaws-right-to-down-them-over-ukraine-likely-in-coordination-with-kyiv-nato-allies-remain-split/"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "NATO foreign ministers met in Brussels on Wednesday. Marco Rubio said missiles and drones increasingly straying onto NATO territory were \"very, very concerning\", and that he did not see why it would be controversial for Poland to shoot down threatening Russian missiles over Ukraine, probably in coordination with Kyiv.[^3] A day earlier he had spoken more generally about a country's right to defend its own airspace.[^4]",
-        "Background: on November 20, during one of Russia's largest air attacks on Ukraine, Russian missiles crashed at three sites in eastern Poland. Polish prosecutors identified them as Kh-101 cruise missiles.[^4] NATO sent a surveillance plane to Poland and is weighing more assets.[^3] Poland has since asked allies to consider intercepting Russian missiles over Ukraine before they reach NATO territory; Foreign Minister Radosław Sikorski calls it a Ukrainian proposal that needs \"analysis\".[^3][^4]",
-        "Allies are divided. Rutte said there is no consensus among the 32 members. Germany's foreign minister, Johann Wadephul, urged firmness but proportionality to avoid escalation, while Belgium's called for a stronger collective response.[^3] A Polish deputy defence minister said on November 25 that NATO was \"in no way\" favourable to the idea, and a US official said all 32 allies would have to approve it.[^4]",
-        "Why it matters: shooting down Russian missiles over Ukraine would mean NATO forces acting against Russian weapons outside NATO's own territory. Supporters see it as stopping danger before it arrives; critics fear it could pull the alliance into the war. My read: that is why consensus is hard. Meanwhile, Ukraine's foreign minister pressed for more Patriot air-defence systems, and work continues on a new round of US-mediated talks with Russia that would include Europeans for the first time.[^3]"
-      ],
-      "differences": "Rubio frames interception as a normal right of self-defence. Rutte says there is no agreement, and Germany stresses avoiding escalation.[^3] Euromaidan Press, a Ukrainian outlet, gives more weight to allied scepticism than to the US position.[^4]"
-    },
-    {
-      "id": "uae-quits-sudan-quad",
-      "heading": "UAE quits the four-country group trying to end Sudan's war",
-      "date": "2026-12-02",
-      "status": "confirmed",
-      "summary": "The United Arab Emirates left the Sudan \"Quad\" with the US, Saudi Arabia and Egypt, saying members disagreed on priorities.[^6][^7] Marco Rubio urged a 60- to 90-day humanitarian ceasefire.[^6]",
-      "lead": {
-        "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
-        "date": "2026-12-02"
-      },
-      "alsoReported": [
-        {
-          "title": "UAE quits Sudan Quad, citing split over ceasefire and civilian rule",
-          "outlet": "DNE Africa",
-          "url": "https://africa.dailynewsegypt.com/uae-sudan-quad-withdrawal/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "The UAE said on Wednesday it was leaving the Quad, the group of four countries working to end Sudan's civil war, with immediate effect. It said members did not fully agree on its priorities: an immediate, unconditional ceasefire and a move to a civilian-led government. A UAE spokesperson called it \"a difference in the approach, not in the objective itself\". The UAE says it will now take part only in humanitarian work.[^6][^7]",
-        "Background: Sudan's army and a paramilitary group, the Rapid Support Forces (RSF), have been at war since April 2023, and the World Food Programme says more than 14 million people have been displaced.[^7] In September 2025 the Quad proposed a three-month humanitarian truce, then a permanent ceasefire and a nine-month transition to civilian rule. Sudan's army chief rejected the truce plan in November 2025, citing the UAE's role.[^6][^7]",
-        "The UAE's place in the group was contested from the start. A 2024 UN report said the UAE sent weapons to the RSF, which has been accused of widespread abuses against civilians, including sexual violence. The UAE has always denied backing the RSF.[^6] Sudan's government had not commented by Wednesday morning.[^7]",
-        "Speaking in Brussels, Rubio said Washington wants a 60- to 90-day humanitarian ceasefire and urged the UAE to help secure one, inside or outside the Quad. He called the failure of the Gulf states and Egypt to use their full leverage over the two sides \"frustrating\".[^6] My read: the exit removes the member Sudan's army objected to most, but also a state the group relied on to press the RSF, as DNE Africa notes.[^7] Whether the remaining three revive the truce plan, perhaps with the African Union, is the next thing to watch."
-      ],
-      "differences": "Sudan's army says the UAE backs the RSF and is biased; the UAE denies this and says it left over method, not goals.[^6][^7]"
-    },
-    {
-      "id": "november-first-month-above-2c",
-      "heading": "November was the first month on record above 2°C of warming, Copernicus data shows",
+      "id": "huang-senate-hearing-chip-smuggling",
+      "heading": "Nvidia's Jensen Huang tells senators systems with its chips were smuggled to China",
       "date": "2026-12-03",
-      "status": "confirmed",
-      "summary": "Preliminary Copernicus data put November 2026 more than 2.05°C above pre-industrial levels, beating the previous monthly record by over 0.25°C.[^10] Scientists point to climate change plus an unusually strong El Niño.[^10]",
-      "lead": {
-        "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-        "outlet": "WKMS (AP)",
-        "url": "https://www.wkms.org/npr-news/2026-12-03/crazy-november-record-heat-hit-levels-not-expected-until-the-2030s",
-        "date": "2026-12-03"
-      },
-      "alsoReported": [],
-      "eventId": null,
-      "article": [
-        "Europe's Copernicus climate service says the world's average temperature in November was more than 2.05°C above the pre-industrial level (the late 1800s, before widespread fossil-fuel use). That beat the highest monthly figure before it, from December 2023, by more than 0.25°C, a large margin for a global record.[^10] On Copernicus's timeline, the first month 1°C above that baseline came in 1990 and the first 1.5°C month 26 years later; the first 2°C month has come just 10 years after that.[^10]",
-        "Scientists say two things combined. Long-term warming from greenhouse gases is the base. On top of it is a very strong El Niño, a natural warming of the tropical Pacific that usually adds about 0.2°C to global temperatures; this one may add about twice that.[^10] The Arctic was especially warm this autumn, at 12 to 16°C above normal.[^10]",
-        "Context matters. The Paris Agreement's limits of 1.5°C and \"well below\" 2°C refer to long-term averages over decades, not a single month, so one hot month does not mean those limits have been formally passed.[^10] But Texas A&M climate scientist Andrew Dessler found that most climate models from about seven years ago did not expect 2°C until around 2034 or later, and Brown University's Kim Cobb said the line will soon be crossed for a full year and then a decade.[^10]",
-        "What next: El Niño usually peaks between November and February, and some scientists expect 2027 to become the hottest year on record.[^10] My read: December's figures and reports on coral reefs are worth watching, since scientists warn that even a few weeks of extreme ocean heat can badly damage reefs.[^10]"
-      ],
-      "differences": null
-    },
-    {
-      "id": "huang-congress-nvidia-chips-china",
-      "heading": "Nvidia's Jensen Huang faces Congress over AI chips reaching China",
-      "date": "2026-12-01",
       "status": "developing",
-      "summary": "Nvidia CEO Jensen Huang spent nearly 12 hours in a closed-door House interview on Tuesday and testifies publicly to the Senate Banking Committee on Thursday.[^8] Lawmakers in both parties question whether Nvidia did enough to stop its chips being diverted to China.[^8]",
+      "summary": "In a public Senate Banking Committee hearing, Nvidia's chief Jensen Huang acknowledged that computers containing Nvidia chips have been smuggled into China, but said Nvidia never knowingly sold to buyers it believed would divert them.[^1] Senators in both parties pressed him on his judgment and on Megaspeed, a company suspected of diverting chips.[^1][^2]",
       "lead": {
-        "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+        "title": "Jensen Huang concedes systems with Nvidia's chips were smuggled to China",
+        "outlet": "KOMO News (TNND/AP)",
+        "url": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards",
         "date": "2026-12-03"
       },
       "alsoReported": [
         {
-          "title": "Nvidia CEO Jensen Huang says he did not give 'sensitive or confidential information' to alleged Chinese spy as he faces questions from Congress",
-          "outlet": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
+          "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+          "outlet": "Tech Policy Press",
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "On Tuesday, House lawmakers questioned Jensen Huang, head of Nvidia, whose chips power most advanced AI, behind closed doors for nearly 12 hours. Nvidia's general counsel was questioned on Wednesday. On Thursday morning Huang testifies in public before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of US Export Controls\".[^8]",
-        "Background: the US limits sales of its most powerful AI chips to China. Huang stepped down as CEO on November 12 after revelations about a relationship with an executive at Megaspeed, a company suspected of buying Nvidia chips and diverting them to China; US intelligence officials suspect her of spying for China. Nvidia's board reinstated him on November 23.[^8]",
-        "Huang says he never gave her sensitive or confidential information and did not believe she was a spy.[^8][^9] Lawmakers said he acknowledged leaving his personal devices unattended in a room she was in; it is not known whether she accessed them. Republican House Foreign Affairs chair Brian Mast spoke of \"wilful blindness\", and House China Committee chair John Moolenaar called Huang \"naive\" about China.[^8] Nvidia says it never knowingly sold restricted chips to buyers it believed would send them to China, and it has added new compliance and security roles.[^8]",
-        "Why it matters: the affair could shape how tightly the US controls AI chip exports. Lawmakers are weighing new limits, including the MATCH Act on chipmaking equipment, while analyst Paul Triolo warns tougher controls could invite Chinese retaliation and strain the US-China trade truce.[^8] Huang has long argued that cutting China off could weaken US tech leadership.[^8] My read: watch whether Thursday's public hearing brings out new facts or mostly repeats the closed-door claims."
+        "On Thursday, Jensen Huang, head of Nvidia, whose chips power most advanced AI, was the only witness at a Senate Banking Committee hearing on US export controls. He conceded that computer systems with Nvidia chips inside had been smuggled into China, describing \"sources of leakages\" along a long supply chain, and said Nvidia worked with law enforcement on one case that led to an indictment.[^1]",
+        "The hearing grew out of the Megaspeed affair. Megaspeed is a Singapore-based company suspected of diverting chips to China, and a former executive there, Alice Huang, is accused of working for Chinese intelligence. Jensen Huang admitted an affair with her and said it broke Nvidia's code of conduct, but said he never shared sensitive information and did not believe she was a spy.[^2] Nvidia put Megaspeed on a no-ship list in June 2025 after staff were barred from inspecting some systems; Huang said Nvidia's site visits found no proof of diversion and that it is still investigating.[^1][^2]",
+        "Questions came from both parties. Chair Tim Scott, a Republican, said national security had been \"jeopardized\". Democrat Elizabeth Warren accused Huang of lying in earlier public statements; he replied that it \"was not a lie\" but his belief at the time.[^1] Republican Thom Tillis raised a subpoena for Commerce Secretary Howard Lutnick, and Democrat Raphael Warnock asked about Huang's ties to President Trump.[^2] Earlier this week House lawmakers said Nvidia's general counsel contradicted Huang on who was in charge of export compliance.[^1]",
+        "Huang said Nvidia now has a chief compliance officer, a board committee on export controls, and a tool to check where its chips are, and that Nvidia will comply with whatever policy Washington sets, even though he holds \"different views\".[^2] Why it matters: bipartisan bills such as the Chip Security Act would tighten controls, and lawmakers want to act before year's end.[^1] My read: the hearing added admissions more than new facts, but it strengthens the case in Congress for writing chip tracking into law."
       ],
-      "differences": "Lawmakers in both parties suggest Huang ignored warning signs; Huang says he shared no confidential information and that Nvidia did not knowingly break export rules.[^8][^9]"
+      "differences": "Senators such as Warren say Huang misled the public about chips reaching China; Huang says his statements reflected what he believed and that diversion happened further down the supply chain, beyond Nvidia's direct control.[^1][^2]"
     },
     {
-      "id": "warren-buffett-dies-at-96",
-      "heading": "Warren Buffett, the investor who built Berkshire Hathaway, dies at 96",
-      "date": "2026-12-01",
+      "id": "russian-strikes-kyiv-german-embassy",
+      "heading": "Russian strikes kill at least 24 across Ukraine and damage Germany's embassy in Kyiv",
+      "date": "2026-12-02",
       "status": "confirmed",
-      "summary": "Warren Buffett died on Tuesday at 96, Berkshire Hathaway said.[^1] He turned a struggling textile mill into a giant holding company and pledged to give away 99% of his fortune.[^1][^2]",
+      "summary": "Ukraine's interior minister says Russian drone and missile strikes on Wednesday killed at least 24 people and injured 90, including six at Kharkiv's main bus station.[^3] A drone blew out windows at Germany's embassy, and Berlin summoned Russia's ambassador.[^3][^4]",
       "lead": {
-        "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-        "outlet": "ABC News",
-        "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+        "title": "German embassy in Kyiv hit as Russian strikes on Ukraine leave 24 dead",
+        "outlet": "SBS News (AFP)",
+        "url": "https://www.sbs.com.au/news/article/russian-strikes-on-ukraine-leave-24-dead-german-embassy-hit/oruxggyrt",
+        "date": "2026-12-03"
+      },
+      "alsoReported": [
+        {
+          "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Russia launched a rare daytime wave of drone and missile strikes on Wednesday. Ukraine's interior minister, Ivan Vyhivskyi, said at least 24 people were killed and 90 injured nationwide, ten of them in the Kyiv region and six at the main bus station in Kharkiv.[^3] President Volodymyr Zelenskyy said the historic centre of Kyiv near the National Opera was hit, and a separate attack cut power to the whole city of Chernihiv, home to more than 200,000 people, as temperatures fell to -6C.[^3] At least four more people were killed in Kyiv on Thursday.[^4]",
+        "A drone blew out the windows of the German embassy, where staff were sheltering; no one there was hurt. Germany summoned Russia's ambassador and said it \"will not be intimidated\", though Foreign Minister Johann Wadephul said it was unclear whether the embassy was a deliberate target.[^4] Russia's ambassador in Berlin denied that Moscow targets diplomatic missions or civilian sites.[^4] Russia, for its part, says it shot down more than 850 drones in a large Ukrainian attack, which AFP reports killed at least three people.[^3]",
+        "Zelenskyy asked allies for faster air-defence deliveries, saying Ukraine still awaits Pentagon approval for Patriot interceptors. Secretary of State Marco Rubio said the US is talking with European countries about sending interceptors from their stocks and there \"might be news soon\".[^4]",
+        "Diplomacy continues in parallel. On Thursday, national security advisers from France, Britain and Germany met US envoys Steve Witkoff and Jared Kushner in Washington; Witkoff called it \"productive\", while Rubio said any deal needs terms both sides accept and security guarantees.[^4] My read: the strikes on cities and power plants are a pressure tactic during talks, and the key near-term question is whether more interceptors reach Ukraine before the coldest weeks."
+      ],
+      "differences": "Ukraine and Germany describe strikes on civilian areas in central Kyiv; Russia's envoy says Moscow does not target diplomatic missions or civilian sites.[^3][^4]"
+    },
+    {
+      "id": "bennett-rejects-arab-backed-eisenkot-government",
+      "heading": "Israel's Bennett rules out a minority government relying on Arab-led parties",
+      "date": "2026-12-03",
+      "status": "developing",
+      "summary": "Naftali Bennett, a key partner of Gadi Eisenkot, said he will not join a government that depends on the Joint List, the main alliance of Arab-led parties.[^5] That narrows Eisenkot's path to a majority days before his Sunday deadline.[^5]",
+      "lead": {
+        "title": "Israel's Bennett rejects an Eisenkot government backed by Arab parties",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+        "date": "2026-12-03"
+      },
+      "alsoReported": [],
+      "eventId": "gaza",
+      "article": [
+        "Gadi Eisenkot, a former army chief, is trying to form Israel's next government after the recent election, as an alternative to Prime Minister Benjamin Netanyahu. On Wednesday Naftali Bennett, whose Together alliance holds 12 seats, said he would not take part in a minority government that relies on the Joint List to take and keep power, a day after signing a coalition deal with Eisenkot.[^5]",
+        "Bennett said his objection was not about ethnicity but about individuals in the party who, in his view, put \"the interests of the enemy\" first, and warned such a government would quickly collapse and bring Netanyahu back. Joint List leader Yousef Jabareen replied that Bennett \"serves only Netanyahu\".[^5]",
+        "The numbers explain the stakes. Israel's parliament, the Knesset, has 120 seats, so a majority needs 61. Eisenkot's bloc has 48, Netanyahu and his partners 46, Arab-led parties 19 and the ultra-Orthodox United Torah Judaism (UTJ) 7.[^5] Eisenkot's aides had hoped the Arab-led parties would at least abstain in a confidence vote. UTJ wants a law exempting religious seminary students from military service, which Bennett strongly opposes. Eisenkot has also reportedly been talking with Ra'am, the other Arab-led party.[^5]",
+        "President Isaac Herzog gave Eisenkot until Sunday; an extension is possible, though Eisenkot has pledged to meet the deadline and urged \"patience and composure\".[^5] Why it matters: Israel's next government will decide its approach to Gaza's next phase and to Iran. My read: a deal with UTJ or Ra'am, an extension, or a return to Netanyahu are all still possible."
+      ],
+      "differences": "Bennett says the objection is about specific politicians' views, not ethnicity; Joint List leaders say he is helping Netanyahu stay in power.[^5]"
+    },
+    {
+      "id": "houthi-missile-riyadh-tower",
+      "heading": "Debris from a Houthi missile hits a Riyadh office tower as the Saudi-Yemen war widens",
+      "date": "2026-12-03",
+      "status": "developing",
+      "summary": "Debris from an intercepted Houthi cruise missile tore into an office tower in Riyadh, injuring four people, Saudi civil defence says.[^6] In the Strait of Hormuz, Iran's Revolutionary Guards say another tanker hit a sea mine; no one else has confirmed it.[^7]",
+      "lead": {
+        "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+        "outlet": "Al Jazeera (AFP)",
+        "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+        "date": "2026-12-03"
+      },
+      "alsoReported": [
+        {
+          "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+          "outlet": "Yahoo News (Reuters)",
+          "url": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "Yemen's Houthi movement fired a cruise missile at Riyadh on Thursday. Saudi civil defence said debris from the interception hit the upper floors of an office tower in the busy Al-Olaya district, injuring two Saudis and two Egyptians.[^6] The Houthis said they carried out four attacks that day, on Riyadh's main airport, a pipeline pumping station, a power station and military sites. The Saudi-led coalition said it shot down a drone and a cruise missile and struck a Houthi launch platform.[^6]",
+        "Background: Yemen's civil war reignited in July 2026 amid the regional turmoil around the US-Israel war on Iran. Saudi Arabia backs Yemen's internationally recognised government, which is trying to retake ground the Houthis, who are aligned with Iran, seized in a September offensive.[^6] The WHO counted 2,260 people killed by Nov 16, and the World Food Programme says more than 370,000 have been displaced.[^6] The two sides trade claims: the Houthis say Saudi jets carried out 124 air strikes on Wednesday, which the coalition has not addressed.[^6]",
+        "Further east, Iran's Revolutionary Guards said on Thursday that an oil tanker exploded after hitting a sea mine while leaving the Strait of Hormuz by a route Iran calls unauthorised, and claimed it was escorted by US aircraft. Iranian state media also said the army downed a US reconnaissance drone. Reuters, which reported the claims, had no independent confirmation or US comment.[^7]",
+        "Why it matters: the Gulf carries much of the world's oil and gas, and attacks on Saudi airports, pipelines and shipping lanes all add risk to energy prices. My read: Yemen is becoming a second front of the Iran crisis, and each strike on a Saudi city raises pressure on Riyadh to respond harder."
+      ],
+      "differences": "The Houthis and the Saudi-led coalition each report their own strikes and interceptions, which are hard to verify independently.[^6] The tanker explosion is so far only Iran's claim.[^7]"
+    },
+    {
+      "id": "nsa-tech-firms-post-quantum-encryption",
+      "heading": "US security agencies and big tech firms urge a faster move to quantum-safe encryption",
+      "date": "2026-12-02",
+      "status": "developing",
+      "summary": "The NSA told government networks to adopt post-quantum encryption, citing recent discoveries disclosed by AI companies.[^8][^9] Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others backed the call, while officials said there is no immediate, widespread threat.[^8]",
+      "lead": {
+        "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+        "outlet": "BNN Bloomberg (AP)",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+        "date": "2026-12-03"
+      },
+      "alsoReported": [
+        {
+          "title": "Tech giants urge shift to post-quantum encryption after US gov't warning",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "Encryption is the maths that keeps messages, bank logins and government files private. On Wednesday the US National Security Agency told operators of government networks to adopt post-quantum encryption, newer methods designed to resist future quantum computers, \"immediately\".[^9] It said leading AI companies had disclosed \"recent discoveries\" affecting some encryption in use, and warned that adversaries already collect encrypted data to decode later.[^8]",
+        "A joint statement by the NSA, the White House cyber office and the cybersecurity agency CISA added that recent AI advances do not yet pose an immediate, widespread threat.[^8] Late on Wednesday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they \"strongly support\" the guidance. Cloudflare's chief, Matthew Prince, wrote \"Do not ignore this\" and said his firm had been briefed on something he could not yet share.[^8][^9]",
+        "The background: days earlier, Anthropic (the company that makes Claude, which writes this brief) said unreleased AI models had helped find a new, theoretical quantum method aimed at the lattice maths behind the 2024 US post-quantum standards. Anthropic and an outside review group say it falls well short of breaking those standards at today's settings.[^10][^9] Rumours that AI had broken older internet encryption were not supported by the papers.[^10]",
+        "Why it matters: if AI speeds up discoveries in mathematics, the timeline for replacing old encryption may shorten. UCSD cryptographer Daniele Micciancio said it is hard to judge without the private briefings, while Andrew Rogoyski of the University of Surrey noted officials aim for quantum-safe systems by 2031.[^9][^8] My read: the useful takeaway is the direction, upgrade sooner, rather than any proof that today's encryption is broken."
+      ],
+      "differences": "Cloudflare's chief and some cryptographers read the unusually urgent tone as a sign of concrete new risks; the agencies' own statement says there is no immediate, widespread threat.[^8][^9]"
+    },
+    {
+      "id": "mauritania-migrant-boat-capsizes",
+      "heading": "Migrant boat from Senegal capsizes off Mauritania, with at least 100 dead",
+      "date": "2026-12-01",
+      "status": "developing",
+      "summary": "An overcrowded boat from Bargny, Senegal, bound for Spain's Canary Islands, capsized near Nouadhibou, Mauritania.[^11] Death tolls differ, from more than 100 to 224 reported by a local Senegalese official.[^11][^12]",
+      "lead": {
+        "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+        "outlet": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania",
         "date": "2026-12-01"
       },
       "alsoReported": [
         {
-          "title": "Warren Buffett, longtime Berkshire Hathaway chairman and CEO, dies",
-          "outlet": "WOWT",
-          "url": "https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/"
+          "title": "224 feared dead in Senegal migrant boat disaster: New concerns over deadly Atlantic route to Spain",
+          "outlet": "Euro Weekly News",
+          "url": "https://euroweeklynews.com/2026/12/01/224-feared-dead-in-senegal-migrant-boat-disaster-new-concerns-over-deadly-atlantic-route-to-spain/"
         }
       ],
       "eventId": null,
       "article": [
-        "Berkshire Hathaway said its chairman emeritus, Warren Buffett, died on Tuesday at 96. No cause of death was given.[^1] He had already handed over control: Greg Abel, who was born and educated in Canada, became chief executive at the start of 2026, and Buffett's son Howard became chairman in September.[^2]",
-        "Buffett began buying shares in Berkshire Hathaway, then a struggling Massachusetts textile mill, in 1962 at about $8 a share. He turned it into a holding company that owns firms such as Geico, Duracell and Dairy Queen, along with businesses in insurance, energy and furniture; its textile operations closed in 1985.[^1] His approach was simple to state: buy good businesses with strong brands when they look cheap, hold them for a long time, and \"never invest in a business you cannot understand\".[^1]",
-        "He was also known for what he did with his money. In 2010 he and Bill Gates started the Giving Pledge, which asks the very rich to give most of their wealth away, and Buffett pledged 99% of his own.[^1] Forbes counts more than $52 billion he gave during his life. His three children are responsible for distributing his remaining Berkshire shares, which made up about 99.5% of a fortune estimated at roughly $143 billion.[^2] He also backed higher taxes on the very rich, inspiring a proposed \"Buffett Rule\" that the US Senate rejected in 2012.[^1]",
-        "Why it matters: Buffett was one of the best-known voices for patient, long-term investing, and many ordinary savers followed his yearly letters to shareholders. My read: because the handover to Abel was planned years in advance, his death is more a cultural moment than a business shock, but how his fortune is given away could shape charity for decades."
+        "A boat that left Bargny, a fishing town near Dakar in Senegal, capsized near Nouadhibou in northern Mauritania on Tuesday on its way to Spain's Canary Islands. Bargny's mayor said about 300 people were on board.[^11]",
+        "The toll is still uncertain. Al Jazeera reported more than 100 dead, while Euro Weekly News cites a BBC report quoting an official in Bargny's mayor's office who put the toll at 224, with 171 survivors, and notes the final figures have not been independently established.[^11][^12]",
+        "The Atlantic route is busier this year. Spain's Interior Ministry counted 24,364 arrivals in the Canary Islands from January 1 to November 15, up from 14,690 a year earlier, and the UN refugee agency counted more than 8,200 in the first 12 days of November alone.[^11] Other boats have sunk in recent weeks, including one off northwestern Senegal in early November.[^11][^12]",
+        "Why people go: Al Jazeera links the rise in departures to economic hardship, high youth unemployment and shrinking fish stocks in Senegal. Patrols off Senegal, Mauritania and Morocco have pushed departures further south, making the 1,290-kilometre crossing longer and more dangerous.[^11] My read: enforcement can shift routes, but without jobs and income at home, the pressure to leave is likely to continue."
       ],
-      "differences": null
+      "differences": "Reported death tolls range from more than 100 (Al Jazeera) to 224 (a Bargny official, as reported by the BBC via Euro Weekly News).[^11][^12]"
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "ABC News",
-      "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-      "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
-      "date": "2026-12-01",
+      "outlet": "KOMO News (TNND/AP)",
+      "title": "Jensen Huang concedes systems with Nvidia's chips were smuggled to China",
+      "url": "https://komonews.com/news/nation-world/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "WOWT",
-      "title": "Warren Buffett, longtime Berkshire Hathaway chairman and CEO, dies",
-      "url": "https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/",
-      "date": "2026-12-01",
+      "outlet": "Tech Policy Press",
+      "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Euronews",
-      "title": "Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
-      "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
-      "date": "2026-12-02",
+      "outlet": "SBS News (AFP)",
+      "title": "German embassy in Kyiv hit as Russian strikes on Ukraine leave 24 dead",
+      "url": "https://www.sbs.com.au/news/article/russian-strikes-on-ukraine-leave-24-dead-german-embassy-hit/oruxggyrt",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Euromaidan Press",
-      "title": "After Russian missiles crash in Poland, Rubio backs Warsaw's right to down them over Ukraine, likely in coordination with Kyiv. NATO allies remain split",
-      "url": "https://euromaidanpress.com/2026/12/02/after-russian-missiles-crash-in-poland-rubio-backs-warsaws-right-to-down-them-over-ukraine-likely-in-coordination-with-kyiv-nato-allies-remain-split/",
-      "date": "2026-12-02",
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera (Reuters)",
-      "title": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-      "date": "2026-12-02",
+      "outlet": "Al Jazeera",
+      "title": "Israel's Bennett rejects an Eisenkot government backed by Arab parties",
+      "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+      "date": "2026-12-03",
       "singleSource": true
     },
     {
       "id": 6,
-      "outlet": "Al Jazeera",
-      "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
-      "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
-      "date": "2026-12-02",
+      "outlet": "Al Jazeera (AFP)",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "DNE Africa",
-      "title": "UAE quits Sudan Quad, citing split over ceasefire and civilian rule",
-      "url": "https://africa.dailynewsegypt.com/uae-sudan-quad-withdrawal/",
-      "date": "2026-12-02",
-      "singleSource": false
+      "outlet": "Yahoo News (Reuters)",
+      "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+      "url": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html",
+      "date": "2026-12-03",
+      "singleSource": true
     },
     {
       "id": 8,
-      "outlet": "Al Jazeera",
-      "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "outlet": "BNN Bloomberg (AP)",
+      "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
       "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Yahoo News",
-      "title": "Nvidia CEO Jensen Huang says he did not give 'sensitive or confidential information' to alleged Chinese spy as he faces questions from Congress",
-      "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html",
-      "date": "2026-12-01",
+      "outlet": "Al Jazeera",
+      "title": "Tech giants urge shift to post-quantum encryption after US gov't warning",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "WKMS (AP)",
-      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-      "url": "https://www.wkms.org/npr-news/2026-12-03/crazy-november-record-heat-hit-levels-not-expected-until-the-2030s",
-      "date": "2026-12-03",
+      "outlet": "CyberInsider",
+      "title": "Anthropic's Claude finds theoretical quantum attack on lattice cryptography",
+      "url": "https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/",
+      "date": "2026-12-01",
+      "singleSource": true
+    },
+    {
+      "id": 11,
+      "outlet": "Al Jazeera",
+      "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+      "url": "https://aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 12,
+      "outlet": "Euro Weekly News",
+      "title": "224 feared dead in Senegal migrant boat disaster: New concerns over deadly Atlantic route to Spain",
+      "url": "https://euroweeklynews.com/2026/12/01/224-feared-dead-in-senegal-migrant-boat-disaster-new-concerns-over-deadly-atlantic-route-to-spain/",
+      "date": "2026-12-01",
       "singleSource": true
     }
   ]

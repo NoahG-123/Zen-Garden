@@ -1,42 +1,50 @@
 {
-  "date": "2026-12-03",
-  "summary": "DeepSeek publishes the code that runs its AI service on Huawei chips, a step toward Chinese AI that does not depend on Nvidia. A quiet day otherwise.",
+  "date": "2026-12-04",
+  "summary": "China's tech giants reportedly move part of next year's Nvidia budgets to home-grown chips, while robotaxi firms grow fast but still lose money.",
   "body": [
-    "The Chinese AI lab DeepSeek has published, free for anyone to use, the production code it uses to run its DeepSeek V4.1 Flash model on Huawei's Ascend chips. The package, called DeepInfer, covers the low-level software that schedules work, moves data and manages memory on the chips, and is released under an open Apache 2.0 licence. It also supports Nvidia's Blackwell chips.[^1][^2] DeepSeek first open-sourced an earlier version of DeepInfer in October.[^1]",
-    "DeepSeek says the system already carries large amounts of real user traffic on Huawei's Ascend 950. In a two-hour snapshot it shared, the first piece of a reply arrived after a median of 277 milliseconds, and text was produced at about 138 tokens (word pieces) per second. These are DeepSeek's own figures, not independent tests.[^1][^2]",
-    "Why it matters: the US restricts sales of advanced AI chips to China, and since November 16 has required licences for some shipments to overseas data centres serving Chinese companies.[^1] Caixin says the stated aim is to help Chinese developers run AI on home-grown chips as those controls tighten.[^1] My read: sharing working software lowers the cost for other Chinese firms of switching to Huawei, which weakens one of the main levers of US export controls. It comes the same week Nvidia's chief faces the US Congress over chips reaching China (see World)."
+    "Tencent, Alibaba and ByteDance are moving part of their planned 2027 spending on Nvidia chips and computing services to Chinese suppliers, Reuters reports, citing people familiar with the talks. Tencent, which had planned to spend at least RMB 30 billion (about US$4.2 billion) on Nvidia chips next year, is considering shifting up to half; Huawei is expected to stay its largest domestic supplier. Alibaba is leaning more on its own T-Head chip unit, and ByteDance on its own processors plus Huawei and Cambricon.[^1] The amounts are not final, and the plans come from anonymous sources.[^1]",
+    "Why it matters: since mid-November the US has tightened rules on AI chips reaching Chinese firms, and this week DeepSeek released software to run its models on Huawei chips.[^3] Reuters notes two limits: China cannot yet make enough advanced chips, and its chip designers are cut off from the best overseas factories.[^1] My read: if the biggest buyers commit real money, Chinese chipmakers get the steady customers they need to improve, which is exactly what US controls were meant to prevent; but supply limits mean the switch will be slow.",
+    "Daily life: driverless taxis are spreading in Chinese cities. Baidu's Apollo Go operated in 30 cities and logged 34 million driverless kilometres in the third quarter, and Pony.ai with Toyota began fully driverless rides in Guangzhou in November.[^2] The business is still young: Pony.ai's robotaxi revenue rose 165% to US$17.8 million in the quarter while the company lost US$136.3 million, and WeRide says it now earns more than each ride costs in Guangzhou but still lost money overall.[^2]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
-      "outlet": "Caixin Global",
-      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
+      "outlet": "TechNode",
+      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
       "kind": "news",
-      "summary": "What DeepSeek released, why software matters for making Chinese chips usable, and how it ties to tightening US export rules."
+      "summary": "A short rundown of Reuters' report on how China's biggest tech firms are planning their 2027 chip spending."
     },
     {
-      "title": "DeepSeek opens production inference code for Huawei Ascend chips",
+      "title": "China's robotaxi push puts its business models to a new test",
       "outlet": "TechNode",
-      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
-      "kind": "news",
-      "summary": "A short technical rundown of DeepInfer: what the code does, which chips it runs on, and DeepSeek's own speed figures."
+      "url": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/",
+      "kind": "analysis",
+      "summary": "How Baidu, Pony.ai, WeRide and XPENG are trying to turn driverless taxis into a business, and why most still lose money."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Caixin Global",
-      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
-      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
-      "date": "2026-12-02",
-      "singleSource": false
+      "outlet": "TechNode (Reuters)",
+      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
+      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
+      "date": "2026-12-03",
+      "singleSource": true
     },
     {
       "id": 2,
       "outlet": "TechNode",
-      "title": "DeepSeek opens production inference code for Huawei Ascend chips",
-      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
+      "title": "China's robotaxi push puts its business models to a new test",
+      "url": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/",
+      "date": "2026-12-03",
+      "singleSource": true
+    },
+    {
+      "id": 3,
+      "outlet": "Caixin Global",
+      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
       "date": "2026-12-02",
       "singleSource": false
     }

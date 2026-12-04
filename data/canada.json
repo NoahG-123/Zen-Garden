@@ -1,59 +1,51 @@
 {
-  "date": "2026-12-03",
-  "summary": "Ontario moves to make data centres pay its highest electricity rate, Ottawa takes last week's cyberattack to NATO, and Pierre Poilievre makes his first official trip to Washington.",
+  "date": "2026-12-04",
+  "summary": "Prime Minister Carney says Canada will miss its 2030 climate target and swaps it for a set of yearly indicators; Pierre Poilievre makes his trade pitch in Washington.",
   "body": [
-    "Ontario's Energy and Mines Minister Stephen Lecce introduced the Strengthening Sovereignty and Affordability Act on November 30. If it passes, data centres using more than one megawatt, new and existing, would move to a new rate of $160 per megawatt hour, which Lecce called the highest in Ontario, plus surcharges to pay for power plants and transmission lines built to serve them.[^1][^2] The government says this keeps households and other businesses from paying for that infrastructure. The bill also speeds up mine permitting, including a \"use it or lose it\" rule that would return idle mining claims to the Crown.[^2]",
-    "Why it matters: AI data centres use a great deal of power. A typical 100-megawatt site uses about as much energy in a year as 40,000 to 64,000 Canadian homes, according to a York University study.[^1] Ontario wants to attract more than five large ones without raising household bills. Oakville and Mississauga have paused new AI data centre builds for a year, and Green Party Leader Mike Schreiner says the plan lacks \"real guardrails\" for water and farmland.[^1]",
-    "Federally, Foreign Affairs Minister Anita Anand planned to raise last week's cyberattack at Wednesday's NATO foreign ministers' meeting in Brussels. She says about 4,600 people and organizations were affected and all services were restored on November 28; Defence Minister David McGuinty called it part of a wider series of AI-enabled attacks in Europe and the US.[^3] On trade, Conservative Leader Pierre Poilievre visits Washington today, his first official trip there, to argue for \"tariff-free trade\"; he has no meetings booked with the Trump administration.[^4]"
+    "Prime Minister Mark Carney said on Wednesday that Canada will miss its 2030 emissions target, a cut of 40 to 45 per cent below 2005 levels set in 2021. It is the first time the government has said so publicly. Carney says Canada is \"on track\" for a cut of about a quarter by 2030, and argued that banning gas-powered cars or raising household costs during global price shocks is not the way to net-zero: \"We are changing how we fight it.\"[^1] His new Net-Zero Action Agenda keeps the goal of net-zero by 2050 and builds on the budget's plan to double electricity supply, raise electricity to about 40 per cent of energy use, and double energy productivity.[^1][^2]",
+    "Instead of a near-term target, the plan tracks yearly indicators such as new power added to the grid, household energy costs, heat pump and electric vehicle (EV) uptake, and the emissions intensity of oil and gas. It lists a $2 billion heat pump rebate and an EV program offering up to $5,000 toward a new EV in 2027; Canadians can comment until January 15.[^2] Reactions split. Environmental Defence called the plan \"a smokescreen\" that repackages existing measures, and the Canadian Climate Institute said the indicators are useful but \"action is different than measurement\".[^1] Why it matters for a student: these choices shape energy bills, car prices and the jobs and climate your generation inherits.",
+    "In Washington, Conservative Leader Pierre Poilievre made his first visit since the tariff dispute began. He kept his rule of not criticising Carney abroad, called for tariff-free trade with free nations, a return to the 1965 Canada-US Auto Pact, and keeping Chinese EVs out of Western markets.[^3] US tariffs of 25 per cent on Canadian autos remain, and Canada's chief negotiator, Janice Charette, is in Washington seeking an interim deal.[^3]"
   ],
-  "differences": "The province says its data centre plan protects ratepayers and brings jobs; the Ontario Greens say it lacks rules to protect water and farmland.[^1]",
+  "differences": "The government says yearly indicators and investment will cut emissions without raising household costs; environmental groups say dropping a binding near-term target weakens accountability.[^1]",
   "reads": [
     {
-      "title": "Ontario data centres to pay higher electricity rate under new industry framework",
-      "outlet": "CBC (Yahoo News Canada)",
-      "url": "https://ca.news.yahoo.com/ontario-data-centres-pay-higher-173247671.html",
+      "title": "Canada 'on track' to cut emissions but won't reach climate goals: Carney",
+      "outlet": "Global News (The Canadian Press)",
+      "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
       "kind": "news",
-      "summary": "How Ontario plans to price power for AI data centres, what it hopes to attract, and why some towns and the Greens are wary."
+      "summary": "What Carney admitted about the 2030 target, how the new indicators work, and why climate groups are critical."
     },
     {
-      "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue",
-      "outlet": "CP24 (CTV News)",
-      "url": "https://cp24.com/news/canada/2026/11/27/poilievre-to-visit-washington-as-canada-us-trade-talks-continue",
+      "title": "Poilievre avoids direct criticism of Carney in Washington address",
+      "outlet": "BNN Bloomberg (The Canadian Press)",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/poilievre-avoids-direct-criticism-of-carney-in-washington-address/",
       "kind": "news",
-      "summary": "What the Conservative leader plans to say in Washington about trade, and how the trip fits with Ottawa's own talks."
+      "summary": "The Conservative leader's trade pitch in Washington, and where Canada-US tariff talks stand."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CBC (Yahoo News Canada)",
-      "title": "Ontario data centres to pay higher electricity rate under new industry framework",
-      "url": "https://ca.news.yahoo.com/ontario-data-centres-pay-higher-173247671.html",
-      "date": "2026-11-30",
+      "outlet": "Global News (The Canadian Press)",
+      "title": "Canada 'on track' to cut emissions but won't reach climate goals: Carney",
+      "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "The Seeker",
-      "title": "New Ontario bill would make data centres pay full power costs, speed up mining",
-      "url": "https://theseeker.ca/2026/12/new-ontario-bill-would-make-data-centres-pay-full-power-costs-speed-up-mining/",
-      "date": "2026-12-01",
+      "outlet": "Prime Minister of Canada",
+      "title": "Prime Minister Carney launches Net-Zero Action Agenda to cut emissions and build a stronger economy",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Al Jazeera",
-      "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
-      "date": "2026-12-02",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "CP24 (CTV News)",
-      "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue",
-      "url": "https://cp24.com/news/canada/2026/11/27/poilievre-to-visit-washington-as-canada-us-trade-talks-continue",
-      "date": "2026-11-27",
+      "outlet": "BNN Bloomberg (The Canadian Press)",
+      "title": "Poilievre avoids direct criticism of Carney in Washington address",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/poilievre-avoids-direct-criticism-of-carney-in-washington-address/",
+      "date": "2026-12-03",
       "singleSource": true
     }
   ]
