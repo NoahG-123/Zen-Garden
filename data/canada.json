@@ -1,51 +1,52 @@
 {
-  "date": "2026-12-04",
-  "summary": "Prime Minister Carney says Canada will miss its 2030 climate target and swaps it for a set of yearly indicators; Pierre Poilievre makes his trade pitch in Washington.",
+  "date": "2026-12-05",
+  "summary": "Canada added 24,000 jobs in November and unemployment fell to 6.4%, but youth joblessness stays high and a Bank of Canada rate hike on Wednesday looks likely.",
   "body": [
-    "Prime Minister Mark Carney said on Wednesday that Canada will miss its 2030 emissions target, a cut of 40 to 45 per cent below 2005 levels set in 2021. It is the first time the government has said so publicly. Carney says Canada is \"on track\" for a cut of about a quarter by 2030, and argued that banning gas-powered cars or raising household costs during global price shocks is not the way to net-zero: \"We are changing how we fight it.\"[^1] His new Net-Zero Action Agenda keeps the goal of net-zero by 2050 and builds on the budget's plan to double electricity supply, raise electricity to about 40 per cent of energy use, and double energy productivity.[^1][^2]",
-    "Instead of a near-term target, the plan tracks yearly indicators such as new power added to the grid, household energy costs, heat pump and electric vehicle (EV) uptake, and the emissions intensity of oil and gas. It lists a $2 billion heat pump rebate and an EV program offering up to $5,000 toward a new EV in 2027; Canadians can comment until January 15.[^2] Reactions split. Environmental Defence called the plan \"a smokescreen\" that repackages existing measures, and the Canadian Climate Institute said the indicators are useful but \"action is different than measurement\".[^1] Why it matters for a student: these choices shape energy bills, car prices and the jobs and climate your generation inherits.",
-    "In Washington, Conservative Leader Pierre Poilievre made his first visit since the tariff dispute began. He kept his rule of not criticising Carney abroad, called for tariff-free trade with free nations, a return to the 1965 Canada-US Auto Pact, and keeping Chinese EVs out of Western markets.[^3] US tariffs of 25 per cent on Canadian autos remain, and Canada's chief negotiator, Janice Charette, is in Washington seeking an interim deal.[^3]"
+    "Statistics Canada says employment rose by 24,000 in November, after a loss of 47,000 in October, and the unemployment rate fell to 6.4% from 6.7%.[^1][^2] The drop was mainly because fewer people were looking for work, not a burst of hiring. Private employers added 70,000 jobs while the public sector shed 27,000, and over the past year total employment was roughly flat.[^1] Average hourly wages rose 2.4% from a year earlier.[^1]",
+    "For students: youth unemployment (ages 15 to 24) was 13.4%, well above the 2017 to 2019 average of 10.8%, and 91,000 fewer young people are employed than a year ago.[^1] Ontario's unemployment rate was 7.2%, with employment little changed for a fourth straight month.[^1] Why it matters: a weak youth job market makes part-time and summer work harder to find.",
+    "The Bank of Canada announces its next decision on Wednesday, December 9. Its policy rate is 2.5% after a hike in October, and markets on Friday put the chance of another quarter-point increase at just over 90%. Inflation was 3.1% in October, just above the bank's 1% to 3% target range.[^2] BMO's Doug Porter said the jobs gain \"broke a pretty ugly streak,\" while TD's Andrew Hencic doubts the economy can handle a series of hikes.[^2] Higher rates raise the cost of mortgages and other loans.",
+    "In Washington, President Trump signed a law to speed up approvals for energy and other projects and said the Keystone XL oil pipeline from Alberta \"will now be completed.\" An AP fact-check says a smaller line, South Bow's Prairie Connector, is what is actually proposed. Energy Minister Tim Hodgson says Canada has already approved the project, the US must move it forward on its side, and Ottawa will not spend heavily on it.[^3]"
   ],
-  "differences": "The government says yearly indicators and investment will cut emissions without raising household costs; environmental groups say dropping a binding near-term target weakens accountability.[^1]",
+  "differences": "Some economists say November's gain gives the Bank of Canada room to raise rates; others, such as TD's Andrew Hencic, doubt the economy can absorb more than one more hike.[^2]",
   "reads": [
     {
-      "title": "Canada 'on track' to cut emissions but won't reach climate goals: Carney",
-      "outlet": "Global News (The Canadian Press)",
-      "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
+      "title": "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
+      "outlet": "CP24 (The Canadian Press)",
+      "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
       "kind": "news",
-      "summary": "What Carney admitted about the 2030 target, how the new indicators work, and why climate groups are critical."
+      "summary": "What November's jobs numbers mean for Wednesday's interest rate decision, with views from several bank economists."
     },
     {
-      "title": "Poilievre avoids direct criticism of Carney in Washington address",
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/poilievre-avoids-direct-criticism-of-carney-in-washington-address/",
-      "kind": "news",
-      "summary": "The Conservative leader's trade pitch in Washington, and where Canada-US tariff talks stand."
+      "title": "Fact Focus: A look at Trump's misleading claims as he renews calls to build the Keystone XL pipeline",
+      "outlet": "BNN Bloomberg (AP)",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/05/fact-focus-a-look-at-trumps-misleading-claims-as-he-renews-calls-to-build-the-keystone-xl-pipeline/",
+      "kind": "analysis",
+      "summary": "The history of Keystone XL, what is actually proposed now, and how Trump's job claims compare with official estimates."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Global News (The Canadian Press)",
-      "title": "Canada 'on track' to cut emissions but won't reach climate goals: Carney",
-      "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
-      "date": "2026-12-03",
+      "outlet": "Statistics Canada",
+      "title": "The Daily — Labour Force Survey, November 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "date": "2026-12-04",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Prime Minister of Canada",
-      "title": "Prime Minister Carney launches Net-Zero Action Agenda to cut emissions and build a stronger economy",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions",
-      "date": "2026-12-03",
+      "outlet": "CP24 (The Canadian Press)",
+      "title": "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
+      "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
+      "date": "2026-12-04",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "BNN Bloomberg (The Canadian Press)",
-      "title": "Poilievre avoids direct criticism of Carney in Washington address",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/poilievre-avoids-direct-criticism-of-carney-in-washington-address/",
-      "date": "2026-12-03",
+      "outlet": "BNN Bloomberg (AP)",
+      "title": "Fact Focus: A look at Trump's misleading claims as he renews calls to build the Keystone XL pipeline",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/05/fact-focus-a-look-at-trumps-misleading-claims-as-he-renews-calls-to-build-the-keystone-xl-pipeline/",
+      "date": "2026-12-04",
       "singleSource": true
     }
   ]

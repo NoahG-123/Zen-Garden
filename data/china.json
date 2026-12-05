@@ -1,51 +1,52 @@
 {
-  "date": "2026-12-04",
-  "summary": "China's tech giants reportedly move part of next year's Nvidia budgets to home-grown chips, while robotaxi firms grow fast but still lose money.",
+  "date": "2026-12-05",
+  "summary": "DeepSeek sets conditions for withholding its most capable AI models, Tesla starts an assisted-driving rollout in China, and a highway tunnel fire in Fujian kills 26.",
   "body": [
-    "Tencent, Alibaba and ByteDance are moving part of their planned 2027 spending on Nvidia chips and computing services to Chinese suppliers, Reuters reports, citing people familiar with the talks. Tencent, which had planned to spend at least RMB 30 billion (about US$4.2 billion) on Nvidia chips next year, is considering shifting up to half; Huawei is expected to stay its largest domestic supplier. Alibaba is leaning more on its own T-Head chip unit, and ByteDance on its own processors plus Huawei and Cambricon.[^1] The amounts are not final, and the plans come from anonymous sources.[^1]",
-    "Why it matters: since mid-November the US has tightened rules on AI chips reaching Chinese firms, and this week DeepSeek released software to run its models on Huawei chips.[^3] Reuters notes two limits: China cannot yet make enough advanced chips, and its chip designers are cut off from the best overseas factories.[^1] My read: if the biggest buyers commit real money, Chinese chipmakers get the steady customers they need to improve, which is exactly what US controls were meant to prevent; but supply limits mean the switch will be slow.",
-    "Daily life: driverless taxis are spreading in Chinese cities. Baidu's Apollo Go operated in 30 cities and logged 34 million driverless kilometres in the third quarter, and Pony.ai with Toyota began fully driverless rides in Guangzhou in November.[^2] The business is still young: Pony.ai's robotaxi revenue rose 165% to US$17.8 million in the quarter while the company lost US$136.3 million, and WeRide says it now earns more than each ride costs in Guangzhou but still lost money overall.[^2]"
+    "DeepSeek, the Chinese AI company known for releasing its models' weights openly (letting anyone download and run them), published a framework for deciding when not to. Models weaker than the best existing open model can be released; ones that match or beat it need extra checks and approval; and at the top tier, weights stay private unless the company has documented evidence they sit safely below its \"red lines.\" The risks it tests for are cyberattacks, chemical and biological misuse, harmful manipulation and loss of control, and it tests open-weight candidates without its own safeguards, since others could remove them.[^1] DeepSeek says it remains committed to open weights.[^1] My read: this brings a leading Chinese lab closer to the safety policies of US labs, though only one outlet we read has reported it in detail so far.",
+    "Tesla began rolling out a version of its \"Full Self-Driving\" software to eligible cars in mainland China, sold as a RMB 64,000 (about US$9,500) package. It handles lane changes, intersections and ramps, but it is a Level 2 system: the driver must supervise at all times. Elon Musk said he hopes for broader approval in China this month, and TechNode notes that has not yet been granted.[^2]",
+    "Daily life: late on Friday, a semi-trailer caught fire in the Jikeng tunnel on an expressway in Fujian province, and 26 people died, most of them passengers on a bus stuck behind the truck, state broadcaster CCTV reported.[^3][^4] According to CCTV, the driver unhooked his cab and drove away, leaving the burning trailer inside; he has been taken into custody, and an investigation is under way.[^3][^4]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
+      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
       "outlet": "TechNode",
-      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
       "kind": "news",
-      "summary": "A short rundown of Reuters' report on how China's biggest tech firms are planning their 2027 chip spending."
-    },
-    {
-      "title": "China's robotaxi push puts its business models to a new test",
-      "outlet": "TechNode",
-      "url": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/",
-      "kind": "analysis",
-      "summary": "How Baidu, Pony.ai, WeRide and XPENG are trying to turn driverless taxis into a business, and why most still lose money."
+      "summary": "A short, clear rundown of DeepSeek's three-tier policy on when to release or withhold its AI models."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "TechNode (Reuters)",
-      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
-      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
-      "date": "2026-12-03",
+      "outlet": "TechNode",
+      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "date": "2026-12-04",
       "singleSource": true
     },
     {
       "id": 2,
       "outlet": "TechNode",
-      "title": "China's robotaxi push puts its business models to a new test",
-      "url": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/",
-      "date": "2026-12-03",
+      "title": "Tesla begins FSD-based assisted-driving rollout in China",
+      "url": "https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/",
+      "date": "2026-12-04",
       "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "Caixin Global",
-      "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
-      "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
-      "date": "2026-12-02",
+      "outlet": "Al Jazeera",
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "The Sun Malaysia (AFP)",
+      "title": "26 dead in China tunnel blaze after truck catches fire",
+      "url": "https://thesun.my/news/26-dead-china-tunnel-blaze-trailer-truck-catches-fire/",
+      "date": "2026-12-05",
       "singleSource": false
     }
   ]
