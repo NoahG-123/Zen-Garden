@@ -1,6 +1,15 @@
 {
   "reads": [
     {
+      "date": "2026-12-06",
+      "title": "After the rupture: Middle powers and the construction of new order",
+      "outlet": "European Council on Foreign Relations",
+      "url": "https://ecfr.eu/publication/after-the-rupture-middle-powers-and-the-construction-of-new-order/",
+      "kind": "analysis",
+      "minutes": 35,
+      "summary": "Why the post-Cold War order is fading and how middle powers are building their own groupings and deals in its place. Useful background for Carney's Europe push. A European think tank's view."
+    },
+    {
       "date": "2026-11-29",
       "title": "World Energy Outlook 2026 – Executive summary",
       "outlet": "International Energy Agency",
@@ -35,15 +44,6 @@
       "kind": "paper",
       "minutes": 40,
       "summary": "An IMF study of price shocks in 85 economies since 2005: why poorer households are hit hardest and which kinds of help work. Skim the maths; read it as the IMF's market-minded view."
-    },
-    {
-      "date": "2026-11-01",
-      "title": "UNEP: Opportunity has 'been lost' to meet 1.5C warming limit without 'overshoot'",
-      "outlet": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/unep-opportunity-has-been-lost-to-meet-1-5c-warming-limit-without-overshoot",
-      "kind": "analysis",
-      "minutes": 20,
-      "summary": "A chart-rich walk through the UN's latest emissions gap report: why warming will pass 1.5C for a while, where current policies lead, and what cuts would change it. Good context for COP31."
     }
   ]
 }

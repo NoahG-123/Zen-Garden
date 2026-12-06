@@ -1,53 +1,45 @@
 {
-  "date": "2026-12-05",
-  "summary": "DeepSeek sets conditions for withholding its most capable AI models, Tesla starts an assisted-driving rollout in China, and a highway tunnel fire in Fujian kills 26.",
+  "date": "2026-12-06",
+  "summary": "China sets out what pupils should learn about AI at each school level, startup MiniMax builds a big model to run on Chinese chips, and Beijing oversees the Fujian tunnel-fire probe.",
   "body": [
-    "DeepSeek, the Chinese AI company known for releasing its models' weights openly (letting anyone download and run them), published a framework for deciding when not to. Models weaker than the best existing open model can be released; ones that match or beat it need extra checks and approval; and at the top tier, weights stay private unless the company has documented evidence they sit safely below its \"red lines.\" The risks it tests for are cyberattacks, chemical and biological misuse, harmful manipulation and loss of control, and it tests open-weight candidates without its own safeguards, since others could remove them.[^1] DeepSeek says it remains committed to open weights.[^1] My read: this brings a leading Chinese lab closer to the safety policies of US labs, though only one outlet we read has reported it in detail so far.",
-    "Tesla began rolling out a version of its \"Full Self-Driving\" software to eligible cars in mainland China, sold as a RMB 64,000 (about US$9,500) package. It handles lane changes, intersections and ramps, but it is a Level 2 system: the driver must supervise at all times. Elon Musk said he hopes for broader approval in China this month, and TechNode notes that has not yet been granted.[^2]",
-    "Daily life: late on Friday, a semi-trailer caught fire in the Jikeng tunnel on an expressway in Fujian province, and 26 people died, most of them passengers on a bus stuck behind the truck, state broadcaster CCTV reported.[^3][^4] According to CCTV, the driver unhooked his cab and drove away, leaving the burning trailer inside; he has been taken into custody, and an investigation is under way.[^3][^4]"
+    "School life: China's Ministry of Education has issued an AI literacy framework for primary, junior high and senior high students.[^2] Younger pupils learn that AI depends on data and can be wrong, and practise asking clear questions and spotting obvious errors. Junior high students build simple AI agents and learn about privacy and copyright; senior high students study algorithmic bias, information bubbles and deepfakes.[^2] The framework warns against teaching AI through rote memorisation and favours projects that test how students question and check AI answers.[^2] Several provinces, including Jiangsu, started AI literacy courses in September.[^2]",
+    "Technology: the Chinese AI company MiniMax released M4, a very large model it says is designed to run on Chinese-made chips such as Huawei's Ascend 950DT, and to rely less on scarce high-bandwidth memory.[^3] It plans to release the model's weights openly after safety evaluations it hopes to finish within weeks.[^3] Why it matters: US export rules limit China's access to top Nvidia chips, so models built for domestic chips are a test of how far China can go without them.",
+    "Daily life: the death toll from Friday's fire in a highway tunnel in Ningde, Fujian, stands at 26, all passengers on a long-distance bus caught behind a burning truck trailer, according to state media reports carried by AP.[^1] Chinese state media says the State Council's work-safety committee will supervise the investigation; the truck driver and four others, including the bus driver, are being held, and survivors said the bus doors were not opened at first.[^1]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
-      "outlet": "TechNode",
-      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "outlet": "Sixth Tone",
+      "url": "https://m.sixthtone.com/news/1019341/china-issues-ai-literacy-requirements-for-k-12-students",
       "kind": "news",
-      "summary": "A short, clear rundown of DeepSeek's three-tier policy on when to release or withhold its AI models."
+      "summary": "What Chinese students from primary to senior high are now expected to understand about AI, and how schools are told to teach it."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "TechNode",
-      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
-      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
-      "date": "2026-12-04",
-      "singleSource": true
+      "outlet": "WYSO (NPR / AP)",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "url": "https://www.wyso.org/npr-news/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "date": "2026-12-06",
+      "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "TechNode",
-      "title": "Tesla begins FSD-based assisted-driving rollout in China",
-      "url": "https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/",
-      "date": "2026-12-04",
+      "outlet": "Sixth Tone",
+      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "url": "https://m.sixthtone.com/news/1019341/china-issues-ai-literacy-requirements-for-k-12-students",
+      "date": "2026-12-02",
       "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "Al Jazeera",
-      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "The Sun Malaysia (AFP)",
-      "title": "26 dead in China tunnel blaze after truck catches fire",
-      "url": "https://thesun.my/news/26-dead-china-tunnel-blaze-trailer-truck-catches-fire/",
-      "date": "2026-12-05",
-      "singleSource": false
+      "outlet": "TechNode",
+      "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "date": "2026-12-04",
+      "singleSource": true
     }
   ]
 }

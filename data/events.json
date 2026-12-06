@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-05",
+  "reviewed": "2026-12-06",
   "events": [
     {
       "id": "iran-war",
@@ -7,16 +7,16 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "A US F-16 went down near the Strait of Hormuz on Dec 4 and its pilot was rescued; one US official says a surface-to-air missile likely hit it, while Trump says the cause is not yet known.[^431][^432] The UN shipping agency has confirmed at least 150 incidents involving ships since the war began.[^433] Iran's parliament speaker says Iran will act to block Gulf oil exports if the US blockade continues.[^418] Houthi missile debris hit a Riyadh tower on Dec 3.[^427]",
+      "standing": "US officials are investigating whether the F-16 lost near Hormuz on Dec 4 was downed by friendly fire; Iran's military says another US jet hit it.[^444][^445] At the Doha Forum, Iran's foreign minister said Iran is ready to negotiate but trust is missing, and the UN chief backed Iran's right to civilian enrichment with inspections.[^446][^447] The UN shipping agency has confirmed at least 150 incidents involving ships.[^433] Iran threatens Gulf oil exports if the US blockade continues.[^418]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
-        "possible": "Talks restart through Qatar and lead to the blockade being eased; or a disputed incident, such as the Dec 4 loss of a US F-16, triggers renewed major US strikes.",
+        "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
         "unlikely": "A quick, complete peace that fully restores pre-war shipping and settles Iran's nuclear programme within weeks. Every deal so far has broken down over the strait and the details."
       },
       "watch": [
         {
           "date": "2026-12-12",
-          "what": "What the US investigation finds about the F-16 loss, and whether the US responds"
+          "what": "Whether the US confirms the F-16 was lost to friendly fire, as officials now suspect"
         },
         {
           "date": "2026-12-10",
@@ -229,7 +229,11 @@
         418,
         431,
         432,
-        433
+        433,
+        444,
+        445,
+        446,
+        447
       ]
     },
     {
@@ -238,7 +242,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russian missiles hit Kyiv again on Dec 3 and Dec 4, killing at least four at a shopping centre and at least two more on Friday evening.[^434] Strikes on Dec 2 killed at least 24 across Ukraine and damaged Germany's embassy.[^424][^425] Rubio warns of a growing risk the war spreads, citing missiles and drones landing in Poland.[^434] NATO allies remain split on downing Russian missiles over Ukraine.[^419] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "MI6's chief said on Dec 5 that over 600,000 Russian troops have been killed and Russia took about 0.3% of Ukraine this year.[^448] The EU's Kallas said recent Russian strikes on civilian sites could be war crimes; Russia fired 123 drones and 25 missiles on Dec 4-5, killing at least four.[^449][^450] Rubio warns the war risks spreading, citing missiles landing in Poland.[^434] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -442,7 +446,10 @@
         413,
         419,
         420,
-        434
+        434,
+        448,
+        449,
+        450
       ]
     },
     {
@@ -451,7 +458,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Netanyahu offered on Dec 4 to accept a state inquiry into October 7 and freeze his judicial overhaul in a unity government; Eisenkot, whose mandate ends Dec 6, says Netanyahu must go.[^435][^436] The ISF commander says up to 500 troops will deploy to an Israeli-held area of Gaza within 60 days, as storms flood tent camps.[^437] In Lebanon, Hezbollah supporters are protesting a court case over smuggled explosives.[^438]",
+      "standing": "Eisenkot's mandate ends at midnight Dec 6; Israeli media say he will tell President Herzog he has a government, with or without the ultra-Orthodox UTJ, whose rabbis met Dec 5 without a decision. A Knesset confidence vote would follow within about a week.[^451][^452] The ISF commander says up to 500 troops will deploy to an Israeli-held area of Gaza within 60 days.[^437] Hezbollah supporters keep protesting in Lebanon.[^438]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -459,8 +466,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-06",
-          "what": "Eisenkot's deadline to form a government; he can ask for up to 14 more days"
+          "date": "2026-12-13",
+          "what": "Knesset confidence vote on Eisenkot's government, due about a week after he notifies Herzog"
         },
         {
           "date": "2026-12-31",
@@ -638,7 +645,9 @@
         435,
         436,
         437,
-        438
+        438,
+        451,
+        452
       ]
     },
     {
@@ -832,7 +841,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Nvidia said on Dec 4 it found material weaknesses in its internal controls and will file its quarterly report late while re-checking some Taiwan shipments; shares fell about 8%.[^441] House chairs accused Huang of \"willful blindness\" after releasing a summary of his testimony.[^442] DeepSeek set conditions for withholding its strongest models' weights.[^443] Tencent, Alibaba and ByteDance reportedly plan to shift some 2027 Nvidia spending to Chinese chips.[^429]",
+      "standing": "Anthropic and OpenAI said on Dec 5 that their unreleased models found weaknesses in some internet encryption, prompting the NSA's Dec 2 warning; they call it no immediate threat.[^453][^454] Nvidia found weaknesses in its internal controls and will file its quarterly report late; shares fell about 8%.[^441] DeepSeek set conditions for withholding its strongest models, and MiniMax released a model built for Chinese chips.[^443][^455]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -845,7 +854,7 @@
         },
         {
           "date": "2026-12-31",
-          "what": "Whether more details emerge on the AI-related encryption findings behind the NSA warning"
+          "what": "Whether the AI-found encryption weaknesses are named or independently checked"
         },
         {
           "date": "2026-12-15",
@@ -1058,11 +1067,18 @@
         422,
         441,
         442,
-        443
+        443,
+        453,
+        454,
+        455
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "Weekly review: all five events kept, with no status changes. The attack on a Canadian-run mine in Pakistan was tested; it is serious but regional, so it stays in the World brief. Record November heat is followed under World for now."
+    },
     {
       "date": "2026-11-29",
       "text": "Weekly review: all five events kept, with no status changes. Congo's Ebola outbreak was re-tested: over 12,000 cases and about 5,900 deaths reported; WHO rates risk very high in Congo but low for most countries, so it stays out.[^389][^388]"
@@ -4450,6 +4466,102 @@
       "outlet": "TechNode",
       "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
       "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "date": "2026-12-04",
+      "singleSource": true
+    },
+    {
+      "id": 444,
+      "outlet": "CBS News",
+      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
+      "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 445,
+      "outlet": "Air & Space Forces Magazine",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 446,
+      "outlet": "Euronews",
+      "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+      "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 447,
+      "outlet": "Al Jazeera",
+      "title": "Qatar PM calls for dialogue 'to save lives' in Middle East and beyond",
+      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 448,
+      "outlet": "1News (AP)",
+      "title": "Over 600,000 Russian troops killed in Ukraine, UK spy agency chief says",
+      "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 449,
+      "outlet": "Euronews",
+      "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
+      "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 450,
+      "outlet": "Euronews",
+      "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 451,
+      "outlet": "Al Jazeera (via Yahoo News)",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal",
+      "url": "https://www.yahoo.com/news/world/articles/israeli-ultra-orthodox-leaders-discuss-022816488.html",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 452,
+      "outlet": "The Jerusalem Post",
+      "title": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 453,
+      "outlet": "KBTX (AP)",
+      "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
+      "url": "https://www.kbtx.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 454,
+      "outlet": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 455,
+      "outlet": "TechNode",
+      "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
       "date": "2026-12-04",
       "singleSource": true
     }

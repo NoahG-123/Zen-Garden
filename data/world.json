@@ -1,195 +1,214 @@
 {
-  "date": "2026-12-05",
-  "summary": "A US jet goes down near Hormuz, Nvidia admits weak internal controls, Israel's coalition deadline nears, Lebanon's army is attacked amid Hezbollah protests, and US hiring stalls.",
+  "date": "2026-12-06",
+  "summary": "A US jet loss may be friendly fire, Israel's coalition deadline arrives, militants hit a Canadian-run mine in Pakistan, AI labs find encryption flaws, and YouTube limits AI music pay.",
   "question": {
-    "type": "second-order",
-    "text": "Hiring has stalled in both the US and Canada, yet both central banks are expected to raise interest rates next week to fight inflation. If they do, who would feel it first and how, and what might change a year from now as a result?"
+    "type": "who-benefits",
+    "text": "Two AI companies say their own unreleased models found weaknesses in internet encryption, but they keep the details secret. Who gains if the public takes the warning seriously, who gains if people doubt it, and does knowing that change how you judge the claim?"
   },
   "read": {
-    "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+    "title": "Decoding the NSA's Cryptic Cryptography Press Release",
+    "outlet": "The Intercept",
+    "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
     "kind": "analysis",
-    "minutes": 7,
-    "summary": "A clear explainer on how the US and Iran's competing blockades work, what each side wants, why attacks on ships keep rising, and what analysts expect next."
+    "minutes": 8,
+    "summary": "A sceptical walk through this week's encryption warning: what the NSA actually said, how some tech leaders overstated it, and why upgrading encryption is routine. One outlet's critical view."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "us-f16-down-near-hormuz",
-      "heading": "A US F-16 goes down near the Strait of Hormuz; the pilot is rescued by a drone boat",
-      "date": "2026-12-04",
+      "id": "f16-friendly-fire-probe-doha-forum",
+      "heading": "US probes F-16 loss near Hormuz as possible friendly fire; Iran talks terms at Doha",
+      "date": "2026-12-05",
       "status": "developing",
-      "summary": "A US Air Force F-16 went down near the Strait of Hormuz on Friday while on a mission there, and the pilot was pulled from the water by an uncrewed boat.[^1][^2] One US official told CBS it is believed to have been hit by a surface-to-air missile; President Trump said nobody yet knows exactly what happened.[^1][^2]",
+      "summary": "US officials say the military is investigating whether the F-16 lost near the Strait of Hormuz on Friday was hit by friendly fire, and Iran's military says another US jet shot it down.[^1][^3] At the Doha Forum, Iran's foreign minister said Iran is ready for a deal but trust is missing, and the UN chief backed Iran's right to civilian enrichment.[^4][^5]",
       "lead": {
-        "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+        "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
         "outlet": "CBS News",
         "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
       "alsoReported": [
         {
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape'",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+          "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+          "outlet": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
         },
         {
-          "title": "Pilot rescued as US F-16 fighter jet downed near Strait of Hormuz",
-          "outlet": "RTÉ",
-          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+          "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "On Friday a US F-16 fighter jet went down near the Strait of Hormuz, the narrow sea passage between Iran and the Arabian Peninsula. The pilot was rescued. According to people familiar with the rescue, the first pickup was made by an uncrewed surface vessel, a drone boat, before an Air Force rescue team took over; the pilot reportedly spent less than an hour in the water.[^2][^3]",
-        "What brought the jet down is not settled. Two US officials spoke to CBS News, and one said the jet is believed to have been shot down by a surface-to-air missile.[^1] Speaking in California, Trump said \"we don't know exactly yet\" whether it was hit or had a problem of its own, and the US is investigating.[^2] As of Saturday morning, the reports we read did not include any Iranian statement about the jet.[^1][^3]",
-        "Background: the US-Iran war began on February 28 with US and Israeli strikes. Iran closed the strait in March, and after a June deal collapsed, both sides now run competing blockades: the US blocks Iranian shipping, and Iran attacks or threatens ships crossing the strait.[^4] US jets fly over the strait to enforce the blockade and protect passing ships.[^2] The UN shipping agency has confirmed at least 150 incidents involving commercial vessels since the war began.[^4]",
-        "Why it matters: when Iranian forces downed a US jet earlier in the war, the US struck back.[^2] If investigators conclude this jet was shot down, pressure for a military response will grow. Analysts quoted by Al Jazeera say neither side appears to want a return to full war, and both seem to believe time is on their side.[^4] My read: the cause of the crash is the key fact to watch, because it will shape whether this stays a contained incident or becomes the trigger for a new round of strikes."
+        "On Saturday, US officials told CBS News the military is looking into whether the F-16 that went down near the Strait of Hormuz on Friday was brought down by friendly fire, meaning by US forces themselves. One official said a surface-to-air missile has not been ruled out.[^1] Air & Space Forces Magazine, citing people familiar with an initial review, reported that another American fighter is believed to be responsible.[^2] US Central Command says only that the cause is under investigation and the pilot is in good condition.[^1]",
+        "Iran's Khatam al-Anbiya military command said on state television that its air-defence data show another US F-16 fired the missile.[^1][^3] That differs from Iran's semi-official Mehr agency, which had said Iranian air defences shot the jet down.[^3] Foreign Minister Abbas Araghchi joked that \"the hand of God\" may have been involved.[^1]",
+        "Background: since the war began on February 28, the US has blockaded Iranian shipping while Iran attacks or threatens ships crossing the strait without its permission.[^1] Earlier in the war, Iran did shoot down US aircraft, including an F-15E in April.[^1]",
+        "At the Doha Forum in Qatar, Araghchi said the war had made Iran stronger, that Iran is ready to negotiate, and that the main obstacle is a lack of trust; he called the memorandum signed with the US before the summer the only workable basis for peace.[^4] UN Secretary-General Antonio Guterres called for free passage through the strait and said Iran's right to enrich uranium for civilian use should be respected, with inspections.[^5] Qatar's prime minister said mediation has made some progress but there is no deal.[^4]",
+        "Why it matters: if the investigation confirms friendly fire, it removes the most likely trigger for new US strikes on Iran this week. My read: the bigger question is whether the Doha talk about trust and enrichment turns into actual negotiations; President Trump has said Washington no longer needs a deal.[^1][^4]"
       ],
-      "differences": "One US official told CBS the jet is believed to have been hit by a surface-to-air missile; Trump and another person familiar with the matter say the cause is still unclear and could be a technical fault.[^1][^2][^3]"
+      "differences": "Iran's military command says another US jet downed the F-16, while Iran's Mehr agency earlier credited Iranian air defences.[^3] US officials say friendly fire is being investigated but a missile has not been ruled out; Air & Space Forces Magazine reports that friendly fire is the leading explanation.[^1][^2]"
     },
     {
-      "id": "nvidia-delays-filing-control-weaknesses",
-      "heading": "Nvidia delays a required financial report, citing weaknesses in its internal controls",
-      "date": "2026-12-04",
+      "id": "eisenkot-mandate-deadline",
+      "heading": "Eisenkot expected to tell Israel's president he has a government as his deadline ends",
+      "date": "2026-12-06",
       "status": "developing",
-      "summary": "Nvidia, the world's main AI chipmaker, told US regulators it found \"material weaknesses\" in its internal controls and will file its quarterly report late; its shares fell about 8% on Friday.[^5] The same day, two House committee chairs accused CEO Jensen Huang of \"willful blindness\" after releasing a summary of his closed-door testimony.[^6]",
+      "summary": "Gadi Eisenkot's mandate to form a government expires at midnight on Sunday, and Israeli media report he will tell President Herzog he has one, without asking for more time.[^7][^8] Ultra-Orthodox rabbis met on Saturday on a military draft deal but did not announce a decision.[^8][^6]",
       "lead": {
-        "title": "Nvidia misses SEC filing deadline due to issues with 'internal control over financial reporting'",
-        "outlet": "The National",
-        "url": "https://thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec",
-        "date": "2026-12-04"
+        "title": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
+        "outlet": "The Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
+        "date": "2026-12-05"
       },
       "alsoReported": [
         {
-          "title": "Nvidia CEO accused of 'willful blindness' after transcript released",
+          "title": "December 6 deadline looms for Israel's government: Where do things stand?",
           "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
-        }
-      ],
-      "eventId": "ai-race",
-      "article": [
-        "On Friday, Nvidia told the US Securities and Exchange Commission (SEC), which polices company reporting, that it would miss the deadline for its quarterly report, called a 10-Q. The company said it had \"identified material weaknesses\" in its internal control over financial reporting. In plain words, its checks for making sure the numbers it reports are reliable were not good enough.[^5]",
-        "Nvidia said it is re-examining some shipments of controlled products in Taiwan to see whether they followed US export rules, and what that means for its accounts. It also said the investigation into CEO Jensen Huang and his recent testimony to Congress were part of the reason it needs more time. Its shares fell 7.81% on Friday.[^5]",
-        "The filing came a day after Huang's first public Senate hearing on how Nvidia chips reached China despite US export controls. On Friday, Republican chairs Brian Mast and John Moolenaar released a summary of his nearly 12-hour closed-door House testimony from Tuesday. They say he answered \"I do not recall\" 138 times and \"I don't know\" 122 times, and accused him of \"willful blindness\" about national security.[^6] Huang has said he did not know that Alice Huang, a former executive at a company suspected of diverting chips, was considered a Chinese intelligence asset.[^6]",
-        "Why it matters: Nvidia's chips power most advanced AI, and its value makes it a large part of many investment and pension funds. A company admitting weak internal controls invites closer scrutiny from regulators, and short delays alone can draw attention.[^5] Trump said Huang \"made a mistake\" but had apologised.[^6] My read: the Huang affair has moved from a personal scandal to a question about whether Nvidia's export checks and accounts can be trusted, and that question will now be tested by the SEC and by Congress."
-      ],
-      "differences": "House Republicans Mast and Moolenaar say Huang showed \"willful blindness\" to national security risks; Huang says he did not know of the alleged intelligence ties, and Trump says he made a mistake but has apologised.[^6]"
-    },
-    {
-      "id": "netanyahu-offers-inquiry-eisenkot-deadline",
-      "heading": "Netanyahu offers an October 7 inquiry as Eisenkot nears his deadline to form a government",
-      "date": "2026-12-04",
-      "status": "developing",
-      "summary": "Israel's caretaker prime minister, Benjamin Netanyahu, offered for the first time to accept a state inquiry into the October 7 attack and to freeze his judicial overhaul if a unity government is formed.[^8] Gadi Eisenkot, whose mandate ends Sunday, says Netanyahu must go and that he will form a government soon, as an emergency one if needed.[^7][^9]",
-      "lead": {
-        "title": "Eisenkot: I'm trying for broad coalition, will set up emergency government if needed",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
-        "date": "2026-12-04"
-      },
-      "alsoReported": [
-        {
-          "title": "Netanyahu agrees to state Oct. 7 inquiry for first time in renewed bid for unity government",
-          "outlet": "Ynet News",
-          "url": "https://www.ynetnews.com/article/bkhppnlxql"
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
         },
         {
-          "title": "Eisenkot's party insists Netanyahu must go as Israeli PM offers concessions",
+          "title": "Eisenkot said planning to declare he can form government even without Haredi deal",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
+        }
+      ],
+      "eventId": "gaza",
+      "article": [
+        "Israel held an election on October 27, and no bloc won the 61 seats needed for a majority in the 120-seat Knesset, Israel's parliament. Eisenkot, a former army chief who leads the Yashar party, got the first chance to form a government. His four-party bloc has 48 seats; Benjamin Netanyahu's outgoing coalition has 53; and two Arab-led parties have 19.[^7][^6]",
+        "His deadline ends at 11:59 pm Israeli time on Sunday. Israeli media report that he plans to tell President Isaac Herzog he has formed a government rather than ask for the 14-day extension the law allows.[^8][^7] Telling the president does not put a government in office: Eisenkot would then have about a week to present it to the Knesset for a confidence vote.[^7][^8]",
+        "The main obstacle is military service. Ultra-Orthodox (Haredi) men have long been exempt while they study religious texts, and Eisenkot campaigned on service for all. To win the seven-seat United Torah Judaism party, his team has discussed a compromise; its senior rabbis met on Saturday night, but no decision was announced.[^8][^6] Some of Eisenkot's own lawmakers object to the deal and to relying on Arab-led parties.[^6][^9]",
+        "His fallback is a \"national emergency government\" made of his own bloc. It would only need more votes for than against, so abstentions by the ultra-Orthodox or Arab-led parties could let it pass. He says he would try to widen it later or else return to voters.[^7][^6] Netanyahu, still caretaker prime minister, has offered a unity government and an inquiry into the October 7 attack; Eisenkot rejected both.[^7]",
+        "Why it matters: a new government would end Netanyahu's long run as prime minister. Analysts quoted by Al Jazeera expect bigger changes in domestic politics and personnel than in policy on Gaza, the Palestinians or Iran; this is their judgment, and it is contested.[^7]"
+      ],
+      "differences": null
+    },
+    {
+      "id": "reko-diq-mine-attack",
+      "heading": "Militants kill eight hostages at a Canadian-run mine in Pakistan; Barrick halts work",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "summary": "Separatist fighters stormed a camp at the Reko Diq copper and gold project in Balochistan and took workers hostage; eight hostages and one soldier were killed before Pakistani forces ended the siege on Saturday.[^10][^11] Canada's Barrick, which owns half the project, has suspended all work there.[^10]",
+      "lead": {
+        "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+        "outlet": "ABC News (AP)",
+        "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [
+        {
+          "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
           "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
-        }
-      ],
-      "eventId": "gaza",
-      "article": [
-        "Israel has been without a new government since its election, and President Isaac Herzog gave former army chief Gadi Eisenkot, leader of the Yashar party, the task of building one in early November. That mandate expires on Sunday, December 6, though he can ask for up to 14 more days.[^7][^9]",
-        "On Friday, Netanyahu said he would accept a state commission of inquiry into the failures of October 7, 2023, led by a judge both sides agree on, and would freeze his plan to reshape the courts. He also repeated that he would serve second in a rotation, where two leaders take turns as prime minister.[^8] It is the first time he has agreed to such an inquiry, which he has long resisted.[^8] Critics suggest he could use the choice of judge to stall the commission.[^7]",
-        "Eisenkot's party replied that Netanyahu must be replaced and accused him of putting heavy pressure on lawmakers.[^9] Eisenkot says talks with the ultra-Orthodox party United Torah Judaism are moving forward, on a draft deal that would exempt full-time religious students from military service under oversight while setting enlistment targets for others. He says that if a broad coalition fails, he will put a narrower \"national emergency government\" to a vote, and go back to voters if it proves unstable.[^7] Six lawmakers who split from Naftali Bennett's alliance are now talking directly with Eisenkot.[^7]",
-        "Why it matters: who governs Israel will shape the next phase of the Gaza ceasefire, relations with the US-led Board of Peace, and the long-running fight over military service for ultra-Orthodox men. Some of Eisenkot's own lawmakers call the draft deal a major concession.[^7] This is a judgment: the next few days decide whether Israel gets a new government, a short extension, or moves toward another election."
-      ],
-      "differences": "Netanyahu presents his offer as a path to national unity; Eisenkot's party says the only acceptable outcome is that Netanyahu leaves office, and critics say the judge-selection step could be used to delay the inquiry.[^7][^8][^9]"
-    },
-    {
-      "id": "lebanon-hezbollah-protests-soldiers-attacked",
-      "heading": "Three Lebanese soldiers wounded near Beirut airport as Hezbollah supporters protest",
-      "date": "2026-12-04",
-      "status": "developing",
-      "summary": "A grenade and gun attack wounded three Lebanese soldiers near a Hezbollah protest by Beirut's airport on Friday, after days of road blockades.[^10] Supporters of the armed group are angry that the government sent an explosives-smuggling case against its members to a special security court.[^10][^11]",
-      "lead": {
-        "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
-        "date": "2026-12-04"
-      },
-      "alsoReported": [
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+        },
         {
-          "title": "Hezbollah's street protests test Lebanon's drive to end Iran's grip",
-          "outlet": "Iran International",
-          "url": "https://www.iranintl.com/en/202612044234"
-        }
-      ],
-      "eventId": "gaza",
-      "article": [
-        "On Friday, three Lebanese soldiers on patrol near a protest on the road to Beirut's airport were wounded in a grenade and gun attack. The army called it \"an extremely serious act\" and warned unnamed \"suspicious parties\" against exploiting peaceful protest. It is investigating.[^10]",
-        "Hezbollah, an armed Shia movement and political party backed by Iran, had called a \"Friday of Rage\" after several days of unrest. Its supporters have blocked main Beirut roads since Monday. They object to the government sending a case about a truck loaded with explosives to the Judicial Council, a special court for serious national security crimes. Hezbollah says the explosives were its own and were meant for use against Israeli forces in southern Lebanon; the army arrested 13 people linked to the group in late October.[^10]",
-        "Earlier in the week, a soldier died after being hit by a vehicle on the airport road, and protesters clashed with troops near the government headquarters.[^10] Hezbollah official Wafiq Safa said the government had \"criminalised the resistance.\" President Joseph Aoun asked how much longer Lebanon must endure \"other people's wars\" on its soil.[^10]",
-        "Why it matters: in July, Lebanon and Israel signed a US-brokered framework that requires Lebanon to disarm Hezbollah, and the group, weakened by two wars with Israel since 2023, rejects that while Israeli troops remain in the south.[^10] Iran International, an outlet opposed to Iran's government, frames the protests as a test of Lebanon's effort to end Iran's influence.[^11] My read: this is a contest over who holds weapons in Lebanon, and the risk is that it turns from street protests into clashes between the army and the group."
-      ],
-      "differences": "Hezbollah says the government has \"criminalised the resistance\" and is bowing to US and Israeli pressure; President Aoun and the army say the state must control security and that attacks on soldiers are unacceptable.[^10] Iran International presents the protests mainly as a test of Iran's influence.[^11]"
-    },
-    {
-      "id": "us-jobs-november-stall",
-      "heading": "US employers cut 6,000 jobs in November, though unemployment dips to 4%",
-      "date": "2026-12-04",
-      "status": "confirmed",
-      "summary": "The US economy lost 6,000 jobs in November, when economists expected a gain of about 90,000, and earlier months were revised down by 78,000.[^12] The unemployment rate fell to 4%, and some economists still expect the Federal Reserve to raise interest rates next week.[^12][^13]",
-      "lead": {
-        "title": "U.S. hiring stalled in November as employers unexpectedly cut 6,000 jobs",
-        "outlet": "NBC4 Washington (AP)",
-        "url": "https://www.nbcwashington.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4191529/",
-        "date": "2026-12-04"
-      },
-      "alsoReported": [
-        {
-          "title": "November 2026 Jobs Report: Employment growth stalls but details are reassuring",
-          "outlet": "Zillow Research",
-          "url": "https://www.zillow.com/research/november-2026-jobs-report/"
-        }
-      ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "The US Labor Department's monthly report showed employers cut 6,000 jobs in November. Economists had expected about 90,000 new jobs, and the figures for September and October were lowered by a combined 78,000.[^12] The unemployment rate dipped to 4%, from 4.1%, while the share of adults working or looking for work edged down to 61.8%.[^13]",
-        "Pay is growing slowly. Average hourly earnings were up about 3% from a year earlier, the slowest pace since the pandemic.[^12][^13] People who lose a job are staying unemployed longer: an average of 27.4 weeks, the most since December 2021.[^13]",
-        "Not everything was weak. Zillow economist Kenny Lee points out that most of the November drop came from leisure and hospitality, which lost 31,000 jobs, while manufacturing, construction and temporary help services added jobs. He reads the three-month average gain of about 47,000 as consistent with a stable job market.[^13] AP notes that with fewer immigrants and more retirements, the number of new jobs needed to keep unemployment steady may now be close to zero.[^12]",
-        "Why it matters: the Federal Reserve meets next week. With inflation above its target, economists at EY-Parthenon expect it to raise rates and again in January.[^12] Higher rates make loans for cars, homes and businesses more expensive. My read: the debate is whether a flat job market is a sign of a slowing economy or simply of a smaller workforce, and both central banks are betting on the second."
-      ],
-      "differences": "AP's report stresses stalled hiring, downward revisions and weak pay growth; Zillow's economist argues the details are reassuring because losses were concentrated in one sector and the unemployment rate fell.[^12][^13]"
-    },
-    {
-      "id": "el-nino-climate-attribution-study",
-      "heading": "Study finds warming made a possible record El Niño about six times more likely",
-      "date": "2026-12-01",
-      "status": "confirmed",
-      "summary": "University of Melbourne researchers say human-caused warming made an El Niño as strong as the one forecast for 2026-27 about six times more likely, with a range of three to 18 times.[^14][^15] The event is a forecast that has not yet peaked, and the result rests on climate models.[^14]",
-      "lead": {
-        "title": "Climate Change Made the 2026 El Niño Six Times More Likely Study Finds",
-        "outlet": "Eco Magazine",
-        "url": "https://ecomagazine.com/news/research/climate-change-made-the-2026-el-nino-six-times-more-likely-study-finds",
-        "date": "2026-12-01"
-      },
-      "alsoReported": [
-        {
-          "title": "Climate change made record-breaking El Niño six times more likely, study finds",
-          "outlet": "Scimex",
-          "url": "https://www.scimex.org/newsfeed/climate-change-made-record-breaking-el-nino-six-times-more-likely-study-finds"
+          "title": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
+          "outlet": "Global News (AP)",
+          "url": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/"
         }
       ],
       "eventId": null,
       "article": [
-        "El Niño is a natural cycle in which the surface of the central and eastern Pacific Ocean warms, shifting rain and heat around the world. A study published this week in the journal Environmental Research Letters asks how much human-caused warming has changed the odds of an El Niño as strong as the one now forecast for 2026-27.[^14]",
-        "The team, led by PhD candidate Aditya Sengupta with Andrew King and Mandy Freund at the University of Melbourne, compared climate model simulations of today's world with simulations of the world before industrial greenhouse gas emissions. They found an El Niño this strong is about six times more likely now, with a range of three to 18 times. In the pre-industrial world it would be roughly a one-in-2,000-year event; today it is closer to one in 300.[^14][^15]",
-        "To avoid confusing general ocean warming with El Niño itself, the researchers used a measure called the Relative Oceanic Niño Index, which compares the eastern Pacific with the rest of the tropics. On that measure, the current event is forecast to peak at 3.23°C, which would beat the 1982-83 record.[^15] The authors describe it as the first study to confidently link the strength of a single El Niño to human-caused warming; that is their claim and has not been tested by other teams yet.[^15]",
-        "Why it matters: strong El Niño years bring drought to places like Australia, Indonesia and southern Africa, heavy rain to parts of South America, coral bleaching and new global heat records. Freund says such extreme events could become more common if emissions keep rising.[^14] Caveats: the result depends on climate models, the range is wide, and the record-breaking event is still a forecast.[^14][^15]"
+        "Late on Friday, gunmen attacked a workers' camp at Reko Diq in Chagai district, in Pakistan's southwestern Balochistan province. The Balochistan Liberation Front, a separatist group, claimed the attack.[^11] Pakistan says three foreigners, one Australian and two South Africans, and five Pakistanis were among the eight hostages killed, along with one soldier.[^11][^13] Barrick says four of the dead were its employees and four were contractors.[^10]",
+        "Officials say all seven attackers were killed and that more than 1,000 workers were evacuated; AP puts the number moved to safety above 1,300.[^10][^11] Balochistan's chief minister, Sarfraz Bugti, called the attackers an \"Indian proxy\"; India has long denied Pakistan's claims that it backs Baloch separatists.[^11]",
+        "Background: Balochistan is Pakistan's largest province and rich in minerals, but it is the poorest by most measures. Separatists say Islamabad takes its resources without benefiting local people.[^11] The conflict data group ACLED counted more than 50 attacks on the province's mining sector in the first 11 months of 2026.[^12] Reko Diq is one of the world's largest undeveloped copper and gold deposits; Barrick owns 50% and Pakistani state companies and the provincial government own the rest.[^13] Earlier this year Barrick had already slowed work and extended its review to mid-2027 over security.[^11]",
+        "Why it matters: copper is needed for power grids and electric cars, and Pakistan hopes the mine will become a major source of export income.[^11] An economist quoted by Arab News warned investors may now demand a higher risk premium in Pakistan's mining sector.[^13] Canada's foreign minister, Anita Anand, said she had offered Barrick Canada's help.[^13] My read: how long the suspension lasts will show whether large foreign projects can operate in the province."
+      ],
+      "differences": "Numbers vary by source: Australia said about 30 miners were taken hostage, while Pakistani officials gave lower figures; evacuation counts range from about 950 to more than 1,300.[^12][^10][^11]"
+    },
+    {
+      "id": "mi6-russia-losses-eu-war-crimes",
+      "heading": "MI6 chief says over 600,000 Russian troops killed as EU calls strikes possible war crimes",
+      "date": "2026-12-06",
+      "status": "developing",
+      "summary": "Britain's foreign intelligence chief said more than 600,000 Russian soldiers have been killed in Ukraine, about 100,000 more than Britain's September estimate.[^14] The EU's foreign policy chief said recent Russian strikes on civilian sites could be war crimes, as new attacks hit Zaporizhzhia.[^15][^16]",
+      "lead": {
+        "title": "Over 600,000 Russian troops killed in Ukraine, UK spy agency chief says",
+        "outlet": "1News (AP)",
+        "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [
+        {
+          "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+        },
+        {
+          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Speaking at the Doha Forum in Qatar, MI6 chief Blaise Metreweli said Russia has lost more than 600,000 troops killed and over 1.6 million killed or wounded since its full-scale invasion nearly five years ago, and that about 50,000 are killed or wounded each month.[^14] She said Russia has taken just over 0.3% of Ukraine this year.[^14] Neither side publishes regular loss figures, and she gave no estimate for Ukraine.[^14]",
+        "In Brussels, EU foreign policy chief Kaja Kallas called recent Russian attacks on homes, shopping centres and infrastructure \"indiscriminate and deliberate,\" and said they could amount to war crimes.[^15] Ukraine says it has opened investigations into more than 200,000 alleged international crimes during the war.[^15] The reports we read included no Russian response to her statement.[^15]",
+        "The strikes continued. President Zelenskyy said Russia launched 123 drones and 25 missiles on Friday night, killing at least four people, and called again for more air defence interceptors.[^15][^16] Officials in the Zaporizhzhia region reported five killed and 40 injured over a day, including five people hurt by a drone near a city Christmas tree.[^16]",
+        "Metreweli also warned of \"cognitive warfare\": she said Russia is spending more on false information and using AI to tailor it. She cited a fake story about a leaked call between Britain's and France's leaders, which both governments call invented.[^14][^17] She said the most likely outlook this winter is \"grinding attrition at huge cost.\"[^14]",
+        "Why it matters: loss estimates shape how governments judge whether Russia can keep fighting, and the EU is due to decide on a large loan for Ukraine on December 17 and 18. My read: both statements are aimed partly at keeping Western support steady through the winter."
+      ],
+      "differences": "Metreweli's figure of more than 600,000 Russian dead is a British intelligence estimate. Independent Russian media estimated last month, from leaked data, that over 700,000 had been killed, and the Kremlin says only Russia's Defence Ministry can report losses.[^14]"
+    },
+    {
+      "id": "ai-labs-reveal-encryption-weaknesses",
+      "heading": "Anthropic and OpenAI say their unreleased AI models found weak spots in some encryption",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "summary": "Anthropic and OpenAI say unreleased models from each company separately found weaknesses in some of the maths used to secure the internet, which led to this week's NSA warning.[^18][^19] They say there is no immediate threat to the public and are not publishing details.[^19]",
+      "lead": {
+        "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
+        "outlet": "KBTX (AP)",
+        "url": "https://www.kbtx.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "outlet": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "title": "Decoding the NSA's Cryptic Cryptography Press Release",
+          "outlet": "The Intercept",
+          "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "Encryption scrambles data so only someone with the right key can read it. Much of it relies on maths problems that are extremely hard to solve. In a joint statement, Anthropic and OpenAI said that while testing models they have not released, each company separately found weaknesses in some widely used cryptography, and that these weaknesses have always existed in the maths.[^19][^18] They reported them to the US government, which referred to the discoveries in its December 2 announcement.[^19]",
+        "The companies say the findings are not an immediate threat to the public and do not affect the newer \"post-quantum\" standards from NIST, the US standards agency.[^19] They have not named which systems are affected, are not publishing their methods, and say they are adding safeguards so their models will not help build new attacks on encryption.[^19][^18] They are also moving their own systems to the newer standards by mid-2027.[^18]",
+        "The NSA had urged organisations to upgrade, warning that adversaries already collect encrypted data to decrypt later; US and British agencies aim to switch to quantum-resistant encryption by 2031.[^18] The Intercept called the original NSA release vague and noted that some tech leaders went further, with Cloudflare's chief executive first suggesting widely used RSA and elliptic-curve methods were compromised and later saying \"we're not doomed\".[^20] A later statement from US agencies said the advances \"do not present an immediate and widespread threat.\"[^20]",
+        "Why it matters: online banking, private messages and health records depend on this maths.[^18] It is also a sign that AI is starting to make discoveries in fields once left to specialists. My read: the public cannot check the claims yet, because the details are secret; the practical advice, to upgrade to newer encryption, is the same either way."
+      ],
+      "differences": "The companies and US agencies describe a real but not immediate risk.[^19][^20] The Intercept argues the vague wording fed exaggerated claims, and that upgrading encryption is routine good practice that should not need such a warning.[^20]"
+    },
+    {
+      "id": "youtube-ai-music-payouts",
+      "heading": "YouTube stops paying fully AI-made songs from its subscription money",
+      "date": "2026-12-04",
+      "status": "confirmed",
+      "summary": "YouTube says fully AI-generated tracks will no longer share in the money paid out from music subscriptions, though they can still earn from ads.[^21][^22] It also launched a tool that lets artists find AI copies of their singing voices.[^21]",
+      "lead": {
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts",
+        "outlet": "Music Business Worldwide",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "date": "2026-12-05"
+      },
+      "alsoReported": [
+        {
+          "title": "YouTube cracks down on AI-generated music",
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Friday, YouTube said songs made entirely with generative AI will be left out of the pool of subscription money it shares with music rights holders, so more of it goes to human artists.[^21] Such songs are not banned and can still earn money from ads.[^21][^22] YouTube says it is also using its recommendation systems to show fewer low-quality AI tracks.[^21][^22]",
+        "It also launched a tool that scans YouTube for AI-generated imitations of a participating artist's voice. The artist can ask for a match to be taken down or let it stay up.[^21] It builds on an earlier tool for faces. Unlike YouTube's older Content ID system for copyrighted music, artists cannot yet earn money from the copies it finds.[^22]",
+        "YouTube has not explained how it decides a track is \"fully AI\"; music partners label their songs as fully, partly or not AI-generated, and YouTube also uses its own detection.[^21] A YouTube executive said the company does not want to remove whole categories of content and wants to allow creative uses of AI; Google, which owns YouTube, makes its own AI music tool.[^22]",
+        "Other services are moving too. Tidal will ban wholly AI-generated tracks from December 9, Deezer keeps them out of recommendations, and Spotify labels AI artists.[^21][^22] Deezer said in July it was receiving nearly 90,000 fully AI tracks a day.[^21] Universal Music's chief has argued such tracks should not be paid on the same basis as human music.[^21]",
+        "Why it matters: streaming pays artists from shared pools, so a flood of cheap AI songs can shrink every human artist's share. My read: the hard part will be the line between fully and partly AI-made songs, which is where most future disputes are likely to sit."
       ],
       "differences": null
     }
@@ -198,121 +217,177 @@
     {
       "id": 1,
       "outlet": "CBS News",
-      "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Al Jazeera",
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape'",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+      "outlet": "Air & Space Forces Magazine",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
       "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "RTÉ",
-      "title": "Pilot rescued as US F-16 fighter jet downed near Strait of Hormuz",
-      "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/",
+      "outlet": "The Times of Israel",
+      "title": "Iranian military claims US fighter jet that crashed near Hormuz was downed by friendly fire",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iranian-military-claims-us-fighter-jet-that-crashed-near-hormuz-was-downed-by-friendly-fire/",
       "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Al Jazeera",
-      "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-      "date": "2026-12-04",
+      "outlet": "Euronews",
+      "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+      "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "The National",
-      "title": "Nvidia misses SEC filing deadline due to issues with 'internal control over financial reporting'",
-      "url": "https://thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec",
-      "date": "2026-12-04",
+      "outlet": "Al Jazeera",
+      "title": "Qatar PM calls for dialogue 'to save lives' in Middle East and beyond",
+      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Al Jazeera",
-      "title": "Nvidia CEO accused of 'willful blindness' after transcript released",
-      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+      "outlet": "The Jerusalem Post",
+      "title": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
       "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "The Times of Israel",
-      "title": "Eisenkot: I'm trying for broad coalition, will set up emergency government if needed",
-      "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
-      "date": "2026-12-04",
+      "outlet": "Al Jazeera",
+      "title": "December 6 deadline looms for Israel's government: Where do things stand?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Ynet News",
-      "title": "Netanyahu agrees to state Oct. 7 inquiry for first time in renewed bid for unity government",
-      "url": "https://www.ynetnews.com/article/bkhppnlxql",
-      "date": "2026-12-04",
+      "outlet": "Al Jazeera (via Yahoo News)",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal",
+      "url": "https://www.yahoo.com/news/world/articles/israeli-ultra-orthodox-leaders-discuss-022816488.html",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Al Jazeera",
-      "title": "Eisenkot's party insists Netanyahu must go as Israeli PM offers concessions",
-      "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
-      "date": "2026-12-04",
+      "outlet": "The Times of Israel",
+      "title": "Eisenkot said planning to declare he can form government even without Haredi deal",
+      "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Al Jazeera",
-      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
-      "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
-      "date": "2026-12-04",
+      "outlet": "ABC News (AP)",
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Iran International",
-      "title": "Hezbollah's street protests test Lebanon's drive to end Iran's grip",
-      "url": "https://www.iranintl.com/en/202612044234",
-      "date": "2026-12-04",
+      "outlet": "Al Jazeera",
+      "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "NBC4 Washington (AP)",
-      "title": "U.S. hiring stalled in November as employers unexpectedly cut 6,000 jobs",
-      "url": "https://www.nbcwashington.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/4191529/",
-      "date": "2026-12-04",
+      "outlet": "Global News (AP)",
+      "title": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
+      "url": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/",
+      "date": "2026-12-05",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "Zillow Research",
-      "title": "November 2026 Jobs Report: Employment growth stalls but details are reassuring",
-      "url": "https://www.zillow.com/research/november-2026-jobs-report/",
-      "date": "2026-12-04",
+      "outlet": "Arab News Pakistan",
+      "title": "Barrick suspends Pakistan gold-copper mine operations after attack kills eight",
+      "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 14,
-      "outlet": "Eco Magazine",
-      "title": "Climate Change Made the 2026 El Niño Six Times More Likely Study Finds",
-      "url": "https://ecomagazine.com/news/research/climate-change-made-the-2026-el-nino-six-times-more-likely-study-finds",
-      "date": "2026-12-01",
+      "outlet": "1News (AP)",
+      "title": "Over 600,000 Russian troops killed in Ukraine, UK spy agency chief says",
+      "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 15,
-      "outlet": "Scimex",
-      "title": "Climate change made record-breaking El Niño six times more likely, study finds",
-      "url": "https://www.scimex.org/newsfeed/climate-change-made-record-breaking-el-nino-six-times-more-likely-study-finds",
-      "date": "2026-12-01",
+      "outlet": "Euronews",
+      "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
+      "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 16,
+      "outlet": "Euronews",
+      "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 17,
+      "outlet": "Euronews",
+      "title": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
+      "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 18,
+      "outlet": "KBTX (AP)",
+      "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
+      "url": "https://www.kbtx.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 19,
+      "outlet": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 20,
+      "outlet": "The Intercept",
+      "title": "Decoding the NSA's Cryptic Cryptography Press Release",
+      "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "date": "2026-12-03",
+      "singleSource": true
+    },
+    {
+      "id": 21,
+      "outlet": "Music Business Worldwide",
+      "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts",
+      "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 22,
+      "outlet": "Axios",
+      "title": "YouTube cracks down on AI-generated music",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+      "date": "2026-12-04",
       "singleSource": false
     }
   ]

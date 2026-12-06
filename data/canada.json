@@ -1,53 +1,76 @@
 {
-  "date": "2026-12-05",
-  "summary": "Canada added 24,000 jobs in November and unemployment fell to 6.4%, but youth joblessness stays high and a Bank of Canada rate hike on Wednesday looks likely.",
+  "date": "2026-12-06",
+  "summary": "A quiet weekend: Ottawa offers help after an attack on a Canadian-run mine in Pakistan, Carney wins a European prize, and a big week of decisions is ahead.",
   "body": [
-    "Statistics Canada says employment rose by 24,000 in November, after a loss of 47,000 in October, and the unemployment rate fell to 6.4% from 6.7%.[^1][^2] The drop was mainly because fewer people were looking for work, not a burst of hiring. Private employers added 70,000 jobs while the public sector shed 27,000, and over the past year total employment was roughly flat.[^1] Average hourly wages rose 2.4% from a year earlier.[^1]",
-    "For students: youth unemployment (ages 15 to 24) was 13.4%, well above the 2017 to 2019 average of 10.8%, and 91,000 fewer young people are employed than a year ago.[^1] Ontario's unemployment rate was 7.2%, with employment little changed for a fourth straight month.[^1] Why it matters: a weak youth job market makes part-time and summer work harder to find.",
-    "The Bank of Canada announces its next decision on Wednesday, December 9. Its policy rate is 2.5% after a hike in October, and markets on Friday put the chance of another quarter-point increase at just over 90%. Inflation was 3.1% in October, just above the bank's 1% to 3% target range.[^2] BMO's Doug Porter said the jobs gain \"broke a pretty ugly streak,\" while TD's Andrew Hencic doubts the economy can handle a series of hikes.[^2] Higher rates raise the cost of mortgages and other loans.",
-    "In Washington, President Trump signed a law to speed up approvals for energy and other projects and said the Keystone XL oil pipeline from Alberta \"will now be completed.\" An AP fact-check says a smaller line, South Bow's Prairie Connector, is what is actually proposed. Energy Minister Tim Hodgson says Canada has already approved the project, the US must move it forward on its side, and Ottawa will not spend heavily on it.[^3]"
+    "Canada-based Barrick Mining has suspended all work at its Reko Diq copper and gold project in Pakistan after separatist militants attacked a workers' camp and killed eight hostages, four of them Barrick employees and four contractors.[^2] Foreign Minister Anita Anand said she had contacted Barrick to offer Canada's help and that Canadian officials are working with Pakistani authorities.[^1] The World tab has the full story.",
+    "Prime Minister Mark Carney will receive the Charlemagne Prize, a German award for work on European unity, at a ceremony in Aachen in May. He is the first Canadian to win it.[^3][^4] The prize board's head, Armin Laschet, said honouring a non-European was unusual but that middle powers must work together.[^3] Background: Canada and the EU agreed a new partnership in October, covering a loan to Ukraine and cooperation on critical minerals and AI, as both face US tariffs.[^3] Why it matters: it signals how far Ottawa is leaning on Europe while trade with the US is strained.",
+    "Next week is busy. The Bank of Canada announces its rate decision on Wednesday, December 9; markets on Friday saw a hike from 2.5% as very likely.[^6] CTV, citing unnamed sources, reports that the government will also release a new foreign policy next week, following the national security strategy it published in October.[^5] Higher interest rates raise the cost of loans, including car loans and mortgages."
   ],
-  "differences": "Some economists say November's gain gives the Bank of Canada room to raise rates; others, such as TD's Andrew Hencic, doubt the economy can absorb more than one more hike.[^2]",
+  "differences": null,
   "reads": [
     {
-      "title": "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
-      "outlet": "CP24 (The Canadian Press)",
-      "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
+      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
       "kind": "news",
-      "summary": "What November's jobs numbers mean for Wednesday's interest rate decision, with views from several bank economists."
+      "summary": "Why a European prize went to a Canadian prime minister, and what the Canada-EU partnership agreed in October covers."
     },
     {
-      "title": "Fact Focus: A look at Trump's misleading claims as he renews calls to build the Keystone XL pipeline",
-      "outlet": "BNN Bloomberg (AP)",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/05/fact-focus-a-look-at-trumps-misleading-claims-as-he-renews-calls-to-build-the-keystone-xl-pipeline/",
-      "kind": "analysis",
-      "summary": "The history of Keystone XL, what is actually proposed now, and how Trump's job claims compare with official estimates."
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "outlet": "ABC News (AP)",
+      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+      "kind": "news",
+      "summary": "AP's account of the attack on Barrick's Reko Diq project, who claimed it, and what it means for the mine."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Statistics Canada",
-      "title": "The Daily — Labour Force Survey, November 2026",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
-      "date": "2026-12-04",
+      "outlet": "Arab News Pakistan",
+      "title": "Barrick suspends Pakistan gold-copper mine operations after attack kills eight",
+      "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 2,
+      "outlet": "ABC News (AP)",
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "Euronews",
+      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "CTV News",
+      "title": "Canadian PM Carney to be awarded Charlemagne Prize",
+      "url": "https://www.ctvnews.ca/politics/article/canadian-pm-carney-to-be-awarded-charlemagne-prize/",
+      "date": "2026-12-05",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "CTV News",
+      "title": "Canada to unveil new foreign policy next week: sources",
+      "url": "https://www.ctvnews.ca/politics/article/canada-to-unveil-new-foreign-policy-next-week-sources/",
+      "date": "2026-12-04",
+      "singleSource": true
+    },
+    {
+      "id": 6,
       "outlet": "CP24 (The Canadian Press)",
       "title": "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
       "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
       "date": "2026-12-04",
       "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "BNN Bloomberg (AP)",
-      "title": "Fact Focus: A look at Trump's misleading claims as he renews calls to build the Keystone XL pipeline",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/05/fact-focus-a-look-at-trumps-misleading-claims-as-he-renews-calls-to-build-the-keystone-xl-pipeline/",
-      "date": "2026-12-04",
-      "singleSource": true
     }
   ]
 }
