@@ -1,44 +1,35 @@
 {
-  "date": "2026-12-06",
-  "summary": "China sets out what pupils should learn about AI at each school level, startup MiniMax builds a big model to run on Chinese chips, and Beijing oversees the Fujian tunnel-fire probe.",
+  "date": "2026-12-07",
+  "summary": "Seven in ten new cars sold in China in November ran on electricity, even as overall car sales fell sharply, and AI words dominate this year's list of Chinese buzzwords.",
   "body": [
-    "School life: China's Ministry of Education has issued an AI literacy framework for primary, junior high and senior high students.[^2] Younger pupils learn that AI depends on data and can be wrong, and practise asking clear questions and spotting obvious errors. Junior high students build simple AI agents and learn about privacy and copyright; senior high students study algorithmic bias, information bubbles and deepfakes.[^2] The framework warns against teaching AI through rote memorisation and favours projects that test how students question and check AI answers.[^2] Several provinces, including Jiangsu, started AI literacy courses in September.[^2]",
-    "Technology: the Chinese AI company MiniMax released M4, a very large model it says is designed to run on Chinese-made chips such as Huawei's Ascend 950DT, and to rely less on scarce high-bandwidth memory.[^3] It plans to release the model's weights openly after safety evaluations it hopes to finish within weeks.[^3] Why it matters: US export rules limit China's access to top Nvidia chips, so models built for domestic chips are a test of how far China can go without them.",
-    "Daily life: the death toll from Friday's fire in a highway tunnel in Ningde, Fujian, stands at 26, all passengers on a long-distance bus caught behind a burning truck trailer, according to state media reports carried by AP.[^1] Chinese state media says the State Council's work-safety committee will supervise the investigation; the truck driver and four others, including the bus driver, are being held, and survivors said the bus doors were not opened at first.[^1]"
+    "Technology and daily life: new-energy vehicles (fully electric and plug-in hybrid cars) made up a record 70.2% of passenger cars sold to Chinese buyers in November, according to data from the China Passenger Car Association.[^1] But overall retail car sales fell 24% from a year earlier to about 1.69 million, and sales of new-energy vehicles also fell 10%; it is petrol cars that are disappearing fastest, with production of conventional petrol cars down about half.[^1] The association says the industry has entered a \"competitive shakeout\" as demand stays weak.[^1] Why it matters: China is the world's biggest car market, so the shift to electric cars there shapes prices and battery technology for car buyers around the world (my read).",
+    "Language and AI: this year's list of top Chinese buzzwords, compiled since 2008 by the Shanghai language magazine Yaowen Jiaozi, is half about AI.[^2] The top word is ciyuan, meaning \"token\", the unit AI companies use to charge for their services.[^2] Others include \"one-person company\", for people running a business alone with AI tools, and \"hand-rubbed\", for work made without AI.[^2] The list also includes \"China haul\", for foreign visitors filling suitcases with Chinese goods.[^2] The magazine's editor said AI has become \"a default context\" for how people talk.[^2]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
       "outlet": "Sixth Tone",
-      "url": "https://m.sixthtone.com/news/1019341/china-issues-ai-literacy-requirements-for-k-12-students",
+      "url": "https://www.sixthtone.com/news/1019346",
       "kind": "news",
-      "summary": "What Chinese students from primary to senior high are now expected to understand about AI, and how schools are told to teach it."
+      "summary": "A short, lively look at the words Chinese people used most this year, and what they say about how AI is changing everyday life and work."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "WYSO (NPR / AP)",
-      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "url": "https://www.wyso.org/npr-news/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "date": "2026-12-06",
-      "singleSource": false
+      "outlet": "ChinaEVHome",
+      "title": "China NEV Penetration Hits Record 70.2% in Nov Despite 24% Drop in Auto Retail",
+      "url": "https://chinaevhome.com/2026/12/04/china-nev-penetration-hits-record-70-2-in-nov-despite-24-drop-in-auto-retail/",
+      "date": "2026-12-04",
+      "singleSource": true
     },
     {
       "id": 2,
       "outlet": "Sixth Tone",
-      "title": "China Issues AI Literacy Requirements for K-12 Students",
-      "url": "https://m.sixthtone.com/news/1019341/china-issues-ai-literacy-requirements-for-k-12-students",
-      "date": "2026-12-02",
-      "singleSource": true
-    },
-    {
-      "id": 3,
-      "outlet": "TechNode",
-      "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
-      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
-      "date": "2026-12-04",
+      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "url": "https://www.sixthtone.com/news/1019346",
+      "date": "2026-12-03",
       "singleSource": true
     }
   ]

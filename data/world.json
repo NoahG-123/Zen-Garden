@@ -1,341 +1,250 @@
 {
-  "date": "2026-12-06",
-  "summary": "A US jet loss may be friendly fire, Israel's coalition deadline arrives, militants hit a Canadian-run mine in Pakistan, AI labs find encryption flaws, and YouTube limits AI music pay.",
-  "question": {
-    "type": "who-benefits",
-    "text": "Two AI companies say their own unreleased models found weaknesses in internet encryption, but they keep the details secret. Who gains if the public takes the warning seriously, who gains if people doubt it, and does knowing that change how you judge the claim?"
-  },
-  "read": {
-    "title": "Decoding the NSA's Cryptic Cryptography Press Release",
-    "outlet": "The Intercept",
-    "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
-    "kind": "analysis",
-    "minutes": 8,
-    "summary": "A sceptical walk through this week's encryption warning: what the NSA actually said, how some tech leaders overstated it, and why upgrading encryption is routine. One outlet's critical view."
-  },
-  "weeklyRead": null,
+  "date": "2026-12-07",
+  "summary": "Israel's Eisenkot says he has a government, Israel kills Hamas's military chief, US admits friendly fire near Hormuz, Gambia re-elects Barrow, and satellites show CO2 surging.",
   "topics": [
     {
-      "id": "f16-friendly-fire-probe-doha-forum",
-      "heading": "US probes F-16 loss near Hormuz as possible friendly fire; Iran talks terms at Doha",
-      "date": "2026-12-05",
-      "status": "developing",
-      "summary": "US officials say the military is investigating whether the F-16 lost near the Strait of Hormuz on Friday was hit by friendly fire, and Iran's military says another US jet shot it down.[^1][^3] At the Doha Forum, Iran's foreign minister said Iran is ready for a deal but trust is missing, and the UN chief backed Iran's right to civilian enrichment.[^4][^5]",
-      "lead": {
-        "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-        "date": "2026-12-05"
-      },
-      "alsoReported": [
-        {
-          "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
-          "outlet": "Air & Space Forces Magazine",
-          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
-        },
-        {
-          "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Saturday, US officials told CBS News the military is looking into whether the F-16 that went down near the Strait of Hormuz on Friday was brought down by friendly fire, meaning by US forces themselves. One official said a surface-to-air missile has not been ruled out.[^1] Air & Space Forces Magazine, citing people familiar with an initial review, reported that another American fighter is believed to be responsible.[^2] US Central Command says only that the cause is under investigation and the pilot is in good condition.[^1]",
-        "Iran's Khatam al-Anbiya military command said on state television that its air-defence data show another US F-16 fired the missile.[^1][^3] That differs from Iran's semi-official Mehr agency, which had said Iranian air defences shot the jet down.[^3] Foreign Minister Abbas Araghchi joked that \"the hand of God\" may have been involved.[^1]",
-        "Background: since the war began on February 28, the US has blockaded Iranian shipping while Iran attacks or threatens ships crossing the strait without its permission.[^1] Earlier in the war, Iran did shoot down US aircraft, including an F-15E in April.[^1]",
-        "At the Doha Forum in Qatar, Araghchi said the war had made Iran stronger, that Iran is ready to negotiate, and that the main obstacle is a lack of trust; he called the memorandum signed with the US before the summer the only workable basis for peace.[^4] UN Secretary-General Antonio Guterres called for free passage through the strait and said Iran's right to enrich uranium for civilian use should be respected, with inspections.[^5] Qatar's prime minister said mediation has made some progress but there is no deal.[^4]",
-        "Why it matters: if the investigation confirms friendly fire, it removes the most likely trigger for new US strikes on Iran this week. My read: the bigger question is whether the Doha talk about trust and enrichment turns into actual negotiations; President Trump has said Washington no longer needs a deal.[^1][^4]"
-      ],
-      "differences": "Iran's military command says another US jet downed the F-16, while Iran's Mehr agency earlier credited Iranian air defences.[^3] US officials say friendly fire is being investigated but a missile has not been ruled out; Air & Space Forces Magazine reports that friendly fire is the leading explanation.[^1][^2]"
-    },
-    {
-      "id": "eisenkot-mandate-deadline",
-      "heading": "Eisenkot expected to tell Israel's president he has a government as his deadline ends",
+      "id": "eisenkot-forms-minority-government",
+      "heading": "Eisenkot tells Israel's president he has formed a minority government",
       "date": "2026-12-06",
       "status": "developing",
-      "summary": "Gadi Eisenkot's mandate to form a government expires at midnight on Sunday, and Israeli media report he will tell President Herzog he has one, without asking for more time.[^7][^8] Ultra-Orthodox rabbis met on Saturday on a military draft deal but did not announce a decision.[^8][^6]",
+      "summary": "With under three hours left on his deadline, Gadi Eisenkot told President Herzog he has formed a government of 47 lawmakers, short of a 61-seat majority. He hopes outside votes from Arab parties will carry a confidence vote that would end Netanyahu's time as prime minister.[^1][^2]",
       "lead": {
-        "title": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
-        "outlet": "The Jerusalem Post",
-        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
-        "date": "2026-12-05"
+        "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+        "outlet": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+        "date": "2026-12-06"
       },
       "alsoReported": [
         {
-          "title": "December 6 deadline looms for Israel's government: Where do things stand?",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
-        },
-        {
-          "title": "Eisenkot said planning to declare he can form government even without Haredi deal",
-          "outlet": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
+          "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+          "outlet": "TIME",
+          "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu"
         }
       ],
       "eventId": "gaza",
       "article": [
-        "Israel held an election on October 27, and no bloc won the 61 seats needed for a majority in the 120-seat Knesset, Israel's parliament. Eisenkot, a former army chief who leads the Yashar party, got the first chance to form a government. His four-party bloc has 48 seats; Benjamin Netanyahu's outgoing coalition has 53; and two Arab-led parties have 19.[^7][^6]",
-        "His deadline ends at 11:59 pm Israeli time on Sunday. Israeli media report that he plans to tell President Isaac Herzog he has formed a government rather than ask for the 14-day extension the law allows.[^8][^7] Telling the president does not put a government in office: Eisenkot would then have about a week to present it to the Knesset for a confidence vote.[^7][^8]",
-        "The main obstacle is military service. Ultra-Orthodox (Haredi) men have long been exempt while they study religious texts, and Eisenkot campaigned on service for all. To win the seven-seat United Torah Judaism party, his team has discussed a compromise; its senior rabbis met on Saturday night, but no decision was announced.[^8][^6] Some of Eisenkot's own lawmakers object to the deal and to relying on Arab-led parties.[^6][^9]",
-        "His fallback is a \"national emergency government\" made of his own bloc. It would only need more votes for than against, so abstentions by the ultra-Orthodox or Arab-led parties could let it pass. He says he would try to widen it later or else return to voters.[^7][^6] Netanyahu, still caretaker prime minister, has offered a unity government and an inquiry into the October 7 attack; Eisenkot rejected both.[^7]",
-        "Why it matters: a new government would end Netanyahu's long run as prime minister. Analysts quoted by Al Jazeera expect bigger changes in domestic politics and personnel than in policy on Gaza, the Palestinians or Iran; this is their judgment, and it is contested.[^7]"
+        "On Sunday evening, Gadi Eisenkot, a former army chief who leads the centre-right Yashar party, told President Isaac Herzog that he had formed Israel's next government, less than three hours before his mandate ran out.[^1][^2] His bloc holds 47 of the Knesset's 120 seats, well short of the 61 needed for a majority, so it would be a minority government.[^2]",
+        "To take office it must win a confidence vote, which needs more yes votes than no votes. Once the Knesset speaker formally notifies lawmakers, there are seven days to hold that vote.[^1][^2] Eisenkot is counting on outside support from Ra'am, an Arab Muslim party, and if needed the Arab-majority Joint List, which together hold 19 seats. They would vote for the government without joining it.[^1][^2]",
+        "Background: talks with the ultra-Orthodox party United Torah Judaism broke down over terms for military service by ultra-Orthodox men. UTJ's leader reportedly said his party would vote against a minority government if the vote came before a deal.[^1] Two of Eisenkot's own lawmakers reportedly object to relying on Arab parties, so the margin may be thin.[^1]",
+        "Netanyahu's Likud party called the plan a partnership with \"supporters of terrorism\" and vowed to bring it down; Netanyahu posted, \"We don't resign, we fight.\"[^1][^2] Eisenkot says it is a \"time of emergency\" and that he will keep trying to widen the coalition, including with Likud.[^1]",
+        "Why it matters: Eisenkot has backed the US plan for a technocratic Palestinian administration in Gaza and, according to TIME, sees no immediate need to resume US-Israeli strikes on Iran.[^2] My read: the vote is close, and a failed vote would likely push Israel toward another election.[^2]"
+      ],
+      "differences": "Likud says relying on Arab parties' votes makes the government dependent on \"supporters of terrorism\".[^1] Eisenkot says the country needs a government in an emergency and that talks to broaden it will continue.[^1] Some members of his own party are reported to share Likud's unease.[^1]"
+    },
+    {
+      "id": "hamas-military-chief-killed",
+      "heading": "Israel says it killed the head of Hamas's armed wing in a Gaza City strike",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "summary": "An Israeli strike on a Gaza City apartment building killed Nafez Sabih, Israel says, about six months after he took over Hamas's armed wing. Hamas named three commanders who died, and a Hamas official said Sabih was killed too.[^3][^4]",
+      "lead": {
+        "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+        "outlet": "PBS News (AP)",
+        "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [
+        {
+          "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
+        }
+      ],
+      "eventId": "gaza",
+      "article": [
+        "Before dawn on Sunday, an Israeli airstrike hit an apartment building in Gaza City. Israel says it killed Nafez Sabih (also spelled Sobaih), who had led Hamas's military wing for about six months.[^3][^4] Hamas named three of its commanders who died, and senior Hamas official Bassem Naim said Sabih was killed with them.[^3][^4] Shifa Hospital officials said six people were killed and eight wounded; Palestinian media reported a six-year-old child among the dead.[^3][^4]",
+        "Sabih took the post after his two predecessors were killed by Israel within two weeks in May.[^3] Israel's military said his command was \"an obstacle\" to Hamas disarming and that the group was rebuilding its forces.[^4]",
+        "Background: the US-brokered ceasefire of October 2025 ended the heaviest fighting, but Israel has kept up near-daily strikes on what it calls militant targets. Each side accuses the other of breaking the terms, especially over Hamas disarming in step with Israeli troops pulling back.[^3] The Gaza Health Ministry says more than 74,800 people have been killed in the war, including over 1,700 since the ceasefire; it does not separate civilians from fighters.[^3]",
+        "What next: Nickolay Mladenov, who leads the US-created Board of Peace, said a foreign stabilisation force should enter Gaza in the next month or two and that a vetted Palestinian police force should soon begin training in Egypt.[^3] Earlier in the week he urged Israel to stop its daily strikes and said Hamas had not ended all military activity.[^4] My read: killing senior commanders may weaken Hamas, but it also makes a negotiated handover of weapons harder to arrange."
+      ],
+      "differences": "The death toll differs: Shifa Hospital officials told AP six were killed, while Palestinian media cited by The Times of Israel said at least four.[^3][^4] Israel says the strike is allowed under the ceasefire because the targets posed a threat; the Board of Peace envoy has asked Israel to stop daily strikes.[^4]"
+    },
+    {
+      "id": "us-confirms-f16-friendly-fire-tanker-disabled",
+      "heading": "US says its F-16 near Hormuz was hit by a US jet; another tanker is disabled",
+      "date": "2026-12-06",
+      "status": "developing",
+      "summary": "US Central Command says a first review found the F-16 lost on Friday was hit through \"incorrect targeting\" by another US aircraft. The same day, a US aircraft disabled a tanker trying to slip the blockade of Iran, and shipping attacks kept rising.[^5][^6][^7]",
+      "lead": {
+        "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
+        "outlet": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [
+        {
+          "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
+          "outlet": "Times of Defence",
+          "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/"
+        },
+        {
+          "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "On Sunday, US Central Command (CENTCOM) said a preliminary assessment found that the F-16 whose pilot ejected near the Strait of Hormuz on Friday was brought down by \"incorrect targeting by another U.S. aircraft\", in other words, by friendly fire.[^6][^7] The pilot is in good condition, and a full investigation continues.[^7] Iran's military had already said another US jet fired the missile.[^6]",
+        "The same day, CENTCOM said a US aircraft struck the Angola-flagged tanker Fogas in the Gulf of Oman after its crew repeatedly ignored orders while trying to get past the US naval blockade of Iran. It reported no crew injuries.[^5] CENTCOM says that since July it has turned back 166 commercial ships and disabled seven.[^5]",
+        "Ships are also being hit from the other side. The UK's maritime security agency, UKMTO, reported a tanker struck by an unknown projectile while anchored off Khor Fakkan in the UAE, and an incident involving military forces near an LPG tanker off Sohar, Oman. It counts six tanker incidents in the region since Friday, five of them attacks.[^7]",
+        "Background: the US and Iran have been at war since February 28. The US blockades Iranian shipping, while Iran says ships need its permission to cross the strait, which carries a large share of the world's oil and gas.",
+        "What next: Iran's foreign minister, Abbas Araghchi, said on Monday that \"the ball is entirely in the Americans' court\" on reopening safe shipping; he said there is no trust, but diplomacy is not closed.[^7] My read: with incidents rising on both sides, the risk of a mistake that widens the war is growing even as both governments say they are open to talks."
       ],
       "differences": null
     },
     {
-      "id": "reko-diq-mine-attack",
-      "heading": "Militants kill eight hostages at a Canadian-run mine in Pakistan; Barrick halts work",
-      "date": "2026-12-05",
-      "status": "confirmed",
-      "summary": "Separatist fighters stormed a camp at the Reko Diq copper and gold project in Balochistan and took workers hostage; eight hostages and one soldier were killed before Pakistani forces ended the siege on Saturday.[^10][^11] Canada's Barrick, which owns half the project, has suspended all work there.[^10]",
-      "lead": {
-        "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-        "outlet": "ABC News (AP)",
-        "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-        "date": "2026-12-06"
-      },
-      "alsoReported": [
-        {
-          "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
-        },
-        {
-          "title": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
-          "outlet": "Global News (AP)",
-          "url": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Late on Friday, gunmen attacked a workers' camp at Reko Diq in Chagai district, in Pakistan's southwestern Balochistan province. The Balochistan Liberation Front, a separatist group, claimed the attack.[^11] Pakistan says three foreigners, one Australian and two South Africans, and five Pakistanis were among the eight hostages killed, along with one soldier.[^11][^13] Barrick says four of the dead were its employees and four were contractors.[^10]",
-        "Officials say all seven attackers were killed and that more than 1,000 workers were evacuated; AP puts the number moved to safety above 1,300.[^10][^11] Balochistan's chief minister, Sarfraz Bugti, called the attackers an \"Indian proxy\"; India has long denied Pakistan's claims that it backs Baloch separatists.[^11]",
-        "Background: Balochistan is Pakistan's largest province and rich in minerals, but it is the poorest by most measures. Separatists say Islamabad takes its resources without benefiting local people.[^11] The conflict data group ACLED counted more than 50 attacks on the province's mining sector in the first 11 months of 2026.[^12] Reko Diq is one of the world's largest undeveloped copper and gold deposits; Barrick owns 50% and Pakistani state companies and the provincial government own the rest.[^13] Earlier this year Barrick had already slowed work and extended its review to mid-2027 over security.[^11]",
-        "Why it matters: copper is needed for power grids and electric cars, and Pakistan hopes the mine will become a major source of export income.[^11] An economist quoted by Arab News warned investors may now demand a higher risk premium in Pakistan's mining sector.[^13] Canada's foreign minister, Anita Anand, said she had offered Barrick Canada's help.[^13] My read: how long the suspension lasts will show whether large foreign projects can operate in the province."
-      ],
-      "differences": "Numbers vary by source: Australia said about 30 miners were taken hostage, while Pakistani officials gave lower figures; evacuation counts range from about 950 to more than 1,300.[^12][^10][^11]"
-    },
-    {
-      "id": "mi6-russia-losses-eu-war-crimes",
-      "heading": "MI6 chief says over 600,000 Russian troops killed as EU calls strikes possible war crimes",
+      "id": "zaporizhzhia-strikes-blackout-warning",
+      "heading": "Russian strikes on Zaporizhzhia kill five as Zelenskyy warns of new blackout attacks",
       "date": "2026-12-06",
-      "status": "developing",
-      "summary": "Britain's foreign intelligence chief said more than 600,000 Russian soldiers have been killed in Ukraine, about 100,000 more than Britain's September estimate.[^14] The EU's foreign policy chief said recent Russian strikes on civilian sites could be war crimes, as new attacks hit Zaporizhzhia.[^15][^16]",
+      "status": "confirmed",
+      "summary": "Ukrainian officials say Russian strikes on the Zaporizhzhia region killed five people and injured 40 in a day, including people gathered at a city Christmas tree. Zelenskyy says Russia is preparing new attacks on power and transport.[^8][^9]",
       "lead": {
-        "title": "Over 600,000 Russian troops killed in Ukraine, UK spy agency chief says",
-        "outlet": "1News (AP)",
-        "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
+        "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
         "date": "2026-12-06"
       },
       "alsoReported": [
         {
-          "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
-        },
-        {
-          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+          "title": "Zelenskyy warns Russia is preparing new strikes on Ukraine's energy and logistics",
+          "outlet": "ZMINA",
+          "url": "https://zmina.info/en/news-en/zelenskyy-warns-russia-is-preparing-new-strikes-on-ukraines-energy-and-logistics/"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "Speaking at the Doha Forum in Qatar, MI6 chief Blaise Metreweli said Russia has lost more than 600,000 troops killed and over 1.6 million killed or wounded since its full-scale invasion nearly five years ago, and that about 50,000 are killed or wounded each month.[^14] She said Russia has taken just over 0.3% of Ukraine this year.[^14] Neither side publishes regular loss figures, and she gave no estimate for Ukraine.[^14]",
-        "In Brussels, EU foreign policy chief Kaja Kallas called recent Russian attacks on homes, shopping centres and infrastructure \"indiscriminate and deliberate,\" and said they could amount to war crimes.[^15] Ukraine says it has opened investigations into more than 200,000 alleged international crimes during the war.[^15] The reports we read included no Russian response to her statement.[^15]",
-        "The strikes continued. President Zelenskyy said Russia launched 123 drones and 25 missiles on Friday night, killing at least four people, and called again for more air defence interceptors.[^15][^16] Officials in the Zaporizhzhia region reported five killed and 40 injured over a day, including five people hurt by a drone near a city Christmas tree.[^16]",
-        "Metreweli also warned of \"cognitive warfare\": she said Russia is spending more on false information and using AI to tailor it. She cited a fake story about a leaked call between Britain's and France's leaders, which both governments call invented.[^14][^17] She said the most likely outlook this winter is \"grinding attrition at huge cost.\"[^14]",
-        "Why it matters: loss estimates shape how governments judge whether Russia can keep fighting, and the EU is due to decide on a large loan for Ukraine on December 17 and 18. My read: both statements are aimed partly at keeping Western support steady through the winter."
+        "Ukrainian authorities say Russian strikes killed five people and injured 40 in the Zaporizhzhia region in southeastern Ukraine over a day.[^8] The regional official Ivan Fedorov said Russian forces carried out 724 strikes on 57 towns and villages in 24 hours, using aircraft, drones and artillery.[^8]",
+        "In the city of Zaporizhzhia, Ukraine's emergency service said 24 people, including four children, were hurt in overnight strikes that destroyed apartments in a high-rise.[^8] Officials released a video of a drone hitting people near a Christmas tree in a city square; five were reported injured, two of them children.[^8]",
+        "President Volodymyr Zelenskyy called the attacks deliberate and cynical. He said Russia fired 123 drones and 25 cruise missiles, plus ballistic missiles, on Friday night, and that air defences stopped all the cruise missiles and most drones but ballistic missiles remain the hardest to stop.[^8] He asked partners for more interceptors for Ukraine's US-made Patriot systems.[^8]",
+        "Zelenskyy also warned that Russia is preparing new strikes on energy and transport to cause blackouts. He said that over the past week Russia used about 1,750 attack drones, more than 1,600 guided bombs and 82 missiles.[^9]",
+        "Why it matters: winter is when attacks on power plants hurt most, because people depend on electricity for heat. What happens next depends partly on whether Ukraine's partners send more air-defence missiles and on EU leaders' meeting on Dec 17-18."
       ],
-      "differences": "Metreweli's figure of more than 600,000 Russian dead is a British intelligence estimate. Independent Russian media estimated last month, from leaked data, that over 700,000 had been killed, and the Kremlin says only Russia's Defence Ministry can report losses.[^14]"
+      "differences": null
     },
     {
-      "id": "ai-labs-reveal-encryption-weaknesses",
-      "heading": "Anthropic and OpenAI say their unreleased AI models found weak spots in some encryption",
-      "date": "2026-12-05",
+      "id": "gambia-barrow-third-term",
+      "heading": "Gambia's Barrow wins a third term with 39% as the opposition splits",
+      "date": "2026-12-06",
       "status": "confirmed",
-      "summary": "Anthropic and OpenAI say unreleased models from each company separately found weaknesses in some of the maths used to secure the internet, which led to this week's NSA warning.[^18][^19] They say there is no immediate threat to the public and are not publishing details.[^19]",
+      "summary": "Provisional results give President Adama Barrow about 39% of the vote, ahead of former vice-president Ousainou Darboe with more than 34%. Gambia elects its president by simple plurality, so a split opposition helped him.[^10][^11]",
       "lead": {
-        "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
-        "outlet": "KBTX (AP)",
-        "url": "https://www.kbtx.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+        "title": "Gambia's Barrow wins election for third term, provisional results show",
+        "outlet": "TimesLIVE (Reuters)",
+        "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/",
         "date": "2026-12-06"
       },
       "alsoReported": [
         {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "outlet": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        },
-        {
-          "title": "Decoding the NSA's Cryptic Cryptography Press Release",
-          "outlet": "The Intercept",
-          "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/"
-        }
-      ],
-      "eventId": "ai-race",
-      "article": [
-        "Encryption scrambles data so only someone with the right key can read it. Much of it relies on maths problems that are extremely hard to solve. In a joint statement, Anthropic and OpenAI said that while testing models they have not released, each company separately found weaknesses in some widely used cryptography, and that these weaknesses have always existed in the maths.[^19][^18] They reported them to the US government, which referred to the discoveries in its December 2 announcement.[^19]",
-        "The companies say the findings are not an immediate threat to the public and do not affect the newer \"post-quantum\" standards from NIST, the US standards agency.[^19] They have not named which systems are affected, are not publishing their methods, and say they are adding safeguards so their models will not help build new attacks on encryption.[^19][^18] They are also moving their own systems to the newer standards by mid-2027.[^18]",
-        "The NSA had urged organisations to upgrade, warning that adversaries already collect encrypted data to decrypt later; US and British agencies aim to switch to quantum-resistant encryption by 2031.[^18] The Intercept called the original NSA release vague and noted that some tech leaders went further, with Cloudflare's chief executive first suggesting widely used RSA and elliptic-curve methods were compromised and later saying \"we're not doomed\".[^20] A later statement from US agencies said the advances \"do not present an immediate and widespread threat.\"[^20]",
-        "Why it matters: online banking, private messages and health records depend on this maths.[^18] It is also a sign that AI is starting to make discoveries in fields once left to specialists. My read: the public cannot check the claims yet, because the details are secret; the practical advice, to upgrade to newer encryption, is the same either way."
-      ],
-      "differences": "The companies and US agencies describe a real but not immediate risk.[^19][^20] The Intercept argues the vague wording fed exaggerated claims, and that upgrading encryption is routine good practice that should not need such a warning.[^20]"
-    },
-    {
-      "id": "youtube-ai-music-payouts",
-      "heading": "YouTube stops paying fully AI-made songs from its subscription money",
-      "date": "2026-12-04",
-      "status": "confirmed",
-      "summary": "YouTube says fully AI-generated tracks will no longer share in the money paid out from music subscriptions, though they can still earn from ads.[^21][^22] It also launched a tool that lets artists find AI copies of their singing voices.[^21]",
-      "lead": {
-        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts",
-        "outlet": "Music Business Worldwide",
-        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
-        "date": "2026-12-05"
-      },
-      "alsoReported": [
-        {
-          "title": "YouTube cracks down on AI-generated music",
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+          "title": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term",
+          "outlet": "African Arguments",
+          "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/"
         }
       ],
       "eventId": null,
       "article": [
-        "On Friday, YouTube said songs made entirely with generative AI will be left out of the pool of subscription money it shares with music rights holders, so more of it goes to human artists.[^21] Such songs are not banned and can still earn money from ads.[^21][^22] YouTube says it is also using its recommendation systems to show fewer low-quality AI tracks.[^21][^22]",
-        "It also launched a tool that scans YouTube for AI-generated imitations of a participating artist's voice. The artist can ask for a match to be taken down or let it stay up.[^21] It builds on an earlier tool for faces. Unlike YouTube's older Content ID system for copyrighted music, artists cannot yet earn money from the copies it finds.[^22]",
-        "YouTube has not explained how it decides a track is \"fully AI\"; music partners label their songs as fully, partly or not AI-generated, and YouTube also uses its own detection.[^21] A YouTube executive said the company does not want to remove whole categories of content and wants to allow creative uses of AI; Google, which owns YouTube, makes its own AI music tool.[^22]",
-        "Other services are moving too. Tidal will ban wholly AI-generated tracks from December 9, Deezer keeps them out of recommendations, and Spotify labels AI artists.[^21][^22] Deezer said in July it was receiving nearly 90,000 fully AI tracks a day.[^21] Universal Music's chief has argued such tracks should not be paid on the same basis as human music.[^21]",
-        "Why it matters: streaming pays artists from shared pools, so a flood of cheap AI songs can shrink every human artist's share. My read: the hard part will be the line between fully and partly AI-made songs, which is where most future disputes are likely to sit."
+        "Gambia's election commission says provisional results show President Adama Barrow winning a third term, with about 39% of the vote in Saturday's election. His main rival, former vice-president Ousainou Darboe, received more than 34%.[^10] The commission called the vote peaceful and orderly. If confirmed, Barrow would serve until 2032.[^10]",
+        "Background: Gambia is a small West African country of about 2.5 million people. In 2016 Barrow, a former property developer, surprised many by defeating Yahya Jammeh, who had ruled for 22 years and whose government was accused of serious abuses.[^10][^11] Barrow had promised a three-year transition, but he served two full terms and ran again.[^10]",
+        "How he won with under 40%: the winner only needs the most votes, not a majority, and the opposition was split among several rival groups and candidates.[^11] Before the vote, analysts said anger was high over a 2026 electricity crisis that led to protests, rising prices and a lack of jobs, which many link to young people migrating to Europe.[^10][^11]",
+        "Why it matters: the constitution, written under Jammeh in 1997, still has no presidential term limit, after two attempts at reform failed.[^11] Barrow told Reuters he would try again to add a limit if re-elected; opponents say he made the same promise before.[^10] My read: this is a test of whether a country that escaped one long-serving ruler can set rules that stop another."
+      ],
+      "differences": null
+    },
+    {
+      "id": "el-nino-co2-rising-fast",
+      "heading": "Satellites show CO2 rising almost twice as fast as usual during a strong El Niño",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "summary": "NASA and Caltech scientists say satellite data show carbon dioxide building up in the air at nearly double the past decade's average rate since September, as El Niño drought and fires weaken forests' ability to absorb carbon.[^12]",
+      "lead": {
+        "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
+        "outlet": "Caltech News",
+        "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+        "date": "2026-12-06"
+      },
+      "alsoReported": [],
+      "eventId": null,
+      "article": [
+        "Scientists at NASA's Jet Propulsion Laboratory and Caltech say satellite data show carbon dioxide (CO2) building up in the atmosphere much faster than usual since May 2026. By September the monthly rate of increase was nearly double the average of the past decade, and it stayed that high in October.[^12] One of the scientists, Sudhanshu Pandey, said they had never seen such a rapid rise in four decades of El Niños.[^12]",
+        "El Niño is a natural pattern in which the tropical Pacific warms; this year it was about 3°C above normal from August to October.[^12] It shifts rain away from places like Indonesia. The researchers found plant growth there, measured by a faint glow plants give off during photosynthesis, about 17% weaker than normal, and satellites detected smoke from forest and peat fires.[^12]",
+        "Why it matters: land and oceans usually soak up roughly half of the CO2 that humans emit. When drought slows plant growth, warm soils release carbon faster and fires burn, more of our emissions stay in the air and add to warming.[^12] This is an early result covering only a few months, and some of the figures are regional, so it is not yet a long-term trend.[^12]",
+        "What next: NOAA expects the El Niño to stay strong through early 2027.[^12] The scientists say grasslands should regrow quickly once rain returns, but forests may take decades, and carbon released from peat had been stored for centuries.[^12] My read: this is a reminder that nature's help in slowing warming is not guaranteed and can weaken just when it is needed."
       ],
       "differences": null
     }
   ],
+  "question": {
+    "type": "other-side",
+    "text": "Likud says a government that depends on votes from Arab parties cannot be trusted with Israel's security. How might an Arab citizen of Israel who voted for Ra'am hear that argument, and what would each side need to see to trust the other a little more?"
+  },
+  "read": {
+    "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
+    "outlet": "Caltech News",
+    "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+    "kind": "news",
+    "minutes": 7,
+    "summary": "A clear explanation from the scientists themselves of how a strong El Niño, drought and fires are weakening nature's ability to soak up carbon, and what the satellites measure."
+  },
+  "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "CBS News",
-      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
-      "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-      "date": "2026-12-05",
+      "outlet": "The Times of Israel",
+      "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+      "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Air & Space Forces Magazine",
-      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
-      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
-      "date": "2026-12-05",
+      "outlet": "TIME",
+      "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+      "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "The Times of Israel",
-      "title": "Iranian military claims US fighter jet that crashed near Hormuz was downed by friendly fire",
-      "url": "https://www.timesofisrael.com/liveblog_entry/iranian-military-claims-us-fighter-jet-that-crashed-near-hormuz-was-downed-by-friendly-fire/",
-      "date": "2026-12-05",
+      "outlet": "PBS News (AP)",
+      "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+      "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Euronews",
-      "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
-      "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
-      "date": "2026-12-05",
+      "outlet": "The Times of Israel",
+      "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+      "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera",
-      "title": "Qatar PM calls for dialogue 'to save lives' in Middle East and beyond",
-      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
-      "date": "2026-12-05",
+      "outlet": "Stars and Stripes",
+      "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "The Jerusalem Post",
-      "title": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
-      "date": "2026-12-05",
+      "outlet": "Times of Defence",
+      "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
+      "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "Al Jazeera",
-      "title": "December 6 deadline looms for Israel's government: Where do things stand?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-      "date": "2026-12-05",
+      "outlet": "ABC News",
+      "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Al Jazeera (via Yahoo News)",
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal",
-      "url": "https://www.yahoo.com/news/world/articles/israeli-ultra-orthodox-leaders-discuss-022816488.html",
-      "date": "2026-12-06",
-      "singleSource": false
-    },
-    {
-      "id": 9,
-      "outlet": "The Times of Israel",
-      "title": "Eisenkot said planning to declare he can form government even without Haredi deal",
-      "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 10,
-      "outlet": "ABC News (AP)",
-      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-      "date": "2026-12-06",
-      "singleSource": false
-    },
-    {
-      "id": 11,
-      "outlet": "Al Jazeera",
-      "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
-      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 12,
-      "outlet": "Global News (AP)",
-      "title": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
-      "url": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 13,
-      "outlet": "Arab News Pakistan",
-      "title": "Barrick suspends Pakistan gold-copper mine operations after attack kills eight",
-      "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148",
-      "date": "2026-12-06",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "1News (AP)",
-      "title": "Over 600,000 Russian troops killed in Ukraine, UK spy agency chief says",
-      "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
-      "date": "2026-12-06",
-      "singleSource": false
-    },
-    {
-      "id": 15,
-      "outlet": "Euronews",
-      "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
-      "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 16,
       "outlet": "Euronews",
       "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
       "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
@@ -343,52 +252,36 @@
       "singleSource": false
     },
     {
-      "id": 17,
-      "outlet": "Euronews",
-      "title": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
-      "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
-      "date": "2026-12-05",
-      "singleSource": false
+      "id": 9,
+      "outlet": "ZMINA",
+      "title": "Zelenskyy warns Russia is preparing new strikes on Ukraine's energy and logistics",
+      "url": "https://zmina.info/en/news-en/zelenskyy-warns-russia-is-preparing-new-strikes-on-ukraines-energy-and-logistics/",
+      "date": "2026-12-06",
+      "singleSource": true
     },
     {
-      "id": 18,
-      "outlet": "KBTX (AP)",
-      "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
-      "url": "https://www.kbtx.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+      "id": 10,
+      "outlet": "TimesLIVE (Reuters)",
+      "title": "Gambia's Barrow wins election for third term, provisional results show",
+      "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/",
       "date": "2026-12-06",
       "singleSource": false
     },
     {
-      "id": 19,
-      "outlet": "OpenAI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "date": "2026-12-05",
+      "id": 11,
+      "outlet": "African Arguments",
+      "title": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term",
+      "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/",
+      "date": "2026-12-02",
       "singleSource": false
     },
     {
-      "id": 20,
-      "outlet": "The Intercept",
-      "title": "Decoding the NSA's Cryptic Cryptography Press Release",
-      "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
-      "date": "2026-12-03",
+      "id": 12,
+      "outlet": "Caltech News",
+      "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
+      "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+      "date": "2026-12-06",
       "singleSource": true
-    },
-    {
-      "id": 21,
-      "outlet": "Music Business Worldwide",
-      "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts",
-      "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 22,
-      "outlet": "Axios",
-      "title": "YouTube cracks down on AI-generated music",
-      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
-      "date": "2026-12-04",
-      "singleSource": false
     }
   ]
 }

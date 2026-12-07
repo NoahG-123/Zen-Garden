@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "US officials are investigating whether the F-16 lost near Hormuz on Dec 4 was downed by friendly fire; Iran's military says another US jet hit it.[^444][^445] At the Doha Forum, Iran's foreign minister said Iran is ready to negotiate but trust is missing, and the UN chief backed Iran's right to civilian enrichment with inspections.[^446][^447] The UN shipping agency has confirmed at least 150 incidents involving ships.[^433] Iran threatens Gulf oil exports if the US blockade continues.[^418]",
+      "standing": "CENTCOM says a first review found the F-16 lost near Hormuz on Dec 4 was hit by \"incorrect targeting\" from another US jet.[^456] On Dec 6 a US aircraft disabled a tanker trying to pass the blockade; CENTCOM says 166 ships have been turned back and seven disabled since July.[^457] UKMTO counts six tanker incidents since Dec 4, five of them attacks. Iran's foreign minister says \"the ball is entirely in the Americans' court\".[^458]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -15,8 +15,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-12",
-          "what": "Whether the US confirms the F-16 was lost to friendly fire, as officials now suspect"
+          "date": "2026-12-14",
+          "what": "Whether attacks on tankers near Hormuz keep rising after six incidents in three days"
         },
         {
           "date": "2026-12-10",
@@ -233,7 +233,10 @@
         444,
         445,
         446,
-        447
+        447,
+        456,
+        457,
+        458
       ]
     },
     {
@@ -242,7 +245,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "MI6's chief said on Dec 5 that over 600,000 Russian troops have been killed and Russia took about 0.3% of Ukraine this year.[^448] The EU's Kallas said recent Russian strikes on civilian sites could be war crimes; Russia fired 123 drones and 25 missiles on Dec 4-5, killing at least four.[^449][^450] Rubio warns the war risks spreading, citing missiles landing in Poland.[^434] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "Russian strikes killed five and injured 40 in the Zaporizhzhia region in a day, officials said on Dec 6, after a Dec 4-5 barrage of 123 drones and 25 cruise missiles.[^462] Zelenskyy warns Russia is preparing new strikes on power and transport, and says it used about 1,750 drones and 82 missiles in a week.[^463] MI6's chief says over 600,000 Russian troops have been killed.[^448] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -449,7 +452,9 @@
         434,
         448,
         449,
-        450
+        450,
+        462,
+        463
       ]
     },
     {
@@ -458,7 +463,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Eisenkot's mandate ends at midnight Dec 6; Israeli media say he will tell President Herzog he has a government, with or without the ultra-Orthodox UTJ, whose rabbis met Dec 5 without a decision. A Knesset confidence vote would follow within about a week.[^451][^452] The ISF commander says up to 500 troops will deploy to an Israeli-held area of Gaza within 60 days.[^437] Hezbollah supporters keep protesting in Lebanon.[^438]",
+      "standing": "On Dec 6 Eisenkot told President Herzog he had formed a minority government of 47 MKs, relying on outside votes from Arab parties; a Knesset confidence vote is due within seven days of formal notice.[^459][^460] Likud vows to bring it down. The same day Israel said it killed Hamas's military chief in Gaza City.[^461] The Board of Peace head says foreign troops should enter Gaza within a month or two.[^461]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -466,8 +471,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-13",
-          "what": "Knesset confidence vote on Eisenkot's government, due about a week after he notifies Herzog"
+          "date": "2026-12-14",
+          "what": "Knesset confidence vote on Eisenkot's minority government, due within 7 days of formal notice"
         },
         {
           "date": "2026-12-31",
@@ -647,7 +652,10 @@
         437,
         438,
         451,
-        452
+        452,
+        459,
+        460,
+        461
       ]
     },
     {
@@ -4563,6 +4571,70 @@
       "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
       "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
       "date": "2026-12-04",
+      "singleSource": true
+    },
+    {
+      "id": 456,
+      "outlet": "Times of Defence",
+      "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
+      "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+      "date": "2026-12-07",
+      "singleSource": false
+    },
+    {
+      "id": 457,
+      "outlet": "Stars and Stripes",
+      "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 458,
+      "outlet": "ABC News",
+      "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+      "date": "2026-12-07",
+      "singleSource": false
+    },
+    {
+      "id": 459,
+      "outlet": "The Times of Israel",
+      "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+      "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 460,
+      "outlet": "TIME",
+      "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
+      "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 461,
+      "outlet": "PBS News (AP)",
+      "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+      "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 462,
+      "outlet": "Euronews",
+      "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 463,
+      "outlet": "ZMINA",
+      "title": "Zelenskyy warns Russia is preparing new strikes on Ukraine's energy and logistics",
+      "url": "https://zmina.info/en/news-en/zelenskyy-warns-russia-is-preparing-new-strikes-on-ukraines-energy-and-logistics/",
+      "date": "2026-12-06",
       "singleSource": true
     }
   ]

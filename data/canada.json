@@ -1,75 +1,44 @@
 {
-  "date": "2026-12-06",
-  "summary": "A quiet weekend: Ottawa offers help after an attack on a Canadian-run mine in Pakistan, Carney wins a European prize, and a big week of decisions is ahead.",
+  "date": "2026-12-07",
+  "summary": "A week of big decisions: the Bank of Canada is expected to raise rates on Wednesday, and India's Modi makes his first visit in over a decade, with Carney likely at a Toronto rally.",
   "body": [
-    "Canada-based Barrick Mining has suspended all work at its Reko Diq copper and gold project in Pakistan after separatist militants attacked a workers' camp and killed eight hostages, four of them Barrick employees and four contractors.[^2] Foreign Minister Anita Anand said she had contacted Barrick to offer Canada's help and that Canadian officials are working with Pakistani authorities.[^1] The World tab has the full story.",
-    "Prime Minister Mark Carney will receive the Charlemagne Prize, a German award for work on European unity, at a ceremony in Aachen in May. He is the first Canadian to win it.[^3][^4] The prize board's head, Armin Laschet, said honouring a non-European was unusual but that middle powers must work together.[^3] Background: Canada and the EU agreed a new partnership in October, covering a loan to Ukraine and cooperation on critical minerals and AI, as both face US tariffs.[^3] Why it matters: it signals how far Ottawa is leaning on Europe while trade with the US is strained.",
-    "Next week is busy. The Bank of Canada announces its rate decision on Wednesday, December 9; markets on Friday saw a hike from 2.5% as very likely.[^6] CTV, citing unnamed sources, reports that the government will also release a new foreign policy next week, following the national security strategy it published in October.[^5] Higher interest rates raise the cost of loans, including car loans and mortgages."
+    "Interest rates: the Bank of Canada announces its decision on Wednesday, December 9. In a Reuters poll, 24 of 30 economists expect a quarter-point rise to 2.75%, which would be the second hike in a row after October.[^2] Inflation was 3.1% in October, just above the bank's 1% to 3% target range, pushed up by energy prices linked to the war with Iran.[^2] About half the economists expect at least one more hike in the first half of 2027.[^2] What it means for an Ontario family: higher rates make mortgages, car loans and lines of credit more expensive. Toronto-area home sales fell in November by the most in 10 months.[^2]",
+    "India: Prime Minister Narendra Modi is due in Toronto on December 11 and Ottawa on December 12, his first bilateral visit to Canada in more than a decade.[^1] Two sources told Reuters that Prime Minister Mark Carney is likely to attend a large rally for Modi at a Toronto stadium; Carney's office would not comment.[^1] The two leaders hope to finish talks on a trade deal that could double trade between the countries within four years.[^1] Background: relations broke down after Ottawa said in 2023 it had evidence linking Indian agents to the killing of Sikh activist Hardeep Singh Nijjar in British Columbia; India denies this.[^1] Sikh groups plan protests starting December 11.[^1]",
+    "Remembrance: Sunday, December 6, marked 37 years since 14 women were murdered at Polytechnique Montréal. In a statement, Carney said nearly 150 women and girls were killed by gender-based violence in Canada last year, and pointed to a law passed in June that makes coercive control in relationships a crime.[^3]"
   ],
-  "differences": null,
+  "differences": "On Modi's visit, the government sees a chance to rebuild trade with a fast-growing economy.[^1] Sikh activists and other critics say Ottawa is setting aside unresolved allegations that India targeted people in Canada, including the Nijjar killing; India denies those allegations.[^1]",
   "reads": [
     {
-      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
-      "outlet": "Euronews",
-      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
+      "title": "Carney plans to attend Modi rally in Toronto, sources say",
+      "outlet": "MarketScreener (Reuters)",
+      "url": "https://www.marketscreener.com/news/carney-plans-to-attend-modi-rally-in-toronto-sources-say-ce7851d2d088f02c",
       "kind": "news",
-      "summary": "Why a European prize went to a Canadian prime minister, and what the Canada-EU partnership agreed in October covers."
-    },
-    {
-      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-      "outlet": "ABC News (AP)",
-      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-      "kind": "news",
-      "summary": "AP's account of the attack on Barrick's Reko Diq project, who claimed it, and what it means for the mine."
+      "summary": "What is planned for Modi's Toronto and Ottawa visit, what trade deal is on the table, and why some Sikh groups are protesting."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Arab News Pakistan",
-      "title": "Barrick suspends Pakistan gold-copper mine operations after attack kills eight",
-      "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148",
+      "outlet": "MarketScreener (Reuters)",
+      "title": "Carney plans to attend Modi rally in Toronto, sources say",
+      "url": "https://www.marketscreener.com/news/carney-plans-to-attend-modi-rally-in-toronto-sources-say-ce7851d2d088f02c",
       "date": "2026-12-06",
-      "singleSource": false
+      "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "ABC News (AP)",
-      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-      "date": "2026-12-06",
+      "outlet": "Kitco News (Reuters)",
+      "title": "Bank of Canada to raise interest rates on December 9 and again next year",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year",
+      "date": "2026-12-04",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Euronews",
-      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
-      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "CTV News",
-      "title": "Canadian PM Carney to be awarded Charlemagne Prize",
-      "url": "https://www.ctvnews.ca/politics/article/canadian-pm-carney-to-be-awarded-charlemagne-prize/",
-      "date": "2026-12-05",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "CTV News",
-      "title": "Canada to unveil new foreign policy next week: sources",
-      "url": "https://www.ctvnews.ca/politics/article/canada-to-unveil-new-foreign-policy-next-week-sources/",
-      "date": "2026-12-04",
-      "singleSource": true
-    },
-    {
-      "id": 6,
-      "outlet": "CP24 (The Canadian Press)",
-      "title": "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
-      "url": "https://www.cp24.com/news/canada/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
-      "date": "2026-12-04",
+      "outlet": "Prime Minister of Canada",
+      "title": "Statement by Prime Minister Carney on the National Day of Remembrance and Action on Violence Against Women",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/06/statement-prime-minister-carney-national-day-remembrance-and-action",
+      "date": "2026-12-06",
       "singleSource": false
     }
   ]
