@@ -1,286 +1,280 @@
 {
-  "date": "2026-12-07",
-  "summary": "Israel's Eisenkot says he has a government, Israel kills Hamas's military chief, US admits friendly fire near Hormuz, Gambia re-elects Barrow, and satellites show CO2 surging.",
+  "date": "2026-12-08",
+  "summary": "The UN asks for $37 billion in aid, Trump ties a shutdown to troops and Ukraine, a Houthi drone hits Riyadh, Turkish Cypriots vote for change, Tesla and SpaceX call off a merger, and the EU eases car rules.",
   "topics": [
     {
-      "id": "eisenkot-forms-minority-government",
-      "heading": "Eisenkot tells Israel's president he has formed a minority government",
-      "date": "2026-12-06",
-      "status": "developing",
-      "summary": "With under three hours left on his deadline, Gadi Eisenkot told President Herzog he has formed a government of 47 lawmakers, short of a 61-seat majority. He hopes outside votes from Arab parties will carry a confidence vote that would end Netanyahu's time as prime minister.[^1][^2]",
+      "id": "un-37-billion-aid-appeal-2027",
+      "heading": "UN asks for $37 billion to help 148 million people in 2027",
+      "date": "2026-12-07",
+      "status": "confirmed",
+      "summary": "The UN and partner groups launched their yearly aid appeal, asking for $37 billion, $4 billion more than for 2026. Donors covered only about 46% of this year's appeal, and the UN says 31 million people in severe need got no help.[^1][^2]",
       "lead": {
-        "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
-        "date": "2026-12-06"
+        "title": "Humanitarians seek $37 billion for aid operations in 2027",
+        "outlet": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1168943",
+        "date": "2026-12-07"
       },
       "alsoReported": [
         {
-          "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-          "outlet": "TIME",
-          "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu"
+          "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+          "outlet": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino"
         }
       ],
-      "eventId": "gaza",
+      "eventId": null,
       "article": [
-        "On Sunday evening, Gadi Eisenkot, a former army chief who leads the centre-right Yashar party, told President Isaac Herzog that he had formed Israel's next government, less than three hours before his mandate ran out.[^1][^2] His bloc holds 47 of the Knesset's 120 seats, well short of the 61 needed for a majority, so it would be a minority government.[^2]",
-        "To take office it must win a confidence vote, which needs more yes votes than no votes. Once the Knesset speaker formally notifies lawmakers, there are seven days to hold that vote.[^1][^2] Eisenkot is counting on outside support from Ra'am, an Arab Muslim party, and if needed the Arab-majority Joint List, which together hold 19 seats. They would vote for the government without joining it.[^1][^2]",
-        "Background: talks with the ultra-Orthodox party United Torah Judaism broke down over terms for military service by ultra-Orthodox men. UTJ's leader reportedly said his party would vote against a minority government if the vote came before a deal.[^1] Two of Eisenkot's own lawmakers reportedly object to relying on Arab parties, so the margin may be thin.[^1]",
-        "Netanyahu's Likud party called the plan a partnership with \"supporters of terrorism\" and vowed to bring it down; Netanyahu posted, \"We don't resign, we fight.\"[^1][^2] Eisenkot says it is a \"time of emergency\" and that he will keep trying to widen the coalition, including with Likud.[^1]",
-        "Why it matters: Eisenkot has backed the US plan for a technocratic Palestinian administration in Gaza and, according to TIME, sees no immediate need to resume US-Israeli strikes on Iran.[^2] My read: the vote is close, and a failed vote would likely push Israel toward another election.[^2]"
+        "On Monday in Geneva, the UN and its partners launched the Global Humanitarian Overview, the yearly appeal that sets out how much money aid agencies need. They are asking for $37 billion for 2027, $4 billion more than for 2026, to reach 148 million people in 41 countries.[^1][^2]",
+        "The largest requests are $4.6 billion for about 3 million Palestinians in Gaza and the West Bank, $3.3 billion for Sudan, $2.9 billion for Syria and $2.7 billion for Ukraine.[^1] Al Jazeera reports that the UN expects 234 million people to need emergency aid next year, so even a fully funded appeal would target far fewer people than are in need.[^2]",
+        "Background: aid budgets have shrunk over the past two years. Donors have paid about 46% of the 2026 appeal.[^2] This year aid groups reached 95 million people, but the UN says funding gaps and blocked access left 31 million people in severe need without help.[^1][^2]",
+        "Why the ask is higher: the UN points to Ebola spreading in Congo, where officials report more than 6,000 deaths, a strong El Niño that could bring drought and hunger (for example in Mozambique), and higher food and fuel prices linked partly to the war with Iran.[^2] UN aid chief Tom Fletcher urged donors to give \"fully, flexibly and fast\" and wrote that needs that are not met \"do not just disappear\".[^1][^2]",
+        "What next: the appeal is a request, not a budget, and how much arrives depends on donor governments. My read: with many rich countries spending more on defence and less on aid, agencies will probably have to choose again who gets help first."
       ],
-      "differences": "Likud says relying on Arab parties' votes makes the government dependent on \"supporters of terrorism\".[^1] Eisenkot says the country needs a government in an emergency and that talks to broaden it will continue.[^1] Some members of his own party are reported to share Likud's unease.[^1]"
+      "differences": null
     },
     {
-      "id": "hamas-military-chief-killed",
-      "heading": "Israel says it killed the head of Hamas's armed wing in a Gaza City strike",
+      "id": "trump-shutdown-threat-troops-ukraine",
+      "heading": "Trump says a shutdown would force troop pullbacks and end aid to Ukraine",
+      "date": "2026-12-07",
+      "status": "developing",
+      "summary": "With US government funding due to run out on Friday, Trump wrote that a shutdown would force him to move troops out of Asia and Europe and stop foreign aid, including to Ukraine. Senators are discussing a measure to cut off money for military action against Iran.[^3][^4]",
+      "lead": {
+        "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+        "date": "2026-12-07"
+      },
+      "alsoReported": [
+        {
+          "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+          "outlet": "CTV News (CNN)",
+          "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "Congress must pass a funding law by Friday, December 11, or much of the US government shuts down.[^3] On Monday, President Trump wrote on Truth Social that if Democrats force a shutdown, \"we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO)\" and would not be able to give any more foreign aid, \"including to Ukraine\".[^3][^4] He also threatened Africa deployments, according to CNN.[^4]",
+        "What the fight is about: in the Senate, Republicans and Democrats are discussing an amendment that would block funding for \"any military operation or activity\" against Iran unless Congress approves it.[^3] Senator Tammy Duckworth, one of its sponsors, says she does not want a shutdown and that Republicans control whether it passes. Senate Majority Leader John Thune says Republicans are looking at the idea.[^3]",
+        "Background: in the US system, the president runs the military, but Congress decides how money is spent. A shutdown happens when Congress and the president fail to agree on a spending law; a 43-day shutdown began in October 2025.[^3] Democrats won both houses in November and take control on January 3, so this is the last budget fight before power shifts.[^3]",
+        "Why it matters: allies in Europe and Asia, and Ukraine in particular, rely on US troops and weapons. Threats like this add uncertainty a week before EU leaders meet on Ukraine funding. My read: such threats are often used as bargaining pressure, and the most likely outcome is a short-term funding deal, but the Iran question makes this round harder than usual."
+      ],
+      "differences": "Trump presents the shutdown as something Democrats would cause and says it would force cuts abroad.[^3][^4] Democrats such as Duckworth say they do not want a shutdown but want Congress to have a say over the war with Iran, and that Republicans control the outcome.[^3]"
+    },
+    {
+      "id": "houthi-drone-hits-riyadh-tower",
+      "heading": "A Houthi drone hits a landmark Riyadh tower after Saudi strikes on Yemen's capital",
       "date": "2026-12-06",
       "status": "confirmed",
-      "summary": "An Israeli strike on a Gaza City apartment building killed Nafez Sabih, Israel says, about six months after he took over Hamas's armed wing. Hamas named three commanders who died, and a Hamas official said Sabih was killed too.[^3][^4]",
+      "summary": "Yemen's Houthi movement struck Riyadh's Faisaliah Tower with a drone, causing limited damage and no injuries, Saudi officials say. The Houthis called it revenge for Saudi-led strikes on Sanaa, as the war between them heats up again.[^5][^6]",
       "lead": {
-        "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-        "outlet": "PBS News (AP)",
-        "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+        "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
+        "outlet": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/",
         "date": "2026-12-06"
       },
       "alsoReported": [
         {
-          "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
-          "outlet": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
-        }
-      ],
-      "eventId": "gaza",
-      "article": [
-        "Before dawn on Sunday, an Israeli airstrike hit an apartment building in Gaza City. Israel says it killed Nafez Sabih (also spelled Sobaih), who had led Hamas's military wing for about six months.[^3][^4] Hamas named three of its commanders who died, and senior Hamas official Bassem Naim said Sabih was killed with them.[^3][^4] Shifa Hospital officials said six people were killed and eight wounded; Palestinian media reported a six-year-old child among the dead.[^3][^4]",
-        "Sabih took the post after his two predecessors were killed by Israel within two weeks in May.[^3] Israel's military said his command was \"an obstacle\" to Hamas disarming and that the group was rebuilding its forces.[^4]",
-        "Background: the US-brokered ceasefire of October 2025 ended the heaviest fighting, but Israel has kept up near-daily strikes on what it calls militant targets. Each side accuses the other of breaking the terms, especially over Hamas disarming in step with Israeli troops pulling back.[^3] The Gaza Health Ministry says more than 74,800 people have been killed in the war, including over 1,700 since the ceasefire; it does not separate civilians from fighters.[^3]",
-        "What next: Nickolay Mladenov, who leads the US-created Board of Peace, said a foreign stabilisation force should enter Gaza in the next month or two and that a vetted Palestinian police force should soon begin training in Egypt.[^3] Earlier in the week he urged Israel to stop its daily strikes and said Hamas had not ended all military activity.[^4] My read: killing senior commanders may weaken Hamas, but it also makes a negotiated handover of weapons harder to arrange."
-      ],
-      "differences": "The death toll differs: Shifa Hospital officials told AP six were killed, while Palestinian media cited by The Times of Israel said at least four.[^3][^4] Israel says the strike is allowed under the ceasefire because the targets posed a threat; the Board of Peace envoy has asked Israel to stop daily strikes.[^4]"
-    },
-    {
-      "id": "us-confirms-f16-friendly-fire-tanker-disabled",
-      "heading": "US says its F-16 near Hormuz was hit by a US jet; another tanker is disabled",
-      "date": "2026-12-06",
-      "status": "developing",
-      "summary": "US Central Command says a first review found the F-16 lost on Friday was hit through \"incorrect targeting\" by another US aircraft. The same day, a US aircraft disabled a tanker trying to slip the blockade of Iran, and shipping attacks kept rising.[^5][^6][^7]",
-      "lead": {
-        "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
-        "outlet": "Stars and Stripes",
-        "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html",
-        "date": "2026-12-06"
-      },
-      "alsoReported": [
-        {
-          "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
-          "outlet": "Times of Defence",
-          "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/"
-        },
-        {
-          "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "On Sunday, US Central Command (CENTCOM) said a preliminary assessment found that the F-16 whose pilot ejected near the Strait of Hormuz on Friday was brought down by \"incorrect targeting by another U.S. aircraft\", in other words, by friendly fire.[^6][^7] The pilot is in good condition, and a full investigation continues.[^7] Iran's military had already said another US jet fired the missile.[^6]",
-        "The same day, CENTCOM said a US aircraft struck the Angola-flagged tanker Fogas in the Gulf of Oman after its crew repeatedly ignored orders while trying to get past the US naval blockade of Iran. It reported no crew injuries.[^5] CENTCOM says that since July it has turned back 166 commercial ships and disabled seven.[^5]",
-        "Ships are also being hit from the other side. The UK's maritime security agency, UKMTO, reported a tanker struck by an unknown projectile while anchored off Khor Fakkan in the UAE, and an incident involving military forces near an LPG tanker off Sohar, Oman. It counts six tanker incidents in the region since Friday, five of them attacks.[^7]",
-        "Background: the US and Iran have been at war since February 28. The US blockades Iranian shipping, while Iran says ships need its permission to cross the strait, which carries a large share of the world's oil and gas.",
-        "What next: Iran's foreign minister, Abbas Araghchi, said on Monday that \"the ball is entirely in the Americans' court\" on reopening safe shipping; he said there is no trust, but diplomacy is not closed.[^7] My read: with incidents rising on both sides, the risk of a mistake that widens the war is growing even as both governments say they are open to talks."
+        "On Sunday a drone struck the Faisaliah Tower, a 267-metre office, shopping and hotel complex that is one of the best-known buildings in Saudi Arabia's capital.[^5] A Reuters reporter saw a drone fly low over Riyadh before exploding against the tower.[^6] Saudi civil defence and the Saudi-led coalition say damage was limited and no one was hurt.[^5][^6]",
+        "The Houthis, the armed movement that controls Yemen's capital Sanaa and much of the north, said the attack answered Saudi \"aggression\" against Sanaa.[^6] The day before, the coalition had told civilians to leave a fuel depot in Sanaa and announced a \"decisive military response\"; it says it hit a missile launch platform, while Houthi-run media said the fuel depot was struck.[^5][^6] Three days earlier, debris from a Houthi missile injured four people at another Riyadh tower.[^5]",
+        "Background: Saudi Arabia entered Yemen's civil war in 2015 on the side of the internationally recognised government. A 2022 UN-brokered truce held until this year, when fighting resumed; since September the Houthis have taken ground on the Red Sea coast and fired at Saudi airports, oil sites and cities.[^5][^6]",
+        "Saudi envoy Manal Radwan said Houthi strength \"would not be as we see now\" without Iranian support. Iran's deputy foreign minister said the Houthis are \"not a puppet of anybody\".[^5] Gulf states condemned the attack as terrorism.[^6]",
+        "Why it matters: the Saudi-Houthi war is now tangled with the wider US-Iran war, where the IMO has counted at least 150 incidents involving merchant ships.[^12] A Houthi proposal to calm things has been sent to Oman, a regional mediator.[^5] My read: strikes on landmark buildings raise pressure on both sides, which can push toward talks or toward harder retaliation."
       ],
-      "differences": null
+      "differences": "Saudi Arabia says the Houthis could not strike this way without Iranian help; Iran says they act on their own.[^5] The two sides also describe the Sanaa strike differently: the coalition says it hit a missile launch platform, Houthi media say a fuel depot.[^5][^6]"
     },
     {
-      "id": "zaporizhzhia-strikes-blackout-warning",
-      "heading": "Russian strikes on Zaporizhzhia kill five as Zelenskyy warns of new blackout attacks",
+      "id": "northern-cyprus-ctp-wins-election",
+      "heading": "Turkish Cypriots elect a pro-reunification party, days before UN talks on Cyprus",
       "date": "2026-12-06",
       "status": "confirmed",
-      "summary": "Ukrainian officials say Russian strikes on the Zaporizhzhia region killed five people and injured 40 in a day, including people gathered at a city Christmas tree. Zelenskyy says Russia is preparing new attacks on power and transport.[^8][^9]",
+      "summary": "The centre-left CTP, which supports reuniting Cyprus, won 25 of 50 seats in the Turkish Cypriot north, one short of a majority. Its win comes days before a UN meeting in New York on restarting talks to end the island's division.[^7][^8]",
       "lead": {
-        "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
-        "outlet": "Euronews",
-        "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
-        "date": "2026-12-06"
+        "title": "North Cyprus pro-unification party wins most seats in election",
+        "outlet": "Arab News (AFP)",
+        "url": "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497",
+        "date": "2026-12-07"
       },
       "alsoReported": [
         {
-          "title": "Zelenskyy warns Russia is preparing new strikes on Ukraine's energy and logistics",
-          "outlet": "ZMINA",
-          "url": "https://zmina.info/en/news-en/zelenskyy-warns-russia-is-preparing-new-strikes-on-ukraines-energy-and-logistics/"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "Ukrainian authorities say Russian strikes killed five people and injured 40 in the Zaporizhzhia region in southeastern Ukraine over a day.[^8] The regional official Ivan Fedorov said Russian forces carried out 724 strikes on 57 towns and villages in 24 hours, using aircraft, drones and artillery.[^8]",
-        "In the city of Zaporizhzhia, Ukraine's emergency service said 24 people, including four children, were hurt in overnight strikes that destroyed apartments in a high-rise.[^8] Officials released a video of a drone hitting people near a Christmas tree in a city square; five were reported injured, two of them children.[^8]",
-        "President Volodymyr Zelenskyy called the attacks deliberate and cynical. He said Russia fired 123 drones and 25 cruise missiles, plus ballistic missiles, on Friday night, and that air defences stopped all the cruise missiles and most drones but ballistic missiles remain the hardest to stop.[^8] He asked partners for more interceptors for Ukraine's US-made Patriot systems.[^8]",
-        "Zelenskyy also warned that Russia is preparing new strikes on energy and transport to cause blackouts. He said that over the past week Russia used about 1,750 attack drones, more than 1,600 guided bombs and 82 missiles.[^9]",
-        "Why it matters: winter is when attacks on power plants hurt most, because people depend on electricity for heat. What happens next depends partly on whether Ukraine's partners send more air-defence missiles and on EU leaders' meeting on Dec 17-18."
-      ],
-      "differences": null
-    },
-    {
-      "id": "gambia-barrow-third-term",
-      "heading": "Gambia's Barrow wins a third term with 39% as the opposition splits",
-      "date": "2026-12-06",
-      "status": "confirmed",
-      "summary": "Provisional results give President Adama Barrow about 39% of the vote, ahead of former vice-president Ousainou Darboe with more than 34%. Gambia elects its president by simple plurality, so a split opposition helped him.[^10][^11]",
-      "lead": {
-        "title": "Gambia's Barrow wins election for third term, provisional results show",
-        "outlet": "TimesLIVE (Reuters)",
-        "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/",
-        "date": "2026-12-06"
-      },
-      "alsoReported": [
-        {
-          "title": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term",
-          "outlet": "African Arguments",
-          "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/"
+          "title": "CTP largest party, falls one short of majority in Turkish Cypriot legislative election",
+          "outlet": "Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election"
         }
       ],
       "eventId": null,
       "article": [
-        "Gambia's election commission says provisional results show President Adama Barrow winning a third term, with about 39% of the vote in Saturday's election. His main rival, former vice-president Ousainou Darboe, received more than 34%.[^10] The commission called the vote peaceful and orderly. If confirmed, Barrow would serve until 2032.[^10]",
-        "Background: Gambia is a small West African country of about 2.5 million people. In 2016 Barrow, a former property developer, surprised many by defeating Yahya Jammeh, who had ruled for 22 years and whose government was accused of serious abuses.[^10][^11] Barrow had promised a three-year transition, but he served two full terms and ran again.[^10]",
-        "How he won with under 40%: the winner only needs the most votes, not a majority, and the opposition was split among several rival groups and candidates.[^11] Before the vote, analysts said anger was high over a 2026 electricity crisis that led to protests, rising prices and a lack of jobs, which many link to young people migrating to Europe.[^10][^11]",
-        "Why it matters: the constitution, written under Jammeh in 1997, still has no presidential term limit, after two attempts at reform failed.[^11] Barrow told Reuters he would try again to add a limit if re-elected; opponents say he made the same promise before.[^10] My read: this is a test of whether a country that escaped one long-serving ruler can set rules that stop another."
+        "On Sunday, voters in the Turkish Cypriot north of Cyprus gave the centre-left Republican Turkish Party (CTP) about 40% of the vote and 25 of 50 seats, one short of a majority.[^7][^8] The nationalist National Unity Party (UBP), in power since 2019, fell to 18 seats, and its leader conceded.[^8] The CTP is expected to lead the next government, either with the smaller centre-left TDP or on its own.[^8]",
+        "Background: Cyprus has been divided since 1974, when Turkey invaded the north after a coup backed by Greece's then military government that aimed to unite the island with Greece.[^7] The north declared itself a state in 1983, but only Turkey recognises it. The Greek Cypriot south is the internationally recognised Republic of Cyprus and an EU member.[^7] The last big round of peace talks collapsed in 2017.[^7]",
+        "Why it matters: the outgoing government backed Ankara's call for two separate states. The CTP, like President Tufan Erhurman (its former leader, elected last year), supports reuniting the island and wants talks with Greek Cypriots.[^7] With both the presidency and parliament now in pro-unification hands, Erhurman may have a stronger hand.[^7]",
+        "What next: UN Secretary-General António Guterres is due to meet Erhurman and Greek Cypriot President Nikos Christodoulides in New York on December 10.[^7] Turkey's foreign ministry said it hoped the result would benefit the north and promised close cooperation.[^7] My read: the vote opens a door, but a deal still depends on Turkey, Greece and the two communities agreeing on hard questions like troops and property."
       ],
       "differences": null
     },
     {
-      "id": "el-nino-co2-rising-fast",
-      "heading": "Satellites show CO2 rising almost twice as fast as usual during a strong El Niño",
-      "date": "2026-12-06",
+      "id": "tesla-spacex-end-merger-talks",
+      "heading": "Tesla and SpaceX call off what would have been the largest merger ever",
+      "date": "2026-12-07",
       "status": "confirmed",
-      "summary": "NASA and Caltech scientists say satellite data show carbon dioxide building up in the air at nearly double the past decade's average rate since September, as El Niño drought and fires weaken forests' ability to absorb carbon.[^12]",
+      "summary": "Tesla said in a filing that its committee and SpaceX's could not agree on terms, especially price, and talks are over. Tesla shares fell about 11% on the day.[^9][^10]",
       "lead": {
-        "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
-        "outlet": "Caltech News",
-        "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
-        "date": "2026-12-06"
+        "title": "Tesla, SpaceX end merger talks after failing to agree on price",
+        "outlet": "American Press (AP)",
+        "url": "https://americanpress.com/2026/12/07/tesla-spacex-end-merger-talks-after-failing-to-agree-on-price/",
+        "date": "2026-12-07"
+      },
+      "alsoReported": [
+        {
+          "title": "Tesla and SpaceX call off merger talks",
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "On Monday, Tesla said in a filing with US regulators that the special committees set up by Tesla's and SpaceX's boards \"have been unable to reach agreement on the terms\", including how to value the companies, and that talks have ended.[^9][^10] Tesla's shares fell about 11% by early afternoon, the AP reported.[^9]",
+        "Background: Elon Musk runs both companies. He owns about 19% of Tesla and about 48% of SpaceX, with majority voting control there.[^9] Because he would sit on both sides of the deal, each board formed a committee of independent directors to negotiate, and Musk stepped back from the talks.[^9][^10] The deal would have been the largest corporate merger on record.[^9][^10]",
+        "Why it was hard: investors value Tesla at about 400 times its expected earnings next year, against about 17 for the average large US company, the AP reports. One analyst said Tesla wanted a price SpaceX's side \"clearly could not get\" to.[^9] Musk had argued the two companies belong together because both rely more and more on AI; they already work together on AI chips.[^9]",
+        "What next: Tesla goes on alone. Musk says its future depends more on robotaxis and Optimus humanoid robots than on car sales, but it is unclear how soon those will make money.[^9] My read: this shows that even in an AI boom, someone has to agree on what a company is actually worth."
+      ],
+      "differences": null
+    },
+    {
+      "id": "eu-softens-2035-car-emissions-rule",
+      "heading": "EU countries move to let petrol cars stay on sale after 2035 without offsets",
+      "date": "2026-12-07",
+      "status": "developing",
+      "summary": "A compromise drafted by Ireland, which chairs EU ministers' meetings, keeps a 90% cut in new-car CO2 by 2035 but drops the rule that carmakers make up the last 10%. Some countries and green groups warn it could slow the shift to electric cars.[^11]",
+      "lead": {
+        "title": "EU moves to water down car emissions rules after Franco-German push",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
+        "date": "2026-12-07"
       },
       "alsoReported": [],
       "eventId": null,
       "article": [
-        "Scientists at NASA's Jet Propulsion Laboratory and Caltech say satellite data show carbon dioxide (CO2) building up in the atmosphere much faster than usual since May 2026. By September the monthly rate of increase was nearly double the average of the past decade, and it stayed that high in October.[^12] One of the scientists, Sudhanshu Pandey, said they had never seen such a rapid rise in four decades of El Niños.[^12]",
-        "El Niño is a natural pattern in which the tropical Pacific warms; this year it was about 3°C above normal from August to October.[^12] It shifts rain away from places like Indonesia. The researchers found plant growth there, measured by a faint glow plants give off during photosynthesis, about 17% weaker than normal, and satellites detected smoke from forest and peat fires.[^12]",
-        "Why it matters: land and oceans usually soak up roughly half of the CO2 that humans emit. When drought slows plant growth, warm soils release carbon faster and fires burn, more of our emissions stay in the air and add to warming.[^12] This is an early result covering only a few months, and some of the figures are regional, so it is not yet a long-term trend.[^12]",
-        "What next: NOAA expects the El Niño to stay strong through early 2027.[^12] The scientists say grasslands should regrow quickly once rain returns, but forests may take decades, and carbon released from peat had been stored for centuries.[^12] My read: this is a reminder that nature's help in slowing warming is not guaranteed and can weaken just when it is needed."
+        "In 2023 the EU agreed that from 2035 new cars and vans would have to produce zero CO2 from their exhaust, which in practice meant only electric or hydrogen cars could be sold. Last December the European Commission proposed softening that to a 90% cut, with carmakers making up the remaining 10% through renewable fuels and low-carbon EU-made steel.[^11]",
+        "A new compromise text from Ireland, which currently chairs meetings of EU governments, keeps the 90% target but drops the duty to make up the rest. That means petrol and diesel cars could still be sold after 2035 without offsets. It also adds a category for cars running only on approved renewable fuels and incentives for EVs built in Europe.[^11] France and Germany asked for this in October, as European carmakers face Chinese competition and plant closures.[^11]",
+        "Who disagrees: Denmark, Sweden, Spain, the Netherlands, Luxembourg and Portugal have warned against weakening the rules further, saying it could hurt investment in EVs and prolong dependence on oil.[^11] The green group Transport & Environment called it a \"historic mistake\". The Irish presidency says the industry \"urgently\" needs flexibility while keeping climate goals.[^11]",
+        "What next: EU ambassadors are asked to back the text this week, with a possible preliminary deal at a meeting of environment ministers on December 11. The European Parliament then has to negotiate the final law.[^11] My read: the question is whether flexibility helps Europe's car industry survive or delays changes that competitors like China are already making."
       ],
-      "differences": null
+      "differences": "Supporters, led by France and Germany, say carmakers need flexibility to survive competition and job losses.[^11] Opponents, including six EU governments and environmental groups, say it weakens investment in electric cars and keeps Europe dependent on imported oil.[^11]"
     }
   ],
   "question": {
-    "type": "other-side",
-    "text": "Likud says a government that depends on votes from Arab parties cannot be trusted with Israel's security. How might an Arab citizen of Israel who voted for Ra'am hear that argument, and what would each side need to see to trust the other a little more?"
+    "type": "second-order",
+    "text": "Trump says a US shutdown would force troops home from Europe and Asia, while EU countries relax rules to help their carmakers. If allies come to see US support as less certain, what might they start doing differently over the next ten years, and who would that help or hurt?"
   },
   "read": {
-    "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
-    "outlet": "Caltech News",
-    "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
-    "kind": "news",
+    "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+    "kind": "analysis",
     "minutes": 7,
-    "summary": "A clear explanation from the scientists themselves of how a strong El Niño, drought and fires are weakening nature's ability to soak up carbon, and what the satellites measure."
+    "summary": "A clear question-and-answer explainer on why attacks on ships near Hormuz are rising, what Iran and the US each want, and what analysts expect to happen next."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "The Times of Israel",
-      "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
-      "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
-      "date": "2026-12-06",
+      "outlet": "UN News",
+      "title": "Humanitarians seek $37 billion for aid operations in 2027",
+      "url": "https://news.un.org/en/story/2026/12/1168943",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "TIME",
-      "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-      "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu",
-      "date": "2026-12-06",
+      "outlet": "Al Jazeera",
+      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+      "url": "https://aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "PBS News (AP)",
-      "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-      "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
-      "date": "2026-12-06",
+      "outlet": "Al Jazeera",
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "The Times of Israel",
-      "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
-      "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
-      "date": "2026-12-06",
+      "outlet": "CTV News (CNN)",
+      "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+      "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Stars and Stripes",
-      "title": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
-      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html",
+      "outlet": "The Times of Israel",
+      "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
+      "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/",
       "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Times of Defence",
-      "title": "CENTCOM Preliminary Assessment Confirms U.S. Air Force F-16 Downed Near Strait of Hormuz Was Hit by Friendly Fire",
-      "url": "https://www.timesofdefence.com.tr/centcom-preliminary-assessment-confirms-u-s-air-force-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
-      "date": "2026-12-07",
+      "outlet": "Al Jazeera",
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "ABC News",
-      "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+      "outlet": "Arab News (AFP)",
+      "title": "North Cyprus pro-unification party wins most seats in election",
+      "url": "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497",
       "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Euronews",
-      "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
-      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+      "outlet": "Cyprus Mail",
+      "title": "CTP largest party, falls one short of majority in Turkish Cypriot legislative election",
+      "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election",
       "date": "2026-12-06",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "ZMINA",
-      "title": "Zelenskyy warns Russia is preparing new strikes on Ukraine's energy and logistics",
-      "url": "https://zmina.info/en/news-en/zelenskyy-warns-russia-is-preparing-new-strikes-on-ukraines-energy-and-logistics/",
-      "date": "2026-12-06",
-      "singleSource": true
+      "outlet": "American Press (AP)",
+      "title": "Tesla, SpaceX end merger talks after failing to agree on price",
+      "url": "https://americanpress.com/2026/12/07/tesla-spacex-end-merger-talks-after-failing-to-agree-on-price/",
+      "date": "2026-12-07",
+      "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "TimesLIVE (Reuters)",
-      "title": "Gambia's Barrow wins election for third term, provisional results show",
-      "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/",
-      "date": "2026-12-06",
+      "outlet": "Yahoo Finance",
+      "title": "Tesla and SpaceX call off merger talks",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "African Arguments",
-      "title": "Discontent Runs High, but The Gambia's Election May Still Give Barrow a Third Term",
-      "url": "https://africanarguments.org/2026/12/discontent-runs-high-but-the-gambias-election-may-still-give-barrow-a-third-term/",
-      "date": "2026-12-02",
-      "singleSource": false
+      "outlet": "Euronews",
+      "title": "EU moves to water down car emissions rules after Franco-German push",
+      "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
+      "date": "2026-12-07",
+      "singleSource": true
     },
     {
       "id": 12,
-      "outlet": "Caltech News",
-      "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
-      "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
-      "date": "2026-12-06",
+      "outlet": "Al Jazeera",
+      "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+      "date": "2026-12-04",
       "singleSource": true
     }
   ]

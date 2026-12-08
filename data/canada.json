@@ -1,45 +1,61 @@
 {
-  "date": "2026-12-07",
-  "summary": "A week of big decisions: the Bank of Canada is expected to raise rates on Wednesday, and India's Modi makes his first visit in over a decade, with Carney likely at a Toronto rally.",
+  "date": "2026-12-08",
+  "summary": "Liberals take two seats from the Conservatives and the Bloc in Monday's byelections, the NDP wins a surprise in Montreal, and the Bank of Canada is expected to raise rates on Wednesday.",
   "body": [
-    "Interest rates: the Bank of Canada announces its decision on Wednesday, December 9. In a Reuters poll, 24 of 30 economists expect a quarter-point rise to 2.75%, which would be the second hike in a row after October.[^2] Inflation was 3.1% in October, just above the bank's 1% to 3% target range, pushed up by energy prices linked to the war with Iran.[^2] About half the economists expect at least one more hike in the first half of 2027.[^2] What it means for an Ontario family: higher rates make mortgages, car loans and lines of credit more expensive. Toronto-area home sales fell in November by the most in 10 months.[^2]",
-    "India: Prime Minister Narendra Modi is due in Toronto on December 11 and Ottawa on December 12, his first bilateral visit to Canada in more than a decade.[^1] Two sources told Reuters that Prime Minister Mark Carney is likely to attend a large rally for Modi at a Toronto stadium; Carney's office would not comment.[^1] The two leaders hope to finish talks on a trade deal that could double trade between the countries within four years.[^1] Background: relations broke down after Ottawa said in 2023 it had evidence linking Indian agents to the killing of Sikh activist Hardeep Singh Nijjar in British Columbia; India denies this.[^1] Sikh groups plan protests starting December 11.[^1]",
-    "Remembrance: Sunday, December 6, marked 37 years since 14 women were murdered at Polytechnique Montréal. In a statement, Carney said nearly 150 women and girls were killed by gender-based violence in Canada last year, and pointed to a law passed in June that makes coercive control in relationships a crime.[^3]"
+    "Byelections: voters in six ridings elected new MPs on Monday. The Liberals took Brantford-Brant South in Ontario from the Conservatives, who had held it since 2008, and Saint-Hyacinthe-Bagot-Acton in Quebec from the Bloc Québécois.[^1][^2] The Liberals also kept Scarborough North in Toronto, where some polls stayed open late after Elections Canada declared an \"emergency situation\".[^1][^3] The NDP won Laurier-Sainte-Marie in Montreal, a seat the Liberals had held, and kept Rosemont-La Petite-Patrie; the Conservatives kept Yorkton-Melville in Saskatchewan, though with a smaller share of the vote than in 2025.[^1] Why it matters: byelections do not change who governs, but they are a test of party strength. The Brantford loss is a setback for Conservative Leader Pierre Poilievre, who picked the candidate without a local nomination vote.[^1][^3]",
+    "Interest rates: the Bank of Canada announces its decision on Wednesday, December 9. Most economists expect a quarter-point rise to 2.75%, the second hike in six weeks, after inflation reached 3.1% in October.[^4] Canada added 24,000 jobs in November, the first gain since July, and unemployment fell to 6.4%, though mostly because fewer people were looking for work.[^4] For a family, a hike would raise the big banks' prime rate to 4.95%, about $1,250 more a year on a $500,000 variable-rate mortgage.[^4]",
+    "Arctic and the North: Prime Minister Mark Carney met most premiers and Inuit leaders in Mississauga on Monday to talk about Arctic security, northern infrastructure, health care and food security. No major announcements came out of it, and Alberta, Saskatchewan, Quebec and Nova Scotia did not attend.[^5]"
   ],
-  "differences": "On Modi's visit, the government sees a chance to rebuild trade with a fast-growing economy.[^1] Sikh activists and other critics say Ottawa is setting aside unresolved allegations that India targeted people in Canada, including the Nijjar killing; India denies those allegations.[^1]",
+  "differences": null,
   "reads": [
     {
-      "title": "Carney plans to attend Modi rally in Toronto, sources say",
-      "outlet": "MarketScreener (Reuters)",
-      "url": "https://www.marketscreener.com/news/carney-plans-to-attend-modi-rally-in-toronto-sources-say-ce7851d2d088f02c",
+      "title": "Liberals take seats from Tories, Bloc, but lose one to NDP in byelections",
+      "outlet": "The Chronicle-Journal (Canadian Press)",
+      "url": "https://www.chroniclejournal.com/news/national/liberals-take-seats-from-tories-bloc-but-lose-one-to-ndp-in-byelections/article_f523f2bf-1013-534a-b668-4391f1280469.html",
       "kind": "news",
-      "summary": "What is planned for Modi's Toronto and Ottawa visit, what trade deal is on the table, and why some Sikh groups are protesting."
+      "summary": "A riding-by-riding look at Monday's six byelections: who won, what changed hands, and what the results suggest about each party."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "MarketScreener (Reuters)",
-      "title": "Carney plans to attend Modi rally in Toronto, sources say",
-      "url": "https://www.marketscreener.com/news/carney-plans-to-attend-modi-rally-in-toronto-sources-say-ce7851d2d088f02c",
-      "date": "2026-12-06",
-      "singleSource": true
+      "outlet": "The Chronicle-Journal (Canadian Press)",
+      "title": "Liberals take seats from Tories, Bloc, but lose one to NDP in byelections",
+      "url": "https://www.chroniclejournal.com/news/national/liberals-take-seats-from-tories-bloc-but-lose-one-to-ndp-in-byelections/article_f523f2bf-1013-534a-b668-4391f1280469.html",
+      "date": "2026-12-08",
+      "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Kitco News (Reuters)",
-      "title": "Bank of Canada to raise interest rates on December 9 and again next year",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year",
-      "date": "2026-12-04",
+      "outlet": "CTV News",
+      "title": "NDP score surprise wins, Conservative vote share drops and Liberals land mixed results in federal byelections",
+      "url": "https://www.ctvnews.ca/politics/article/ndp-score-surprise-wins-conservative-vote-share-drops-and-liberals-land-mixed-results-in-federal-byelections/",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Prime Minister of Canada",
-      "title": "Statement by Prime Minister Carney on the National Day of Remembrance and Action on Violence Against Women",
-      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/06/statement-prime-minister-carney-national-day-remembrance-and-action",
+      "outlet": "Global News (Canadian Press)",
+      "title": "Liberals takes seats from Conservatives, Bloc in hotly watched byelections",
+      "url": "https://globalnews.ca/news/12183250/byelections-2026-results/",
+      "date": "2026-12-07",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "The Hub",
+      "title": "Job gains of 24,000 bolster forecasts of a second Bank of Canada rate hike",
+      "url": "https://thehub.ca/2026/12/06/job-gains-of-24000-bolster-forecasts-of-a-second-bank-of-canada-rate-hike/",
       "date": "2026-12-06",
       "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "BNN Bloomberg (Canadian Press)",
+      "title": "Trade, major projects in focus as Carney meets with premiers",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/meeting-between-pm-premiers-and-inuit-leaders-billed-important-first-step-in-arctic-security-sovereignty/",
+      "date": "2026-12-08",
+      "singleSource": true
     }
   ]
 }

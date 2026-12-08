@@ -1,35 +1,68 @@
 {
-  "date": "2026-12-07",
-  "summary": "Seven in ten new cars sold in China in November ran on electricity, even as overall car sales fell sharply, and AI words dominate this year's list of Chinese buzzwords.",
+  "date": "2026-12-08",
+  "summary": "China sets out what every school student should know about AI, cracks down on AI-made short dramas, and two AI start-ups pause stock listings after a top official's fall.",
   "body": [
-    "Technology and daily life: new-energy vehicles (fully electric and plug-in hybrid cars) made up a record 70.2% of passenger cars sold to Chinese buyers in November, according to data from the China Passenger Car Association.[^1] But overall retail car sales fell 24% from a year earlier to about 1.69 million, and sales of new-energy vehicles also fell 10%; it is petrol cars that are disappearing fastest, with production of conventional petrol cars down about half.[^1] The association says the industry has entered a \"competitive shakeout\" as demand stays weak.[^1] Why it matters: China is the world's biggest car market, so the shift to electric cars there shapes prices and battery technology for car buyers around the world (my read).",
-    "Language and AI: this year's list of top Chinese buzzwords, compiled since 2008 by the Shanghai language magazine Yaowen Jiaozi, is half about AI.[^2] The top word is ciyuan, meaning \"token\", the unit AI companies use to charge for their services.[^2] Others include \"one-person company\", for people running a business alone with AI tools, and \"hand-rubbed\", for work made without AI.[^2] The list also includes \"China haul\", for foreign visitors filling suitcases with Chinese goods.[^2] The magazine's editor said AI has become \"a default context\" for how people talk.[^2]"
+    "AI in school: China's Ministry of Education has issued an AI literacy framework for primary and secondary students.[^1][^2] Young pupils should learn that AI depends on data, can make mistakes, and that its answers need checking; junior high students build simple AI agents and learn about privacy and copyright; senior high students study algorithmic bias, information bubbles and deepfakes.[^1] The ministry says AI literacy should not become a subject learned by memorising, and schools should judge how well students ask questions and spot errors in AI output.[^1] Why it matters for a reader in Ontario: China is trying to make AI skills as basic as reading and maths for its next generation of workers (my read).",
+    "Short dramas: China's broadcasting regulator ordered platforms to cut \"vulgar\" and repetitive short dramas, the one- or two-minute episodic videos watched on phones, including stories built on tropes like the \"domineering boss\" and time travel.[^3][^4] It says more than 90% of the 490,000 short dramas released in the first nine months of 2026 were made with AI, up from 33,000 in all of 2025.[^3] The rules also call for stricter review of dramas for children and for short dramas to promote \"ideological guidance\", a sign that the state wants a say in what this huge new entertainment form says.[^3]",
+    "AI business and politics: two Shanghai AI start-ups backed by Tencent, StepFun and Infinigence, have paused plans to list shares in Hong Kong, Reuters reports, citing people familiar with the matter.[^5][^6] This followed the November 24 announcement that Shanghai's Communist Party chief, Chen Jining, who had made AI central to the city's economy, is under investigation for \"severe violations of discipline and law\".[^5] Analysts told Reuters that investigators usually review every big project linked to such an official; the companies did not comment.[^5]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "title": "China Issues AI Literacy Requirements for K-12 Students",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019346",
+      "url": "https://www.sixthtone.com/news/1019341",
       "kind": "news",
-      "summary": "A short, lively look at the words Chinese people used most this year, and what they say about how AI is changing everyday life and work."
+      "summary": "What Chinese students from primary school to senior high are now expected to learn about AI, and how schools are told to teach and assess it."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "ChinaEVHome",
-      "title": "China NEV Penetration Hits Record 70.2% in Nov Despite 24% Drop in Auto Retail",
-      "url": "https://chinaevhome.com/2026/12/04/china-nev-penetration-hits-record-70-2-in-nov-despite-24-drop-in-auto-retail/",
+      "outlet": "Sixth Tone",
+      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "url": "https://www.sixthtone.com/news/1019341",
+      "date": "2026-12-02",
+      "singleSource": false
+    },
+    {
+      "id": 2,
+      "outlet": "South China Morning Post",
+      "title": "Tech for good: China launches nationwide AI education campaign for schools",
+      "url": "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools",
+      "date": "2026-12-01",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "Sixth Tone",
+      "title": "China Tightens Short Drama Rules, Removing Thousands of Videos",
+      "url": "https://www.sixthtone.com/news/1019355",
+      "date": "2026-12-04",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "CTV News (AFP)",
+      "title": "China clamps down on vulgarity in booming microdrama sector",
+      "url": "https://www.ctvnews.ca/entertainment/article/china-clamps-down-on-vulgarity-in-booming-microdrama-sector/",
+      "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Business Standard (Reuters)",
+      "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-126120401455_1.html",
       "date": "2026-12-04",
       "singleSource": true
     },
     {
-      "id": 2,
-      "outlet": "Sixth Tone",
-      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
-      "url": "https://www.sixthtone.com/news/1019346",
-      "date": "2026-12-03",
+      "id": 6,
+      "outlet": "KFGO (Reuters)",
+      "title": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say",
+      "url": "https://kfgo.com/2026/12/04/exclusive-chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say/",
+      "date": "2026-12-04",
       "singleSource": true
     }
   ]
