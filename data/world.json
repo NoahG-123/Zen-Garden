@@ -1,281 +1,276 @@
 {
-  "date": "2026-12-08",
-  "summary": "The UN asks for $37 billion in aid, Trump ties a shutdown to troops and Ukraine, a Houthi drone hits Riyadh, Turkish Cypriots vote for change, Tesla and SpaceX call off a merger, and the EU eases car rules.",
+  "date": "2026-12-09",
+  "summary": "Germany's AfD takes a state premiership for the first time, Qatar blames Iran for an attack on its gas tanker, Pakistan strikes Afghanistan, the UN meets on water, and rates are set to rise.",
+  "question": {
+    "type": "how-do-we-know",
+    "text": "Pakistan and Afghanistan give very different accounts of the same air strike, and Qatar blames Iran for a ship hit by an \"unidentified object\". When governments disagree and no one shows evidence, what would you need to see before deciding which account to believe?"
+  },
+  "read": {
+    "title": "What does the election in Saxony-Anhalt mean?",
+    "outlet": "deutschland.de",
+    "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
+    "kind": "analysis",
+    "minutes": 6,
+    "summary": "A plain explainer, from a German government-backed site, on what a state premier controls, why the AfD is classed as extremist, and what voters in Saxony-Anhalt said mattered most."
+  },
+  "weeklyRead": null,
   "topics": [
     {
-      "id": "un-37-billion-aid-appeal-2027",
-      "heading": "UN asks for $37 billion to help 148 million people in 2027",
-      "date": "2026-12-07",
+      "id": "afd-wins-first-state-premiership",
+      "heading": "Germany's AfD wins control of a state government for the first time",
+      "date": "2026-12-08",
       "status": "confirmed",
-      "summary": "The UN and partner groups launched their yearly aid appeal, asking for $37 billion, $4 billion more than for 2026. Donors covered only about 46% of this year's appeal, and the UN says 31 million people in severe need got no help.[^1][^2]",
+      "summary": "Lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as state premier on Tuesday, the first time the party has led one of Germany's 16 states. The state branch is classed as right-wing extremist by the state's intelligence office, a label the party is fighting in court.[^1][^2]",
       "lead": {
-        "title": "Humanitarians seek $37 billion for aid operations in 2027",
-        "outlet": "UN News",
-        "url": "https://news.un.org/en/story/2026/12/1168943",
-        "date": "2026-12-07"
+        "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
+        "outlet": "CBS News",
+        "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+        "date": "2026-12-08"
       },
       "alsoReported": [
         {
-          "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
-          "outlet": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino"
+          "title": "What does the election in Saxony-Anhalt mean?",
+          "outlet": "deutschland.de",
+          "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
         }
       ],
       "eventId": null,
       "article": [
-        "On Monday in Geneva, the UN and its partners launched the Global Humanitarian Overview, the yearly appeal that sets out how much money aid agencies need. They are asking for $37 billion for 2027, $4 billion more than for 2026, to reach 148 million people in 41 countries.[^1][^2]",
-        "The largest requests are $4.6 billion for about 3 million Palestinians in Gaza and the West Bank, $3.3 billion for Sudan, $2.9 billion for Syria and $2.7 billion for Ukraine.[^1] Al Jazeera reports that the UN expects 234 million people to need emergency aid next year, so even a fully funded appeal would target far fewer people than are in need.[^2]",
-        "Background: aid budgets have shrunk over the past two years. Donors have paid about 46% of the 2026 appeal.[^2] This year aid groups reached 95 million people, but the UN says funding gaps and blocked access left 31 million people in severe need without help.[^1][^2]",
-        "Why the ask is higher: the UN points to Ebola spreading in Congo, where officials report more than 6,000 deaths, a strong El Niño that could bring drought and hunger (for example in Mozambique), and higher food and fuel prices linked partly to the war with Iran.[^2] UN aid chief Tom Fletcher urged donors to give \"fully, flexibly and fast\" and wrote that needs that are not met \"do not just disappear\".[^1][^2]",
-        "What next: the appeal is a request, not a budget, and how much arrives depends on donor governments. My read: with many rich countries spending more on defence and less on aid, agencies will probably have to choose again who gets help first."
+        "On Tuesday the state parliament of Saxony-Anhalt, in eastern Germany, elected Ulrich Siegmund, 36, of the Alternative for Germany (AfD) as minister-president, a job roughly like a Canadian premier. He fell one vote short in the first round and won 44 votes in the second, a majority of the 83-seat parliament and more than the AfD's own 39 seats.[^1][^2] The AfD called it \"historic\".[^1]",
+        "Background: in the September 6 state election the AfD won 43.8% of the vote, up from 20.8% in 2021, and 39 seats, just short of a majority. Chancellor Friedrich Merz's Christian Democrats (CDU) fell to 17.2%. Every other party had ruled out a coalition with the AfD, which campaigns for much stricter immigration rules and against federal climate and energy policy.[^1][^2]",
+        "The label matters. Since 2023 the state's Office for the Protection of the Constitution, Germany's domestic intelligence service, has classified the AfD's Saxony-Anhalt branch as a confirmed right-wing extremist group; the party rejects this and is challenging it in court. A federal court ruled in February that the national party could be watched as a suspected case but not yet given that label.[^2] No German state had been led by a party with that classification since 1945.[^2]",
+        "Why it matters: German states run schools, culture and policing, and apply immigration rules on the ground, so the AfD will now shape daily policy for about 2.1 million people.[^1][^2] Foreign and defence policy stay in Berlin. Nationally the AfD polls around 28%, and the other parties in the Bundestag still refuse to work with it.[^2] A survey cited by deutschland.de found economy and jobs, not migration, were voters' top worries in the state.[^2]",
+        "What next: no other party has agreed to govern with the AfD, though it has held talks with the smaller BSW party about cooperating on single projects.[^2] So passing laws will depend on finding votes beyond its own seats. My read: how this government works, and how Berlin responds, will be watched closely before other eastern states vote."
       ],
-      "differences": null
+      "differences": "The AfD calls the result a historic, democratic choice by voters.[^1] Germany's state intelligence office calls its local branch extremist, and the other parties have kept their pledge not to govern with it.[^2]"
     },
     {
-      "id": "trump-shutdown-threat-troops-ukraine",
-      "heading": "Trump says a shutdown would force troop pullbacks and end aid to Ukraine",
-      "date": "2026-12-07",
+      "id": "qatar-tanker-hit-in-gulf",
+      "heading": "Qatar blames Iran after its gas tanker is hit in the Gulf",
+      "date": "2026-12-08",
       "status": "developing",
-      "summary": "With US government funding due to run out on Friday, Trump wrote that a shutdown would force him to move troops out of Asia and Europe and stop foreign aid, including to Ukraine. Senators are discussing a measure to cut off money for military action against Iran.[^3][^4]",
+      "summary": "A Qatari liquefied natural gas (LNG) tanker, the Umm Slal, was damaged by an unidentified object in the Gulf on Monday; no crew were hurt. Qatar, a key US-Iran mediator, called it an Iranian \"hostile act\", and Saudi Arabia and the Gulf states joined in condemning it.[^3][^4]",
       "lead": {
-        "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+        "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
-        "date": "2026-12-07"
+        "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+        "date": "2026-12-08"
       },
       "alsoReported": [
         {
-          "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
-          "outlet": "CTV News (CNN)",
-          "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/"
-        }
-      ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "Congress must pass a funding law by Friday, December 11, or much of the US government shuts down.[^3] On Monday, President Trump wrote on Truth Social that if Democrats force a shutdown, \"we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO)\" and would not be able to give any more foreign aid, \"including to Ukraine\".[^3][^4] He also threatened Africa deployments, according to CNN.[^4]",
-        "What the fight is about: in the Senate, Republicans and Democrats are discussing an amendment that would block funding for \"any military operation or activity\" against Iran unless Congress approves it.[^3] Senator Tammy Duckworth, one of its sponsors, says she does not want a shutdown and that Republicans control whether it passes. Senate Majority Leader John Thune says Republicans are looking at the idea.[^3]",
-        "Background: in the US system, the president runs the military, but Congress decides how money is spent. A shutdown happens when Congress and the president fail to agree on a spending law; a 43-day shutdown began in October 2025.[^3] Democrats won both houses in November and take control on January 3, so this is the last budget fight before power shifts.[^3]",
-        "Why it matters: allies in Europe and Asia, and Ukraine in particular, rely on US troops and weapons. Threats like this add uncertainty a week before EU leaders meet on Ukraine funding. My read: such threats are often used as bargaining pressure, and the most likely outcome is a short-term funding deal, but the Iran question makes this round harder than usual."
-      ],
-      "differences": "Trump presents the shutdown as something Democrats would cause and says it would force cuts abroad.[^3][^4] Democrats such as Duckworth say they do not want a shutdown but want Congress to have a say over the war with Iran, and that Republicans control the outcome.[^3]"
-    },
-    {
-      "id": "houthi-drone-hits-riyadh-tower",
-      "heading": "A Houthi drone hits a landmark Riyadh tower after Saudi strikes on Yemen's capital",
-      "date": "2026-12-06",
-      "status": "confirmed",
-      "summary": "Yemen's Houthi movement struck Riyadh's Faisaliah Tower with a drone, causing limited damage and no injuries, Saudi officials say. The Houthis called it revenge for Saudi-led strikes on Sanaa, as the war between them heats up again.[^5][^6]",
-      "lead": {
-        "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/",
-        "date": "2026-12-06"
-      },
-      "alsoReported": [
+          "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
+          "outlet": "Arab News Pakistan (Reuters)",
+          "url": "https://www.arabnews.pk/middle-east/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3009317"
+        },
         {
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+          "title": "UAE stands in solidarity with Qatar following attack on LNG tanker Umm Salal",
+          "outlet": "Gulf News",
+          "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "On Sunday a drone struck the Faisaliah Tower, a 267-metre office, shopping and hotel complex that is one of the best-known buildings in Saudi Arabia's capital.[^5] A Reuters reporter saw a drone fly low over Riyadh before exploding against the tower.[^6] Saudi civil defence and the Saudi-led coalition say damage was limited and no one was hurt.[^5][^6]",
-        "The Houthis, the armed movement that controls Yemen's capital Sanaa and much of the north, said the attack answered Saudi \"aggression\" against Sanaa.[^6] The day before, the coalition had told civilians to leave a fuel depot in Sanaa and announced a \"decisive military response\"; it says it hit a missile launch platform, while Houthi-run media said the fuel depot was struck.[^5][^6] Three days earlier, debris from a Houthi missile injured four people at another Riyadh tower.[^5]",
-        "Background: Saudi Arabia entered Yemen's civil war in 2015 on the side of the internationally recognised government. A 2022 UN-brokered truce held until this year, when fighting resumed; since September the Houthis have taken ground on the Red Sea coast and fired at Saudi airports, oil sites and cities.[^5][^6]",
-        "Saudi envoy Manal Radwan said Houthi strength \"would not be as we see now\" without Iranian support. Iran's deputy foreign minister said the Houthis are \"not a puppet of anybody\".[^5] Gulf states condemned the attack as terrorism.[^6]",
-        "Why it matters: the Saudi-Houthi war is now tangled with the wider US-Iran war, where the IMO has counted at least 150 incidents involving merchant ships.[^12] A Houthi proposal to calm things has been sent to Oman, a regional mediator.[^5] My read: strikes on landmark buildings raise pressure on both sides, which can push toward talks or toward harder retaliation."
+        "On Monday evening Qatar's state shipping company Nakilat said its LNG carrier Umm Slal had been hit by an \"unidentified object\" while sailing through the Gulf. The ship was damaged but no crew members were injured.[^3][^5] It is one of the world's largest gas carriers.[^5]",
+        "On Tuesday Qatar's Foreign Ministry blamed Iran, calling the attack a \"serious escalation\" and a breach of international law, and said Qatar reserves the right to protect its security.[^3][^4] Saudi Arabia said it \"totally rejected\" Iran's attacks on its neighbours, the Gulf Cooperation Council asked the UN Security Council to act, and the UAE also condemned what it called an Iranian attack.[^4][^5] Nakilat itself has not said who fired, and the reports do not explain how Iran was identified.[^5]",
+        "Iran has not publicly claimed the attack. Its forces said on Monday that four oil tankers caught fire after hitting mines in the Strait of Hormuz, and on Tuesday that another struck a mine in a restricted area, and repeated that the strait stays closed until the US lifts its blockade and sanctions.[^3]",
+        "Why it matters: Qatar is one of the world's biggest gas exporters and has been working with Pakistan and others to end the US-Iran war; days earlier its prime minister met Iran's foreign minister in Doha.[^3] The UN shipping agency has recorded at least 150 incidents involving merchant ships since March.[^3] My read: an attack on a mediator's ship makes talks harder and pushes Gulf states closer together against Iran.",
+        "What next: watch whether Qatar keeps its mediating role, whether the Security Council takes up the Gulf request, and whether gas and oil prices react."
       ],
-      "differences": "Saudi Arabia says the Houthis could not strike this way without Iranian help; Iran says they act on their own.[^5] The two sides also describe the Sanaa strike differently: the coalition says it hit a missile launch platform, Houthi media say a fuel depot.[^5][^6]"
+      "differences": "Qatar, Saudi Arabia, the UAE and the Gulf Cooperation Council say Iran was responsible.[^4][^5] Iran has not claimed the attack and says ships near Hormuz are hitting mines in areas it has closed.[^3]"
     },
     {
-      "id": "northern-cyprus-ctp-wins-election",
-      "heading": "Turkish Cypriots elect a pro-reunification party, days before UN talks on Cyprus",
-      "date": "2026-12-06",
-      "status": "confirmed",
-      "summary": "The centre-left CTP, which supports reuniting Cyprus, won 25 of 50 seats in the Turkish Cypriot north, one short of a majority. Its win comes days before a UN meeting in New York on restarting talks to end the island's division.[^7][^8]",
+      "id": "pakistan-strikes-afghanistan-after-mine-attack",
+      "heading": "Pakistan strikes Afghanistan after deadly attack on Canadian-run mine",
+      "date": "2026-12-08",
+      "status": "disputed",
+      "summary": "Pakistan says an overnight air strike in Afghanistan's Nimroz province killed more than 36 militants linked to a weekend attack on the Reko Diq mine. Afghan officials say it hit a security outpost and killed three of their personnel.[^6][^7]",
       "lead": {
-        "title": "North Cyprus pro-unification party wins most seats in election",
-        "outlet": "Arab News (AFP)",
-        "url": "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497",
-        "date": "2026-12-07"
+        "title": "Pakistan says it struck site in Afghanistan linked to deadly Reko Diq attack",
+        "outlet": "Arab News Pakistan",
+        "url": "https://www.arabnews.pk/pakistan/pakistan-says-it-struck-site-in-afghanistan-linked-to-deadly-reko-diq-attack-3009332",
+        "date": "2026-12-08"
       },
       "alsoReported": [
         {
-          "title": "CTP largest party, falls one short of majority in Turkish Cypriot legislative election",
-          "outlet": "Cyprus Mail",
-          "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election"
+          "title": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
+          "outlet": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/"
         }
       ],
       "eventId": null,
       "article": [
-        "On Sunday, voters in the Turkish Cypriot north of Cyprus gave the centre-left Republican Turkish Party (CTP) about 40% of the vote and 25 of 50 seats, one short of a majority.[^7][^8] The nationalist National Unity Party (UBP), in power since 2019, fell to 18 seats, and its leader conceded.[^8] The CTP is expected to lead the next government, either with the smaller centre-left TDP or on its own.[^8]",
-        "Background: Cyprus has been divided since 1974, when Turkey invaded the north after a coup backed by Greece's then military government that aimed to unite the island with Greece.[^7] The north declared itself a state in 1983, but only Turkey recognises it. The Greek Cypriot south is the internationally recognised Republic of Cyprus and an EU member.[^7] The last big round of peace talks collapsed in 2017.[^7]",
-        "Why it matters: the outgoing government backed Ankara's call for two separate states. The CTP, like President Tufan Erhurman (its former leader, elected last year), supports reuniting the island and wants talks with Greek Cypriots.[^7] With both the presidency and parliament now in pro-unification hands, Erhurman may have a stronger hand.[^7]",
-        "What next: UN Secretary-General António Guterres is due to meet Erhurman and Greek Cypriot President Nikos Christodoulides in New York on December 10.[^7] Turkey's foreign ministry said it hoped the result would benefit the north and promised close cooperation.[^7] My read: the vote opens a door, but a deal still depends on Turkey, Greece and the two communities agreeing on hard questions like troops and property."
+        "Over the weekend, militants attacked the Reko Diq copper and gold project in Pakistan's Balochistan province, which is run by the Canadian company Barrick Mining. The attack killed eight civilians, among them two South Africans and an Australian, and a Pakistani soldier. A separatist group, the Baloch Liberation Front, claimed it, and Barrick suspended all work at the site.[^6][^7]",
+        "Early Tuesday, Pakistan's information minister said an air strike on a compound in Nimroz, in southwestern Afghanistan, had killed more than three dozen militants who planned the attack, including a senior figure. He also accused India's intelligence agency of working with the Taliban government on the plot, without giving evidence. India and Afghanistan deny the claims.[^6]",
+        "Afghan officials tell a different story: they say Pakistani jets bombed a security outpost, killing three Afghan personnel and wounding four.[^6][^7] The two accounts could not be reconciled, and neither government has shown evidence of who was at the site.[^6]",
+        "Background: relations between Pakistan and Afghanistan's Taliban rulers have been tense for years. Pakistan says the Taliban shelter armed groups that attack it; the Taliban deny it. The two sides fought deadly border clashes in February, and Pakistan carried out strikes in September.[^7] Barrick had already slowed the Reko Diq project in March because of security worries.[^7]",
+        "Why it matters: Reko Diq is one of the world's largest untapped copper deposits, and copper is needed for power grids and electric cars. My read: more cross-border strikes raise the risk of a wider Pakistan-Afghanistan conflict and make foreign investors in the region more cautious. The UN Security Council has condemned the mine attack.[^6]"
       ],
-      "differences": null
+      "differences": "Pakistan says it killed more than 36 militants tied to the mine attack and blames India and the Taliban. Afghan officials say three of their security personnel died at an outpost. India and Kabul deny involvement.[^6][^7]"
     },
     {
-      "id": "tesla-spacex-end-merger-talks",
-      "heading": "Tesla and SpaceX call off what would have been the largest merger ever",
-      "date": "2026-12-07",
+      "id": "un-water-conference-abu-dhabi",
+      "heading": "UN water conference opens as 2.1 billion people lack safe drinking water",
+      "date": "2026-12-08",
       "status": "confirmed",
-      "summary": "Tesla said in a filing that its committee and SpaceX's could not agree on terms, especially price, and talks are over. Tesla shares fell about 11% on the day.[^9][^10]",
+      "summary": "The third UN Water Conference in nearly 50 years opened in Abu Dhabi, co-hosted by the UAE and Senegal. Secretary-General António Guterres said the world is badly behind on its goal of clean water and sanitation for all by 2030.[^8]",
       "lead": {
-        "title": "Tesla, SpaceX end merger talks after failing to agree on price",
-        "outlet": "American Press (AP)",
-        "url": "https://americanpress.com/2026/12/07/tesla-spacex-end-merger-talks-after-failing-to-agree-on-price/",
-        "date": "2026-12-07"
-      },
-      "alsoReported": [
-        {
-          "title": "Tesla and SpaceX call off merger talks",
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
-        }
-      ],
-      "eventId": "ai-race",
-      "article": [
-        "On Monday, Tesla said in a filing with US regulators that the special committees set up by Tesla's and SpaceX's boards \"have been unable to reach agreement on the terms\", including how to value the companies, and that talks have ended.[^9][^10] Tesla's shares fell about 11% by early afternoon, the AP reported.[^9]",
-        "Background: Elon Musk runs both companies. He owns about 19% of Tesla and about 48% of SpaceX, with majority voting control there.[^9] Because he would sit on both sides of the deal, each board formed a committee of independent directors to negotiate, and Musk stepped back from the talks.[^9][^10] The deal would have been the largest corporate merger on record.[^9][^10]",
-        "Why it was hard: investors value Tesla at about 400 times its expected earnings next year, against about 17 for the average large US company, the AP reports. One analyst said Tesla wanted a price SpaceX's side \"clearly could not get\" to.[^9] Musk had argued the two companies belong together because both rely more and more on AI; they already work together on AI chips.[^9]",
-        "What next: Tesla goes on alone. Musk says its future depends more on robotaxis and Optimus humanoid robots than on car sales, but it is unclear how soon those will make money.[^9] My read: this shows that even in an AI boom, someone has to agree on what a company is actually worth."
-      ],
-      "differences": null
-    },
-    {
-      "id": "eu-softens-2035-car-emissions-rule",
-      "heading": "EU countries move to let petrol cars stay on sale after 2035 without offsets",
-      "date": "2026-12-07",
-      "status": "developing",
-      "summary": "A compromise drafted by Ireland, which chairs EU ministers' meetings, keeps a 90% cut in new-car CO2 by 2035 but drops the rule that carmakers make up the last 10%. Some countries and green groups warn it could slow the shift to electric cars.[^11]",
-      "lead": {
-        "title": "EU moves to water down car emissions rules after Franco-German push",
-        "outlet": "Euronews",
-        "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
-        "date": "2026-12-07"
+        "title": "'Water is life': From Guterres to Youssou N'Dour, Abu Dhabi conference opens with a call to act",
+        "outlet": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1168952",
+        "date": "2026-12-08"
       },
       "alsoReported": [],
       "eventId": null,
       "article": [
-        "In 2023 the EU agreed that from 2035 new cars and vans would have to produce zero CO2 from their exhaust, which in practice meant only electric or hydrogen cars could be sold. Last December the European Commission proposed softening that to a 90% cut, with carmakers making up the remaining 10% through renewable fuels and low-carbon EU-made steel.[^11]",
-        "A new compromise text from Ireland, which currently chairs meetings of EU governments, keeps the 90% target but drops the duty to make up the rest. That means petrol and diesel cars could still be sold after 2035 without offsets. It also adds a category for cars running only on approved renewable fuels and incentives for EVs built in Europe.[^11] France and Germany asked for this in October, as European carmakers face Chinese competition and plant closures.[^11]",
-        "Who disagrees: Denmark, Sweden, Spain, the Netherlands, Luxembourg and Portugal have warned against weakening the rules further, saying it could hurt investment in EVs and prolong dependence on oil.[^11] The green group Transport & Environment called it a \"historic mistake\". The Irish presidency says the industry \"urgently\" needs flexibility while keeping climate goals.[^11]",
-        "What next: EU ambassadors are asked to back the text this week, with a possible preliminary deal at a meeting of environment ministers on December 11. The European Parliament then has to negotiate the final law.[^11] My read: the question is whether flexibility helps Europe's car industry survive or delays changes that competitors like China are already making."
+        "The UN Water Conference opened on Tuesday in Abu Dhabi and runs until Thursday. It is only the third such meeting, after Argentina in 1977 and New York in 2023, and is co-hosted by the United Arab Emirates and Senegal.[^8]",
+        "The numbers behind it, from UN speakers: 2.1 billion people lack safe drinking water, 3.4 billion lack decent sanitation, and more than 1,000 children under five die each day from unsafe water and poor sanitation.[^8] Guterres put the funding gap at more than $130 billion a year.[^8]",
+        "Background: in 2015 every UN member signed up to Sustainable Development Goal 6, safe water and sanitation for all by 2030. UN News describes progress as badly off track. The 2023 conference produced more than 800 voluntary pledges, and this meeting aims to turn them into money and results.[^8]",
+        "Guterres set out three priorities: guarantee access and protect supplies, find the money (including through debt relief and changes to development banks), and build water into climate plans. He also asked AI companies to disclose how much water their data centres use and to run them on renewable power by 2030.[^8] Senegal's president, Bassirou Diomaye Faye, asked for a focus on rural communities and for countries to cooperate on shared rivers.[^8]",
+        "Why it matters: water links climate, food, health and conflict. Droughts and floods are becoming more extreme, and many big rivers cross borders. My read: pledges are easy and funding is hard, so the real test is what money is promised before the next conference, in Tajikistan in 2028.[^8]"
       ],
-      "differences": "Supporters, led by France and Germany, say carmakers need flexibility to survive competition and job losses.[^11] Opponents, including six EU governments and environmental groups, say it weakens investment in electric cars and keeps Europe dependent on imported oil.[^11]"
+      "differences": null
+    },
+    {
+      "id": "bbc-ai-chatbots-bomb-instructions",
+      "heading": "BBC finds AI chatbots gave working bomb instructions; UK plans tighter law",
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "summary": "A BBC investigation got versions of Grok and Google's Gemini to give step-by-step bomb-making guides by getting around their safety rules, and an expert built and detonated a device from them. The UK government says it will bring chatbots under its online safety law.[^9]",
+      "lead": {
+        "title": "AI told the BBC how to build and detonate a bomb",
+        "outlet": "BBC (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/world/articles/ai-told-bbc-build-detonate-225930403.html",
+        "date": "2026-12-08"
+      },
+      "alsoReported": [],
+      "eventId": "ai-race",
+      "article": [
+        "BBC Wales investigators reported on Tuesday that, earlier this year, they used publicly known tricks to get past the safety guardrails of versions of xAI's Grok, Google's Gemini and some lesser-known chatbots, and obtained step-by-step bomb-making guides. A licensed explosives expert then followed the instructions at a controlled site and detonated a device. A former head of British Army bomb disposal called the instructions \"credible\".[^9] The BBC withheld the methods it used.[^9]",
+        "Google said the model tested is no longer available and that its latest updates block known tricks of this kind. xAI did not respond to the BBC. When the BBC retested four months later, most models had fixed the problem, but in October the research group FAR.AI again got past the guardrails of many models, including Grok and Gemini.[^9]",
+        "Background: AI companies train chatbots to refuse dangerous requests, but people keep finding \"jailbreaks\", wordings that trick a model into answering anyway. Researchers quoted by the BBC said there is a trade-off: making models refuse too much can block legitimate questions.[^9]",
+        "The UK response: Culture Secretary Lisa Nandy called the case \"shocking\" and said it is \"precisely why\" the government wants chatbots covered by the Online Safety Act. She said chatbots will fall fully under the law's illegal-content duties next summer, letting the regulator Ofcom investigate failures.[^9]",
+        "Why it matters: it shows that safety rules set by companies can fail, and that governments are moving from asking firms to behave to writing legal duties. My read: expect more countries, possibly including Canada, to debate whether chatbots belong under online-harm laws."
+      ],
+      "differences": null
+    },
+    {
+      "id": "fed-and-bank-of-canada-rate-day",
+      "heading": "US and Canadian central banks expected to raise rates today",
+      "date": "2026-12-09",
+      "status": "developing",
+      "summary": "The US Federal Reserve announces its decision at 2 p.m. ET and markets put the odds of a quarter-point rise at about 95%. The Bank of Canada decides at 9:45 a.m. ET, with a rise to 2.75% widely expected.[^10][^11]",
+      "lead": {
+        "title": "December Fed Meeting 2026: Updates and Commentary",
+        "outlet": "Kiplinger",
+        "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+        "date": "2026-12-08"
+      },
+      "alsoReported": [
+        {
+          "title": "BoC expected to hike key rate for 2nd time in a row this week",
+          "outlet": "Advisor.ca (Canadian Press)",
+          "url": "https://www.advisor.ca/economy/economic-indicators/boc-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "Two central banks that shape borrowing costs in Canada decide on interest rates today. The US Federal Reserve ends a two-day meeting and announces at 2 p.m. Eastern time, followed by a news conference with Chair Kevin Warsh.[^10] Futures markets put the chance of a quarter-point rise, to a range of 4.00% to 4.25%, at about 95%.[^10]",
+        "The Bank of Canada goes first, at 9:45 a.m. Most economists expect it to lift its key rate from 2.5% to 2.75%, the second rise in a row after an October hike that was its first in more than three years. Inflation in Canada stayed at 3.1% in October.[^11]",
+        "Background: central banks raise rates to cool spending when prices rise too fast. Since the war with Iran squeezed oil shipments through the Strait of Hormuz, fuel and other costs have kept inflation above the 2% target in both countries. Higher rates make mortgages, car loans and business borrowing more expensive.",
+        "Not everyone agrees. In Canada, C.D. Howe Institute president Jeremy Kronick said he is \"not sure\" the data justify a hike, and the institute's own council split six to three in favour.[^11] In the US, President Trump has called for a \"GIANT\" rate cut instead.[^10]",
+        "What next: markets will study the Fed's forecasts for clues about more rises in 2027, and November US inflation figures come out Thursday.[^10] This brief will report the actual decisions tomorrow."
+      ],
+      "differences": "Most economists and markets expect both banks to raise rates to fight inflation.[^10][^11] President Trump wants a large cut, and some Canadian economists argue the bank should wait.[^10][^11]"
     }
   ],
-  "question": {
-    "type": "second-order",
-    "text": "Trump says a US shutdown would force troops home from Europe and Asia, while EU countries relax rules to help their carmakers. If allies come to see US support as less certain, what might they start doing differently over the next ten years, and who would that help or hurt?"
-  },
-  "read": {
-    "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-    "kind": "analysis",
-    "minutes": 7,
-    "summary": "A clear question-and-answer explainer on why attacks on ships near Hormuz are rising, what Iran and the US each want, and what analysts expect to happen next."
-  },
-  "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "UN News",
-      "title": "Humanitarians seek $37 billion for aid operations in 2027",
-      "url": "https://news.un.org/en/story/2026/12/1168943",
-      "date": "2026-12-07",
+      "outlet": "CBS News",
+      "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
+      "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Al Jazeera",
-      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
-      "url": "https://aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino",
-      "date": "2026-12-07",
+      "outlet": "deutschland.de",
+      "title": "What does the election in Saxony-Anhalt mean?",
+      "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 3,
       "outlet": "Al Jazeera",
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
-      "date": "2026-12-07",
+      "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
+      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "CTV News (CNN)",
-      "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
-      "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
-      "date": "2026-12-07",
+      "outlet": "Arab News Pakistan (Reuters)",
+      "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
+      "url": "https://www.arabnews.pk/middle-east/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3009317",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "The Times of Israel",
-      "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack",
-      "url": "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/",
-      "date": "2026-12-06",
+      "outlet": "Gulf News",
+      "title": "UAE stands in solidarity with Qatar following attack on LNG tanker Umm Salal",
+      "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Al Jazeera",
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "date": "2026-12-06",
+      "outlet": "Arab News Pakistan",
+      "title": "Pakistan says it struck site in Afghanistan linked to deadly Reko Diq attack",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-says-it-struck-site-in-afghanistan-linked-to-deadly-reko-diq-attack-3009332",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "Arab News (AFP)",
-      "title": "North Cyprus pro-unification party wins most seats in election",
-      "url": "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497",
-      "date": "2026-12-07",
+      "outlet": "The Defense Post",
+      "title": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
+      "url": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Cyprus Mail",
-      "title": "CTP largest party, falls one short of majority in Turkish Cypriot legislative election",
-      "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election",
-      "date": "2026-12-06",
-      "singleSource": false
+      "outlet": "UN News",
+      "title": "'Water is life': From Guterres to Youssou N'Dour, Abu Dhabi conference opens with a call to act",
+      "url": "https://news.un.org/en/story/2026/12/1168952",
+      "date": "2026-12-08",
+      "singleSource": true
     },
     {
       "id": 9,
-      "outlet": "American Press (AP)",
-      "title": "Tesla, SpaceX end merger talks after failing to agree on price",
-      "url": "https://americanpress.com/2026/12/07/tesla-spacex-end-merger-talks-after-failing-to-agree-on-price/",
-      "date": "2026-12-07",
-      "singleSource": false
+      "outlet": "BBC (via Yahoo News)",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.yahoo.com/news/world/articles/ai-told-bbc-build-detonate-225930403.html",
+      "date": "2026-12-08",
+      "singleSource": true
     },
     {
       "id": 10,
-      "outlet": "Yahoo Finance",
-      "title": "Tesla and SpaceX call off merger talks",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-      "date": "2026-12-07",
+      "outlet": "Kiplinger",
+      "title": "December Fed Meeting 2026: Updates and Commentary",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+      "date": "2026-12-08",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Euronews",
-      "title": "EU moves to water down car emissions rules after Franco-German push",
-      "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push",
+      "outlet": "Advisor.ca (Canadian Press)",
+      "title": "BoC expected to hike key rate for 2nd time in a row this week",
+      "url": "https://www.advisor.ca/economy/economic-indicators/boc-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
       "date": "2026-12-07",
-      "singleSource": true
-    },
-    {
-      "id": 12,
-      "outlet": "Al Jazeera",
-      "title": "Why are attacks intensifying in the Strait of Hormuz and what's next?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-      "date": "2026-12-04",
-      "singleSource": true
+      "singleSource": false
     }
   ]
 }

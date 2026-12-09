@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-08",
+  "reviewed": "2026-12-09",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "A Houthi drone hit Riyadh's Faisaliah Tower on Dec 6 after Saudi-led strikes on Sanaa; Saudi officials report limited damage and no injuries.[^464] CENTCOM says the F-16 lost near Hormuz on Dec 4 was hit by \"incorrect targeting\" from another US jet.[^456] On Dec 6 a US aircraft disabled a tanker trying to pass the blockade; CENTCOM says 166 ships have been turned back since July.[^457] Iran's foreign minister says \"the ball is entirely in the Americans' court\".[^458]",
+      "standing": "Qatar blamed Iran after its LNG tanker Umm Slal was hit in the Gulf on Dec 7 (no injuries) and called it a \"serious escalation\"; Saudi Arabia and the GCC condemned Iran. Iran has not claimed it and says other tankers hit mines near Hormuz.[^469][^470] A Houthi drone hit Riyadh's Faisaliah Tower on Dec 6.[^464] CENTCOM says 166 ships have been turned back by the blockade since July.[^457]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -16,7 +16,7 @@
       "watch": [
         {
           "date": "2026-12-14",
-          "what": "Whether attacks on tankers near Hormuz keep rising after six incidents in three days"
+          "what": "Whether Qatar keeps mediating after the tanker attack, and whether the UN Security Council acts"
         },
         {
           "date": "2026-12-10",
@@ -237,7 +237,9 @@
         456,
         457,
         458,
-        464
+        464,
+        469,
+        470
       ]
     },
     {
@@ -465,7 +467,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Eisenkot has formed a minority government of 47 MKs relying on outside votes from Arab parties; the Knesset must hold the confidence vote by Dec 14, and reports say not before Thursday as talks with UTJ continue.[^459][^465] Likud vows to bring it down. On Dec 6 Israel said it killed Hamas's military chief in Gaza City.[^461] The Board of Peace head says foreign troops should enter Gaza within a month or two.[^461]",
+      "standing": "Eisenkot's minority government must win a Knesset confidence vote by Dec 14; Likud vows to bring it down.[^459][^465] Winter storms have flooded tens of thousands of tents; about 1.37 million Gazans live in tents or makeshift shelters, and Israel says it has let in 103,000 tents while repair equipment waits on \"dual-use\" approvals.[^473] Israel says it killed Hamas's military chief on Dec 6.[^461]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -658,7 +660,8 @@
         459,
         460,
         461,
-        465
+        465,
+        473
       ]
     },
     {
@@ -667,7 +670,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Funding runs out Dec 11; Trump says a shutdown would force troop pullbacks from Asia and Europe and end foreign aid, while senators weigh barring money for offensive Iran operations without Congress's approval.[^466] Employers cut 6,000 jobs in November and unemployment dipped to 4%.[^439] October PCE inflation was 3.8%, and a Dec 9 Fed rate hike is widely expected.[^359][^360][^439] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
+      "standing": "The Fed announces at 2 p.m. ET on Dec 9; markets put a quarter-point hike to 4.00-4.25% at about 95%, while Trump calls for a \"GIANT\" cut.[^471] Funding runs out Dec 11; Trump says a shutdown would force troop pullbacks and end foreign aid.[^466] Employers cut 6,000 jobs in November.[^439] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -675,8 +678,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-09",
-          "what": "Federal Reserve decision after its Dec 8-9 meeting; a rate hike is widely expected"
+          "date": "2026-12-10",
+          "what": "Fed decision (Dec 9) and Warsh's signals on 2027, then November inflation data on Thursday"
         },
         {
           "date": "2026-12-11",
@@ -844,7 +847,8 @@
         415,
         439,
         440,
-        466
+        466,
+        471
       ]
     },
     {
@@ -853,7 +857,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Tesla and SpaceX ended merger talks on Dec 7 after failing to agree on price; Musk had argued both firms depend on AI.[^467] Two Shanghai AI start-ups paused Hong Kong listings after the city's party chief was put under investigation, Reuters reports.[^468] Anthropic and OpenAI said their unreleased models found weaknesses in some internet encryption; they call it no immediate threat.[^453][^454] Nvidia will file its quarterly report late after finding control weaknesses.[^441]",
+      "standing": "A BBC investigation found versions of Grok and Gemini gave working bomb instructions once guardrails were bypassed; the UK says chatbots will fall fully under its Online Safety Act next summer.[^472] Tesla and SpaceX ended merger talks on Dec 7.[^467] Two Shanghai AI start-ups paused Hong Kong listings, Reuters reports.[^468] Nvidia will file its quarterly report late.[^441]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1084,7 +1088,8 @@
         454,
         455,
         467,
-        468
+        468,
+        472
       ]
     }
   ],
@@ -4682,6 +4687,46 @@
       "url": "https://www.business-standard.com/technology/artificial-intelligence/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-126120401455_1.html",
       "date": "2026-12-04",
       "singleSource": true
+    },
+    {
+      "id": 469,
+      "outlet": "Al Jazeera",
+      "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
+      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 470,
+      "outlet": "Arab News Pakistan (Reuters)",
+      "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
+      "url": "https://www.arabnews.pk/middle-east/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3009317",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 471,
+      "outlet": "Kiplinger",
+      "title": "December Fed Meeting 2026: Updates and Commentary",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 472,
+      "outlet": "BBC (via Yahoo News)",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.yahoo.com/news/world/articles/ai-told-bbc-build-detonate-225930403.html",
+      "date": "2026-12-08",
+      "singleSource": true
+    },
+    {
+      "id": 473,
+      "outlet": "The Times of Israel",
+      "title": "Floods hit Gaza for fourth winter straight as solutions stall along with reconstruction",
+      "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+      "date": "2026-12-03",
+      "singleSource": false
     }
   ]
 }

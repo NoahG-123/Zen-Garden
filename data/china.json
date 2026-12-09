@@ -1,68 +1,52 @@
 {
-  "date": "2026-12-08",
-  "summary": "China sets out what every school student should know about AI, cracks down on AI-made short dramas, and two AI start-ups pause stock listings after a top official's fall.",
+  "date": "2026-12-09",
+  "summary": "China's leaders put jobs and stability first in their plans for 2027, new research universities lure top students from elite names, and pupils swap banned phones for paper \"short dramas\".",
   "body": [
-    "AI in school: China's Ministry of Education has issued an AI literacy framework for primary and secondary students.[^1][^2] Young pupils should learn that AI depends on data, can make mistakes, and that its answers need checking; junior high students build simple AI agents and learn about privacy and copyright; senior high students study algorithmic bias, information bubbles and deepfakes.[^1] The ministry says AI literacy should not become a subject learned by memorising, and schools should judge how well students ask questions and spot errors in AI output.[^1] Why it matters for a reader in Ontario: China is trying to make AI skills as basic as reading and maths for its next generation of workers (my read).",
-    "Short dramas: China's broadcasting regulator ordered platforms to cut \"vulgar\" and repetitive short dramas, the one- or two-minute episodic videos watched on phones, including stories built on tropes like the \"domineering boss\" and time travel.[^3][^4] It says more than 90% of the 490,000 short dramas released in the first nine months of 2026 were made with AI, up from 33,000 in all of 2025.[^3] The rules also call for stricter review of dramas for children and for short dramas to promote \"ideological guidance\", a sign that the state wants a say in what this huge new entertainment form says.[^3]",
-    "AI business and politics: two Shanghai AI start-ups backed by Tencent, StepFun and Infinigence, have paused plans to list shares in Hong Kong, Reuters reports, citing people familiar with the matter.[^5][^6] This followed the November 24 announcement that Shanghai's Communist Party chief, Chen Jining, who had made AI central to the city's economy, is under investigation for \"severe violations of discipline and law\".[^5] Analysts told Reuters that investigators usually review every big project linked to such an official; the companies did not comment.[^5]"
+    "Plans for 2027: China's Politburo, the Communist Party's top decision-making body, met on Monday under Xi Jinping to set the direction for next year's economy. Its readout puts jobs first (an \"employment-first strategy\"), promises to expand domestic spending, and pledges to modernise factories and \"lead a technological revolution\".[^1][^2] SCMP counted the word \"stability\" 16 times, up from 12 a year ago, as Beijing seeks calm before the party's 21st congress next autumn.[^2] Reuters notes that the US-China trade truce expires on January 10, and analysts expect the 2027 growth target, announced in March, to stay near 4.5%.[^1]",
+    "University choices: a group of eight newer, research-focused universities, nicknamed the \"984.5s\", are drawing top exam scorers away from China's 39 elite \"985\" universities, Sixth Tone reports. Westlake University in Hangzhou, founded in 2018, lets students pick a major in second year; others offer small classes and early lab work, and Beijing backed building more of them in October.[^3] Critics say they lack breadth, especially in the humanities.[^3] China expects a record 13 million university graduates next year, which helps explain why students hunt for any edge (my read).[^3]",
+    "School life: with phones banned in classrooms, some primary pupils have taken to \"paper short dramas\", folded printouts of scenes from the hugely popular mini-series that sell for as little as 1 yuan near schools. Sixth Tone reports many contain adult or violent content and are sold without the producers' permission, worrying parents.[^4]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "title": "China's '984.5' Upstarts Give Elite Schools a Run for Their Students",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019341",
+      "url": "https://www.sixthtone.com/news/1019352",
       "kind": "news",
-      "summary": "What Chinese students from primary school to senior high are now expected to learn about AI, and how schools are told to teach and assess it."
+      "summary": "Why some of China's highest-scoring students now pick small, young research universities over famous ones, and what they gain and give up."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Sixth Tone",
-      "title": "China Issues AI Literacy Requirements for K-12 Students",
-      "url": "https://www.sixthtone.com/news/1019341",
-      "date": "2026-12-02",
+      "outlet": "News Tribune (Reuters)",
+      "title": "China pledges to modernize factories as US trade truce nears expiry",
+      "url": "https://www.newstribune.com/news/2026/dec/07/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry/",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 2,
       "outlet": "South China Morning Post",
-      "title": "Tech for good: China launches nationwide AI education campaign for schools",
-      "url": "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools",
-      "date": "2026-12-01",
+      "title": "China's Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
+      "url": "https://scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
+      "date": "2026-12-07",
       "singleSource": false
     },
     {
       "id": 3,
       "outlet": "Sixth Tone",
-      "title": "China Tightens Short Drama Rules, Removing Thousands of Videos",
-      "url": "https://www.sixthtone.com/news/1019355",
-      "date": "2026-12-04",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "CTV News (AFP)",
-      "title": "China clamps down on vulgarity in booming microdrama sector",
-      "url": "https://www.ctvnews.ca/entertainment/article/china-clamps-down-on-vulgarity-in-booming-microdrama-sector/",
+      "title": "China's '984.5' Upstarts Give Elite Schools a Run for Their Students",
+      "url": "https://www.sixthtone.com/news/1019352",
       "date": "2026-12-03",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "Business Standard (Reuters)",
-      "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
-      "url": "https://www.business-standard.com/technology/artificial-intelligence/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chief-s-downfall-126120401455_1.html",
-      "date": "2026-12-04",
       "singleSource": true
     },
     {
-      "id": 6,
-      "outlet": "KFGO (Reuters)",
-      "title": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say",
-      "url": "https://kfgo.com/2026/12/04/exclusive-chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say/",
-      "date": "2026-12-04",
+      "id": 4,
+      "outlet": "Sixth Tone",
+      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
+      "url": "https://www.sixthtone.com/news/1019331",
+      "date": "2026-11-26",
       "singleSource": true
     }
   ]
