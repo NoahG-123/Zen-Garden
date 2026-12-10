@@ -1,52 +1,44 @@
 {
-  "date": "2026-12-09",
-  "summary": "China's leaders put jobs and stability first in their plans for 2027, new research universities lure top students from elite names, and pupils swap banned phones for paper \"short dramas\".",
+  "date": "2026-12-10",
+  "summary": "Electric and hybrid cars pass 70% of China's new-car sales as the overall market shrinks, regulators say they have pulled 500,000 micro-dramas amid an AI flood, and \"token\" tops the buzzwords.",
   "body": [
-    "Plans for 2027: China's Politburo, the Communist Party's top decision-making body, met on Monday under Xi Jinping to set the direction for next year's economy. Its readout puts jobs first (an \"employment-first strategy\"), promises to expand domestic spending, and pledges to modernise factories and \"lead a technological revolution\".[^1][^2] SCMP counted the word \"stability\" 16 times, up from 12 a year ago, as Beijing seeks calm before the party's 21st congress next autumn.[^2] Reuters notes that the US-China trade truce expires on January 10, and analysts expect the 2027 growth target, announced in March, to stay near 4.5%.[^1]",
-    "University choices: a group of eight newer, research-focused universities, nicknamed the \"984.5s\", are drawing top exam scorers away from China's 39 elite \"985\" universities, Sixth Tone reports. Westlake University in Hangzhou, founded in 2018, lets students pick a major in second year; others offer small classes and early lab work, and Beijing backed building more of them in October.[^3] Critics say they lack breadth, especially in the humanities.[^3] China expects a record 13 million university graduates next year, which helps explain why students hunt for any edge (my read).[^3]",
-    "School life: with phones banned in classrooms, some primary pupils have taken to \"paper short dramas\", folded printouts of scenes from the hugely popular mini-series that sell for as little as 1 yuan near schools. Sixth Tone reports many contain adult or violent content and are sold without the producers' permission, worrying parents.[^4]"
+    "Electric cars: for the first time, more than 70% of new passenger cars sold in China in November were \"new energy vehicles\" (battery-electric, plug-in hybrid and extended-range cars), a record 72.6%, according to the China Passenger Car Association (CPCA). Total car sales fell 22.9% from a year earlier, which the CPCA links to fewer first-time buyers, tighter subsidy rules, high oil prices and a rush to buy before a tax break ended in late 2025. Petrol-only cars fell to 27 of every 100 sold. Exports of electric and hybrid cars nearly doubled, led by BYD.[^1] My read: China's car market is shrinking at home while its carmakers lean harder on sales abroad.",
+    "Short dramas: regulators say they have removed about 500,000 \"micro-dramas\", the short vertical TV series that are hugely popular on phones. The National Radio and Television Administration cites vulgar content, endlessly repeated plots such as \"domineering CEO\" romances, and more than 40,000 pieces that used AI to copy real people's faces or voices. Officials said about 430,000 were uploaded in the first eight months of 2026, roughly 13 times all of 2025, and over 90% used AI at some stage. Platforms must now review uploads, label AI content and prompt viewers to take breaks.[^2]",
+    "Words of the year: half of the top 10 buzzwords chosen by the Shanghai language magazine Yaowen Jiaozi relate to AI. Top of the list is ciyuan, \"token\", the unit AI firms charge by; some phone carriers now sell token packages like data plans. Another, shoucuo or \"hand-rubbed\", now praises work made without AI.[^3]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China's '984.5' Upstarts Give Elite Schools a Run for Their Students",
+      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019352",
+      "url": "https://www.sixthtone.com/news/1019346",
       "kind": "news",
-      "summary": "Why some of China's highest-scoring students now pick small, young research universities over famous ones, and what they gain and give up."
+      "summary": "Eight of China's top buzzwords of 2026 explained, from AI \"tokens\" to everyday \"big results\", and what they say about how young people talk and live."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "News Tribune (Reuters)",
-      "title": "China pledges to modernize factories as US trade truce nears expiry",
-      "url": "https://www.newstribune.com/news/2026/dec/07/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry/",
-      "date": "2026-12-07",
-      "singleSource": false
+      "outlet": "Inside China Auto",
+      "title": "China's NEV share hits record 72.6% in November as car retail sales fall 22.9%",
+      "url": "https://insidechinaauto.com/2026/12/09/chinas-nev-share-hits-record-72-6-in-november-as-car-retail-sales-fall-22-9/",
+      "date": "2026-12-09",
+      "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "South China Morning Post",
-      "title": "China's Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
-      "url": "https://scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
-      "date": "2026-12-07",
-      "singleSource": false
+      "outlet": "Gadget Review (via Yahoo News)",
+      "title": "China Removes 500,000 Microdramas in AI-Fueled Content Crackdown",
+      "url": "https://www.yahoo.com/news/world/articles/china-removes-500-000-microdramas-150638413.html",
+      "date": "2026-12-04",
+      "singleSource": true
     },
     {
       "id": 3,
       "outlet": "Sixth Tone",
-      "title": "China's '984.5' Upstarts Give Elite Schools a Run for Their Students",
-      "url": "https://www.sixthtone.com/news/1019352",
+      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "url": "https://www.sixthtone.com/news/1019346",
       "date": "2026-12-03",
-      "singleSource": true
-    },
-    {
-      "id": 4,
-      "outlet": "Sixth Tone",
-      "title": "Phones Banned, Chinese Students Turn to Paper Short Dramas",
-      "url": "https://www.sixthtone.com/news/1019331",
-      "date": "2026-11-26",
       "singleSource": true
     }
   ]

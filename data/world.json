@@ -1,275 +1,369 @@
 {
-  "date": "2026-12-09",
-  "summary": "Germany's AfD takes a state premiership for the first time, Qatar blames Iran for an attack on its gas tanker, Pakistan strikes Afghanistan, the UN meets on water, and rates are set to rise.",
+  "date": "2026-12-10",
+  "summary": "Two central banks raise rates, Israel votes on a new government, Putin vows more gains, the Houthis hit Riyadh again, Ebola threatens to flare and the Arctic report card lands.",
   "question": {
-    "type": "how-do-we-know",
-    "text": "Pakistan and Afghanistan give very different accounts of the same air strike, and Qatar blames Iran for a ship hit by an \"unidentified object\". When governments disagree and no one shows evidence, what would you need to see before deciding which account to believe?"
+    "type": "second-order",
+    "text": "A Kenyan court cancelled a health-aid deal partly to keep patients' data at home, while the WHO says tracing contacts is key to stopping Ebola. If more countries limit sharing health data abroad, what effects might follow, good and bad?"
   },
   "read": {
-    "title": "What does the election in Saxony-Anhalt mean?",
-    "outlet": "deutschland.de",
-    "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
+    "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+    "outlet": "Eos",
+    "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
     "kind": "analysis",
-    "minutes": 6,
-    "summary": "A plain explainer, from a German government-backed site, on what a state premier controls, why the AfD is classed as extremist, and what voters in Saxony-Anhalt said mattered most."
+    "minutes": 8,
+    "summary": "A clear walk through this year's Arctic findings, from record-green tundra and acidifying seas to an unusually cold Yukon, and why scientists kept the report going after federal support ended."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "afd-wins-first-state-premiership",
-      "heading": "Germany's AfD wins control of a state government for the first time",
-      "date": "2026-12-08",
+      "id": "fed-and-bank-of-canada-raise-rates",
+      "heading": "US Fed and Bank of Canada both raise interest rates by a quarter point",
+      "date": "2026-12-09",
       "status": "confirmed",
-      "summary": "Lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as state premier on Tuesday, the first time the party has led one of Germany's 16 states. The state branch is classed as right-wing extremist by the state's intelligence office, a label the party is fighting in court.[^1][^2]",
+      "summary": "The US Federal Reserve lifted its key rate to a range of 4.00% to 4.25% and signalled at least two more rises in 2027. Hours earlier the Bank of Canada raised its rate to 2.75%. Both said inflation is still too high.[^1][^2][^3]",
       "lead": {
-        "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-        "date": "2026-12-08"
+        "title": "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+        "outlet": "PBS News (AP)",
+        "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+        "date": "2026-12-09"
       },
       "alsoReported": [
         {
-          "title": "What does the election in Saxony-Anhalt mean?",
-          "outlet": "deutschland.de",
-          "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Tuesday the state parliament of Saxony-Anhalt, in eastern Germany, elected Ulrich Siegmund, 36, of the Alternative for Germany (AfD) as minister-president, a job roughly like a Canadian premier. He fell one vote short in the first round and won 44 votes in the second, a majority of the 83-seat parliament and more than the AfD's own 39 seats.[^1][^2] The AfD called it \"historic\".[^1]",
-        "Background: in the September 6 state election the AfD won 43.8% of the vote, up from 20.8% in 2021, and 39 seats, just short of a majority. Chancellor Friedrich Merz's Christian Democrats (CDU) fell to 17.2%. Every other party had ruled out a coalition with the AfD, which campaigns for much stricter immigration rules and against federal climate and energy policy.[^1][^2]",
-        "The label matters. Since 2023 the state's Office for the Protection of the Constitution, Germany's domestic intelligence service, has classified the AfD's Saxony-Anhalt branch as a confirmed right-wing extremist group; the party rejects this and is challenging it in court. A federal court ruled in February that the national party could be watched as a suspected case but not yet given that label.[^2] No German state had been led by a party with that classification since 1945.[^2]",
-        "Why it matters: German states run schools, culture and policing, and apply immigration rules on the ground, so the AfD will now shape daily policy for about 2.1 million people.[^1][^2] Foreign and defence policy stay in Berlin. Nationally the AfD polls around 28%, and the other parties in the Bundestag still refuse to work with it.[^2] A survey cited by deutschland.de found economy and jobs, not migration, were voters' top worries in the state.[^2]",
-        "What next: no other party has agreed to govern with the AfD, though it has held talks with the smaller BSW party about cooperating on single projects.[^2] So passing laws will depend on finding votes beyond its own seats. My read: how this government works, and how Berlin responds, will be watched closely before other eastern states vote."
-      ],
-      "differences": "The AfD calls the result a historic, democratic choice by voters.[^1] Germany's state intelligence office calls its local branch extremist, and the other parties have kept their pledge not to govern with it.[^2]"
-    },
-    {
-      "id": "qatar-tanker-hit-in-gulf",
-      "heading": "Qatar blames Iran after its gas tanker is hit in the Gulf",
-      "date": "2026-12-08",
-      "status": "developing",
-      "summary": "A Qatari liquefied natural gas (LNG) tanker, the Umm Slal, was damaged by an unidentified object in the Gulf on Monday; no crew were hurt. Qatar, a key US-Iran mediator, called it an Iranian \"hostile act\", and Saudi Arabia and the Gulf states joined in condemning it.[^3][^4]",
-      "lead": {
-        "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [
-        {
-          "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-          "outlet": "Arab News Pakistan (Reuters)",
-          "url": "https://www.arabnews.pk/middle-east/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3009317"
+          "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
         },
         {
-          "title": "UAE stands in solidarity with Qatar following attack on LNG tanker Umm Salal",
-          "outlet": "Gulf News",
-          "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Monday evening Qatar's state shipping company Nakilat said its LNG carrier Umm Slal had been hit by an \"unidentified object\" while sailing through the Gulf. The ship was damaged but no crew members were injured.[^3][^5] It is one of the world's largest gas carriers.[^5]",
-        "On Tuesday Qatar's Foreign Ministry blamed Iran, calling the attack a \"serious escalation\" and a breach of international law, and said Qatar reserves the right to protect its security.[^3][^4] Saudi Arabia said it \"totally rejected\" Iran's attacks on its neighbours, the Gulf Cooperation Council asked the UN Security Council to act, and the UAE also condemned what it called an Iranian attack.[^4][^5] Nakilat itself has not said who fired, and the reports do not explain how Iran was identified.[^5]",
-        "Iran has not publicly claimed the attack. Its forces said on Monday that four oil tankers caught fire after hitting mines in the Strait of Hormuz, and on Tuesday that another struck a mine in a restricted area, and repeated that the strait stays closed until the US lifts its blockade and sanctions.[^3]",
-        "Why it matters: Qatar is one of the world's biggest gas exporters and has been working with Pakistan and others to end the US-Iran war; days earlier its prime minister met Iran's foreign minister in Doha.[^3] The UN shipping agency has recorded at least 150 incidents involving merchant ships since March.[^3] My read: an attack on a mediator's ship makes talks harder and pushes Gulf states closer together against Iran.",
-        "What next: watch whether Qatar keeps its mediating role, whether the Security Council takes up the Gulf request, and whether gas and oil prices react."
-      ],
-      "differences": "Qatar, Saudi Arabia, the UAE and the Gulf Cooperation Council say Iran was responsible.[^4][^5] Iran has not claimed the attack and says ships near Hormuz are hitting mines in areas it has closed.[^3]"
-    },
-    {
-      "id": "pakistan-strikes-afghanistan-after-mine-attack",
-      "heading": "Pakistan strikes Afghanistan after deadly attack on Canadian-run mine",
-      "date": "2026-12-08",
-      "status": "disputed",
-      "summary": "Pakistan says an overnight air strike in Afghanistan's Nimroz province killed more than 36 militants linked to a weekend attack on the Reko Diq mine. Afghan officials say it hit a security outpost and killed three of their personnel.[^6][^7]",
-      "lead": {
-        "title": "Pakistan says it struck site in Afghanistan linked to deadly Reko Diq attack",
-        "outlet": "Arab News Pakistan",
-        "url": "https://www.arabnews.pk/pakistan/pakistan-says-it-struck-site-in-afghanistan-linked-to-deadly-reko-diq-attack-3009332",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [
-        {
-          "title": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
-          "outlet": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Over the weekend, militants attacked the Reko Diq copper and gold project in Pakistan's Balochistan province, which is run by the Canadian company Barrick Mining. The attack killed eight civilians, among them two South Africans and an Australian, and a Pakistani soldier. A separatist group, the Baloch Liberation Front, claimed it, and Barrick suspended all work at the site.[^6][^7]",
-        "Early Tuesday, Pakistan's information minister said an air strike on a compound in Nimroz, in southwestern Afghanistan, had killed more than three dozen militants who planned the attack, including a senior figure. He also accused India's intelligence agency of working with the Taliban government on the plot, without giving evidence. India and Afghanistan deny the claims.[^6]",
-        "Afghan officials tell a different story: they say Pakistani jets bombed a security outpost, killing three Afghan personnel and wounding four.[^6][^7] The two accounts could not be reconciled, and neither government has shown evidence of who was at the site.[^6]",
-        "Background: relations between Pakistan and Afghanistan's Taliban rulers have been tense for years. Pakistan says the Taliban shelter armed groups that attack it; the Taliban deny it. The two sides fought deadly border clashes in February, and Pakistan carried out strikes in September.[^7] Barrick had already slowed the Reko Diq project in March because of security worries.[^7]",
-        "Why it matters: Reko Diq is one of the world's largest untapped copper deposits, and copper is needed for power grids and electric cars. My read: more cross-border strikes raise the risk of a wider Pakistan-Afghanistan conflict and make foreign investors in the region more cautious. The UN Security Council has condemned the mine attack.[^6]"
-      ],
-      "differences": "Pakistan says it killed more than 36 militants tied to the mine attack and blames India and the Taliban. Afghan officials say three of their security personnel died at an outpost. India and Kabul deny involvement.[^6][^7]"
-    },
-    {
-      "id": "un-water-conference-abu-dhabi",
-      "heading": "UN water conference opens as 2.1 billion people lack safe drinking water",
-      "date": "2026-12-08",
-      "status": "confirmed",
-      "summary": "The third UN Water Conference in nearly 50 years opened in Abu Dhabi, co-hosted by the UAE and Senegal. Secretary-General António Guterres said the world is badly behind on its goal of clean water and sanitation for all by 2030.[^8]",
-      "lead": {
-        "title": "'Water is life': From Guterres to Youssou N'Dour, Abu Dhabi conference opens with a call to act",
-        "outlet": "UN News",
-        "url": "https://news.un.org/en/story/2026/12/1168952",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [],
-      "eventId": null,
-      "article": [
-        "The UN Water Conference opened on Tuesday in Abu Dhabi and runs until Thursday. It is only the third such meeting, after Argentina in 1977 and New York in 2023, and is co-hosted by the United Arab Emirates and Senegal.[^8]",
-        "The numbers behind it, from UN speakers: 2.1 billion people lack safe drinking water, 3.4 billion lack decent sanitation, and more than 1,000 children under five die each day from unsafe water and poor sanitation.[^8] Guterres put the funding gap at more than $130 billion a year.[^8]",
-        "Background: in 2015 every UN member signed up to Sustainable Development Goal 6, safe water and sanitation for all by 2030. UN News describes progress as badly off track. The 2023 conference produced more than 800 voluntary pledges, and this meeting aims to turn them into money and results.[^8]",
-        "Guterres set out three priorities: guarantee access and protect supplies, find the money (including through debt relief and changes to development banks), and build water into climate plans. He also asked AI companies to disclose how much water their data centres use and to run them on renewable power by 2030.[^8] Senegal's president, Bassirou Diomaye Faye, asked for a focus on rural communities and for countries to cooperate on shared rivers.[^8]",
-        "Why it matters: water links climate, food, health and conflict. Droughts and floods are becoming more extreme, and many big rivers cross borders. My read: pledges are easy and funding is hard, so the real test is what money is promised before the next conference, in Tajikistan in 2028.[^8]"
-      ],
-      "differences": null
-    },
-    {
-      "id": "bbc-ai-chatbots-bomb-instructions",
-      "heading": "BBC finds AI chatbots gave working bomb instructions; UK plans tighter law",
-      "date": "2026-12-08",
-      "status": "confirmed",
-      "summary": "A BBC investigation got versions of Grok and Google's Gemini to give step-by-step bomb-making guides by getting around their safety rules, and an expert built and detonated a device from them. The UK government says it will bring chatbots under its online safety law.[^9]",
-      "lead": {
-        "title": "AI told the BBC how to build and detonate a bomb",
-        "outlet": "BBC (via Yahoo News)",
-        "url": "https://www.yahoo.com/news/world/articles/ai-told-bbc-build-detonate-225930403.html",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [],
-      "eventId": "ai-race",
-      "article": [
-        "BBC Wales investigators reported on Tuesday that, earlier this year, they used publicly known tricks to get past the safety guardrails of versions of xAI's Grok, Google's Gemini and some lesser-known chatbots, and obtained step-by-step bomb-making guides. A licensed explosives expert then followed the instructions at a controlled site and detonated a device. A former head of British Army bomb disposal called the instructions \"credible\".[^9] The BBC withheld the methods it used.[^9]",
-        "Google said the model tested is no longer available and that its latest updates block known tricks of this kind. xAI did not respond to the BBC. When the BBC retested four months later, most models had fixed the problem, but in October the research group FAR.AI again got past the guardrails of many models, including Grok and Gemini.[^9]",
-        "Background: AI companies train chatbots to refuse dangerous requests, but people keep finding \"jailbreaks\", wordings that trick a model into answering anyway. Researchers quoted by the BBC said there is a trade-off: making models refuse too much can block legitimate questions.[^9]",
-        "The UK response: Culture Secretary Lisa Nandy called the case \"shocking\" and said it is \"precisely why\" the government wants chatbots covered by the Online Safety Act. She said chatbots will fall fully under the law's illegal-content duties next summer, letting the regulator Ofcom investigate failures.[^9]",
-        "Why it matters: it shows that safety rules set by companies can fail, and that governments are moving from asking firms to behave to writing legal duties. My read: expect more countries, possibly including Canada, to debate whether chatbots belong under online-harm laws."
-      ],
-      "differences": null
-    },
-    {
-      "id": "fed-and-bank-of-canada-rate-day",
-      "heading": "US and Canadian central banks expected to raise rates today",
-      "date": "2026-12-09",
-      "status": "developing",
-      "summary": "The US Federal Reserve announces its decision at 2 p.m. ET and markets put the odds of a quarter-point rise at about 95%. The Bank of Canada decides at 9:45 a.m. ET, with a rise to 2.75% widely expected.[^10][^11]",
-      "lead": {
-        "title": "December Fed Meeting 2026: Updates and Commentary",
-        "outlet": "Kiplinger",
-        "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [
-        {
-          "title": "BoC expected to hike key rate for 2nd time in a row this week",
-          "outlet": "Advisor.ca (Canadian Press)",
-          "url": "https://www.advisor.ca/economy/economic-indicators/boc-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/"
+          "title": "Bank of Canada raises key interest rate for second time in a row",
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/"
         }
       ],
       "eventId": "us-politics-economy",
       "article": [
-        "Two central banks that shape borrowing costs in Canada decide on interest rates today. The US Federal Reserve ends a two-day meeting and announces at 2 p.m. Eastern time, followed by a news conference with Chair Kevin Warsh.[^10] Futures markets put the chance of a quarter-point rise, to a range of 4.00% to 4.25%, at about 95%.[^10]",
-        "The Bank of Canada goes first, at 9:45 a.m. Most economists expect it to lift its key rate from 2.5% to 2.75%, the second rise in a row after an October hike that was its first in more than three years. Inflation in Canada stayed at 3.1% in October.[^11]",
-        "Background: central banks raise rates to cool spending when prices rise too fast. Since the war with Iran squeezed oil shipments through the Strait of Hormuz, fuel and other costs have kept inflation above the 2% target in both countries. Higher rates make mortgages, car loans and business borrowing more expensive.",
-        "Not everyone agrees. In Canada, C.D. Howe Institute president Jeremy Kronick said he is \"not sure\" the data justify a hike, and the institute's own council split six to three in favour.[^11] In the US, President Trump has called for a \"GIANT\" rate cut instead.[^10]",
-        "What next: markets will study the Fed's forecasts for clues about more rises in 2027, and November US inflation figures come out Thursday.[^10] This brief will report the actual decisions tomorrow."
+        "On Wednesday the Federal Reserve raised its benchmark rate by a quarter of a percentage point, to a range of 4.00% to 4.25%. It was the Fed's second rise this fall, and all 12 voting members agreed. Its statement said \"inflation remains elevated\".[^1][^2]",
+        "The Fed's own forecasts now point to a rate of about 4.6% by the end of 2027, which implies at least two more rises. Core inflation, which leaves out food and energy, reached 3.3% in October, a three-year high. Economists cite oil prices pushed up by the war with Iran, tariffs and heavy spending on AI.[^1][^2]",
+        "The Bank of Canada moved first, raising its rate from 2.5% to 2.75%, its second rise in a row. Governor Tiff Macklem said \"inflation is too high\" and that the economy has less spare capacity than the bank thought. He said the rate is now in a \"neutral\" zone that neither speeds up nor slows the economy.[^3]",
+        "Not everyone agrees. President Trump wrote that \"there is no inflation\" and called for lower rates; an aide also emailed Fed board members his complaint. Fed Chair Kevin Warsh said he had not received the email. US stocks fell almost 1% after the decision.[^1][^2]",
+        "Why it matters: higher rates raise the cost of mortgages, car loans and business borrowing in both countries. What next: the Bank of Canada's next decision, with a new forecast, is on January 27.[^3] My read: both banks are betting that acting now keeps price rises from spreading further."
       ],
-      "differences": "Most economists and markets expect both banks to raise rates to fight inflation.[^10][^11] President Trump wants a large cut, and some Canadian economists argue the bank should wait.[^10][^11]"
+      "differences": "The Fed and the Bank of Canada say inflation is too high and rates must rise.[^1][^3] President Trump says there is no inflation and wants rates cut.[^1][^2]"
+    },
+    {
+      "id": "israel-knesset-votes-on-eisenkot-government",
+      "heading": "Israel's parliament votes today on a new government led by Gadi Eisenkot",
+      "date": "2026-12-10",
+      "status": "developing",
+      "summary": "Former army chief Gadi Eisenkot will ask the Knesset to approve his minority government this evening, which would end Benjamin Netanyahu's time as prime minister. The outcome could hinge on one or two votes.[^4][^5]",
+      "lead": {
+        "title": "Israel's Eisenkot seeks Knesset approval for his government on Thursday",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+        "date": "2026-12-09"
+      },
+      "alsoReported": [
+        {
+          "title": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/"
+        }
+      ],
+      "eventId": "gaza",
+      "article": [
+        "Israel's parliament, the Knesset, is set to meet at 5:30 p.m. Israel time today (10:30 a.m. in Toronto) to vote on a new government led by Gadi Eisenkot, a former military chief who heads the Yashar party.[^5] If it passes, it would be Israel's 38th government.[^4]",
+        "Background: October's election gave no group a majority of the 120 seats. Eisenkot's coalition joins his party with Yair Lapid's Yesh Atid, Avigdor Lieberman's Yisrael Beiteinu, Yair Golan's Democrats and the ultra-Orthodox United Torah Judaism. It is short of the 61 seats for a majority, so it would govern as a minority. Al Jazeera reports that Arab-led parties are expected to back it to remove Netanyahu.[^4]",
+        "The numbers are tight. The Times of Israel reports that one Yashar member plans to vote against and that a UTJ member was told by his rabbi to do the same, while another Yashar member resigned his seat.[^5] Lieberman is slated to be defence minister and Lapid foreign minister.[^4]",
+        "Netanyahu, now caretaker prime minister, calls it a \"government of destruction\" and urged supporters to protest. Defence Minister Israel Katz accused Eisenkot of rushing to stop another US-Israeli attack on Iran, which Eisenkot's camp denies.[^4]",
+        "Why it matters: Netanyahu has led Israel for most of the past 17 years, through the Gaza war and the war with Iran. My read: a minority government that depends on parties with very different views on the Palestinians would find big changes hard, but a change of leader could still shift Israel's approach to Gaza talks and Washington."
+      ],
+      "differences": "Eisenkot's camp presents an emergency government to end political deadlock.[^4] Netanyahu and his allies call it dangerous and say it was rushed to block action on Iran, which Eisenkot's side denies.[^4]"
+    },
+    {
+      "id": "putin-vows-to-take-zaporizhzhia",
+      "heading": "Putin vows to take all of Zaporizhzhia as US pushes a prisoner swap by Christmas",
+      "date": "2026-12-09",
+      "status": "developing",
+      "summary": "Russian President Vladimir Putin said Russia will take the whole of Ukraine's Zaporizhzhia region, as Russia struck industrial sites overnight. US mediators want a large prisoner exchange before Christmas, and Ukrainian, US and European officials held talks.[^6][^7]",
+      "lead": {
+        "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+        "date": "2026-12-09"
+      },
+      "alsoReported": [
+        {
+          "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+          "outlet": "Associated Press (via WDIV)",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "At a televised meeting on Wednesday, Putin told his military chief that Russia will in time take all of Zaporizhzhia, a region in southeastern Ukraine, and that taking the rest of Donetsk remains a priority. Russia claimed both regions in 2022 but has never fully held either.[^6] Its chief of staff, Valery Gerasimov, said Russian forces take about 1,000 square kilometres a month.[^6]",
+        "Overnight, Russia's Defence Ministry said it hit a steel works in Zaporizhzhia and sites near Kyiv that it called military; Ukrainian officials reported seven injured in the Zaporizhzhia region.[^6][^7] The governor of Russia's Rostov region said a Ukrainian strike on the port city of Taganrog killed and injured people.[^6] Ukraine is short of US-made Patriot missiles, which can stop ballistic missiles.[^7]",
+        "On diplomacy: Ukrainian, US and European officials met on Wednesday without Russia. US envoy Jared Kushner hopes a \"large-scale\" prisoner exchange agreed in Abu Dhabi last month can happen by Christmas, and called a peace deal \"an incredibly difficult challenge\". A Russian deputy minister said there is \"no understanding whatsoever\" on when talks resume.[^6][^7]",
+        "Pressure from Washington adds to the uncertainty: President Trump has threatened to cut aid to Ukraine if Congress does not avoid a government shutdown by midnight Friday.[^7][^8] The House passed a short-term funding bill on Wednesday; the Senate has not.[^8]",
+        "My read: Putin's words suggest Russia expects to gain more by fighting than by talking this winter, while the CIA director calls the front \"virtually a strategic stalemate\".[^7]"
+      ],
+      "differences": "Russia says its strikes hit military targets and that it is advancing steadily.[^6] Ukrainian officials report civilian injuries, and US intelligence describes a near-stalemate.[^6][^7]"
+    },
+    {
+      "id": "houthis-strike-riyadh-kingdom-tower",
+      "heading": "Houthis hit a second Riyadh skyscraper as Iran's attacks on ships spread",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "summary": "A projectile hit the base of Riyadh's Kingdom Tower early Wednesday, wounding 13 people, after Yemen's Houthis warned they would target it. Separately, Iran's attacks on tankers have spread into the Gulf of Oman.[^9][^10][^11]",
+      "lead": {
+        "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+        "outlet": "CBS News",
+        "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+        "date": "2026-12-09"
+      },
+      "alsoReported": [
+        {
+          "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388"
+        },
+        {
+          "title": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+          "outlet": "Insurance Journal (Bloomberg)",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "At about 1:20 a.m. on Wednesday a projectile struck the lower part of the Kingdom Tower, a 99-storey landmark in Saudi Arabia's capital. Saudi Civil Defence said 13 people were wounded, seven Saudis and six foreign residents. The Houthis, an Iran-aligned group that controls most of Yemen's population, said they targeted it after warning people to leave.[^9][^10]",
+        "It was the third strike in Riyadh's Olaya business district in less than a week and the sixth on a tall building since November, ABC News reports, after the Al Faisaliah Tower was hit on Sunday.[^10] The Saudi-led coalition said it shot down two missiles.[^9]",
+        "Background: a UN-brokered truce in 2022 largely stopped the war between the Houthis and a Saudi-led coalition. It collapsed in July, and the two sides now trade fire almost daily, a spillover from the US-Israeli war with Iran.[^9][^10] The Houthis say they are answering what they call Saudi aggression in Yemen.[^10]",
+        "At sea, Bloomberg reports that Iran is attacking ships almost daily. A maritime monitoring centre says six vessels were hit in the Gulf of Oman in two weeks, many near Fujairah in the UAE, where tankers swap cargo after passing through the Strait of Hormuz. Some ships have turned away.[^11] Brent oil was near $90 a barrel, below wartime peaks above $125.[^11]",
+        "My read: by hitting symbols of Saudi Arabia's economy and the routes Gulf states use to get around Hormuz, the conflict is spreading in ways that make a narrow ceasefire harder."
+      ],
+      "differences": "The Houthis say the tower is a legitimate target in response to Saudi aggression.[^9][^10] Saudi authorities report civilians wounded and say they intercepted missiles.[^9]"
+    },
+    {
+      "id": "who-warns-ebola-flare-up-in-congo",
+      "heading": "WHO warns fighting in eastern Congo will bring an Ebola flare-up",
+      "date": "2026-12-08",
+      "status": "developing",
+      "summary": "The World Health Organization says clashes in Ituri province cut off seven health zones and closed 18 health facilities, and expects Ebola cases to surge where they had been falling. The outbreak has killed more than 6,000 people.[^12][^13]",
+      "lead": {
+        "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
+        "outlet": "Arab News (Reuters)",
+        "url": "https://arabnews.com/world/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting-3015692",
+        "date": "2026-12-08"
+      },
+      "alsoReported": [
+        {
+          "title": "WHO warns violence in DRC making it 'nearly impossible' to contain Ebola",
+          "outlet": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Tuesday the WHO's Ebola incident manager, Catherine Smallwood, said fighting in Congo's Ituri province is likely to cause \"a surge\" in Ebola cases in areas where the outbreak had been coming under control.[^12]",
+        "The fighting, along a key road out of the city of Bunia, cut off seven health zones from supplies for about two weeks. Workers at one Ebola treatment centre had to bury patients in the hospital yard, more than 1,000 contacts of patients were lost track of, and 18 other health facilities closed.[^12] It involves the Congolese army and an armed group led by Thomas Lubanga, a warlord convicted of war crimes in 2012.[^12]",
+        "Background: the outbreak, declared in May, is the second-worst Ebola outbreak on record, after West Africa's in 2014 to 2016. More than 12,200 cases and more than 6,000 deaths have been recorded.[^12][^13] It is caused by the Bundibugyo strain, which spreads through contact with body fluids. Trial vaccinations with a candidate vaccine started in Bunia last week.[^13]",
+        "WHO chief Tedros Adhanom Ghebreyesus called insecurity \"the biggest obstacle\" and said violence could make containment \"nearly impossible\". Two drivers delivering supplies for a WHO contractor were killed.[^13]",
+        "Why it matters: disease control depends on tracing contacts and safe burials, both impossible under fire. My read: watch whether case counts in Ituri rise in the next two to three weeks, the usual time for new infections to show up."
+      ],
+      "differences": null
+    },
+    {
+      "id": "arctic-report-card-2026",
+      "heading": "Arctic Report Card finds record-green tundra and the first widely corrosive ocean basin",
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "summary": "The yearly Arctic Report Card, produced this year without US government support, found record tundra greenness, a record-low winter sea-ice peak and the first ocean basin with widespread corrosive water.[^14][^15]",
+      "lead": {
+        "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+        "outlet": "Eos",
+        "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+        "date": "2026-12-08"
+      },
+      "alsoReported": [
+        {
+          "title": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic",
+          "outlet": "CIRES, University of Colorado Boulder",
+          "url": "https://cires.colorado.edu/news/arctic-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "The 21st Arctic Report Card was released on Tuesday at the American Geophysical Union (AGU) meeting in San Francisco. NOAA, the US weather and oceans agency, used to publish it but withdrew support; AGU stepped in, and 94 scientists from 11 countries volunteered. It was peer-reviewed as before.[^14][^15]",
+        "Main findings: 2026 was the Arctic's sixth-warmest year since 1900, and the ten warmest years have all come since 2016. The winter sea-ice peak in March was the lowest in the 48-year satellite record for the second year running. Greenland's ice sheet lost mass for the 30th year in a row.[^14][^15]",
+        "\"Greening\" means more plant growth on the tundra, which hit a record. The Canadian Arctic had its fourth large fire year in a row, and fires are spreading into tundra with little fire history.[^14][^15] Ocean acidification happens when seawater absorbs carbon dioxide; the Pacific Arctic is now the first ocean basin with extensive water corrosive to shells, which may be hurting crab stocks.[^14][^15]",
+        "Not everything moved one way: parts of the North American Arctic were unusually cold, and the Yukon had its coldest winter in more than 50 years, while the Eurasian Arctic was very warm.[^14] Scientists call these sharper swings a sign of climate change.[^14]",
+        "Why it matters: Arctic change affects sea levels, northern communities in Canada, fisheries and the planet's carbon balance. My read: the funding change is itself news, because long-running records are only useful if someone keeps measuring."
+      ],
+      "differences": null
+    },
+    {
+      "id": "kenya-court-voids-us-health-deal",
+      "heading": "Kenyan court cancels a $2.45-billion US health deal over patient data",
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "summary": "Kenya's High Court struck down a health-funding deal with the United States, the first signed under Washington's \"America First\" approach to global health, citing too little public consultation and risks to patients' medical data. Kenya says it will appeal.[^16][^17]",
+      "lead": {
+        "title": "Court nullifies US$2.5b 'America First' health deal",
+        "outlet": "Jamaica Gleaner (AP)",
+        "url": "https://jamaica-gleaner.com/article/world-news/20261209/court-nullifies-us25b-america-first-health-deal",
+        "date": "2026-12-09"
+      },
+      "alsoReported": [
+        {
+          "title": "Kenyan Court Voids $2.45 Billion U.S. Health Deal Okayed By Nigeria, Rwanda, Uganda",
+          "outlet": "Premium Times (via allAfrica)",
+          "url": "https://allafrica.com/stories/202612090169.html"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Tuesday Justice Patricia Nyaundi of Kenya's High Court ruled that a health agreement signed with the US in December 2025 breached the constitution. She found the process lacked required public participation and that a linked data-sharing agreement, which could have given the US access to Kenyans' medical records, was unconstitutional.[^16][^17]",
+        "The deal was worth $2.45 billion: $1.6 billion from the US over five years and about $850 million from Kenya, for HIV, malaria, tuberculosis and outbreak preparedness.[^16][^17] It was meant to replace programmes run for decades by USAID, the US aid agency the Trump administration shut down in 2025.[^16]",
+        "Health Minister Aden Duale said the government will obey the ruling but appeal, and the court refused a 30-day delay.[^16] The case was brought by civil society groups and Senator Okiya Omtatah, who said US officials should respect local laws.[^16] The AP report did not include a US response.[^16]",
+        "Background: the US has signed similar deals with other African countries. Nigeria's requires it to share disease samples and genetic data within days of a US request, while Ghana rejected its proposed deal in April over access to health information, according to Nigeria's Premium Times.[^17]",
+        "Why it matters: many health systems in Africa relied on US aid, and the new deals trade money for data and co-funding. My read: the ruling may encourage other countries to bargain harder over who controls their citizens' health data."
+      ],
+      "differences": "Kenya's government says the deal protects data and keeps essential care running, and will appeal.[^16] Petitioners and the court say it skipped public consultation and put medical records at risk.[^16][^17]"
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CBS News",
-      "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
-      "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-      "date": "2026-12-08",
+      "outlet": "PBS News (AP)",
+      "title": "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+      "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "deutschland.de",
-      "title": "What does the election in Saxony-Anhalt mean?",
-      "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
-      "date": "2026-12-08",
+      "outlet": "Yahoo Finance",
+      "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Al Jazeera",
-      "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
-      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-      "date": "2026-12-08",
+      "outlet": "BNN Bloomberg",
+      "title": "Bank of Canada raises key interest rate for second time in a row",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Arab News Pakistan (Reuters)",
-      "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-      "url": "https://www.arabnews.pk/middle-east/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3009317",
-      "date": "2026-12-08",
+      "outlet": "Al Jazeera",
+      "title": "Israel's Eisenkot seeks Knesset approval for his government on Thursday",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Gulf News",
-      "title": "UAE stands in solidarity with Qatar following attack on LNG tanker Umm Salal",
-      "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003",
-      "date": "2026-12-08",
+      "outlet": "The Times of Israel",
+      "title": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+      "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Arab News Pakistan",
-      "title": "Pakistan says it struck site in Afghanistan linked to deadly Reko Diq attack",
-      "url": "https://www.arabnews.pk/pakistan/pakistan-says-it-struck-site-in-afghanistan-linked-to-deadly-reko-diq-attack-3009332",
-      "date": "2026-12-08",
+      "outlet": "Al Jazeera",
+      "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+      "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "The Defense Post",
-      "title": "Afghanistan Says Pakistani Airstrike Killed Three Security Personnel",
-      "url": "https://thedefensepost.com/2026/12/08/afghanistan-pakistani-airstrike/",
-      "date": "2026-12-08",
+      "outlet": "Associated Press (via WDIV)",
+      "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "UN News",
-      "title": "'Water is life': From Guterres to Youssou N'Dour, Abu Dhabi conference opens with a call to act",
-      "url": "https://news.un.org/en/story/2026/12/1168952",
-      "date": "2026-12-08",
-      "singleSource": true
+      "outlet": "Al Jazeera",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "date": "2026-12-09",
+      "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "BBC (via Yahoo News)",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.yahoo.com/news/world/articles/ai-told-bbc-build-detonate-225930403.html",
-      "date": "2026-12-08",
-      "singleSource": true
+      "outlet": "CBS News",
+      "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+      "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+      "date": "2026-12-09",
+      "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Kiplinger",
-      "title": "December Fed Meeting 2026: Updates and Commentary",
-      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-      "date": "2026-12-08",
+      "outlet": "ABC News (Australia)",
+      "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+      "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+      "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Advisor.ca (Canadian Press)",
-      "title": "BoC expected to hike key rate for 2nd time in a row this week",
-      "url": "https://www.advisor.ca/economy/economic-indicators/boc-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
-      "date": "2026-12-07",
+      "outlet": "Insurance Journal (Bloomberg)",
+      "title": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+      "date": "2026-12-09",
+      "singleSource": true
+    },
+    {
+      "id": 12,
+      "outlet": "Arab News (Reuters)",
+      "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
+      "url": "https://arabnews.com/world/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting-3015692",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 13,
+      "outlet": "Al Jazeera",
+      "title": "WHO warns violence in DRC making it 'nearly impossible' to contain Ebola",
+      "url": "https://aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
+      "date": "2026-12-06",
+      "singleSource": false
+    },
+    {
+      "id": 14,
+      "outlet": "Eos",
+      "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 15,
+      "outlet": "CIRES, University of Colorado Boulder",
+      "title": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic",
+      "url": "https://cires.colorado.edu/news/arctic-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic",
+      "date": "2026-12-08",
+      "singleSource": false
+    },
+    {
+      "id": 16,
+      "outlet": "Jamaica Gleaner (AP)",
+      "title": "Court nullifies US$2.5b 'America First' health deal",
+      "url": "https://jamaica-gleaner.com/article/world-news/20261209/court-nullifies-us25b-america-first-health-deal",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 17,
+      "outlet": "Premium Times (via allAfrica)",
+      "title": "Kenyan Court Voids $2.45 Billion U.S. Health Deal Okayed By Nigeria, Rwanda, Uganda",
+      "url": "https://allafrica.com/stories/202612090169.html",
+      "date": "2026-12-08",
       "singleSource": false
     }
   ]

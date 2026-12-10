@@ -1,52 +1,45 @@
 {
-  "date": "2026-12-09",
-  "summary": "The Bank of Canada is expected to raise its key rate to 2.75% this morning, and Ottawa says military ties are \"business as usual\" after a report the Pentagon plans to drop Canada from some exercises.",
+  "date": "2026-12-10",
+  "summary": "The Bank of Canada raises its rate to 2.75%, Liberals gain seats but lose a Montreal stronghold in byelections, and Ford and Chow clash over Toronto's budget hole.",
   "body": [
-    "Interest rates: the Bank of Canada announces its decision at 9:45 a.m. today. Markets put the odds of a quarter-point rise, from 2.5% to 2.75%, above 95%; it would be the second hike in a row.[^1] Inflation held at 3.1% in October, and the war with Iran is expected to keep price pressure up into next year.[^1][^2] Not everyone agrees: C.D. Howe Institute president Jeremy Kronick says he is \"not sure\" the data justify a hike, and BMO's chief economist expects one without necessarily backing it.[^1] For families, a rise lifts variable mortgage rates right away; fixed rates follow bond yields, which are already about 0.75 points higher than in January.[^2] This tab will report the actual decision tomorrow.",
-    "Canada and the Pentagon: The New York Times reported on Monday that the US Defense Department has firmed up plans to remove Canadian forces from some US-led military exercises and war games.[^3] Defence Minister David McGuinty said Washington had not told Ottawa, called cooperation \"business as usual\" at the working level, including NORAD and NATO, and said US worries about Canada's defence spending are \"their challenge, not ours\", pointing to $450 billion planned over 10 years.[^3] Background: in November a Hegseth memo limited US officials' attendance at Canadian events; the Pentagon said then that it did not affect NORAD, NATO or intelligence sharing.[^4] My read: this is pressure over spending rather than a break in the alliance, but exercises are how militaries learn to work together, so it is worth watching."
+    "Rates: the Bank of Canada raised its key rate by a quarter point to 2.75% on Wednesday, its second rise in a row. Governor Tiff Macklem said \"inflation is too high\" and that the economy grew faster than thought: 2.4% over the first three quarters of 2026. He said the rate now sits in a \"neutral\" zone that neither speeds up nor slows the economy, and that the support given at the start of the trade conflict \"is no longer needed\".[^1] The bank expects growth to slow this winter as US tariffs hit exports, then pick up in 2027. Its next decision is January 27.[^1] For families, variable-rate mortgages and lines of credit get more expensive right away.",
+    "Byelections: in six federal byelections on Monday, Mark Carney's Liberals gained two seats, one from the Conservatives in Brantford-Brant South and one from the Bloc, but lost Laurier-Sainte-Marie in Montreal to the NDP, which also held another seat.[^2] Carney said he accepts the results \"with a degree of humility\". Former environment minister Steven Guilbeault, whose old seat the NDP won, said progressive voters feel ignored, after Carney ended the consumer carbon tax and the oil and gas emissions cap and said Canada will miss its 2030 climate target.[^2] My read: a mixed night that shows pressure on the Liberals from the left as well as the right.",
+    "Toronto's budget: city staff project a $1.12-billion shortfall for 2027, and the three-year funding deal with Ontario ends March 31. Premier Doug Ford said the province could put a minister in charge of the city's finances, then said it would not act alone but could send auditors. Mayor Olivia Chow says the province is walking away from the deal and that 2027 \"will be even harder\".[^3]"
   ],
-  "differences": "Most economists and markets expect a rate hike today; the C.D. Howe Institute's president and some of its council members think the bank should wait.[^1]",
+  "differences": "On Toronto's finances, Premier Ford says the city ignored warnings and must cut costs without new taxes; Mayor Chow says provincial decisions add about $750 million in pressure this year and asks Queen's Park to return to talks.[^3]",
   "reads": [
     {
-      "title": "BoC preview: What to expect from Wednesday's huge decision",
-      "outlet": "Canadian Mortgage Professional",
-      "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/boc-preview-what-to-expect-from-wednesdays-huge-decision/600186",
-      "kind": "analysis",
-      "summary": "What a second rate hike would mean for variable and fixed mortgages, the housing market in Ontario and B.C., and what could push rates higher in 2027."
+      "title": "Ford says government could put minister in charge of Toronto 'to straighten out their house'",
+      "outlet": "CP24 / CTV News",
+      "url": "https://www.cp24.com/local/toronto/2026/12/09/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
+      "kind": "news",
+      "summary": "Where Toronto's $1.12-billion gap comes from, what new fees the city is weighing, and why the province and city blame each other."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Advisor.ca (Canadian Press)",
-      "title": "BoC expected to hike key rate for 2nd time in a row this week",
-      "url": "https://www.advisor.ca/economy/economic-indicators/boc-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
-      "date": "2026-12-07",
+      "outlet": "BNN Bloomberg",
+      "title": "Bank of Canada raises key interest rate for second time in a row",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Canadian Mortgage Professional",
-      "title": "BoC preview: What to expect from Wednesday's huge decision",
-      "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/boc-preview-what-to-expect-from-wednesdays-huge-decision/600186",
-      "date": "2026-12-07",
-      "singleSource": false
+      "outlet": "CP24 / CTV News",
+      "title": "Carney accepts byelection results with 'degree of humility'",
+      "url": "https://www.cp24.com/news/canada/2026/12/09/carney-accepts-byelection-results-with-degree-of-humility/",
+      "date": "2026-12-08",
+      "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "Global News",
-      "title": "'Business as usual' amid Canada military exercise exclusion report: minister",
-      "url": "https://globalnews.ca/news/12183629/canada-us-military-cooperation-continues-amid-icing-out-report",
-      "date": "2026-12-08",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "Arab News Pakistan (Reuters)",
-      "title": "Canada defense chief sees no change despite reported US military curbs",
-      "url": "https://www.arabnews.pk/world/canada-defense-chief-sees-no-change-despite-reported-us-military-curbs-3007720",
-      "date": "2026-11-22",
-      "singleSource": false
+      "outlet": "CP24 / CTV News",
+      "title": "Ford says government could put minister in charge of Toronto 'to straighten out their house'",
+      "url": "https://www.cp24.com/local/toronto/2026/12/09/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
+      "date": "2026-12-09",
+      "singleSource": true
     }
   ]
 }

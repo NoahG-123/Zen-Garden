@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-10",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Qatar blamed Iran after its LNG tanker Umm Slal was hit in the Gulf on Dec 7 (no injuries) and called it a \"serious escalation\"; Saudi Arabia and the GCC condemned Iran. Iran has not claimed it and says other tankers hit mines near Hormuz.[^469][^470] A Houthi drone hit Riyadh's Faisaliah Tower on Dec 6.[^464] CENTCOM says 166 ships have been turned back by the blockade since July.[^457]",
+      "standing": "A Houthi strike wounded 13 at Riyadh's Kingdom Tower on Dec 9, the sixth hit on a tall Riyadh building since November.[^474] Bloomberg reports near-daily Iranian attacks on ships, now spreading to tanker anchorages in the Gulf of Oman; Brent is near $90.[^475] Qatar blamed Iran for the Dec 7 hit on its LNG tanker.[^469] In Congress, Democrats want new war funding limits that would cover the US blockade.[^479]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -24,7 +24,7 @@
         },
         {
           "date": "2026-12-11",
-          "what": "US funding deadline; Senate Democrats want offensive Iran operations to need Congress's approval"
+          "what": "US funding deadline; Democrats want limits on offensive Iran operations, including the blockade"
         },
         {
           "date": "2026-12-15",
@@ -239,7 +239,10 @@
         458,
         464,
         469,
-        470
+        470,
+        474,
+        475,
+        479
       ]
     },
     {
@@ -248,7 +251,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Trump said on Dec 7 that a US government shutdown would force troop moves from Europe and an end to foreign aid, \"including to Ukraine\"; funding runs out Dec 11.[^466] Russian strikes killed five in the Zaporizhzhia region on Dec 6, and Zelenskyy warns of new attacks on power and transport.[^462][^463] MI6's chief says over 600,000 Russian troops have been killed.[^448] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "Putin said on Dec 9 Russia will take all of Zaporizhzhia region; Russia struck industrial sites near Kyiv and in Zaporizhzhia.[^476] US envoys want the prisoner swap agreed in Abu Dhabi done by Christmas, and Ukrainian, US and European officials met.[^477] Trump threatens to cut Ukraine aid if a US shutdown starts after Dec 11.[^466][^479] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -260,8 +263,8 @@
           "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether the prisoner swap agreed in Abu Dhabi on Nov 11 actually takes place"
+          "date": "2026-12-25",
+          "what": "Whether the prisoner swap agreed in Abu Dhabi happens by Christmas, as US envoys hope"
         },
         {
           "date": "2026-12-31",
@@ -458,7 +461,9 @@
         450,
         462,
         463,
-        466
+        466,
+        476,
+        477
       ]
     },
     {
@@ -467,7 +472,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Eisenkot's minority government must win a Knesset confidence vote by Dec 14; Likud vows to bring it down.[^459][^465] Winter storms have flooded tens of thousands of tents; about 1.37 million Gazans live in tents or makeshift shelters, and Israel says it has let in 103,000 tents while repair equipment waits on \"dual-use\" approvals.[^473] Israel says it killed Hamas's military chief on Dec 6.[^461]",
+      "standing": "The Knesset votes at 5:30 p.m. on Dec 10 on Gadi Eisenkot's minority government, which Arab-led parties are expected to back; Netanyahu calls it a \"government of destruction\".[^480][^481] Winter storms have flooded tens of thousands of tents; about 1.37 million Gazans live in tents or makeshift shelters.[^473] Israel says it killed Hamas's military chief on Dec 6.[^461]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -475,8 +480,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-14",
-          "what": "Knesset confidence vote on Eisenkot's minority government, due by Dec 14"
+          "date": "2026-12-10",
+          "what": "Knesset confidence vote on Eisenkot's minority government, moved to Dec 10"
         },
         {
           "date": "2026-12-31",
@@ -661,7 +666,9 @@
         460,
         461,
         465,
-        473
+        473,
+        480,
+        481
       ]
     },
     {
@@ -670,7 +677,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Fed announces at 2 p.m. ET on Dec 9; markets put a quarter-point hike to 4.00-4.25% at about 95%, while Trump calls for a \"GIANT\" cut.[^471] Funding runs out Dec 11; Trump says a shutdown would force troop pullbacks and end foreign aid.[^466] Employers cut 6,000 jobs in November.[^439] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
+      "standing": "The Fed raised rates to 4.00-4.25% on Dec 9, unanimously, and projects about 4.6% by end-2027; Trump says there is no inflation and wants cuts.[^478] The House passed a stopgap to March, 344-74, but the Senate is stuck over Iran war limits; funding runs out at midnight Dec 11.[^479] Employers cut 6,000 jobs in November.[^439] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -679,19 +686,19 @@
       "watch": [
         {
           "date": "2026-12-10",
-          "what": "Fed decision (Dec 9) and Warsh's signals on 2027, then November inflation data on Thursday"
+          "what": "November US inflation figures, the first test after the Fed's Dec 9 hike"
         },
         {
           "date": "2026-12-11",
           "what": "US government funding runs out unless Congress passes a new spending bill"
         },
         {
-          "date": "2027-01-05",
-          "what": "Comments due on the proposed tariffs on 14 economies; a hearing follows Jan 25"
-        },
-        {
           "date": "2027-01-03",
           "what": "New Congress sworn in with Democratic majorities in both chambers"
+        },
+        {
+          "date": "2027-01-05",
+          "what": "Comments due on the proposed tariffs on 14 economies; a hearing follows Jan 25"
         }
       ],
       "connects": [
@@ -848,7 +855,9 @@
         439,
         440,
         466,
-        471
+        471,
+        478,
+        479
       ]
     },
     {
@@ -4726,6 +4735,70 @@
       "title": "Floods hit Gaza for fourth winter straight as solutions stall along with reconstruction",
       "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
       "date": "2026-12-03",
+      "singleSource": false
+    },
+    {
+      "id": 474,
+      "outlet": "CBS News",
+      "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+      "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 475,
+      "outlet": "Insurance Journal (Bloomberg)",
+      "title": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+      "date": "2026-12-09",
+      "singleSource": true
+    },
+    {
+      "id": 476,
+      "outlet": "Al Jazeera",
+      "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+      "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 477,
+      "outlet": "Associated Press (via WDIV)",
+      "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 478,
+      "outlet": "PBS News (AP)",
+      "title": "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+      "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 479,
+      "outlet": "Al Jazeera",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 480,
+      "outlet": "Al Jazeera",
+      "title": "Israel's Eisenkot seeks Knesset approval for his government on Thursday",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 481,
+      "outlet": "The Times of Israel",
+      "title": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+      "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/",
+      "date": "2026-12-09",
       "singleSource": false
     }
   ]
