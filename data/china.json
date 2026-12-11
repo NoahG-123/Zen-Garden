@@ -1,44 +1,52 @@
 {
-  "date": "2026-12-10",
-  "summary": "Electric and hybrid cars pass 70% of China's new-car sales as the overall market shrinks, regulators say they have pulled 500,000 micro-dramas amid an AI flood, and \"token\" tops the buzzwords.",
+  "date": "2026-12-11",
+  "summary": "Chinese carmakers start charging subscriptions for driver-assist software, prices stay nearly flat while AI pushes up the cost of memory, and a US chip-smuggling case reaches a DeepSeek investor.",
   "body": [
-    "Electric cars: for the first time, more than 70% of new passenger cars sold in China in November were \"new energy vehicles\" (battery-electric, plug-in hybrid and extended-range cars), a record 72.6%, according to the China Passenger Car Association (CPCA). Total car sales fell 22.9% from a year earlier, which the CPCA links to fewer first-time buyers, tighter subsidy rules, high oil prices and a rush to buy before a tax break ended in late 2025. Petrol-only cars fell to 27 of every 100 sold. Exports of electric and hybrid cars nearly doubled, led by BYD.[^1] My read: China's car market is shrinking at home while its carmakers lean harder on sales abroad.",
-    "Short dramas: regulators say they have removed about 500,000 \"micro-dramas\", the short vertical TV series that are hugely popular on phones. The National Radio and Television Administration cites vulgar content, endlessly repeated plots such as \"domineering CEO\" romances, and more than 40,000 pieces that used AI to copy real people's faces or voices. Officials said about 430,000 were uploaded in the first eight months of 2026, roughly 13 times all of 2025, and over 90% used AI at some stage. Platforms must now review uploads, label AI content and prompt viewers to take breaks.[^2]",
-    "Words of the year: half of the top 10 buzzwords chosen by the Shanghai language magazine Yaowen Jiaozi relate to AI. Top of the list is ciyuan, \"token\", the unit AI firms charge by; some phone carriers now sell token packages like data plans. Another, shoucuo or \"hand-rubbed\", now praises work made without AI.[^3]"
+    "Paying for smart driving: XPeng says buyers who order after its new system launches will pay a subscription for its driver-assistance software from the second quarter of 2027, citing the cost of AI chips and research. Nio already charges 680 yuan (roughly C$130) a month and Huawei 720 yuan, while Li Auto, Xiaomi and Leapmotor include basic versions in the car's price. A Weibo topic on the fees drew over 50 million views; one popular comment argued that owners are effectively training the carmakers' AI for free.[^1] Drivers usually remain legally responsible in a crash. My read: this mirrors a global shift to software you rent rather than own.",
+    "Prices: consumer prices in November were 0.6% higher than a year earlier, according to the National Bureau of Statistics. Food fell 3.7%, with fresh vegetables down almost a quarter and pork about 9% cheaper, while data-storage devices jumped about 40% as AI data centres soak up memory chips. Factory-gate prices rose 5.3%.[^2] For households, groceries are cheaper but phones, computers and storage cost more.",
+    "Chips: US prosecutors have charged Shao Shuwei, head of a Chinese electronics firm, with conspiring to divert servers with Nvidia chips to China through the Singapore company Megaspeed, breaking US export rules. He is not in US custody. Megaspeed says he never worked for it.[^3] The Wire China reports Shao holds a stake worth over $170 million in the AI lab DeepSeek.[^4]"
   ],
   "differences": null,
   "reads": [
     {
-      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "title": "China's Smart Driving Debate Takes a New Turn: Subscription Fees",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019346",
+      "url": "https://www.sixthtone.com/news/1019382",
       "kind": "news",
-      "summary": "Eight of China's top buzzwords of 2026 explained, from AI \"tokens\" to everyday \"big results\", and what they say about how young people talk and live."
+      "summary": "Which Chinese carmakers charge monthly for driver-assist software, why they say they must, and why many owners are pushing back."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Inside China Auto",
-      "title": "China's NEV share hits record 72.6% in November as car retail sales fall 22.9%",
-      "url": "https://insidechinaauto.com/2026/12/09/chinas-nev-share-hits-record-72-6-in-november-as-car-retail-sales-fall-22-9/",
-      "date": "2026-12-09",
+      "outlet": "Sixth Tone",
+      "title": "China's Smart Driving Debate Takes a New Turn: Subscription Fees",
+      "url": "https://www.sixthtone.com/news/1019382",
+      "date": "2026-12-11",
       "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "Gadget Review (via Yahoo News)",
-      "title": "China Removes 500,000 Microdramas in AI-Fueled Content Crackdown",
-      "url": "https://www.yahoo.com/news/world/articles/china-removes-500-000-microdramas-150638413.html",
-      "date": "2026-12-04",
-      "singleSource": true
+      "outlet": "investingLive",
+      "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
+      "url": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
+      "date": "2026-12-09",
+      "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Sixth Tone",
-      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
-      "url": "https://www.sixthtone.com/news/1019346",
-      "date": "2026-12-03",
+      "outlet": "CBS News",
+      "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China",
+      "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "The Wire China",
+      "title": "Chinese Billionaire Indicted in Chip Smuggling Case Invested in DeepSeek",
+      "url": "https://thewirechina.com/2026/12/09/chinese-billionaire-indicted-in-chip-smuggling-case-invested-in-deepseek",
+      "date": "2026-12-09",
       "singleSource": true
     }
   ]

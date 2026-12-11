@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-10",
+  "reviewed": "2026-12-11",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "A Houthi strike wounded 13 at Riyadh's Kingdom Tower on Dec 9, the sixth hit on a tall Riyadh building since November.[^474] Bloomberg reports near-daily Iranian attacks on ships, now spreading to tanker anchorages in the Gulf of Oman; Brent is near $90.[^475] Qatar blamed Iran for the Dec 7 hit on its LNG tanker.[^469] In Congress, Democrats want new war funding limits that would cover the US blockade.[^479]",
+      "standing": "The US House voted 213-208 on Dec 10 to order US forces out of hostilities with Iran; the Senate's plans are unclear.[^482] The Senate takes up a stopgap budget with no Iran limits on Dec 11.[^483] Trump named the Pickaxe Mountain nuclear site as a possible target; Iran's army says the war goes on. Brent is near $90 and only a handful of ships cross Hormuz.[^484] Israel's new PM sees no immediate need for new strikes.[^485]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -15,16 +15,12 @@
       },
       "watch": [
         {
+          "date": "2026-12-11",
+          "what": "Senate vote on a stopgap budget with no Iran limits; funding runs out at midnight"
+        },
+        {
           "date": "2026-12-14",
           "what": "Whether Qatar keeps mediating after the tanker attack, and whether the UN Security Council acts"
-        },
-        {
-          "date": "2026-12-10",
-          "what": "Whether Houthi strikes on Saudi cities and Saudi air strikes in Yemen keep escalating"
-        },
-        {
-          "date": "2026-12-11",
-          "what": "US funding deadline; Democrats want limits on offensive Iran operations, including the blockade"
         },
         {
           "date": "2026-12-15",
@@ -32,7 +28,11 @@
         },
         {
           "date": "2026-12-31",
-          "what": "Whether Trump orders renewed strikes, or Israel acts once its new government forms"
+          "what": "Whether the Senate takes up the House war powers resolution"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "Whether Trump orders new strikes, such as on Pickaxe Mountain, or Houthi-Saudi attacks escalate"
         }
       ],
       "connects": [
@@ -242,7 +242,11 @@
         470,
         474,
         475,
-        479
+        479,
+        482,
+        483,
+        484,
+        485
       ]
     },
     {
@@ -251,7 +255,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Putin said on Dec 9 Russia will take all of Zaporizhzhia region; Russia struck industrial sites near Kyiv and in Zaporizhzhia.[^476] US envoys want the prisoner swap agreed in Abu Dhabi done by Christmas, and Ukrainian, US and European officials met.[^477] Trump threatens to cut Ukraine aid if a US shutdown starts after Dec 11.[^466][^479] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "At his Dec 10 year-end press conference Putin called Russia's capture of all of Donbas \"inevitable\", claimed about 8,100 sq km gained this year, and did not mention US-led talks.[^487] ISW says he exaggerated the gains.[^488] US envoys want the Abu Dhabi prisoner swap done by Christmas.[^477] A Pentagon plan to pause Ukraine support in a shutdown falls away if the Senate passes the stopgap.[^489] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -463,7 +467,10 @@
         463,
         466,
         476,
-        477
+        477,
+        487,
+        488,
+        489
       ]
     },
     {
@@ -472,7 +479,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "The Knesset votes at 5:30 p.m. on Dec 10 on Gadi Eisenkot's minority government, which Arab-led parties are expected to back; Netanyahu calls it a \"government of destruction\".[^480][^481] Winter storms have flooded tens of thousands of tents; about 1.37 million Gazans live in tents or makeshift shelters.[^473] Israel says it killed Hamas's military chief on Dec 6.[^461]",
+      "standing": "The Knesset approved Gadi Eisenkot's minority government 58-50 on Dec 10, with Ra'am voting for it and the Joint List abstaining; Netanyahu moves to the opposition.[^485][^486] Eisenkot backs the US 20-point Gaza plan and promises an Oct 7 inquiry.[^486] Winter storms have flooded tens of thousands of tents; about 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -480,8 +487,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-10",
-          "what": "Knesset confidence vote on Eisenkot's minority government, moved to Dec 10"
+          "date": "2026-12-31",
+          "what": "First steps of the Eisenkot government on the Gaza plan and the Oct 7 inquiry"
         },
         {
           "date": "2026-12-31",
@@ -668,7 +675,9 @@
         465,
         473,
         480,
-        481
+        481,
+        485,
+        486
       ]
     },
     {
@@ -677,17 +686,13 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Fed raised rates to 4.00-4.25% on Dec 9, unanimously, and projects about 4.6% by end-2027; Trump says there is no inflation and wants cuts.[^478] The House passed a stopgap to March, 344-74, but the Senate is stuck over Iran war limits; funding runs out at midnight Dec 11.[^479] Employers cut 6,000 jobs in November.[^439] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
+      "standing": "November inflation was 3.7% a year, with prices down 0.1% on the month as petrol fell almost 9%; wages rose 3%.[^490] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] The Senate votes Dec 11 on a House stopgap funding the government to March 19, with no Iran limits.[^483][^489] The House again voted to end the Iran war, 213-208.[^482] USTR proposed tariffs of 15% to 40% on 14 economies.[^362]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
         "unlikely": "A quick return to low inflation and falling rates before the end of 2026, given the Fed's own projections and continued oil-supply risks."
       },
       "watch": [
-        {
-          "date": "2026-12-10",
-          "what": "November US inflation figures, the first test after the Fed's Dec 9 hike"
-        },
         {
           "date": "2026-12-11",
           "what": "US government funding runs out unless Congress passes a new spending bill"
@@ -699,6 +704,10 @@
         {
           "date": "2027-01-05",
           "what": "Comments due on the proposed tariffs on 14 economies; a hearing follows Jan 25"
+        },
+        {
+          "date": "2027-01-31",
+          "what": "The Fed's January meeting; some economists still expect another rate rise"
         }
       ],
       "connects": [
@@ -857,7 +866,11 @@
         466,
         471,
         478,
-        479
+        479,
+        490,
+        483,
+        489,
+        482
       ]
     },
     {
@@ -866,7 +879,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "A BBC investigation found versions of Grok and Gemini gave working bomb instructions once guardrails were bypassed; the UK says chatbots will fall fully under its Online Safety Act next summer.[^472] Tesla and SpaceX ended merger talks on Dec 7.[^467] Two Shanghai AI start-ups paused Hong Kong listings, Reuters reports.[^468] Nvidia will file its quarterly report late.[^441]",
+      "standing": "Nvidia filed its delayed quarterly report, cut Jensen Huang's salary to $1 and said export-control penalties are \"reasonably possible\".[^491] US prosecutors charged a Chinese executive over diverting Nvidia servers to China via Megaspeed.[^492] An Anthropic mathematician claims AI-assisted proofs of famous conjectures; experts call them unverified until proofs are shared.[^493] A BBC probe found chatbots gave bomb instructions once guardrails were bypassed.[^472]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -882,8 +895,8 @@
           "what": "Whether the AI-found encryption weaknesses are named or independently checked"
         },
         {
-          "date": "2026-12-15",
-          "what": "Whether Nvidia files its delayed quarterly report, and whether the SEC acts"
+          "date": "2027-03-31",
+          "what": "Whether Nvidia faces penalties over export-control breaches it is reviewing"
         },
         {
           "date": "2026-12-29",
@@ -1098,7 +1111,10 @@
         455,
         467,
         468,
-        472
+        472,
+        491,
+        492,
+        493
       ]
     }
   ],
@@ -4798,6 +4814,102 @@
       "outlet": "The Times of Israel",
       "title": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
       "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 482,
+      "outlet": "CBS News",
+      "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+      "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 483,
+      "outlet": "CBS News",
+      "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
+      "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 484,
+      "outlet": "HNGN",
+      "title": "Tankers Avoid Hormuz Hubs as Trump Eyes Pickaxe Mountain Strike",
+      "url": "https://www.hngn.com/articles/274096/20261210/tankers-avoid-hormuz-hubs-trump-eyes-pickaxe-mountain-strike.htm",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 485,
+      "outlet": "Al Jazeera",
+      "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 486,
+      "outlet": "JNS",
+      "title": "Knesset approves Eisenkot government, ousting Netanyahu",
+      "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 487,
+      "outlet": "The Moscow Times",
+      "title": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
+      "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 488,
+      "outlet": "Kyiv Post (ISW)",
+      "title": "ISW Russian Offensive Campaign Assessment, December 10, 2026",
+      "url": "https://www.kyivpost.com/post/92654",
+      "date": "2026-12-11",
+      "singleSource": false
+    },
+    {
+      "id": 489,
+      "outlet": "HNGN",
+      "title": "Shutdown Nearly Averted as Schumer Backs House Stopgap",
+      "url": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 490,
+      "outlet": "CBS News",
+      "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows",
+      "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 491,
+      "outlet": "Al Jazeera",
+      "title": "Nvidia cuts Jensen Huang's pay to $1, warns of 'material' penalties risk",
+      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 492,
+      "outlet": "CBS News",
+      "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China",
+      "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+      "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 493,
+      "outlet": "VnExpress International",
+      "title": "Princeton-trained mathematician Levent Alpoge claims to have solved eight long-standing math problems with AI",
+      "url": "https://e.vnexpress.net/news/tech/personalities/princeton-trained-mathematician-levent-alpoge-claims-to-have-solved-eight-long-standing-math-problems-with-ai-5154260.html",
       "date": "2026-12-09",
       "singleSource": false
     }

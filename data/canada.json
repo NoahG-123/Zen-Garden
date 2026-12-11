@@ -1,44 +1,59 @@
 {
-  "date": "2026-12-10",
-  "summary": "The Bank of Canada raises its rate to 2.75%, Liberals gain seats but lose a Montreal stronghold in byelections, and Ford and Chow clash over Toronto's budget hole.",
+  "date": "2026-12-11",
+  "summary": "India's Prime Minister Modi arrives in Toronto for a rally and trade talks, met by both supporters and Sikh protesters, as Ottawa publishes its first intelligence strategy and vows to hit back at hackers.",
   "body": [
-    "Rates: the Bank of Canada raised its key rate by a quarter point to 2.75% on Wednesday, its second rise in a row. Governor Tiff Macklem said \"inflation is too high\" and that the economy grew faster than thought: 2.4% over the first three quarters of 2026. He said the rate now sits in a \"neutral\" zone that neither speeds up nor slows the economy, and that the support given at the start of the trade conflict \"is no longer needed\".[^1] The bank expects growth to slow this winter as US tariffs hit exports, then pick up in 2027. Its next decision is January 27.[^1] For families, variable-rate mortgages and lines of credit get more expensive right away.",
-    "Byelections: in six federal byelections on Monday, Mark Carney's Liberals gained two seats, one from the Conservatives in Brantford-Brant South and one from the Bloc, but lost Laurier-Sainte-Marie in Montreal to the NDP, which also held another seat.[^2] Carney said he accepts the results \"with a degree of humility\". Former environment minister Steven Guilbeault, whose old seat the NDP won, said progressive voters feel ignored, after Carney ended the consumer carbon tax and the oil and gas emissions cap and said Canada will miss its 2030 climate target.[^2] My read: a mixed night that shows pressure on the Liberals from the left as well as the right.",
-    "Toronto's budget: city staff project a $1.12-billion shortfall for 2027, and the three-year funding deal with Ontario ends March 31. Premier Doug Ford said the province could put a minister in charge of the city's finances, then said it would not act alone but could send auditors. Mayor Olivia Chow says the province is walking away from the deal and that 2027 \"will be even harder\".[^3]"
+    "Modi's visit: Indian Prime Minister Narendra Modi is in Toronto today and Ottawa tomorrow, the first visit of its kind since 2015.[^1] Relations collapsed after the 2023 killing of Sikh activist Hardeep Singh Nijjar in British Columbia, which Canadian authorities linked to Indian government agents; India denies this.[^2] Since 2025 Mark Carney's government has restored diplomats and is negotiating a trade deal, aiming for $70 billion in two-way trade by 2030; the two leaders meet Saturday, and a deal may be finalised.[^1][^3] Organisers expect up to 30,000 people at a rally at the Rogers Centre tonight. Carney will not attend, citing his schedule.[^2][^3] Protests are also planned.",
+    "Intelligence and cyberattacks: on Thursday Ottawa published Canada's first national intelligence strategy. It widens CSIS's mandate to gather intelligence from people abroad on geopolitical and economic issues and promises changes to the law covering the Communications Security Establishment, Canada's signals and cyber agency.[^4] Carney said Canada will now answer some cyberattacks with its own: \"if you attack us and we know it's you, we will attack you.\" This follows a breach of a Global Affairs Canada export-permit system that exposed about 125,000 documents.[^5] My read: Canada is moving from a mostly defensive stance to an openly deterrent one, as several allies already have."
   ],
-  "differences": "On Toronto's finances, Premier Ford says the city ignored warnings and must cut costs without new taxes; Mayor Chow says provincial decisions add about $750 million in pressure this year and asks Queen's Park to return to talks.[^3]",
+  "differences": "On Modi's visit, supporters such as organiser Leela Aheer see a chance to diversify Canada's trade; the World Sikh Organization's Balpreet Singh says re-engaging \"without accountability\" for Nijjar's killing is a mistake, and the National Council of Canadian Muslims raises concerns about foreign interference and the treatment of religious minorities in India.[^2]",
   "reads": [
     {
-      "title": "Ford says government could put minister in charge of Toronto 'to straighten out their house'",
-      "outlet": "CP24 / CTV News",
-      "url": "https://www.cp24.com/local/toronto/2026/12/09/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
+      "title": "Narendra Modi's visit to Canada draws excitement and protests in Toronto area",
+      "outlet": "CBC News (via Yahoo News Canada)",
+      "url": "https://ca.news.yahoo.com/narendra-modis-visit-canada-draws-090000721.html",
       "kind": "news",
-      "summary": "Where Toronto's $1.12-billion gap comes from, what new fees the city is weighing, and why the province and city blame each other."
+      "summary": "Voices from both sides in Brampton and Toronto: why many Indo-Canadians are thrilled by the visit, and why many Sikh Canadians are protesting it."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "BNN Bloomberg",
-      "title": "Bank of Canada raises key interest rate for second time in a row",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
-      "date": "2026-12-09",
+      "outlet": "Prime Minister of Canada",
+      "title": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
+      "date": "2026-12-04",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CP24 / CTV News",
-      "title": "Carney accepts byelection results with 'degree of humility'",
-      "url": "https://www.cp24.com/news/canada/2026/12/09/carney-accepts-byelection-results-with-degree-of-humility/",
-      "date": "2026-12-08",
-      "singleSource": true
+      "outlet": "CBC News (via Yahoo News Canada)",
+      "title": "Narendra Modi's visit to Canada draws excitement and protests in Toronto area",
+      "url": "https://ca.news.yahoo.com/narendra-modis-visit-canada-draws-090000721.html",
+      "date": "2026-12-11",
+      "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "CP24 / CTV News",
-      "title": "Ford says government could put minister in charge of Toronto 'to straighten out their house'",
-      "url": "https://www.cp24.com/local/toronto/2026/12/09/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
+      "outlet": "Al Jazeera",
+      "title": "Canada's Mark Carney to skip Indian PM Modi's rally in Toronto",
+      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto",
       "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Prime Minister of Canada",
+      "title": "Prime Minister Carney launches Canada's Intelligence Strategy to cement Canada's strategic autonomy",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy",
+      "date": "2026-12-10",
+      "singleSource": true
+    },
+    {
+      "id": 5,
+      "outlet": "CP24 / CTV News",
+      "title": "'We will attack you': PM Carney says Canada will hit back at cyberattacks",
+      "url": "https://www.cp24.com/news/canada/2026/12/10/we-will-attack-you-pm-carney-says-canada-will-hit-back-at-cyberattacks/",
+      "date": "2026-12-10",
       "singleSource": true
     }
   ]
