@@ -1,59 +1,51 @@
 {
-  "date": "2026-12-11",
-  "summary": "India's Prime Minister Modi arrives in Toronto for a rally and trade talks, met by both supporters and Sikh protesters, as Ottawa publishes its first intelligence strategy and vows to hit back at hackers.",
+  "date": "2026-12-12",
+  "summary": "Narendra Modi tells a Toronto stadium rally that a Canada-India trade deal is close before meeting Mark Carney in Ottawa today, as new figures show household debt edging up.",
   "body": [
-    "Modi's visit: Indian Prime Minister Narendra Modi is in Toronto today and Ottawa tomorrow, the first visit of its kind since 2015.[^1] Relations collapsed after the 2023 killing of Sikh activist Hardeep Singh Nijjar in British Columbia, which Canadian authorities linked to Indian government agents; India denies this.[^2] Since 2025 Mark Carney's government has restored diplomats and is negotiating a trade deal, aiming for $70 billion in two-way trade by 2030; the two leaders meet Saturday, and a deal may be finalised.[^1][^3] Organisers expect up to 30,000 people at a rally at the Rogers Centre tonight. Carney will not attend, citing his schedule.[^2][^3] Protests are also planned.",
-    "Intelligence and cyberattacks: on Thursday Ottawa published Canada's first national intelligence strategy. It widens CSIS's mandate to gather intelligence from people abroad on geopolitical and economic issues and promises changes to the law covering the Communications Security Establishment, Canada's signals and cyber agency.[^4] Carney said Canada will now answer some cyberattacks with its own: \"if you attack us and we know it's you, we will attack you.\" This follows a breach of a Global Affairs Canada export-permit system that exposed about 125,000 documents.[^5] My read: Canada is moving from a mostly defensive stance to an openly deterrent one, as several allies already have."
+    "Modi in Toronto: India's Prime Minister Narendra Modi spoke on Friday night at the Rogers Centre, praising Prime Minister Mark Carney and saying relations had entered \"a new era\".[^2] He is due to meet Carney in Ottawa today, Saturday, where the two may announce the end of negotiations on a free-trade deal; according to Reuters, India's high commissioner said formal signing would follow next year.[^1][^2] Carney did not attend the rally. Outside, mostly Sikh protesters gathered across the street, kept apart by police; some carried images of Modi in handcuffs and waved Khalistan flags.[^1][^2] The feud dates to Canada's 2023 allegation that Indian government agents were linked to the killing of Sikh activist Hardeep Singh Nijjar in British Columbia, which India denies.[^1] Modi did not mention it.[^1] My read: Ottawa is betting that trade with a fast-growing economy is worth the political cost, as US tariffs bite.",
+    "Money at home: Statistics Canada says household credit-market debt rose to 177.2% of disposable income in the third quarter, about $1.77 owed for every dollar of after-tax income, up from 176.2%. Mortgage borrowing was the weakest since early 2024.[^3] That matters more now that the Bank of Canada raised its key rate on December 9 for the second time in a row, to 2.75%, saying it wants to keep higher costs from spreading through prices; October inflation was 3.1%.[^4] Higher rates mean larger payments for families with variable mortgages and lines of credit."
   ],
-  "differences": "On Modi's visit, supporters such as organiser Leela Aheer see a chance to diversify Canada's trade; the World Sikh Organization's Balpreet Singh says re-engaging \"without accountability\" for Nijjar's killing is a mistake, and the National Council of Canadian Muslims raises concerns about foreign interference and the treatment of religious minorities in India.[^2]",
+  "differences": "Crowd estimates differ: the National Post put the rally at about 30,000 and the protest at about 200 people; Reuters said the 40,000-seat stadium was about half full and counted about 100 protesters.[^1][^2] Inside, supporters chanted Modi's name; outside, protesters accused him over the Nijjar killing, which India denies.[^2]",
   "reads": [
     {
-      "title": "Narendra Modi's visit to Canada draws excitement and protests in Toronto area",
-      "outlet": "CBC News (via Yahoo News Canada)",
-      "url": "https://ca.news.yahoo.com/narendra-modis-visit-canada-draws-090000721.html",
+      "title": "'A new energy': Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
+      "outlet": "National Post (via Yahoo News Canada)",
+      "url": "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
       "kind": "news",
-      "summary": "Voices from both sides in Brampton and Toronto: why many Indo-Canadians are thrilled by the visit, and why many Sikh Canadians are protesting it."
+      "summary": "A scene-setter from inside and outside the Rogers Centre, with the background to the Nijjar dispute and why Ottawa is courting India now."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Prime Minister of Canada",
-      "title": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
-      "date": "2026-12-04",
+      "outlet": "National Post (via Yahoo News Canada)",
+      "title": "'A new energy': Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
+      "url": "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
+      "date": "2026-12-12",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CBC News (via Yahoo News Canada)",
-      "title": "Narendra Modi's visit to Canada draws excitement and protests in Toronto area",
-      "url": "https://ca.news.yahoo.com/narendra-modis-visit-canada-draws-090000721.html",
-      "date": "2026-12-11",
+      "outlet": "Reuters (via Dawn)",
+      "title": "Modi kicks off trip to repair Canada ties with Toronto rally as Sikhs protest visit",
+      "url": "https://www.dawn.com/news/2050751/modi-kicks-off-trip-to-repair-canada-ties-with-toronto-rally-as-sikhs-protest-visit",
+      "date": "2026-12-12",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Al Jazeera",
-      "title": "Canada's Mark Carney to skip Indian PM Modi's rally in Toronto",
-      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto",
-      "date": "2026-12-09",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "Prime Minister of Canada",
-      "title": "Prime Minister Carney launches Canada's Intelligence Strategy to cement Canada's strategic autonomy",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy",
-      "date": "2026-12-10",
+      "outlet": "The Canadian Press (via BNN Bloomberg)",
+      "title": "StatCan says debt-to-income ratio edged higher in Q3 as income growth slowed",
+      "url": "https://bnnbloomberg.ca/business/economics/2026/12/11/statcan-says-debt-to-income-ratio-edged-higher-in-q3-as-income-growth-slowed",
+      "date": "2026-12-11",
       "singleSource": true
     },
     {
-      "id": 5,
-      "outlet": "CP24 / CTV News",
-      "title": "'We will attack you': PM Carney says Canada will hit back at cyberattacks",
-      "url": "https://www.cp24.com/news/canada/2026/12/10/we-will-attack-you-pm-carney-says-canada-will-hit-back-at-cyberattacks/",
-      "date": "2026-12-10",
+      "id": 4,
+      "outlet": "Signal49 Research",
+      "title": "The Bank hikes rates again",
+      "url": "https://www.signal49.ca/insights/the-bank-hikes-rates-again/",
+      "date": "2026-12-09",
       "singleSource": true
     }
   ]

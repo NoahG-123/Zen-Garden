@@ -1,309 +1,289 @@
 {
-  "date": "2026-12-11",
-  "summary": "Israel swears in a new prime minister, Putin doubles down on his war aims, the US House votes again to end the Iran war, Germany's far right takes a state, and the EU clears a huge India trade deal.",
+  "date": "2026-12-12",
+  "summary": "Markets slide after the Fed raises rates, Russia hits Ukraine's power grid as holiday pauses are floated, Nvidia pledges chip controls, a contested Nobel, and a first at Mercury.",
   "question": {
-    "type": "how-do-we-know",
-    "text": "Putin says Russia took about 8,100 sq km this year; independent war-mappers say far less. A mathematician says AI helped prove famous conjectures but has not shared the proofs. What would it take for you to trust either claim?"
+    "type": "second-order",
+    "text": "Central banks in the US and Canada are raising rates to slow inflation. Beyond dearer loans, what knock-on effects might that have on young people looking for part-time work, a first job or a future home, and who might feel them first?"
   },
   "read": {
-    "title": "Princeton-trained mathematician Levent Alpoge claims to have solved eight long-standing math problems with AI",
-    "outlet": "VnExpress International",
-    "url": "https://e.vnexpress.net/news/tech/personalities/princeton-trained-mathematician-levent-alpoge-claims-to-have-solved-eight-long-standing-math-problems-with-ai-5154260.html",
-    "kind": "news",
-    "minutes": 6,
-    "summary": "A short, balanced look at a bold AI-assisted maths claim, with mathematicians explaining why an unshared proof is still an unverified claim, and why some doubt such results add understanding."
+    "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+    "outlet": "PBS NewsHour / The Conversation",
+    "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
+    "kind": "analysis",
+    "minutes": 7,
+    "summary": "An economist explains, product by product, how a rate rise reaches savings, credit cards, car loans and mortgages, and why inflation pushed the Fed to act."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "eisenkot-becomes-israel-prime-minister",
-      "heading": "Israel's parliament approves Gadi Eisenkot's government, ending Netanyahu's term",
-      "date": "2026-12-10",
+      "id": "fed-hike-markets-slide",
+      "heading": "Stocks slide from New York to Seoul after the Fed raises rates and AI doubts grow",
+      "date": "2026-12-11",
       "status": "confirmed",
-      "summary": "The Knesset backed former army chief Gadi Eisenkot's minority government 58 to 50, with 11 abstentions. It relies on an Arab-led party voting with it from outside. Benjamin Netanyahu moves to the opposition and vows to return.[^1][^2]",
+      "summary": "Two days after the US Federal Reserve raised its key rate to 4-4.25% and signalled more rises in 2027, US stocks fell about 3% and Asian markets dropped sharply on Friday, with chipmakers hit hardest.[^1][^2]",
       "lead": {
-        "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+        "title": "Asia's stock markets plunge as AI, interest rate fears rattle investors",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "date": "2026-12-10"
+        "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+        "date": "2026-12-11"
       },
       "alsoReported": [
         {
-          "title": "Knesset approves Eisenkot government, ousting Netanyahu",
-          "outlet": "JNS",
-          "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
-        }
-      ],
-      "eventId": "gaza",
-      "article": [
-        "On Thursday Israel's 120-seat parliament, the Knesset, approved a new government led by Gadi Eisenkot, a former chief of the army who heads the Yashar party. The vote was 58 to 50, with 11 abstentions. Eisenkot becomes Israel's 15th prime minister and replaces Benjamin Netanyahu.[^1][^2]",
-        "The coalition joins centrist, left-wing, right-wing and ultra-Orthodox parties: Yesh Atid, The Democrats, Avigdor Lieberman's Yisrael Beiteinu and United Torah Judaism, among others. It does not hold the 61 seats needed for a majority. Ra'am, an Arab-led party, voted for it from outside the coalition, and the Joint List's 11 members abstained, which let the government pass. JNS notes Israel has never before started a government as a minority one.[^1][^2]",
-        "Before the vote Eisenkot promised a state inquiry into the October 7, 2023 attack, a new rule on military service for ultra-Orthodox men, repeal of the judicial overhaul laws and support for the US 20-point Gaza plan, JNS reports. He also said he sees no immediate need to restart US-Israeli strikes on Iran, but will stop Iran getting nuclear weapons capability, according to Al Jazeera.[^1][^2]",
-        "Netanyahu called the government one built on \"lies\" and said he will return to power; he also still faces corruption trials.[^1] An analyst quoted by Al Jazeera expects rivalries inside such a mixed coalition and doubts it will last long.[^1]",
-        "Why it matters: Israel's choices shape the Gaza ceasefire, the war with Iran and US policy in the region. What next: the first test is whether this government can pass laws and a budget without a majority of its own. My read: expect change in Israel's domestic politics sooner than in its policy towards Palestinians."
-      ],
-      "differences": "JNS stresses that the coalition depends on Arab-led parties and notes Naftali Bennett's criticism of the coalition deals.[^2] Al Jazeera quotes an analyst who sees little sign that Eisenkot, who has called the two-state idea \"a mistake\", will treat Palestinians differently from Netanyahu.[^1]"
-    },
-    {
-      "id": "putin-year-end-press-conference",
-      "heading": "Putin says the war ends only when Russia takes all of Donbas",
-      "date": "2026-12-10",
-      "status": "confirmed",
-      "summary": "At his annual call-in and press conference, Vladimir Putin called Russia's capture of Ukraine's whole Donbas region \"inevitable\" and claimed fast gains. War analysts say he exaggerated them.[^3][^4][^5]",
-      "lead": {
-        "title": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
-        "outlet": "The Moscow Times",
-        "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
-        "date": "2026-12-10"
-      },
-      "alsoReported": [
-        {
-          "title": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+          "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
           "outlet": "ABC News",
-          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
         },
         {
-          "title": "ISW Russian Offensive Campaign Assessment, December 10, 2026",
-          "outlet": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92654"
+          "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+          "outlet": "PBS NewsHour / The Conversation",
+          "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you"
         }
       ],
-      "eventId": "ukraine-war",
+      "eventId": "us-politics-economy",
       "article": [
-        "Every December Vladimir Putin holds a long televised event that combines a press conference with questions from the public. On Thursday he used it to restate his war aims. He said Russia's full capture of the Donbas, Ukraine's eastern industrial region, is \"inevitable\" and only a question of timing, and that after that \"we will decide what to do next\".[^3][^4]",
-        "Putin said Russian forces took about 8,100 square kilometres of Ukraine this year and hold the \"strategic initiative\" everywhere along the front. He said the war would end \"within a few months\" if Western countries stopped supporting Ukraine.[^3][^4] The Institute for the Study of War, a US research group that maps the front daily, says he exaggerated Russia's gains and relied on false accounts of progress.[^5]",
-        "He also promised a military build-up in Kaliningrad, the Russian territory between Poland and Lithuania, and called Russia's economy \"stable and durable\" despite sanctions and fuel shortages caused by Ukrainian drone strikes on refineries.[^3][^4] The Moscow Times notes he did not mention the US-led peace talks.[^4]",
-        "Why it matters: if Russia insists on taking the rest of Donbas first, a ceasefire on today's front lines looks unlikely soon (my read).[^4] What next: EU leaders meet on December 17 and 18 to decide on a large loan for Ukraine. My read: Putin is betting that time and Western fatigue are on his side."
-      ],
-      "differences": "Putin says Russia gained about 8,100 sq km this year and its advance is speeding up.[^4] The Institute for the Study of War says he exaggerated the gains, and Kyiv and its partners say Russia has not made major breakthroughs.[^3][^5]"
-    },
-    {
-      "id": "house-votes-again-to-end-iran-war",
-      "heading": "US House votes a fourth time to end the Iran war as a shutdown deadline arrives",
-      "date": "2026-12-10",
-      "status": "developing",
-      "summary": "The House voted 213 to 208 to order US forces out of hostilities with Iran unless Congress approves. Separately, the Senate is due to vote today on a stopgap budget, with no Iran limits, to avoid a shutdown at midnight.[^6][^7][^8]",
-      "lead": {
-        "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-        "date": "2026-12-10"
-      },
-      "alsoReported": [
-        {
-          "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Thursday the US House of Representatives passed a \"war powers\" resolution, 213 to 208, telling the president to remove US forces from hostilities with Iran unless Congress declares war or authorises force. All Democrats and four Republicans voted for it. It is the fourth time the House has voted to rein in the war, which began with US and Israeli strikes in February.[^6]",
-        "Background: the US Constitution gives Congress the power to declare war, while the president commands the military. Republican Thomas Massie, who wrote the measure, said Congress must decide \"when and if we go to war\".[^6] The Senate rejected the last such resolution in November, and its plans this time are unclear.[^6]",
-        "The war is also tangled up with the budget. Senate Democrats blocked a large year-end spending package because they wanted it to bar Pentagon money for offensive operations against Iran.[^7][^8] Republican leader John Thune then agreed to take up a simpler House bill that funds most of the government to March 19, with no Iran money and no Iran limits. Democratic leader Chuck Schumer backs it.[^7][^8] Funding runs out at midnight tonight.[^7]",
-        "Why it matters: this is the main way Congress can shape a war that has kept shipping through the Strait of Hormuz nearly shut and oil prices high.[^9] What next: the Senate vote today; then the new Congress, with Democratic majorities, sits on January 3. My read: the fight over war limits is postponed, not settled."
-      ],
-      "differences": "Massie and Democrats say Congress, not the president, must decide whether the US is at war.[^6] Most House Republicans and the White House oppose the limits; the administration had sought extra defence money and would not trade it for restrictions on the war.[^7][^8]"
-    },
-    {
-      "id": "afd-wins-saxony-anhalt-premiership",
-      "heading": "Germany's far-right AfD elects its first state premier, in Saxony-Anhalt",
-      "date": "2026-12-08",
-      "status": "confirmed",
-      "summary": "State lawmakers elected the AfD's Ulrich Siegmund as premier of Saxony-Anhalt in a second-round secret ballot. It is the first time since World War II that a far-right party leads a German state government.[^10][^11]",
-      "lead": {
-        "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-        "date": "2026-12-08"
-      },
-      "alsoReported": [
-        {
-          "title": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Tuesday the parliament of Saxony-Anhalt, a state in eastern Germany, elected Ulrich Siegmund of the Alternative for Germany (AfD) as its premier, a job similar to a Canadian provincial premier. He missed by one vote in the first round, then won the second round with 44 votes in a secret ballot.[^10][^11]",
-        "The AfD won 43.8% of the vote in the state's September election, its best result ever, but not enough seats to govern alone. Chancellor Friedrich Merz's centre-right CDU fell to 17.2%.[^10] Euronews reports that several lawmakers from other parties, possibly including the CDU, appear to have voted for Siegmund, breaking the \"firewall\", the long-standing refusal of Germany's other parties to work with the AfD.[^11]",
-        "The state's domestic intelligence office classifies the local AfD branch as right-wing extremist. Siegmund rejects that and calls the AfD a patriotic, conservative party.[^10][^11] Hundreds protested outside the parliament, and Vice-Chancellor Lars Klingbeil said his party would do everything it can to keep extremists from power.[^11]",
-        "Why it matters: German states run schools, policing and parts of immigration policy, so the AfD can now act on its ideas, not only campaign on them.[^10] My read: it shows how far support for anti-immigration parties has grown in parts of Europe. What next: watch how the new state government works with Berlin, and whether the firewall holds in other states."
-      ],
-      "differences": "Germany's other main parties and the state intelligence office describe the local AfD as extremist.[^10][^11] The AfD calls the result \"historic\" and says it is a mainstream conservative force.[^10][^11]"
-    },
-    {
-      "id": "eu-clears-india-trade-deal",
-      "heading": "EU approves signing its biggest-ever trade deal, with India, set for December 16",
-      "date": "2026-12-09",
-      "status": "confirmed",
-      "summary": "EU governments authorised signing a free trade agreement with India covering about €180 billion a year in trade. Modi is expected to sign it in Brussels on December 16, during a tour that also brings him to Canada.[^12][^13]",
-      "lead": {
-        "title": "EU India trade pact: Brussels approves historic agreement, sets to be signed on December 16",
-        "outlet": "Business Today",
-        "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
-        "date": "2026-12-10"
-      },
-      "alsoReported": [],
-      "eventId": null,
-      "article": [
-        "On Wednesday the Council of the EU, where the 27 member governments sit, authorised signing a free trade agreement with India and applying it provisionally until it fully takes effect. The two sides finished negotiating in January. The EU calls it the largest trade deal it has ever concluded.[^12]",
-        "Under the deal India will drop tariffs, which are taxes on imports, on 93% of what it buys from the EU and cut them on a further 3.6%. The EU will fully open 91.4% of its imports from India, rising to almost 99% with partial cuts. Some products move in stages over three to seven years. The EU expects its exporters to save about €4 billion a year.[^12]",
-        "India is the world's most populous country and a fast-growing economy. Trade between it and the EU is about €180 billion a year.[^12] Prime Minister Narendra Modi visits Toronto and Ottawa on December 11 and 12 before Brussels, where Canada is also pushing for its own trade pact with India.[^13]",
-        "Why it matters: with US tariffs high, many countries are trying to spread their trade more widely, and this is one of the largest such moves. What next: signing on December 16, then a vote in the European Parliament, with no date set.[^12] My read: the Parliament vote is the step to watch, since it can take months."
+        "On Wednesday, December 9, the US Federal Reserve, the central bank, raised its benchmark interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. It was the second rise in three months, after three years without one, and the Fed signalled at least two more in 2027.[^2] Fed Chair Kevin Warsh called inflation \"too high\". President Trump criticised the decision and said rates should fall instead.[^2]",
+        "Markets reacted over the next two days. On Thursday the S&P 500 fell 2.9% and the tech-heavy Nasdaq 3%. On Friday South Korea's Kospi dropped 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 3.8%; chipmakers SK Hynix, Samsung and TSMC fell between about 5% and 8%.[^1]",
+        "Background: interest rates are the price of borrowing. When the Fed raises them, loans for homes, cars and businesses get dearer, which slows spending and, the Fed hopes, inflation. The Fed's preferred price measure rose at a 3.8% annual rate in October, nearly double its 2% goal.[^2] An economist writing in The Conversation lists tariffs, energy prices after the Iran war, AI data-centre spending and steady consumer demand as causes.[^3]",
+        "Why it matters: Al Jazeera reports that investors are also asking whether the huge spending on AI will pay off, and worry about tighter rules on chipmakers after the Nvidia scandal and the Democrats' midterm gains.[^1] Higher rates make future profits, which AI firms are valued on, look less attractive today.",
+        "What next: an analyst at ANZ bank told Al Jazeera that bargain hunters could step in once prices look cheap.[^1] Markets put the chance of another Fed rise in January at about two in three.[^2] My read: a few bad days do not by themselves mean a bubble has burst; the test is whether AI companies' earnings keep up with their spending."
       ],
       "differences": null
     },
     {
-      "id": "ai-assisted-maths-claims",
-      "heading": "Anthropic mathematician claims AI helped prove famous number-theory conjectures",
-      "date": "2026-12-08",
-      "status": "disputed",
-      "summary": "Levent Alpoge says he and an unnamed colleague used Anthropic's Claude to prove several long-open problems, including the abc conjecture. He has not yet released the proofs, and mathematicians call the results unverified.[^14][^15]",
+      "id": "ukraine-strikes-holiday-pauses",
+      "heading": "Russia strikes Ukraine's power and bridges as the US floats holiday pauses",
+      "date": "2026-12-11",
+      "status": "developing",
+      "summary": "Ukrainian officials say Russian missiles and drones killed at least six people overnight and hit power plants and a Kyiv bridge. Trump says Putin agreed to short pauses over New Year, while US envoy Jared Kushner says much work remains.[^4][^5]",
       "lead": {
-        "title": "Anthropic researcher claims major mathematical breakthroughs with help of AI",
-        "outlet": "The Express Tribune (Anadolu)",
-        "url": "https://tribune.com.pk/story/2644929/anthropic-researcher-claims-major-mathematical-breakthroughs-with-help-of-ai",
+        "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+        "date": "2026-12-11"
+      },
+      "alsoReported": [
+        {
+          "title": "Kushner says 'considerable' work left to end Ukraine war",
+          "outlet": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Overnight into Friday, December 11, Russia launched one of its larger attacks of the winter. Ukrainian officials initially reported six people killed: two in the Kyiv region, two in Dnipro and two in a drone strike on a car in the Sumy region. President Zelenskyy said 16 ballistic missiles were fired at Kyiv and Dnipro within an hour.[^4]",
+        "The targets were mostly energy and transport. Russia's defence ministry says it struck power substations near Kyiv and in Volyn. Ukraine's state energy company Naftogaz says its thermal power plant in the Kherson region was hit, and Kyiv restricted traffic on the Southern Bridge after a strike. Zelenskyy accuses Russia of trying to make cities unliveable in winter and to split the country by hitting bridges.[^4] Russian officials reported deaths in Belgorod and a fire at the Ust-Luga port after Ukrainian strikes.[^4]",
+        "Diplomacy continues alongside the fighting. US envoy Jared Kushner wrote that officials from the US, Ukraine, five large European countries, the EU and NATO discussed the future size of Ukraine's army, and that \"no final commitments have been made\". Trump says Putin agreed to pauses in fighting from December 31 to January 2 and January 6 to 8, and that a December 24 to 26 pause is being considered. A swap of 1,702 prisoners on each side has reportedly been finalised.[^5]",
+        "Why it matters: a day earlier Putin said Russia's capture of all of Donetsk was \"inevitable\" and appeared to rule out a ceasefire.[^4] Short holiday pauses would ease civilian suffering but would not settle the core disputes over land and Ukraine's future security.",
+        "What next: watch whether the pauses actually take hold and whether the prisoner exchange happens. My read: limited humanitarian steps are more likely in the coming weeks than any broad deal."
+      ],
+      "differences": "Ukraine says Russia is deliberately targeting power and water to make cities unliveable; Russia's defence ministry describes its targets as energy and military-industrial sites.[^4] Trump describes Putin as agreeing to holiday pauses, while Putin publicly signalled no general ceasefire.[^4][^5]"
+    },
+    {
+      "id": "nvidia-chip-safeguards",
+      "heading": "Nvidia's chief promises tighter controls to stop its AI chips reaching China",
+      "date": "2026-12-11",
+      "status": "developing",
+      "summary": "After a closed-door grilling by US lawmakers, Nvidia CEO Jensen Huang said the company will keep ownership of systems it supplies to regional cloud firms and verify where its chips are, to stop them being diverted to China.[^6]",
+      "lead": {
+        "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+        "date": "2026-12-11"
+      },
+      "alsoReported": [],
+      "eventId": "ai-race",
+      "article": [
+        "Nvidia makes most of the advanced chips used to build AI. The US limits which of them can be sold to China, arguing that they could boost China's military and AI programmes. This week the company's chief, Jensen Huang, set out new safeguards in prepared remarks after a closed hearing of the House Intelligence Committee on December 10.[^6]",
+        "Huang said Nvidia will supply complete computer systems and keep owning them for their useful life, so it can track where each one is and who uses it. It will carry out physical inspections, use technology to check the identity and location of its chips, require cloud companies to disclose their customers and get any US licences needed, and share information with Washington. He said \"compliance alone is not enough\".[^6]",
+        "Background: Huang has faced weeks of criticism over a personal relationship with a former executive of Megaspeed, a Singapore company that US officials believe was linked to Chinese spying, and over using personal devices in China. He called these \"mistakes\" and apologised. Nvidia put Megaspeed on its no-sell list last year, and the Commerce Department has been investigating since 2024.[^6]",
+        "Lawmakers from both parties were not reassured. The committee's top Democrat, Jim Himes, called the affair \"a massive counterintelligence failure\"; Republican Dan Crenshaw said he left the hearing more concerned than when he arrived, and Republican Pat Fallon said Huang should not remain CEO.[^6]",
+        "Why it matters: chips are the bottleneck in the AI race between the US and China. What next: Democrats take control of Congress in January, and my read is that tougher chip-tracking laws are now more likely."
+      ],
+      "differences": null
+    },
+    {
+      "id": "pillay-nobel-peace-prize",
+      "heading": "Navi Pillay accepts the Nobel Peace Prize and defends her Gaza genocide finding",
+      "date": "2026-12-10",
+      "status": "confirmed",
+      "summary": "The South African jurist, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the prize in Oslo. Israel boycotted the ceremony and rejects the finding; Trump also criticised the choice.[^7][^9]",
+      "lead": {
+        "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
+        "outlet": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
         "date": "2026-12-10"
       },
       "alsoReported": [
         {
-          "title": "Princeton-trained mathematician Levent Alpoge claims to have solved eight long-standing math problems with AI",
-          "outlet": "VnExpress International",
-          "url": "https://e.vnexpress.net/news/tech/personalities/princeton-trained-mathematician-levent-alpoge-claims-to-have-solved-eight-long-standing-math-problems-with-ai-5154260.html"
+          "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
+        },
+        {
+          "title": "Navi Pillay receives Nobel Peace Prize in Oslo amid Israeli boycott and Trump criticism",
+          "outlet": "IOL (AFP)",
+          "url": "https://iol.co.za/news/south-africa/2026-12-10-navi-pillay-receives-nobel-peace-prize-in-oslo-amid-israeli-boycott-and-trump-criticism/"
         }
       ],
-      "eventId": "ai-race",
+      "eventId": "gaza",
       "article": [
-        "On December 8 Levent Alpoge, a mathematician who works at the AI company Anthropic, posted on X that he and an unnamed colleague had used the company's Claude model to obtain results on several famous problems in number theory, the study of whole numbers. They include the abc conjecture and the Zilber-Pink conjecture.[^14][^15] (Note: Zen Garden is written with help from Claude, so read this one with that in mind.)",
-        "A conjecture is a statement mathematicians believe but have not proved. Several of these have been open for decades. Alpoge shared files that state the results in Lean, a language computers use to check proofs, but not the proofs themselves, and said the work would be released soon.[^14] Last month he announced an AI-assisted proof related to the Riemann hypothesis, which was reportedly checked by computer, though experts were still working through its reasoning.[^15]",
-        "Reactions are mixed. MIT's Andrew Sutherland said the new results \"should all be regarded as unverified claims\", though he expects they will hold up given Alpoge's record. Others said they would be extraordinary if confirmed. Glasgow's Alex Bartel argued that maths is about understanding, and saw no reason to celebrate announcements without explanations.[^15]",
-        "Why it matters: if AI can help settle hard open problems, research in maths and science could speed up a lot. But until others can read and check the proofs, these are claims, not results. What next: watch for the papers, and for whether independent mathematicians confirm them."
+        "On Thursday, December 10, Navi Pillay, 85, received the 2026 Nobel Peace Prize at Oslo City Hall. She is a South African lawyer who later sat on the UN tribunal for Rwanda, served as a judge at the International Criminal Court (ICC) and was the UN's top human rights official. The prize was announced in October for \"a life devoted to international law\".[^9]",
+        "She is also the chair of a UN commission of inquiry that in 2025 concluded Israel had committed genocide in Gaza. In her speech she said she had not been deterred by attacks meant to undermine its findings, and she urged Israel's new government to obey the interim measures ordered by the International Court of Justice.[^7] She called US sanctions on the ICC and Russian arrest warrants for its officials \"disgraceful\".[^7][^8]",
+        "Israel's embassy declined to attend. Israel's foreign ministry called the award \"a shameful betrayal of the prize's moral legacy\", accuses Pillay of long-standing anti-Israel bias and says the report relied on false information from Hamas. President Trump said she was known only for \"hatred of Israel\"; Pillay called that unfair.[^7][^9]",
+        "Background a student needs: the commission is independent and does not speak for the UN as a whole, and its conclusions are not a court ruling, though courts can use them as evidence.[^7] Whether Israel committed genocide is a legal question still before the International Court of Justice, and it is deeply disputed.",
+        "Why it matters: the prize puts the Nobel committee's weight behind international courts at a time when major powers are challenging them. My read: it will deepen disagreement over the war rather than settle it."
       ],
-      "differences": "Alpoge says the results are proved with AI help.[^14] Independent mathematicians say they cannot judge proofs they have not seen, and one questions what such results add to human understanding.[^15]"
+      "differences": "Al Jazeera's report centres Pillay's defence of the genocide finding and her support for the ICC.[^8] The Times of Israel gives more space to Israel's rejection of the report, to her past support for a boycott petition and to critics who see bias.[^7] AFP notes Norway's ruling party did not renew the committee chair's term, which Trump cited as proof the committee is political.[^9]"
+    },
+    {
+      "id": "bepicolombo-splits-at-mercury",
+      "heading": "Europe and Japan's BepiColombo splits into two spacecraft orbiting Mercury",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "summary": "After an eight-year journey, the joint mission separated into two orbiters on December 9, the first time two spacecraft will study Mercury at once. Full science work begins in April 2027.[^10][^11]",
+      "lead": {
+        "title": "Latest updates: BepiColombo's arrival at Mercury",
+        "outlet": "European Space Agency",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "date": "2026-12-10"
+      },
+      "alsoReported": [
+        {
+          "title": "BepiColombo probes to separate today, preparing to study Mercury",
+          "outlet": "EarthSky",
+          "url": "https://earthsky.org/space/bepicolombo-mission-mercury/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "BepiColombo, a joint mission of the European Space Agency (ESA) and Japan's space agency JAXA, launched in October 2018. Mercury is hard to reach: a spacecraft falling towards the Sun speeds up, so it took years of flybys to slow down enough to enter orbit, which it did on November 21.[^10][^11]",
+        "On the night of December 9 the two orbiters that had travelled stacked together separated. ESA says it received Mio's first signal at 23:37 GMT on December 9 and the European orbiter's at 00:36 GMT on December 10, confirming the split worked.[^11] It is the first time two spacecraft will orbit Mercury independently.[^10]",
+        "The arrival was not smooth. During orbit insertion a software glitch ended a thruster burn early, leaving the craft in a wider orbit than planned. ESA says engineers adjusted the remaining manoeuvres and that this does not affect the planned science orbit.[^11]",
+        "The two craft have different jobs. ESA's Mercury Planetary Orbiter, about the size of a small car, will map the surface and study its make-up, interior and gravity from a low orbit. JAXA's Mio, about the size of a motorcycle, will study Mercury's magnetic field and how the solar wind hits it.[^10] Scientists also hope to learn more about water ice in permanently shadowed polar craters.",
+        "What next: a sunshield around Mio is released on December 16, and science operations start in April 2027.[^11] Why it matters: Mercury is the least explored rocky planet, and understanding it helps explain how planets close to stars form, including around other suns."
+      ],
+      "differences": null
+    },
+    {
+      "id": "sindarov-world-chess-champion",
+      "heading": "Uzbekistan's Javokhir Sindarov, 21, becomes world chess champion",
+      "date": "2026-12-10",
+      "status": "confirmed",
+      "summary": "Sindarov beat India's Gukesh Dommaraju 7.5 to 5.5 in Switzerland, securing the title with a draw in game 13. It was the youngest world championship match ever played.[^12]",
+      "lead": {
+        "title": "Uzbekistan's Javokhir Sindarov wins World Chess Championship at 21",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+        "date": "2026-12-11"
+      },
+      "alsoReported": [],
+      "eventId": null,
+      "article": [
+        "On Thursday, December 10, Javokhir Sindarov of Uzbekistan drew game 13 of the world chess championship near Geneva, giving him an unbeatable lead of 7.5 points to 5.5 over the defending champion, Gukesh Dommaraju of India. The match had begun on November 24.[^12]",
+        "Sindarov turned 21 on December 8, and Gukesh is 20, so it was the youngest title match in history. Gukesh had himself become the youngest undisputed champion in 2024, at 18. Sindarov becomes the 19th undisputed world champion. He takes $1.45 million of the $2.5 million prize fund, according to Chess.com, as cited by Al Jazeera.[^12]",
+        "Background: world chess has been reshaped since Magnus Carlsen of Norway, still the world's top-ranked player, stopped defending the title in 2023. Sindarov is ranked fourth. Al Jazeera describes him as an attacking player.[^12] The match was briefly overshadowed by allegations of racism over a Spanish-language broadcast on Chess.com during game 11.[^12]",
+        "Why it matters: a decade ago the strongest players came mostly from Russia, Europe and the US. A final between players from Uzbekistan and India shows how the game's centre has shifted to Central and South Asia, helped by online play and computer training tools. My read: this is one of the clearest signs of how the internet has spread top-level skill beyond traditional powers.",
+        "What next: the new champion is likely to face pressure to play Carlsen, who remains outside the title cycle."
+      ],
+      "differences": null
     }
   ],
   "sources": [
     {
       "id": 1,
       "outlet": "Al Jazeera",
-      "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
-      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-      "date": "2026-12-10",
+      "title": "Asia's stock markets plunge as AI, interest rate fears rattle investors",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+      "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "JNS",
-      "title": "Knesset approves Eisenkot government, ousting Netanyahu",
-      "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
-      "date": "2026-12-10",
+      "outlet": "ABC News",
+      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+      "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "ABC News",
-      "title": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
-      "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
-      "date": "2026-12-10",
+      "outlet": "PBS NewsHour / The Conversation",
+      "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+      "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "The Moscow Times",
-      "title": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
-      "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
-      "date": "2026-12-10",
+      "outlet": "Al Jazeera",
+      "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+      "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Kyiv Post (ISW)",
-      "title": "ISW Russian Offensive Campaign Assessment, December 10, 2026",
-      "url": "https://www.kyivpost.com/post/92654",
+      "outlet": "Al Jazeera",
+      "title": "Kushner says 'considerable' work left to end Ukraine war",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "date": "2026-12-11",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "Al Jazeera",
+      "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
       "date": "2026-12-11",
       "singleSource": true
     },
     {
-      "id": 6,
-      "outlet": "CBS News",
-      "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
-      "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-      "date": "2026-12-10",
-      "singleSource": false
-    },
-    {
       "id": 7,
-      "outlet": "CBS News",
-      "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
-      "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "outlet": "The Times of Israel",
+      "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
+      "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
       "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "HNGN",
-      "title": "Shutdown Nearly Averted as Schumer Backs House Stopgap",
-      "url": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm",
+      "outlet": "Al Jazeera",
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize",
       "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "HNGN",
-      "title": "Tankers Avoid Hormuz Hubs as Trump Eyes Pickaxe Mountain Strike",
-      "url": "https://www.hngn.com/articles/274096/20261210/tankers-avoid-hormuz-hubs-trump-eyes-pickaxe-mountain-strike.htm",
+      "outlet": "IOL (AFP)",
+      "title": "Navi Pillay receives Nobel Peace Prize in Oslo amid Israeli boycott and Trump criticism",
+      "url": "https://iol.co.za/news/south-africa/2026-12-10-navi-pillay-receives-nobel-peace-prize-in-oslo-amid-israeli-boycott-and-trump-criticism/",
       "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "CBS News",
-      "title": "AfD party's Ulrich Siegmund to lead Germany's Saxony-Anhalt state in landmark victory for far-right party",
-      "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-      "date": "2026-12-08",
+      "outlet": "EarthSky",
+      "title": "BepiColombo probes to separate today, preparing to study Mercury",
+      "url": "https://earthsky.org/space/bepicolombo-mission-mercury/",
+      "date": "2026-12-09",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Euronews",
-      "title": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
-      "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
-      "date": "2026-12-08",
+      "outlet": "European Space Agency",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "Business Today",
-      "title": "EU India trade pact: Brussels approves historic agreement, sets to be signed on December 16",
-      "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
-      "date": "2026-12-10",
+      "outlet": "Al Jazeera",
+      "title": "Uzbekistan's Javokhir Sindarov wins World Chess Championship at 21",
+      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+      "date": "2026-12-11",
       "singleSource": true
-    },
-    {
-      "id": 13,
-      "outlet": "Prime Minister of Canada",
-      "title": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
-      "date": "2026-12-04",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "The Express Tribune (Anadolu)",
-      "title": "Anthropic researcher claims major mathematical breakthroughs with help of AI",
-      "url": "https://tribune.com.pk/story/2644929/anthropic-researcher-claims-major-mathematical-breakthroughs-with-help-of-ai",
-      "date": "2026-12-10",
-      "singleSource": false
-    },
-    {
-      "id": 15,
-      "outlet": "VnExpress International",
-      "title": "Princeton-trained mathematician Levent Alpoge claims to have solved eight long-standing math problems with AI",
-      "url": "https://e.vnexpress.net/news/tech/personalities/princeton-trained-mathematician-levent-alpoge-claims-to-have-solved-eight-long-standing-math-problems-with-ai-5154260.html",
-      "date": "2026-12-09",
-      "singleSource": false
     }
   ]
 }
