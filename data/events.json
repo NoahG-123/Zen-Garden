@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-12",
+  "reviewed": "2026-12-13",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Revolutionary Guards say two tankers on \"unauthorised\" routes hit mines in Hormuz on Dec 11; this is not independently confirmed.[^498] The Saudi-led coalition says it downed two Houthi missiles fired at Riyadh on Dec 12, after strikes in Yemen that local authorities say killed over 50.[^497] Congress funded the government to March 19 with no Iran limits.[^496] The House voted 213-208 to end US hostilities; the Senate has not acted.[^482]",
+      "standing": "Yemen's war is widening: Houthi officials say Saudi-led strikes killed 72 in 24 hours, the Yemeni government says a Houthi drone killed four in Aden on Dec 12, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] Iran's Guards say two tankers hit mines on Dec 11; this is not independently confirmed.[^498] Congress funded the government to March 19 with no Iran limits.[^496] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -245,7 +245,9 @@
         485,
         496,
         497,
-        498
+        498,
+        506,
+        507
       ]
     },
     {
@@ -254,13 +256,17 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Ukrainian officials reported at least six killed as Russian missiles hit power plants and a Kyiv bridge on Dec 11.[^495] Trump says Putin agreed to pauses on Dec 31-Jan 2 and Jan 6-8 and is weighing Dec 24-26; a 1,702-for-1,702 prisoner swap was reportedly finalised. Kushner says \"no final commitments\" are made.[^494] Putin called taking all of Donbas \"inevitable\".[^487] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "Zelenskyy says he accepted Trump's proposed holiday truces and that the war's largest prisoner swap should happen soon.[^502] Trump says Putin will join the G20 in Miami on Dec 14-15 by video; Ukraine was not invited.[^502] Russian strikes hit power plants and a Kyiv bridge on Dec 11.[^495] Kushner says \"no final commitments\" are made.[^494] Putin called taking all of Donbas \"inevitable\".[^487] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
         "unlikely": "A full peace agreement settling borders and security guarantees in the coming months; the two sides still disagree on territory and on who would guarantee any deal."
       },
       "watch": [
+        {
+          "date": "2026-12-15",
+          "what": "G20 summit in Miami: what Putin says by video and whether Ukraine is discussed"
+        },
         {
           "date": "2026-12-18",
           "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
@@ -276,10 +282,6 @@
         {
           "date": "2026-12-31",
           "what": "Whether the Dec 31-Jan 2 pause Trump announced takes hold"
-        },
-        {
-          "date": "2026-12-31",
-          "what": "Whether the US approves Patriot interceptors for Ukraine, directly or from European stocks"
         }
       ],
       "connects": [
@@ -471,7 +473,8 @@
         488,
         489,
         494,
-        495
+        495,
+        502
       ]
     },
     {
@@ -480,7 +483,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Gadi Eisenkot's minority government won a 58-50 Knesset vote on Dec 10; Netanyahu moves to the opposition.[^485][^486] Eisenkot backs the US 20-point Gaza plan.[^486] Navi Pillay, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the Nobel Peace Prize on Dec 10; Israel boycotted the ceremony and rejects the finding.[^501] About 1.37 million Gazans live in tents or makeshift shelters amid winter floods.[^473]",
+      "standing": "Gadi Eisenkot was sworn in as prime minister on Dec 10 after a 58-50 vote, leading a minority government; Netanyahu vows to topple it.[^505] Rival rallies in Tel Aviv on Dec 12 led to 24 arrests.[^504] Eisenkot backs the US 20-point Gaza plan.[^486] Navi Pillay, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the Nobel Peace Prize; Israel rejects the finding.[^501] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -679,7 +682,9 @@
         481,
         485,
         486,
-        501
+        501,
+        504,
+        505
       ]
     },
     {
@@ -688,7 +693,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Fed raised rates to 4.00-4.25% on Dec 9 and signalled two more rises in 2027.[^478] US stocks fell about 3% on Dec 10 and Asian markets slid on Dec 11.[^500] Congress passed a stopgap funding the government to March 19, with no Iran limits; the defence and farm bills are left for later.[^496] November inflation was 3.7% a year.[^490] The House again voted to end the Iran war, 213-208.[^482]",
+      "standing": "Trump hosts the G20 at his Doral resort on Dec 14-15 and dines with Xi as a US-China trade truce nears its Jan 10 expiry.[^502][^503] Vance told CEOs \"the era of globalism is over\".[^508] The Fed raised rates to 4.00-4.25% on Dec 9 and signalled two more rises in 2027.[^478] Congress funded the government to March 19.[^496] November inflation was 3.7% a year.[^490]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -874,7 +879,10 @@
         489,
         482,
         496,
-        500
+        500,
+        502,
+        503,
+        508
       ]
     },
     {
@@ -883,13 +891,17 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "After a closed House hearing, Jensen Huang said Nvidia will keep ownership of systems sold to regional cloud firms and verify chip locations to stop diversion to China; lawmakers of both parties stayed sceptical.[^499] Nvidia says export-control penalties are \"reasonably possible\".[^491] US prosecutors charged a Chinese executive over diverting servers via Megaspeed.[^492] Asian chip stocks fell 5-8% on Dec 11 amid AI-bubble and rate fears.[^500]",
+      "standing": "At the G20 in Miami on Dec 14-15, Trump opposes what he calls a \"globalist scheme\" to control AI, while the UK plans to push global AI standards in 2027.[^503] Jensen Huang said Nvidia will keep ownership of systems sold to regional cloud firms and verify chip locations; lawmakers stayed sceptical.[^499] Nvidia says export-control penalties are \"reasonably possible\".[^491] Asian chip stocks fell 5-8% on Dec 11.[^500]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
         "unlikely": "A clear winner emerges soon, or the US and China agree to real limits on advanced AI. Both look far off; new talks are only a first step (my read)."
       },
       "watch": [
+        {
+          "date": "2026-12-15",
+          "what": "Trump-Xi dinner at the G20: whether the trade truce ending Jan 10 is extended"
+        },
         {
           "date": "2026-12-31",
           "what": "Whether Congress passes chip-tracking rules such as the Chip Security Act before year's end"
@@ -901,10 +913,6 @@
         {
           "date": "2027-03-31",
           "what": "Whether Nvidia faces penalties over export-control breaches it is reviewing"
-        },
-        {
-          "date": "2026-12-29",
-          "what": "China's export licences for advanced legged robots and robot parts take effect"
         },
         {
           "date": "2027-02-17",
@@ -1120,11 +1128,16 @@
         492,
         493,
         499,
-        500
+        500,
+        503
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-13",
+      "text": "Weekly review: all five events kept, with no status changes. The record El Niño and a large passport-data leak were tested; both stay in the World brief for now. Yemen's widening Houthi-Saudi fighting is followed under the Iran war.[^506]"
+    },
     {
       "date": "2026-12-06",
       "text": "Weekly review: all five events kept, with no status changes. The attack on a Canadian-run mine in Pakistan was tested; it is serious but regional, so it stays in the World brief. Record November heat is followed under World for now."
@@ -4981,6 +4994,62 @@
       "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
       "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
       "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 502,
+      "outlet": "Al Jazeera",
+      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 503,
+      "outlet": "AFP (via Malay Mail)",
+      "title": "Trade, energy and wars: Five flashpoints ahead of Trump's G20 summit",
+      "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801",
+      "date": "2026-12-12",
+      "singleSource": false
+    },
+    {
+      "id": 504,
+      "outlet": "Al Jazeera",
+      "title": "Israelis hold rallies for and against Eisenkot's new government",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 505,
+      "outlet": "The Times of Israel",
+      "title": "Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era",
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "date": "2026-12-11",
+      "singleSource": false
+    },
+    {
+      "id": 506,
+      "outlet": "Dawn (news agencies)",
+      "title": "Dozens die as 'Saudi-led air strikes' escalate across Yemen",
+      "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 507,
+      "outlet": "Al Jazeera",
+      "title": "Four killed in drone attack on coastguard HQ in Yemen's Aden: Authorities",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "date": "2026-12-12",
+      "singleSource": false
+    },
+    {
+      "id": 508,
+      "outlet": "Al Jazeera",
+      "title": "US's Vance tells CEOs that 'era of globalism is over'",
+      "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
+      "date": "2026-12-13",
       "singleSource": false
     }
   ]

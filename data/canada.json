@@ -1,51 +1,60 @@
 {
-  "date": "2026-12-12",
-  "summary": "Narendra Modi tells a Toronto stadium rally that a Canada-India trade deal is close before meeting Mark Carney in Ottawa today, as new figures show household debt edging up.",
+  "date": "2026-12-13",
+  "summary": "Carney and Modi said in Ottawa on Saturday that talks on a Canada-India free-trade deal are finished. The deal still has to be formally signed and approved by Parliament.",
   "body": [
-    "Modi in Toronto: India's Prime Minister Narendra Modi spoke on Friday night at the Rogers Centre, praising Prime Minister Mark Carney and saying relations had entered \"a new era\".[^2] He is due to meet Carney in Ottawa today, Saturday, where the two may announce the end of negotiations on a free-trade deal; according to Reuters, India's high commissioner said formal signing would follow next year.[^1][^2] Carney did not attend the rally. Outside, mostly Sikh protesters gathered across the street, kept apart by police; some carried images of Modi in handcuffs and waved Khalistan flags.[^1][^2] The feud dates to Canada's 2023 allegation that Indian government agents were linked to the killing of Sikh activist Hardeep Singh Nijjar in British Columbia, which India denies.[^1] Modi did not mention it.[^1] My read: Ottawa is betting that trade with a fast-growing economy is worth the political cost, as US tariffs bite.",
-    "Money at home: Statistics Canada says household credit-market debt rose to 177.2% of disposable income in the third quarter, about $1.77 owed for every dollar of after-tax income, up from 176.2%. Mortgage borrowing was the weakest since early 2024.[^3] That matters more now that the Bank of Canada raised its key rate on December 9 for the second time in a row, to 2.75%, saying it wants to keep higher costs from spreading through prices; October inflation was 3.1%.[^4] Higher rates mean larger payments for families with variable mortgages and lines of credit."
+    "Trade deal with India: During Indian Prime Minister Narendra Modi's visit to Ottawa on Saturday, Prime Minister Mark Carney announced that Canada and India have finished negotiating a comprehensive free-trade agreement.[^1] The two governments say it will remove or cut tariffs on about 95% of trade between them.[^2][^4] India agreed to let in set amounts of Canadian lentils and yellow peas without tariffs, and tariffs on Canadian aerospace exports go to zero.[^2] India is also to drop duties on goods such as potash, crude oil, timber and maple syrup.[^3] The deal is not in force yet. It still needs a legal review and a debate in Parliament,[^2] and Indian reports say the formal signing is expected in India next year.[^3]",
+    "More than trade: The leaders also reached side agreements on defence, food safety, civil aviation and a joint task force on organized crime and terrorism. They plan yearly summits, and 2027 will be a Canada-India Year of Culture.[^3][^4] One of the deals covers migration and mobility, with a visa-facilitation pact,[^4] which could matter later for students and workers moving between the two countries. Relations broke down in 2023, when Ottawa said India was linked to the killing of a Sikh activist in B.C.; India has denied that.[^2] On Saturday, India raised its concerns about pro-Khalistan activity in Canada.[^3]",
+    "Why it matters: Ottawa presents the deal as part of its plan to rely less on the U.S., where tariffs have hurt Canadian exports.[^1][^2] Earlier this week, the U.S. filed a proposal at the WTO to drop Canadian suppliers from its federal purchasing commitments; Trade Minister Dominic LeBlanc's office said Canada would review the possible impact.[^5] My read: the India deal is a real step, but its value will depend on Parliament passing it and on how much trade actually grows."
   ],
-  "differences": "Crowd estimates differ: the National Post put the rally at about 30,000 and the protest at about 200 people; Reuters said the 40,000-seat stadium was about half full and counted about 100 protesters.[^1][^2] Inside, supporters chanted Modi's name; outside, protesters accused him over the Nijjar killing, which India denies.[^2]",
+  "differences": "The outlets count the side deals differently. Reuters says eleven other agreements were signed,[^2] Deccan Herald (PTI) describes a package of 21 outcomes,[^3] and Business Today reports 21 pacts plus more than 27 commercial deals worth up to C$10 billion.[^4] India's high commissioner spoke of more than $100 billion in long-term Canadian investment; Trade Minister Maninder Sidhu did not confirm that figure.[^2]",
   "reads": [
     {
-      "title": "'A new energy': Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
-      "outlet": "National Post (via Yahoo News Canada)",
-      "url": "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "outlet": "Reuters (via The Kathmandu Post)",
+      "url": "https://kathmandupost.com/world/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges",
       "kind": "news",
-      "summary": "A scene-setter from inside and outside the Rogers Centre, with the background to the Nijjar dispute and why Ottawa is courting India now."
+      "summary": "Explains the farm and aerospace tariff changes, the pension-fund investment plans, and the steps left before the deal takes effect."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "National Post (via Yahoo News Canada)",
-      "title": "'A new energy': Modi praises closer Canada-India ties during spirited rally at Toronto stadium",
-      "url": "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
+      "outlet": "Reuters (via Yahoo News Canada)",
+      "title": "Canada concludes trade deal talks with India, Carney says",
+      "url": "https://ca.news.yahoo.com/canada-concludes-trade-deal-talks-221202860.html",
       "date": "2026-12-12",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Reuters (via Dawn)",
-      "title": "Modi kicks off trip to repair Canada ties with Toronto rally as Sikhs protest visit",
-      "url": "https://www.dawn.com/news/2050751/modi-kicks-off-trip-to-repair-canada-ties-with-toronto-rally-as-sikhs-protest-visit",
-      "date": "2026-12-12",
+      "outlet": "Reuters (via The Kathmandu Post)",
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "url": "https://kathmandupost.com/world/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges",
+      "date": "2026-12-13",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "The Canadian Press (via BNN Bloomberg)",
-      "title": "StatCan says debt-to-income ratio edged higher in Q3 as income growth slowed",
-      "url": "https://bnnbloomberg.ca/business/economics/2026/12/11/statcan-says-debt-to-income-ratio-edged-higher-in-q3-as-income-growth-slowed",
-      "date": "2026-12-11",
-      "singleSource": true
+      "outlet": "Deccan Herald (PTI)",
+      "title": "India-Canada trade pact: Modi and Carney seal historic deal in Ottawa",
+      "url": "https://www.deccanherald.com/india/india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties-modi-carney-describe-it-as-historic-4252376",
+      "date": "2026-12-13",
+      "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Signal49 Research",
-      "title": "The Bank hikes rates again",
-      "url": "https://www.signal49.ca/insights/the-bank-hikes-rates-again/",
-      "date": "2026-12-09",
+      "outlet": "Business Today",
+      "title": "Modi's Ottawa visit: India Canada seal landmark CEPA trade deal, 21 bilateral pacts",
+      "url": "https://www.businesstoday.in/india/story/modis-ottawa-visit-india-canada-seal-landmark-cepa-trade-deal-21-bilateral-pacts-572942-2026-12-13",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Wealth Professional",
+      "title": "US moves to strip Canadian suppliers of trade-pact cover on federal contracts",
+      "url": "https://www.wealthprofessional.ca/news/industry-news/us-moves-to-strip-canadian-suppliers-of-trade-pact-cover-on-federal-contracts/394216",
+      "date": "2026-12-10",
       "singleSource": true
     }
   ]

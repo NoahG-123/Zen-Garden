@@ -1,6 +1,15 @@
 {
   "reads": [
     {
+      "date": "2026-12-13",
+      "title": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+      "outlet": "Rhodium Group",
+      "url": "https://rhg.com/research/recursive-self-denial-us-tech-controls-at-a-crossroads/",
+      "kind": "analysis",
+      "minutes": 25,
+      "summary": "A research firm's view of US limits on AI chip sales to China: it weighs deal-making against strict enforcement and models how the AI computing gap could shift to 2030. Useful background for the Nvidia story."
+    },
+    {
       "date": "2026-12-06",
       "title": "After the rupture: Middle powers and the construction of new order",
       "outlet": "European Council on Foreign Relations",
@@ -35,15 +44,6 @@
       "kind": "analysis",
       "minutes": 20,
       "summary": "As AI systems start solving famous maths problems, what counts as progress in mathematics? A historical essay that argues humans keep a real role. Read it as one writer's argument."
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Navigating a Shock-Prone World: Lessons from Cost-of-Living Crises",
-      "outlet": "International Monetary Fund",
-      "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch2.pdf",
-      "kind": "paper",
-      "minutes": 40,
-      "summary": "An IMF study of price shocks in 85 economies since 2005: why poorer households are hit hardest and which kinds of help work. Skim the maths; read it as the IMF's market-minded view."
     }
   ]
 }

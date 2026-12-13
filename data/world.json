@@ -1,287 +1,273 @@
 {
-  "date": "2026-12-12",
-  "summary": "Markets slide after the Fed raises rates, Russia hits Ukraine's power grid as holiday pauses are floated, Nvidia pledges chip controls, a contested Nobel, and a first at Mercury.",
+  "date": "2026-12-13",
+  "summary": "G20 leaders head to Miami without Ukraine, Israel's new government meets rival rallies, Yemen's war widens, a near-record El Niño peaks, and a passport leak exposes border systems.",
   "question": {
-    "type": "second-order",
-    "text": "Central banks in the US and Canada are raising rates to slow inflation. Beyond dearer loans, what knock-on effects might that have on young people looking for part-time work, a first job or a future home, and who might feel them first?"
+    "type": "how-do-we-know",
+    "text": "A researcher says millions of passport records were exposed, and a study says climate change made this El Niño six times more likely. For each claim, what would you need to see, and from whom, before you trusted it?"
   },
   "read": {
-    "title": "Here's how the Federal Reserve's latest rate hike could affect you",
-    "outlet": "PBS NewsHour / The Conversation",
-    "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
+    "title": "What to Expect From the G20 Summit: A Sherpa's View",
+    "outlet": "Council on Foreign Relations",
+    "url": "https://www.cfr.org/articles/what-to-expect-from-the-g20-summit-a-sherpas-view",
     "kind": "analysis",
     "minutes": 7,
-    "summary": "An economist explains, product by product, how a rate rise reaches savings, credit cards, car loans and mortgages, and why inflation pushed the Fed to act."
+    "summary": "A former US summit negotiator explains how G20 meetings are prepared, what this one is likely to deliver, and which risks it leaves out. The view of a US think-tank president."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "fed-hike-markets-slide",
-      "heading": "Stocks slide from New York to Seoul after the Fed raises rates and AI doubts grow",
-      "date": "2026-12-11",
-      "status": "confirmed",
-      "summary": "Two days after the US Federal Reserve raised its key rate to 4-4.25% and signalled more rises in 2027, US stocks fell about 3% and Asian markets dropped sharply on Friday, with chipmakers hit hardest.[^1][^2]",
+      "id": "g20-miami-putin-video",
+      "heading": "G20 leaders gather in Miami; Putin to join by video and Ukraine is not invited",
+      "date": "2026-12-13",
+      "status": "developing",
+      "summary": "The G20 summit of large economies meets Monday and Tuesday at Trump's Doral resort near Miami. Trump says Putin will join by video, while Zelenskyy, who was not invited, says Ukraine's exclusion sends the wrong message.[^1][^2]",
       "lead": {
-        "title": "Asia's stock markets plunge as AI, interest rate fears rattle investors",
+        "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-        "date": "2026-12-11"
+        "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+        "date": "2026-12-13"
       },
       "alsoReported": [
         {
-          "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
+          "title": "Trade, energy and wars: Five flashpoints ahead of Trump's G20 summit",
+          "outlet": "AFP (via Malay Mail)",
+          "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
         },
         {
-          "title": "Here's how the Federal Reserve's latest rate hike could affect you",
-          "outlet": "PBS NewsHour / The Conversation",
-          "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you"
-        }
-      ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "On Wednesday, December 9, the US Federal Reserve, the central bank, raised its benchmark interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. It was the second rise in three months, after three years without one, and the Fed signalled at least two more in 2027.[^2] Fed Chair Kevin Warsh called inflation \"too high\". President Trump criticised the decision and said rates should fall instead.[^2]",
-        "Markets reacted over the next two days. On Thursday the S&P 500 fell 2.9% and the tech-heavy Nasdaq 3%. On Friday South Korea's Kospi dropped 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 3.8%; chipmakers SK Hynix, Samsung and TSMC fell between about 5% and 8%.[^1]",
-        "Background: interest rates are the price of borrowing. When the Fed raises them, loans for homes, cars and businesses get dearer, which slows spending and, the Fed hopes, inflation. The Fed's preferred price measure rose at a 3.8% annual rate in October, nearly double its 2% goal.[^2] An economist writing in The Conversation lists tariffs, energy prices after the Iran war, AI data-centre spending and steady consumer demand as causes.[^3]",
-        "Why it matters: Al Jazeera reports that investors are also asking whether the huge spending on AI will pay off, and worry about tighter rules on chipmakers after the Nvidia scandal and the Democrats' midterm gains.[^1] Higher rates make future profits, which AI firms are valued on, look less attractive today.",
-        "What next: an analyst at ANZ bank told Al Jazeera that bargain hunters could step in once prices look cheap.[^1] Markets put the chance of another Fed rise in January at about two in three.[^2] My read: a few bad days do not by themselves mean a bubble has burst; the test is whether AI companies' earnings keep up with their spending."
-      ],
-      "differences": null
-    },
-    {
-      "id": "ukraine-strikes-holiday-pauses",
-      "heading": "Russia strikes Ukraine's power and bridges as the US floats holiday pauses",
-      "date": "2026-12-11",
-      "status": "developing",
-      "summary": "Ukrainian officials say Russian missiles and drones killed at least six people overnight and hit power plants and a Kyiv bridge. Trump says Putin agreed to short pauses over New Year, while US envoy Jared Kushner says much work remains.[^4][^5]",
-      "lead": {
-        "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
-        "date": "2026-12-11"
-      },
-      "alsoReported": [
-        {
-          "title": "Kushner says 'considerable' work left to end Ukraine war",
+          "title": "US's Vance tells CEOs that 'era of globalism is over'",
           "outlet": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+          "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "Overnight into Friday, December 11, Russia launched one of its larger attacks of the winter. Ukrainian officials initially reported six people killed: two in the Kyiv region, two in Dnipro and two in a drone strike on a car in the Sumy region. President Zelenskyy said 16 ballistic missiles were fired at Kyiv and Dnipro within an hour.[^4]",
-        "The targets were mostly energy and transport. Russia's defence ministry says it struck power substations near Kyiv and in Volyn. Ukraine's state energy company Naftogaz says its thermal power plant in the Kherson region was hit, and Kyiv restricted traffic on the Southern Bridge after a strike. Zelenskyy accuses Russia of trying to make cities unliveable in winter and to split the country by hitting bridges.[^4] Russian officials reported deaths in Belgorod and a fire at the Ust-Luga port after Ukrainian strikes.[^4]",
-        "Diplomacy continues alongside the fighting. US envoy Jared Kushner wrote that officials from the US, Ukraine, five large European countries, the EU and NATO discussed the future size of Ukraine's army, and that \"no final commitments have been made\". Trump says Putin agreed to pauses in fighting from December 31 to January 2 and January 6 to 8, and that a December 24 to 26 pause is being considered. A swap of 1,702 prisoners on each side has reportedly been finalised.[^5]",
-        "Why it matters: a day earlier Putin said Russia's capture of all of Donetsk was \"inevitable\" and appeared to rule out a ceasefire.[^4] Short holiday pauses would ease civilian suffering but would not settle the core disputes over land and Ukraine's future security.",
-        "What next: watch whether the pauses actually take hold and whether the prisoner exchange happens. My read: limited humanitarian steps are more likely in the coming weeks than any broad deal."
+        "The G20 is a club of 19 countries plus the EU and the African Union that together produce most of the world's economic output. Its leaders meet on Monday and Tuesday, December 14 and 15, at Trump National Doral, a golf resort the president owns near Miami. It is the first G20 summit on US soil since 2009.[^1][^13]",
+        "On Saturday Trump said Russian President Vladimir Putin, who declined an in-person invitation, would join by video; Moscow had not confirmed this. Foreign Minister Sergey Lavrov will attend. Ukraine was not invited. In a Sky News interview, President Zelenskyy said that leaving Ukraine out suggests it is not central to the world's agenda. He also said he had a 50-minute call with Trump, accepted the holiday truces Trump proposed, and that the largest prisoner exchange of the war should happen soon.[^1] South Africa, a member, was excluded by the US hosts.[^2]",
+        "What is on the table: the White House says it wants a \"back-to-basics\" summit on growth, deregulation and energy. Trump will sign a trade deal with Vietnam and dine with China's Xi Jinping on Tuesday, where the main question is whether a US-China trade truce that ends on January 10 is extended. Officials say no deals with Canada or Mexico are expected.[^1][^2] Saudi Crown Prince Mohammed bin Salman cancelled his trip amid Houthi attacks.[^1]",
+        "The mood was set on Saturday by Vice-President JD Vance, who told business leaders that \"the era of globalism is over\" and warned that workers must share in gains from AI.[^3] Britain's Prime Minister Andy Burnham says the UK will push for global AI standards when it takes over the G20 next year; Trump rejects what he calls a \"globalist scheme\" to control AI.[^2]",
+        "What next: analysts quoted by AFP expect no breakthrough on Ukraine or Iran.[^2] My read: the summit matters less for any joint statement than for the side meetings, especially Trump and Xi on trade and chips."
       ],
-      "differences": "Ukraine says Russia is deliberately targeting power and water to make cities unliveable; Russia's defence ministry describes its targets as energy and military-industrial sites.[^4] Trump describes Putin as agreeing to holiday pauses, while Putin publicly signalled no general ceasefire.[^4][^5]"
+      "differences": "Zelenskyy calls Ukraine's exclusion a mistake, while the White House frames the summit as a return to the G20's economic mission.[^1] Critics quoted by AFP say holding it at Trump's own resort blurs the line between the presidency and his business; the administration has defended the choice.[^2]"
     },
     {
-      "id": "nvidia-chip-safeguards",
-      "heading": "Nvidia's chief promises tighter controls to stop its AI chips reaching China",
-      "date": "2026-12-11",
+      "id": "eisenkot-government-rallies",
+      "heading": "Israel's new Eisenkot government faces rival rallies in its first days",
+      "date": "2026-12-12",
       "status": "developing",
-      "summary": "After a closed-door grilling by US lawmakers, Nvidia CEO Jensen Huang said the company will keep ownership of systems it supplies to regional cloud firms and verify where its chips are, to stop them being diverted to China.[^6]",
+      "summary": "Gadi Eisenkot was sworn in as prime minister on December 10, ending Benjamin Netanyahu's long rule. On Saturday thousands rallied for and against the new minority government in Tel Aviv; police made 24 arrests.[^4][^5]",
       "lead": {
-        "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
+        "title": "Israelis hold rallies for and against Eisenkot's new government",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
-        "date": "2026-12-11"
-      },
-      "alsoReported": [],
-      "eventId": "ai-race",
-      "article": [
-        "Nvidia makes most of the advanced chips used to build AI. The US limits which of them can be sold to China, arguing that they could boost China's military and AI programmes. This week the company's chief, Jensen Huang, set out new safeguards in prepared remarks after a closed hearing of the House Intelligence Committee on December 10.[^6]",
-        "Huang said Nvidia will supply complete computer systems and keep owning them for their useful life, so it can track where each one is and who uses it. It will carry out physical inspections, use technology to check the identity and location of its chips, require cloud companies to disclose their customers and get any US licences needed, and share information with Washington. He said \"compliance alone is not enough\".[^6]",
-        "Background: Huang has faced weeks of criticism over a personal relationship with a former executive of Megaspeed, a Singapore company that US officials believe was linked to Chinese spying, and over using personal devices in China. He called these \"mistakes\" and apologised. Nvidia put Megaspeed on its no-sell list last year, and the Commerce Department has been investigating since 2024.[^6]",
-        "Lawmakers from both parties were not reassured. The committee's top Democrat, Jim Himes, called the affair \"a massive counterintelligence failure\"; Republican Dan Crenshaw said he left the hearing more concerned than when he arrived, and Republican Pat Fallon said Huang should not remain CEO.[^6]",
-        "Why it matters: chips are the bottleneck in the AI race between the US and China. What next: Democrats take control of Congress in January, and my read is that tougher chip-tracking laws are now more likely."
-      ],
-      "differences": null
-    },
-    {
-      "id": "pillay-nobel-peace-prize",
-      "heading": "Navi Pillay accepts the Nobel Peace Prize and defends her Gaza genocide finding",
-      "date": "2026-12-10",
-      "status": "confirmed",
-      "summary": "The South African jurist, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the prize in Oslo. Israel boycotted the ceremony and rejects the finding; Trump also criticised the choice.[^7][^9]",
-      "lead": {
-        "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
-        "date": "2026-12-10"
+        "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+        "date": "2026-12-13"
       },
       "alsoReported": [
         {
-          "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
-        },
-        {
-          "title": "Navi Pillay receives Nobel Peace Prize in Oslo amid Israeli boycott and Trump criticism",
-          "outlet": "IOL (AFP)",
-          "url": "https://iol.co.za/news/south-africa/2026-12-10-navi-pillay-receives-nobel-peace-prize-in-oslo-amid-israeli-boycott-and-trump-criticism/"
+          "title": "Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
         }
       ],
       "eventId": "gaza",
       "article": [
-        "On Thursday, December 10, Navi Pillay, 85, received the 2026 Nobel Peace Prize at Oslo City Hall. She is a South African lawyer who later sat on the UN tribunal for Rwanda, served as a judge at the International Criminal Court (ICC) and was the UN's top human rights official. The prize was announced in October for \"a life devoted to international law\".[^9]",
-        "She is also the chair of a UN commission of inquiry that in 2025 concluded Israel had committed genocide in Gaza. In her speech she said she had not been deterred by attacks meant to undermine its findings, and she urged Israel's new government to obey the interim measures ordered by the International Court of Justice.[^7] She called US sanctions on the ICC and Russian arrest warrants for its officials \"disgraceful\".[^7][^8]",
-        "Israel's embassy declined to attend. Israel's foreign ministry called the award \"a shameful betrayal of the prize's moral legacy\", accuses Pillay of long-standing anti-Israel bias and says the report relied on false information from Hamas. President Trump said she was known only for \"hatred of Israel\"; Pillay called that unfair.[^7][^9]",
-        "Background a student needs: the commission is independent and does not speak for the UN as a whole, and its conclusions are not a court ruling, though courts can use them as evidence.[^7] Whether Israel committed genocide is a legal question still before the International Court of Justice, and it is deeply disputed.",
-        "Why it matters: the prize puts the Nobel committee's weight behind international courts at a time when major powers are challenging them. My read: it will deepen disagreement over the war rather than settle it."
+        "On Thursday night, December 10, Israel's parliament, the Knesset, approved a new government led by Gadi Eisenkot, a former army chief, by 58 votes to 50. He became Israel's 15th prime minister. The government is a minority one: its parties hold fewer than half of the 120 seats, and it relies on outside support, including from Ra'am, an Arab-led party, which voted in favour.[^5]",
+        "The coalition stretches from left to right, from The Democrats to Avigdor Liberman's Yisrael Beytenu and some ultra-Orthodox lawmakers. Yair Lapid is foreign minister, Liberman defence minister and Yair Golan national security minister.[^5] Eisenkot says his priorities include a state inquiry into the October 7, 2023 attack, more military service by ultra-Orthodox men, cracking down on violence by extremist settlers in the West Bank, and repairing ties with the United States.[^5]",
+        "On Saturday, December 12, thousands rallied in Tel Aviv. Hundreds of opponents blocked a major highway; police say protesters threw stones and burned tyres, and AP reports at least two journalists were attacked. Netanyahu, now opposition leader, urged supporters to turn out but did not attend. A larger crowd at Hostages Square celebrated the change of government.[^4] Golan said protest is not \"a licence to incite violence\".[^4]",
+        "Why it matters: Netanyahu had led Israel for most of the past 17 years, including through the Gaza war. Before the vote he called the new government dangerous and vowed to topple it \"much quicker than you think\".[^5]",
+        "What next: watch whether the government survives its first budget votes and how it handles the next phase of the US plan for Gaza. My read: with a minority in parliament, it will be fragile, and keeping its broad coalition together will shape every decision."
       ],
-      "differences": "Al Jazeera's report centres Pillay's defence of the genocide finding and her support for the ICC.[^8] The Times of Israel gives more space to Israel's rejection of the report, to her past support for a boycott petition and to critics who see bias.[^7] AFP notes Norway's ruling party did not renew the committee chair's term, which Trump cited as proof the committee is political.[^9]"
+      "differences": "Supporters see the new government as a chance to heal divisions and restore Israel's standing abroad; Netanyahu says it depends on \"anti-Zionist\" parties and lets Arab lawmakers dictate policy.[^4][^5]"
     },
     {
-      "id": "bepicolombo-splits-at-mercury",
-      "heading": "Europe and Japan's BepiColombo splits into two spacecraft orbiting Mercury",
-      "date": "2026-12-09",
-      "status": "confirmed",
-      "summary": "After an eight-year journey, the joint mission separated into two orbiters on December 9, the first time two spacecraft will study Mercury at once. Full science work begins in April 2027.[^10][^11]",
+      "id": "yemen-houthi-saudi-escalation",
+      "heading": "Houthi-Saudi fighting widens in Yemen as a drone hits Aden's coastguard",
+      "date": "2026-12-12",
+      "status": "developing",
+      "summary": "Yemen's government says a Houthi drone attack killed four at the coastguard headquarters in Aden, while Houthi officials say Saudi-led strikes killed 72 people in 24 hours. Saudi Arabia says it downed missiles aimed at Riyadh.[^6][^7]",
       "lead": {
-        "title": "Latest updates: BepiColombo's arrival at Mercury",
-        "outlet": "European Space Agency",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-        "date": "2026-12-10"
+        "title": "Four killed in drone attack on coastguard HQ in Yemen's Aden: Authorities",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+        "date": "2026-12-12"
       },
       "alsoReported": [
         {
-          "title": "BepiColombo probes to separate today, preparing to study Mercury",
-          "outlet": "EarthSky",
-          "url": "https://earthsky.org/space/bepicolombo-mission-mercury/"
+          "title": "Dozens die as 'Saudi-led air strikes' escalate across Yemen",
+          "outlet": "Dawn (news agencies)",
+          "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "Yemen has been split for over a decade between the Houthis, an armed movement backed by Iran that holds the capital Sanaa and much of the north, and an internationally recognised government based in Aden and backed by Saudi Arabia. A four-year truce collapsed in July, and the two sides now exchange near-daily attacks.[^6]",
+        "On Saturday, December 12, a drone attack hit the coastguard headquarters in Aden. The local authority says at least four people were killed and two are missing. An army spokesman blamed the Houthis and said three drones were used, two days after a ship suspected of carrying Iranian weapons to the Houthis was stopped.[^6]",
+        "On the other side, the Houthi health ministry says Saudi-led air strikes killed 72 people, including five children, in 24 hours, including a raid on a prison in Saada. These figures have not been independently verified.[^7] Government forces say they carried out more than 20 raids around the besieged city of Taiz, where officials say 1.6 million civilians face a worsening crisis.[^6]",
+        "The fighting crosses borders. A Saudi-led coalition spokesman says air defences destroyed two Houthi ballistic missiles aimed at Riyadh and two drones. The Houthis had warned people to leave Riyadh's financial district and called the port of Jeddah a \"legitimate target\".[^7]",
+        "Why it matters: Yemen sits beside the Red Sea and the Gulf of Aden, key shipping routes, and its war is tied to the wider US-Israeli war with Iran. What next: my read is that more strikes are likely while the Iran conflict is unresolved; a new truce would probably need Saudi-Iranian contacts."
+      ],
+      "differences": "Each side reports the other's attacks and its own losses: the Yemeni government blames the Houthis for the Aden attack and calls it retaliation for a weapons seizure; the Houthis give casualty figures for Saudi-led strikes that the coalition has not confirmed.[^6][^7]"
+    },
+    {
+      "id": "el-nino-record-forecast",
+      "heading": "US forecasters expect a very strong El Niño to peak within two months",
+      "date": "2026-12-10",
+      "status": "confirmed",
+      "summary": "The US Climate Prediction Center says a strong to very strong El Niño will likely last through March. Japan's weather agency calls it the strongest on record, and floods in Ecuador have killed at least 56 people since August.[^8][^9]",
+      "lead": {
+        "title": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
+        "outlet": "Reuters (via The Star)",
+        "url": "https://www.thestar.com.my/news/world/2026/12/11/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march",
+        "date": "2026-12-11"
+      },
+      "alsoReported": [
+        {
+          "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
+          "outlet": "Reuters (via The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/11/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses"
         }
       ],
       "eventId": null,
       "article": [
-        "BepiColombo, a joint mission of the European Space Agency (ESA) and Japan's space agency JAXA, launched in October 2018. Mercury is hard to reach: a spacecraft falling towards the Sun speeds up, so it took years of flybys to slow down enough to enter orbit, which it did on November 21.[^10][^11]",
-        "On the night of December 9 the two orbiters that had travelled stacked together separated. ESA says it received Mio's first signal at 23:37 GMT on December 9 and the European orbiter's at 00:36 GMT on December 10, confirming the split worked.[^11] It is the first time two spacecraft will orbit Mercury independently.[^10]",
-        "The arrival was not smooth. During orbit insertion a software glitch ended a thruster burn early, leaving the craft in a wider orbit than planned. ESA says engineers adjusted the remaining manoeuvres and that this does not affect the planned science orbit.[^11]",
-        "The two craft have different jobs. ESA's Mercury Planetary Orbiter, about the size of a small car, will map the surface and study its make-up, interior and gravity from a low orbit. JAXA's Mio, about the size of a motorcycle, will study Mercury's magnetic field and how the solar wind hits it.[^10] Scientists also hope to learn more about water ice in permanently shadowed polar craters.",
-        "What next: a sunshield around Mio is released on December 16, and science operations start in April 2027.[^11] Why it matters: Mercury is the least explored rocky planet, and understanding it helps explain how planets close to stars form, including around other suns."
+        "El Niño is a natural pattern in which the surface of the central and eastern Pacific Ocean becomes unusually warm. It shifts winds and rainfall around the world. On December 10 the US Climate Prediction Center said a strong to very strong El Niño will likely continue through January to March and peak \"in the next month or two\" before weakening.[^8]",
+        "Japan's weather bureau says this event is already the strongest on record, with November sea temperatures 4.6°C above normal in a key area, and the World Meteorological Organization expects it to last well into next year.[^8] Forecasters expect drier conditions in southeast Asia and northern South America, more flooding risk in northern Argentina and southeast Brazil, and a milder winter for much of the northern US.[^8]",
+        "The effects are already visible. In Ecuador, the government's risk agency says at least 56 people have died and nearly 45,000 families have lost homes or businesses since August; a mudslide in the coastal town of San Vicente killed four people last weekend.[^9] Peru has cut its growth forecast, citing El Niño.[^8]",
+        "Is climate change involved? A study by University of Melbourne researchers, published on December 1 in Environmental Research Letters, estimates that human-caused warming made an El Niño this strong about six times more likely, with a range of 3 to 18 times. The authors say it is the first study to link the strength of a single El Niño to warming. It has not yet been tested by other teams.[^10]",
+        "What next: because El Niño's effect on global temperature lags by months, much of its warming is expected in 2027. My read: next year could set new heat records, though forecasts for such a large event carry extra uncertainty."
       ],
       "differences": null
     },
     {
-      "id": "sindarov-world-chess-champion",
-      "heading": "Uzbekistan's Javokhir Sindarov, 21, becomes world chess champion",
-      "date": "2026-12-10",
-      "status": "confirmed",
-      "summary": "Sindarov beat India's Gukesh Dommaraju 7.5 to 5.5 in Switzerland, securing the title with a draw in game 13. It was the youngest world championship match ever played.[^12]",
+      "id": "passport-data-leak-six-countries",
+      "heading": "Security researcher exposes passport data from six countries' border systems",
+      "date": "2026-12-11",
+      "status": "developing",
+      "summary": "A US researcher says he accessed millions of records in immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana, including passports of world leaders. The UK and Sri Lanka are investigating.[^11][^12]",
       "lead": {
-        "title": "Uzbekistan's Javokhir Sindarov wins World Chess Championship at 21",
+        "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+        "url": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
         "date": "2026-12-11"
       },
-      "alsoReported": [],
+      "alsoReported": [
+        {
+          "title": "Celebrities, politicians and tech leaders caught up in huge passport hack",
+          "outlet": "AP (via The Boston Globe)",
+          "url": "https://www.bostonglobe.com/2026/12/11/business/passport-data-breach-hackers-celebrities-politicians-tech-leaders/"
+        }
+      ],
       "eventId": null,
       "article": [
-        "On Thursday, December 10, Javokhir Sindarov of Uzbekistan drew game 13 of the world chess championship near Geneva, giving him an unbeatable lead of 7.5 points to 5.5 over the defending champion, Gukesh Dommaraju of India. The match had begun on November 24.[^12]",
-        "Sindarov turned 21 on December 8, and Gukesh is 20, so it was the youngest title match in history. Gukesh had himself become the youngest undisputed champion in 2024, at 18. Sindarov becomes the 19th undisputed world champion. He takes $1.45 million of the $2.5 million prize fund, according to Chess.com, as cited by Al Jazeera.[^12]",
-        "Background: world chess has been reshaped since Magnus Carlsen of Norway, still the world's top-ranked player, stopped defending the title in 2023. Sindarov is ranked fourth. Al Jazeera describes him as an attacking player.[^12] The match was briefly overshadowed by allegations of racism over a Spanish-language broadcast on Chess.com during game 11.[^12]",
-        "Why it matters: a decade ago the strongest players came mostly from Russia, Europe and the US. A final between players from Uzbekistan and India shows how the game's centre has shifted to Central and South Asia, helped by online play and computer training tools. My read: this is one of the clearest signs of how the internet has spread top-level skill beyond traditional powers.",
-        "What next: the new champion is likely to face pressure to play Carlsen, who remains outside the title cycle."
+        "Eaton Zveare, a US-based security researcher who calls himself an ethical hacker, says he got into the online immigration and visa systems of six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. He says this exposed millions of personal records, including passport scans, visa applications, fingerprints and travel plans.[^11][^12]",
+        "He posted partly blurred passport images on his blog that appear to belong to well-known people, among them India's Prime Minister Narendra Modi, France's President Emmanuel Macron, Bill Gates and OpenAI's Sam Altman. AP says it has not verified the images.[^12] Zveare says he used weak points in APIs, the connections that let software systems talk to each other, that he did not use AI, and that the flaws were fixed before he went public. He says he often could not reach the countries' cyber emergency teams.[^12]",
+        "Governments are responding. Nigeria confirmed a large breach of its migration database and says it happened in 2025 during system upgrades run by contractors; it says new protections are in place.[^11][^12] Britain says it is urgently investigating, and Prime Minister Andy Burnham said UK systems were not breached but the leak has \"implications for British security\". Sri Lanka is also investigating.[^12]",
+        "Why it matters: when you apply for a visa, your data is held by another country's systems, often run by contractors. A computer scientist told AP that personal details are \"only as safe as the weakest place they're kept\", and that fingerprints are especially sensitive because, unlike a passport, they cannot be replaced.[^12]",
+        "What next: my read is that this will add pressure for common security standards for border and visa systems, an area with few binding international rules."
       ],
-      "differences": null
+      "differences": "Zveare presents his work as ethical research meant to get flaws fixed; Nigeria describes the 2025 intrusion as a \"cyberattack\". Whether the leaked images are all authentic has not been independently confirmed.[^11][^12]"
     }
   ],
   "sources": [
     {
       "id": 1,
       "outlet": "Al Jazeera",
-      "title": "Asia's stock markets plunge as AI, interest rate fears rattle investors",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-      "date": "2026-12-11",
+      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+      "date": "2026-12-13",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "ABC News",
-      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-      "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
-      "date": "2026-12-09",
+      "outlet": "AFP (via Malay Mail)",
+      "title": "Trade, energy and wars: Five flashpoints ahead of Trump's G20 summit",
+      "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801",
+      "date": "2026-12-12",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "PBS NewsHour / The Conversation",
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you",
-      "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
-      "date": "2026-12-09",
-      "singleSource": false
+      "outlet": "Al Jazeera",
+      "title": "US's Vance tells CEOs that 'era of globalism is over'",
+      "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
+      "date": "2026-12-13",
+      "singleSource": true
     },
     {
       "id": 4,
       "outlet": "Al Jazeera",
-      "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
-      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
-      "date": "2026-12-11",
+      "title": "Israelis hold rallies for and against Eisenkot's new government",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+      "date": "2026-12-13",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera",
-      "title": "Kushner says 'considerable' work left to end Ukraine war",
-      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "outlet": "The Times of Israel",
+      "title": "Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era",
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
       "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 6,
       "outlet": "Al Jazeera",
-      "title": "Nvidia's Huang announces new safeguards to prevent chip transfers to China",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
-      "date": "2026-12-11",
-      "singleSource": true
+      "title": "Four killed in drone attack on coastguard HQ in Yemen's Aden: Authorities",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "date": "2026-12-12",
+      "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "The Times of Israel",
-      "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
-      "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
-      "date": "2026-12-10",
+      "outlet": "Dawn (news agencies)",
+      "title": "Dozens die as 'Saudi-led air strikes' escalate across Yemen",
+      "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+      "date": "2026-12-13",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Al Jazeera",
-      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize",
-      "date": "2026-12-10",
+      "outlet": "Reuters (via The Star)",
+      "title": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
+      "url": "https://www.thestar.com.my/news/world/2026/12/11/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march",
+      "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "IOL (AFP)",
-      "title": "Navi Pillay receives Nobel Peace Prize in Oslo amid Israeli boycott and Trump criticism",
-      "url": "https://iol.co.za/news/south-africa/2026-12-10-navi-pillay-receives-nobel-peace-prize-in-oslo-amid-israeli-boycott-and-trump-criticism/",
-      "date": "2026-12-10",
-      "singleSource": false
+      "outlet": "Reuters (via The Star)",
+      "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
+      "url": "https://www.thestar.com.my/news/world/2026/12/11/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses",
+      "date": "2026-12-11",
+      "singleSource": true
     },
     {
       "id": 10,
-      "outlet": "EarthSky",
-      "title": "BepiColombo probes to separate today, preparing to study Mercury",
-      "url": "https://earthsky.org/space/bepicolombo-mission-mercury/",
-      "date": "2026-12-09",
-      "singleSource": false
+      "outlet": "University of Melbourne (EurekAlert!)",
+      "title": "Climate change made record-breaking El Niño six times more likely, study finds",
+      "url": "https://www.eurekalert.org/news-releases/1153916",
+      "date": "2026-12-01",
+      "singleSource": true
     },
     {
       "id": 11,
-      "outlet": "European Space Agency",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "date": "2026-12-10",
+      "outlet": "Al Jazeera",
+      "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+      "url": "https://aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
+      "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "Al Jazeera",
-      "title": "Uzbekistan's Javokhir Sindarov wins World Chess Championship at 21",
-      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+      "outlet": "AP (via The Boston Globe)",
+      "title": "Celebrities, politicians and tech leaders caught up in huge passport hack",
+      "url": "https://www.bostonglobe.com/2026/12/11/business/passport-data-breach-hackers-celebrities-politicians-tech-leaders/",
+      "date": "2026-12-11",
+      "singleSource": false
+    },
+    {
+      "id": 13,
+      "outlet": "Council on Foreign Relations",
+      "title": "What to Expect From the G20 Summit: A Sherpa's View",
+      "url": "https://www.cfr.org/articles/what-to-expect-from-the-g20-summit-a-sherpas-view",
       "date": "2026-12-11",
       "singleSource": true
     }

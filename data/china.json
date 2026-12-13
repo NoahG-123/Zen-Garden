@@ -1,52 +1,43 @@
 {
-  "date": "2026-12-12",
-  "summary": "Chinese universities face pushback over AI cameras that score whether students look up in class, leaders set 2027 economic goals, and families can now share medical funds across provinces.",
+  "date": "2026-12-13",
+  "summary": "Chinese carmakers are split over charging extra for driver-assistance software, and pickleball has grown into a popular everyday sport in Chinese cities.",
   "body": [
-    "AI in the classroom: Sixth Tone, republishing The Paper, reports that at least 19 Chinese universities have bought \"smart classroom\" systems since early 2024. They track attendance, phone use, dozing and a \"head-up rate\", how often students look at the teacher. Nanjing University pulled back a pilot in November after an outcry over a 31.5-million-yuan upgrade, and one vocational college ranked classes weekly and summoned teachers of the lowest. Students complain they were not asked for consent; one education expert warns that heavy monitoring can stifle spontaneity and critical thinking.[^1] My read: the debate is less about whether AI works than about who gets watched and who decides.",
-    "2027 plans: China's top leaders, at the annual Central Economic Work Conference on December 9 and 10, called for a \"more proactive\" fiscal policy and moderately loose monetary policy, more consumer spending, more jobs and stabilising the property market. ING's chief China economist notes details on the size of any stimulus remain thin, and that recent measures have been small and targeted.[^2] Chinese state media says the meeting put jobs and household incomes at the centre of next year's priorities.[^3]",
-    "Health costs: since November 28, a national \"medical insurance wallet\" lets workers send money from their health-insurance accounts to siblings, grandparents and other close relatives in any province, up to 2,000 yuan (roughly C$390) a day. The national health insurance agency counted almost 4 million cross-province transfers from September to December 2; it helps migrant workers whose parents live far away.[^4]"
+    "Cars: More carmakers in China now charge extra for driver-assistance software, which helps steer, brake and change lanes but still needs a human ready to take over. Tesla began selling its assisted-driving package in China on Dec. 4 as a one-time purchase of 64,000 yuan, or about US$9,400.[^1][^2] XPeng says its system will move to a subscription for new buyers from mid-2027, and it has not yet given a price.[^1][^2] Li Auto, Leapmotor, SAIC Volkswagen, Chery and Changan say they will keep these features included in the car's price.[^2] An online discussion of the fees passed 50 million views on Weibo, a Twitter-like platform, and some commenters said owners are helping companies train their systems for free.[^1] Most of these cars use 'Level 2' systems, so drivers usually remain legally responsible in a crash.[^1] An industry expert told Sixth Tone that buyers may need more time before they accept paying for these services.[^1]",
+    "Sport: Pickleball, a paddle game played on a small court with a light plastic ball, has spread quickly in China since 2023. Sports officials estimate that about 8 million people now play regularly.[^3] A national tour that held about 80 events in 2024 ran 1,000 across 99 cities this year.[^3] In Shenzhen, one club held a 'Kitchen Cup' where players hit the ball with frying pans and colanders; its sessions cost about 65 yuan, roughly US$10.[^3] Hebi, a former coal-mining city in Henan province, built or converted more than 1,600 mostly free courts over three years.[^3] A coach warned that some court owners built too fast without checking whether enough people nearby wanted to play.[^3] My read: both stories show people in China weighing what buyers weigh anywhere: what a new technology or hobby actually costs, and whether it is worth it."
   ],
-  "differences": null,
+  "differences": "The two car reports give different numbers for some fees. Sixth Tone lists Nio at 680 yuan a month and Huawei at 720 yuan a month.[^1] Inside China Auto says Nio charges 380 yuan a month to second-hand buyers and lists Huawei's package at 499 yuan a month or 36,000 yuan to buy outright, with actual prices depending on carmaker subsidies.[^2]",
   "reads": [
     {
-      "title": "Heads Up! Can China's AI Classrooms Really Tell When Students Are Learning?",
+      "title": "China Is Falling for a Sport You Can Play With a Frying Pan",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019370",
+      "url": "https://www.sixthtone.com/news/1019377",
       "kind": "news",
-      "summary": "Students and lecturers describe what it is like to be scored by classroom cameras, and why some universities have backed off."
+      "summary": "A feature on why pickleball has caught on in Chinese cities: players, clubs, court costs, paddle makers, and Hebi, a former coal city that now calls itself the 'city of pickleball'."
     }
   ],
   "sources": [
     {
       "id": 1,
       "outlet": "Sixth Tone",
-      "title": "Heads Up! Can China's AI Classrooms Really Tell When Students Are Learning?",
-      "url": "https://www.sixthtone.com/news/1019370",
-      "date": "2026-12-09",
-      "singleSource": true
-    },
-    {
-      "id": 2,
-      "outlet": "ING Think",
-      "title": "China shifts focus to 2027 as the year comes to a sluggish close",
-      "url": "https://think.ing.com/articles/china-sets-sights-on-2027-as-2026-comes-to-a-sluggish-close",
-      "date": "2026-12-10",
-      "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "China Daily (state media)",
-      "title": "China puts jobs, household incomes at heart of 2027 economic priorities",
-      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1bc46ae4b03ebf851a1b2e.html",
+      "title": "China's Smart Driving Debate Takes a New Turn: Subscription Fees",
+      "url": "https://www.sixthtone.com/news/1019382",
       "date": "2026-12-11",
       "singleSource": false
     },
     {
-      "id": 4,
-      "outlet": "Sixth Tone",
-      "title": "Family Plan: China Lets Relatives Pool Medical Funds Nationwide",
-      "url": "https://www.sixthtone.com/news/1019369",
+      "id": 2,
+      "outlet": "Inside China Auto",
+      "title": "China's carmakers split over charging for driver assistance",
+      "url": "https://insidechinaauto.com/2026/12/09/chinas-carmakers-split-over-charging-for-driver-assistance/",
       "date": "2026-12-09",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "Sixth Tone",
+      "title": "China Is Falling for a Sport You Can Play With a Frying Pan",
+      "url": "https://www.sixthtone.com/news/1019377",
+      "date": "2026-12-10",
       "singleSource": true
     }
   ]
