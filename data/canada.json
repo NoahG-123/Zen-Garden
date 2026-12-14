@@ -1,61 +1,10 @@
-{
-  "date": "2026-12-13",
-  "summary": "Carney and Modi said in Ottawa on Saturday that talks on a Canada-India free-trade deal are finished. The deal still has to be formally signed and approved by Parliament.",
-  "body": [
-    "Trade deal with India: During Indian Prime Minister Narendra Modi's visit to Ottawa on Saturday, Prime Minister Mark Carney announced that Canada and India have finished negotiating a comprehensive free-trade agreement.[^1] The two governments say it will remove or cut tariffs on about 95% of trade between them.[^2][^4] India agreed to let in set amounts of Canadian lentils and yellow peas without tariffs, and tariffs on Canadian aerospace exports go to zero.[^2] India is also to drop duties on goods such as potash, crude oil, timber and maple syrup.[^3] The deal is not in force yet. It still needs a legal review and a debate in Parliament,[^2] and Indian reports say the formal signing is expected in India next year.[^3]",
-    "More than trade: The leaders also reached side agreements on defence, food safety, civil aviation and a joint task force on organized crime and terrorism. They plan yearly summits, and 2027 will be a Canada-India Year of Culture.[^3][^4] One of the deals covers migration and mobility, with a visa-facilitation pact,[^4] which could matter later for students and workers moving between the two countries. Relations broke down in 2023, when Ottawa said India was linked to the killing of a Sikh activist in B.C.; India has denied that.[^2] On Saturday, India raised its concerns about pro-Khalistan activity in Canada.[^3]",
-    "Why it matters: Ottawa presents the deal as part of its plan to rely less on the U.S., where tariffs have hurt Canadian exports.[^1][^2] Earlier this week, the U.S. filed a proposal at the WTO to drop Canadian suppliers from its federal purchasing commitments; Trade Minister Dominic LeBlanc's office said Canada would review the possible impact.[^5] My read: the India deal is a real step, but its value will depend on Parliament passing it and on how much trade actually grows."
-  ],
-  "differences": "The outlets count the side deals differently. Reuters says eleven other agreements were signed,[^2] Deccan Herald (PTI) describes a package of 21 outcomes,[^3] and Business Today reports 21 pacts plus more than 27 commercial deals worth up to C$10 billion.[^4] India's high commissioner spoke of more than $100 billion in long-term Canadian investment; Trade Minister Maninder Sidhu did not confirm that figure.[^2]",
-  "reads": [
-    {
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-      "outlet": "Reuters (via The Kathmandu Post)",
-      "url": "https://kathmandupost.com/world/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges",
-      "kind": "news",
-      "summary": "Explains the farm and aerospace tariff changes, the pension-fund investment plans, and the steps left before the deal takes effect."
-    }
-  ],
-  "sources": [
-    {
-      "id": 1,
-      "outlet": "Reuters (via Yahoo News Canada)",
-      "title": "Canada concludes trade deal talks with India, Carney says",
-      "url": "https://ca.news.yahoo.com/canada-concludes-trade-deal-talks-221202860.html",
-      "date": "2026-12-12",
-      "singleSource": false
-    },
-    {
-      "id": 2,
-      "outlet": "Reuters (via The Kathmandu Post)",
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-      "url": "https://kathmandupost.com/world/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges",
-      "date": "2026-12-13",
-      "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "Deccan Herald (PTI)",
-      "title": "India-Canada trade pact: Modi and Carney seal historic deal in Ottawa",
-      "url": "https://www.deccanherald.com/india/india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties-modi-carney-describe-it-as-historic-4252376",
-      "date": "2026-12-13",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "Business Today",
-      "title": "Modi's Ottawa visit: India Canada seal landmark CEPA trade deal, 21 bilateral pacts",
-      "url": "https://www.businesstoday.in/india/story/modis-ottawa-visit-india-canada-seal-landmark-cepa-trade-deal-21-bilateral-pacts-572942-2026-12-13",
-      "date": "2026-12-13",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "Wealth Professional",
-      "title": "US moves to strip Canadian suppliers of trade-pact cover on federal contracts",
-      "url": "https://www.wealthprofessional.ca/news/industry-news/us-moves-to-strip-canadian-suppliers-of-trade-pact-cover-on-federal-contracts/394216",
-      "date": "2026-12-10",
-      "singleSource": true
-    }
-  ]
-}
+{"date":"2026-12-14","summary":"Carney is at the G20 in Miami pushing for global AI rules, with both sides saying a Canada-U.S. trade deal is not expected there; Ontario and Toronto are still at odds over data centres.","body":["G20 in Miami: Prime Minister Mark Carney arrived in Miami on Sunday for the G20 leaders' summit, which runs Monday and Tuesday at a Trump-owned golf resort[^1][^2]. Monday's sessions cover economic imbalances and energy supply chains, and Tuesday's cover artificial intelligence[^1]. Ottawa says Carney will join those sessions, hold one-on-one meetings with other leaders and pitch Canada to business investors[^3]. His main ask is international cooperation on AI safety. Last week he proposed an \"International Council on Technological Stability,\" a forum for countries to manage risks from powerful AI[^1].","Trade with the U.S.: Neither side expects a deal at the summit. U.S. Secretary of State Marco Rubio said he hopes for a trade agreement early next year, and Carney described the talks as roughly unchanged[^1][^2]. Trade Minister Dominic LeBlanc and Canada's chief negotiator are expected in Miami to keep talking, but a formal Carney-Trump meeting had not been confirmed[^2]. The U.S. still buys about 70% of Canada's goods exports[^2]. My read: don't expect big trade news this week. The summit matters more for showing where Canada stands.","Ontario vs. Toronto on data centres: On Friday, two Ontario cabinet ministers wrote to Mayor Olivia Chow urging Toronto council to reverse its one-year pause on very large data centres. They said the pause shows the city is not serious about its $1.1-billion budget gap[^4]. Chow said the province hasn't weighed the water and power these facilities use[^4]. Several other Ontario cities, including Mississauga, have passed similar pauses, while the province is promoting data centres as part of its AI jobs plan[^5]."],
+"differences":"On data centres, Ontario ministers Stephen Lecce and Vic Fedeli call Toronto's pause shortsighted and bad for the city's finances. Mayor Olivia Chow says the province hasn't studied the effect on water and electricity, and that she will protect residents from higher bills.",
+"reads":[{"title":"G20 Leaders Are Headed to Miami. What to Expect from the 2026 Summit","outlet":"Chicago Council on Global Affairs","url":"https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit","kind":"analysis","summary":"A preview of the Miami summit: a narrow U.S. agenda, a likely chair's statement instead of a joint declaration, and Canada and Mexico seeking interim trade deals before the USMCA review."}],
+"sources":[
+{"id":1,"outlet":"Global News (The Canadian Press)","title":"Trade tensions loom over Carney's trip to Miami for AI-focused G20 summit","url":"https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit","date":"2026-12-12","singleSource":false},
+{"id":2,"outlet":"Yahoo News (The Associated Press)","title":"Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20","url":"https://www.yahoo.com/news/politics/articles/canadas-carney-stood-trump-now-130953858.html","date":"2026-12-13","singleSource":false},
+{"id":3,"outlet":"Prime Minister of Canada","title":"Prime Minister Carney to attend G20 Leaders' Summit in Miami to strengthen global economic partnerships","url":"https://www.pm.gc.ca/en/node/54745","date":"2026-12-08","singleSource":false},
+{"id":4,"outlet":"BNN Bloomberg","title":"Ford government slams Toronto as 'unserious' about its finances in wake of data centre ban","url":"https://www.bnnbloomberg.ca/business/politics/2026/12/11/ford-government-slams-toronto-as-unserious-about-its-finances-in-wake-of-data-centre-ban/","date":"2026-12-11","singleSource":true},
+{"id":5,"outlet":"Global News","title":"Ontario Ford government and data centre moratoriums","url":"https://globalnews.ca/news/12182259/ontario-ford-government-data-centre-moratoriums/","date":"2026-12-07","singleSource":false}
+]}

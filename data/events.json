@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-14",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Yemen's war is widening: Houthi officials say Saudi-led strikes killed 72 in 24 hours, the Yemeni government says a Houthi drone killed four in Aden on Dec 12, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] Iran's Guards say two tankers hit mines on Dec 11; this is not independently confirmed.[^498] Congress funded the government to March 19 with no Iran limits.[^496] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "Iran's Guards say five tankers hit mines in Hormuz on Dec 13; US Central Command calls that false, and neither claim is independently confirmed.[^509][^510] At the G20, Trump urged the Houthis to stop attacking Saudi Arabia.[^511] Houthi officials say Saudi-led strikes killed 72 in 24 hours, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -15,8 +15,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-14",
-          "what": "Whether Qatar keeps mediating after the tanker attack, and whether the UN Security Council acts"
+          "date": "2026-12-16",
+          "what": "Whether independent monitors confirm or rule out Iran's claimed mine strikes on five tankers"
         },
         {
           "date": "2026-12-15",
@@ -247,7 +247,10 @@
         497,
         498,
         506,
-        507
+        507,
+        509,
+        510,
+        511
       ]
     },
     {
@@ -693,13 +696,17 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump hosts the G20 at his Doral resort on Dec 14-15 and dines with Xi as a US-China trade truce nears its Jan 10 expiry.[^502][^503] Vance told CEOs \"the era of globalism is over\".[^508] The Fed raised rates to 4.00-4.25% on Dec 9 and signalled two more rises in 2027.[^478] Congress funded the government to March 19.[^496] November inflation was 3.7% a year.[^490]",
+      "standing": "Trump opened the G20 at his Doral resort on Dec 13 and dines with Xi on Dec 15 as a US-China trade truce nears its Jan 10 expiry.[^511][^514] On Cuba, he said no military action is planned \"quite yet\" but \"something will probably happen\".[^512] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496] November inflation was 3.7% a year.[^490]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
         "unlikely": "A quick return to low inflation and falling rates before the end of 2026, given the Fed's own projections and continued oil-supply risks."
       },
       "watch": [
+        {
+          "date": "2027-01-03",
+          "what": "Whether Trump approves military action against Cuba before the new Congress sits"
+        },
         {
           "date": "2027-01-03",
           "what": "New Congress sworn in with Democratic majorities in both chambers"
@@ -882,7 +889,10 @@
         500,
         502,
         503,
-        508
+        508,
+        511,
+        512,
+        514
       ]
     },
     {
@@ -891,7 +901,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "At the G20 in Miami on Dec 14-15, Trump opposes what he calls a \"globalist scheme\" to control AI, while the UK plans to push global AI standards in 2027.[^503] Jensen Huang said Nvidia will keep ownership of systems sold to regional cloud firms and verify chip locations; lawmakers stayed sceptical.[^499] Nvidia says export-control penalties are \"reasonably possible\".[^491] Asian chip stocks fell 5-8% on Dec 11.[^500]",
+      "standing": "OpenAI posted AI-written manuscripts on Dec 12 claiming proofs of famous maths problems; an outside computer check passed, but experts say human review is still needed.[^513] At the G20 on Dec 14-15, Trump opposes what he calls a \"globalist scheme\" to control AI.[^503] Jensen Huang said Nvidia will verify chip locations; lawmakers stayed sceptical.[^499] Nvidia says export-control penalties are \"reasonably possible\".[^491]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1129,7 +1139,8 @@
         493,
         499,
         500,
-        503
+        503,
+        513
       ]
     }
   ],
@@ -5050,6 +5061,54 @@
       "title": "US's Vance tells CEOs that 'era of globalism is over'",
       "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
       "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 509,
+      "outlet": "Reuters (via gCaptain)",
+      "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 510,
+      "outlet": "Al Arabiya",
+      "title": "US denies any ships hit after Iran claims mines hit five tankers in Strait of Hormuz",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 511,
+      "outlet": "CBS Miami",
+      "title": "Trump opens G20 summit in South Florida as world leaders arrive in Miami",
+      "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 512,
+      "outlet": "AFP (via Gulf News)",
+      "title": "Trump says not considering military action on Cuba 'quite yet'",
+      "url": "https://gulfnews.com/world/americas/trump-says-not-considering-military-action-on-cuba-quite-yet-1.500781819",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 513,
+      "outlet": "The Decoder",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "date": "2026-12-13",
+      "singleSource": false
+    },
+    {
+      "id": 514,
+      "outlet": "South China Morning Post",
+      "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+      "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+      "date": "2026-12-14",
       "singleSource": false
     }
   ]
