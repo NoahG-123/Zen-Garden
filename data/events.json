@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Guards say five tankers hit mines in Hormuz on Dec 13; US Central Command calls that false, and neither claim is independently confirmed.[^509][^510] At the G20, Trump urged the Houthis to stop attacking Saudi Arabia.[^511] Houthi officials say Saudi-led strikes killed 72 in 24 hours, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "Iran's Revolutionary Guards say five tankers hit mines in Hormuz from Dec 13; US Central Command says no ships were hit, and no independent source has confirmed either account.[^515] At the G20, Trump urged the Houthis to stop attacking Saudi Arabia.[^511] Houthi officials say Saudi-led strikes killed 72 in 24 hours, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -250,7 +250,8 @@
         507,
         509,
         510,
-        511
+        511,
+        515
       ]
     },
     {
@@ -259,7 +260,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Zelenskyy says he accepted Trump's proposed holiday truces and that the war's largest prisoner swap should happen soon.[^502] Trump says Putin will join the G20 in Miami on Dec 14-15 by video; Ukraine was not invited.[^502] Russian strikes hit power plants and a Kyiv bridge on Dec 11.[^495] Kushner says \"no final commitments\" are made.[^494] Putin called taking all of Donbas \"inevitable\".[^487] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "Russia's defence ministry confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8; Zelenskyy says Ukraine is ready to keep them and is preparing the war's largest prisoner swap.[^516] Putin told the G20 by video that Russia is open to peace but Ukraine must \"confirm its legitimacy\"; European leaders said he could end the war.[^517] Russian strikes hit power plants on Dec 11.[^495] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -267,16 +268,12 @@
       },
       "watch": [
         {
-          "date": "2026-12-15",
-          "what": "G20 summit in Miami: what Putin says by video and whether Ukraine is discussed"
-        },
-        {
           "date": "2026-12-18",
           "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
         },
         {
           "date": "2026-12-24",
-          "what": "Whether the proposed Dec 24-26 holiday pause in fighting is agreed and holds"
+          "what": "Whether the Dec 24-26 Christmas ceasefire Russia confirmed actually holds"
         },
         {
           "date": "2026-12-25",
@@ -285,6 +282,10 @@
         {
           "date": "2026-12-31",
           "what": "Whether the Dec 31-Jan 2 pause Trump announced takes hold"
+        },
+        {
+          "date": "2027-01-08",
+          "what": "Whether the Jan 6-8 Orthodox Christmas ceasefire holds"
         }
       ],
       "connects": [
@@ -477,7 +478,9 @@
         489,
         494,
         495,
-        502
+        502,
+        516,
+        517
       ]
     },
     {
@@ -486,7 +489,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Gadi Eisenkot was sworn in as prime minister on Dec 10 after a 58-50 vote, leading a minority government; Netanyahu vows to topple it.[^505] Rival rallies in Tel Aviv on Dec 12 led to 24 arrests.[^504] Eisenkot backs the US 20-point Gaza plan.[^486] Navi Pillay, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the Nobel Peace Prize; Israel rejects the finding.[^501] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
+      "standing": "Eisenkot's cabinet unanimously approved a state inquiry into the Oct 7 attack on Dec 14, which Netanyahu had refused; Netanyahu says such a panel is biased against him.[^518] Eisenkot, sworn in Dec 10 leading a minority government, backs the US 20-point Gaza plan.[^505][^486] Navi Pillay, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the Nobel Peace Prize; Israel rejects the finding.[^501] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -495,7 +498,11 @@
       "watch": [
         {
           "date": "2026-12-31",
-          "what": "First steps of the Eisenkot government on the Gaza plan and the Oct 7 inquiry"
+          "what": "Who the Supreme Court president names to the Oct 7 state commission"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "The Eisenkot government's first steps on the Gaza plan"
         },
         {
           "date": "2026-12-31",
@@ -687,7 +694,8 @@
         486,
         501,
         504,
-        505
+        505,
+        518
       ]
     },
     {
@@ -696,7 +704,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump opened the G20 at his Doral resort on Dec 13 and dines with Xi on Dec 15 as a US-China trade truce nears its Jan 10 expiry.[^511][^514] On Cuba, he said no military action is planned \"quite yet\" but \"something will probably happen\".[^512] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496] November inflation was 3.7% a year.[^490]",
+      "standing": "The G20 opened at Trump's Doral resort on Dec 14; China, Brazil and others resist US trade wording, so a joint declaration is in doubt.[^519] Trump says he extended the US-China trade truce due to end Jan 10; Beijing has not confirmed.[^520][^514] He dines with Xi on Dec 15. On Cuba, he said no military action is planned \"quite yet\".[^512] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -892,7 +900,9 @@
         508,
         511,
         512,
-        514
+        514,
+        519,
+        520
       ]
     },
     {
@@ -901,7 +911,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "OpenAI posted AI-written manuscripts on Dec 12 claiming proofs of famous maths problems; an outside computer check passed, but experts say human review is still needed.[^513] At the G20 on Dec 14-15, Trump opposes what he calls a \"globalist scheme\" to control AI.[^503] Jensen Huang said Nvidia will verify chip locations; lawmakers stayed sceptical.[^499] Nvidia says export-control penalties are \"reasonably possible\".[^491]",
+      "standing": "Oracle's AI cloud revenue rose 146% last quarter, but it burned $24.4B in cash building data centres.[^521][^522] Nvidia says it will lease, not sell, its newest Vera Rubin systems overseas so they cannot be resold to China.[^523] OpenAI posted AI-written proofs of famous maths problems on Dec 12; experts say human review is still needed.[^513] At the G20, Trump opposes what he calls a \"globalist scheme\" to control AI.[^503]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1140,7 +1150,10 @@
         499,
         500,
         503,
-        513
+        513,
+        521,
+        522,
+        523
       ]
     }
   ],
@@ -5109,6 +5122,78 @@
       "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
       "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
       "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 515,
+      "outlet": "Baird Maritime (Reuters)",
+      "title": "Hormuz clash of claims: Iran says five tankers struck mines, US says no ships were hit",
+      "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/hormuz-clash-of-claims-iran-says-five-tankers-struck-mines-us-says-no-ships-were-hit",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 516,
+      "outlet": "Euronews",
+      "title": "Russian defence ministry confirms holiday ceasefires",
+      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 517,
+      "outlet": "NPR (The Associated Press)",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://knpr.org/npr/2026-12-15/putin-tells-the-g20-in-a-video-address-that-russia-is-open-to-peace-with-ukraine",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 518,
+      "outlet": "The Times of Israel",
+      "title": "Eisenkot's cabinet approves state inquiry into October 7 massacre; Netanyahu had refused to do so",
+      "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 519,
+      "outlet": "South China Morning Post",
+      "title": "G20 risks first summit without joint declaration as China, developing nations defy the US",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 520,
+      "outlet": "Gray Media (NBC29)",
+      "title": "G20 opens in Miami. See what Trump laid out for world leaders.",
+      "url": "https://www.29news.com/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 521,
+      "outlet": "The Motley Fool",
+      "title": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 522,
+      "outlet": "StockAnalysis",
+      "title": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B",
+      "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat",
+      "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 523,
+      "outlet": "South China Morning Post",
+      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "date": "2026-12-11",
       "singleSource": false
     }
   ]
