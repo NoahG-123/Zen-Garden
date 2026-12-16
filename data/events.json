@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Revolutionary Guards say five tankers hit mines in Hormuz from Dec 13; US Central Command says no ships were hit, and no independent source has confirmed either account.[^515] At the G20, Trump urged the Houthis to stop attacking Saudi Arabia.[^511] Houthi officials say Saudi-led strikes killed 72 in 24 hours, and the coalition says it downed missiles aimed at Riyadh.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "Oil fell to a four-month low on Dec 15, near $83 for Brent, on demand worries, despite a drone strike on a tanker near Basra and an LNG tanker hit by a projectile in Hormuz.[^524][^525] Iran's claim that five tankers hit mines is still unconfirmed; US Central Command denies it.[^515] Houthi-Saudi fighting continues.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -15,11 +15,11 @@
       },
       "watch": [
         {
-          "date": "2026-12-16",
-          "what": "Whether independent monitors confirm or rule out Iran's claimed mine strikes on five tankers"
+          "date": "2026-12-31",
+          "what": "Whether independent monitors confirm or rule out Iran's claimed mine strikes on tankers"
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-31",
           "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
         },
         {
@@ -251,7 +251,9 @@
         509,
         510,
         511,
-        515
+        515,
+        524,
+        525
       ]
     },
     {
@@ -260,7 +262,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russia's defence ministry confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8; Zelenskyy says Ukraine is ready to keep them and is preparing the war's largest prisoner swap.[^516] Putin told the G20 by video that Russia is open to peace but Ukraine must \"confirm its legitimacy\"; European leaders said he could end the war.[^517] Russian strikes hit power plants on Dec 11.[^495] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "The war's largest prisoner swap began Dec 15 with 500 freed by each side in Belarus; the US-brokered deal covers 3,404 people.[^526] Hours later a Russian missile strike killed at least seven in Kyiv.[^527] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -272,16 +274,16 @@
           "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
         },
         {
+          "date": "2026-12-17",
+          "what": "Whether the second stage of the 1,702-for-1,702 prisoner swap is completed"
+        },
+        {
           "date": "2026-12-24",
           "what": "Whether the Dec 24-26 Christmas ceasefire Russia confirmed actually holds"
         },
         {
-          "date": "2026-12-25",
-          "what": "Whether the 1,702-for-1,702 prisoner swap happens by Christmas, as US envoys hope"
-        },
-        {
           "date": "2026-12-31",
-          "what": "Whether the Dec 31-Jan 2 pause Trump announced takes hold"
+          "what": "Whether the Dec 31-Jan 2 pause takes hold"
         },
         {
           "date": "2027-01-08",
@@ -480,7 +482,9 @@
         495,
         502,
         516,
-        517
+        517,
+        526,
+        527
       ]
     },
     {
@@ -704,7 +708,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The G20 opened at Trump's Doral resort on Dec 14; China, Brazil and others resist US trade wording, so a joint declaration is in doubt.[^519] Trump says he extended the US-China trade truce due to end Jan 10; Beijing has not confirmed.[^520][^514] He dines with Xi on Dec 15. On Cuba, he said no military action is planned \"quite yet\".[^512] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
+      "standing": "The G20 ended Dec 15 with a US-drafted \"Doral Declaration\" backed by every attending member except Brazil; it leaves out climate, Ukraine and tariffs.[^528] At dinner with Xi, no trade-truce extension was announced; China says Trump offered more chip exports.[^529] Trump threatens 50% car tariffs on Canada without a deal by Jan 1.[^531] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -712,16 +716,16 @@
       },
       "watch": [
         {
-          "date": "2027-01-03",
-          "what": "Whether Trump approves military action against Cuba before the new Congress sits"
+          "date": "2027-01-01",
+          "what": "Whether Trump raises tariffs on Canadian cars to 50% if there is no deal"
         },
         {
           "date": "2027-01-03",
           "what": "New Congress sworn in with Democratic majorities in both chambers"
         },
         {
-          "date": "2027-01-05",
-          "what": "Comments due on the proposed tariffs on 14 economies; a hearing follows Jan 25"
+          "date": "2027-01-10",
+          "what": "Whether the US-China trade truce is formally extended before it expires"
         },
         {
           "date": "2027-01-31",
@@ -889,10 +893,10 @@
         471,
         478,
         479,
-        490,
+        482,
         483,
         489,
-        482,
+        490,
         496,
         500,
         502,
@@ -902,7 +906,10 @@
         512,
         514,
         519,
-        520
+        520,
+        528,
+        529,
+        531
       ]
     },
     {
@@ -911,7 +918,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Oracle's AI cloud revenue rose 146% last quarter, but it burned $24.4B in cash building data centres.[^521][^522] Nvidia says it will lease, not sell, its newest Vera Rubin systems overseas so they cannot be resold to China.[^523] OpenAI posted AI-written proofs of famous maths problems on Dec 12; experts say human review is still needed.[^513] At the G20, Trump opposes what he calls a \"globalist scheme\" to control AI.[^503]",
+      "standing": "Nvidia has paused China shipments of several AI chips that US rules still allow, sources told Reuters.[^530] Yet China's foreign ministry says Trump told Xi on Dec 15 the US is willing to export more chips.[^529] Oracle's AI cloud revenue rose 146% last quarter while it burned $24.4B in cash.[^521][^522] The G20 text, using the term \"Super Intelligence\" at US request, backs only voluntary AI principles.[^528]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -919,8 +926,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-15",
-          "what": "Trump-Xi dinner at the G20: whether the trade truce ending Jan 10 is extended"
+          "date": "2026-12-31",
+          "what": "How long Nvidia's pause on China chip shipments lasts, and whether Washington explains it"
         },
         {
           "date": "2026-12-31",
@@ -931,12 +938,12 @@
           "what": "Whether the AI-found encryption weaknesses are named or independently checked"
         },
         {
-          "date": "2027-03-31",
-          "what": "Whether Nvidia faces penalties over export-control breaches it is reviewing"
-        },
-        {
           "date": "2027-02-17",
           "what": "End of the 90-day window for overseas data centres to get US licences for Chinese customers"
+        },
+        {
+          "date": "2027-03-31",
+          "what": "Whether Nvidia faces penalties over export-control breaches it is reviewing"
         }
       ],
       "connects": [
@@ -1153,7 +1160,10 @@
         513,
         521,
         522,
-        523
+        523,
+        528,
+        529,
+        530
       ]
     }
   ],
@@ -5194,6 +5204,70 @@
       "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
       "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
       "date": "2026-12-11",
+      "singleSource": false
+    },
+    {
+      "id": 524,
+      "outlet": "WHBL (Reuters)",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://whbl.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 525,
+      "outlet": "WTVB (Reuters)",
+      "title": "Oil rebounds on US inventory draw, shipping tensions",
+      "url": "https://wtvbam.com/2026/12/15/oil-prices-edge-higher-on-us-inventory-draw/",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 526,
+      "outlet": "ABC11 (The Associated Press)",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+      "url": "https://abc11.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 527,
+      "outlet": "Kyiv Post",
+      "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
+      "url": "https://www.kyivpost.com/post/93060",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 528,
+      "outlet": "South China Morning Post",
+      "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 529,
+      "outlet": "The Korea Times",
+      "title": "Trump, Xi discuss Korean Peninsula at G20 dinner",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 530,
+      "outlet": "Yahoo Finance (Reuters)",
+      "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 531,
+      "outlet": "Global News",
+      "title": "Trump says U.S. will 'probably' make Canada deal as Carney says no progress",
+      "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/",
+      "date": "2026-12-15",
       "singleSource": false
     }
   ]

@@ -1,322 +1,365 @@
 {
-  "date": "2026-12-15",
-  "summary": "Holiday truces agreed for Ukraine, a G20 split over trade rules, Israel's October 7 inquiry, a deadly blast in Serbia, and Oracle's costly AI growth.",
+  "date": "2026-12-16",
+  "summary": "A G20 text signed without Brazil, the war's biggest prisoner swap amid strikes on Kyiv, deadly drone strikes in Sudan, cheaper oil, Nvidia's China pause and Colombia's break with Cuba.",
   "question": {
-    "type": "how-do-we-know",
-    "text": "Serbia's investigators, Israel's new inquiry and the people watching the holiday truces all have to work out what really happened and who is responsible. What evidence would convince you, and would you trust a finding less if it matched what its authors already wanted?"
+    "type": "who-benefits",
+    "text": "A G20 text that leaves out climate and Ukraine, Nvidia pausing chip sales to China, Colombia cutting ties with Cuba: pick one. Who gains from it, who loses, and would the people involved describe the gains and losses the same way you do?"
   },
   "read": {
-    "title": "G20 In Miami: Beyond The Trump-Xi Trade Talks, What Is At Stake For Asia?",
-    "outlet": "Eurasia Review (Radio Free Asia)",
-    "url": "https://www.eurasiareview.com/14122026-g20-in-miami-beyond-the-trump-xi-trade-talks-what-is-at-stake-for-asia-analysis/",
+    "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
     "kind": "analysis",
-    "minutes": 6,
-    "summary": "What the Miami summit means for Asia: the fragile US-China trade truce, human-rights issues that rarely reach official readouts, and why warm leader talks have not ended deeper distrust."
+    "minutes": 11,
+    "summary": "An explainer on how Sudan's war is drawing in Ethiopia, Eritrea, Egypt and the UAE, and why the Blue Nile border region now matters. Each government's claims and denials are set side by side."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "ukraine-holiday-ceasefires",
-      "heading": "Russia confirms three holiday ceasefires as Putin and Europe clash at the G20",
-      "date": "2026-12-14",
-      "status": "developing",
-      "summary": "Russia's defence ministry says its forces will stop firing across Ukraine over Christmas, New Year and Orthodox Christmas, and Kyiv says it is ready to do the same.[^1][^2] Speaking to the G20 by video, Putin said Russia is open to peace; several European leaders told him he could end the war himself.[^3][^4]",
+      "id": "g20-doral-declaration",
+      "heading": "G20 ends with a declaration signed by every attending member except Brazil",
+      "date": "2026-12-15",
+      "status": "confirmed",
+      "summary": "The Miami summit closed with a \"Doral Declaration\" on shipping, energy and trade that Brazil refused to back, breaking the G20's habit of full agreement.[^1][^4] At dinner afterwards, China says Trump offered to sell it more chips.[^6]",
       "lead": {
-        "title": "Russian defence ministry confirms holiday ceasefires",
-        "outlet": "Euronews",
-        "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
-        "date": "2026-12-14"
-      },
-      "alsoReported": [
-        {
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "outlet": "NPR (The Associated Press)",
-          "url": "https://knpr.org/npr/2026-12-15/putin-tells-the-g20-in-a-video-address-that-russia-is-open-to-peace-with-ukraine"
-        },
-        {
-          "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks",
-          "outlet": "TIME",
-          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "On Monday, Russia's defence ministry said its troops had been ordered to observe three short ceasefires: December 24 to 26, December 31 to January 2, and January 6 to 8, which covers Orthodox Christmas.[^1] During those windows, it says, artillery, missile and air strikes and drones will stop across Ukraine, and it warned it would \"respond accordingly\" to any Ukrainian violation.[^2] President Trump had announced the holiday truce on Friday after a call with Vladimir Putin.[^1]",
-        "President Volodymyr Zelenskyy said Ukraine is ready to keep the ceasefire, credited the United States, and said Kyiv is preparing the largest prisoner exchange of the war.[^2] Trump says the swap will be 1,702 people from each side.[^3] Zelenskyy said Ukraine hopes the pause leads to talks rather than a return to fighting, and the European Union backed the plan.[^1]",
-        "The same day, Putin addressed the G20 summit in Miami by video. He said Russia is open to a settlement, but argued that Ukraine's government must \"confirm its legitimacy\" and rejected the word invasion.[^3][^4] Germany's Friedrich Merz, Italy's Giorgia Meloni, France's Emmanuel Macron, Britain's Andy Burnham and the EU's Ursula von der Leyen pushed back, saying Russia started the war and could end it.[^3][^4] Trump said both Putin and Zelenskyy can end it. Zelenskyy was not invited.[^3]",
-        "Background: earlier truces in this war have often broken down. Ukraine's military reported more than 10,700 Russian violations during an Easter ceasefire this spring, and Russian strikes hit power plants after an \"energy ceasefire\" in October.[^1] Outside the pauses, both sides keep striking each other's energy and military sites.[^2]",
-        "What next: the first test is December 24. My read: short pauses can save lives and build a little trust, but they do not settle the hard questions, such as who controls which land and who would guarantee a deal. Watch whether the prisoner exchange actually happens."
-      ],
-      "differences": "Putin says Russia did not invade and that Ukraine must hold new elections before a deal.[^4] Ukraine and most European leaders say Russia invaded and can end the war by stopping.[^3][^4] Trump says both sides share responsibility: \"it takes two to tango.\"[^3]"
-    },
-    {
-      "id": "g20-trade-split",
-      "heading": "G20 summit may end without a joint statement as members split over trade rules",
-      "date": "2026-12-14",
-      "status": "developing",
-      "summary": "As the G20 opened at Trump's Doral resort, China, Brazil and other developing countries resisted US-drafted trade language, putting the usual joint declaration in doubt.[^5] Trump meets Xi Jinping on Tuesday, with their trade truce due to expire on January 10.[^7][^9]",
-      "lead": {
-        "title": "G20 risks first summit without joint declaration as China, developing nations defy the US",
+        "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
         "outlet": "South China Morning Post",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
-        "date": "2026-12-14"
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+        "date": "2026-12-16"
       },
       "alsoReported": [
         {
-          "title": "G20 opens in Miami. See what Trump laid out for world leaders.",
-          "outlet": "Gray Media (NBC29)",
-          "url": "https://www.29news.com/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/"
+          "title": "EXPLAINED | India backed the G20's Doral Declaration. Why did Brazil refuse?",
+          "outlet": "Open Magazine",
+          "url": "https://openthemagazine.com/world/explained-india-backed-the-g20s-doral-declaration-why-did-brazil-refuse"
         },
         {
-          "title": "Xi warns G20 leaders against 'protectionism' ahead of bilateral meeting with Donald Trump",
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+          "title": "Trump, Xi discuss Korean Peninsula at G20 dinner",
+          "outlet": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner"
         }
       ],
       "eventId": "us-politics-economy",
       "article": [
-        "Leaders of the world's largest economies opened the G20 summit at Trump National Doral Miami on Monday. Trump said the summit, the first hosted by the US in 17 years, would focus on trade and growth and promised \"extraordinary results.\" On the sidelines he signed a trade agreement with Vietnam.[^7]",
-        "The South China Morning Post reports that negotiators still had no agreed text on Sunday. China, Brazil and others object to US wording that, according to the paper, would loosen core World Trade Organization rules, and Brazil has formally objected to the energy section.[^5] If no deal is reached, the host issues a \"chair's statement\" instead. A summit without a joint declaration would be the first since leaders began meeting in 2008.[^5]",
-        "Xi Jinping warned leaders against protectionism and called for keeping supply chains \"stable and unimpeded.\"[^6] He and Trump meet on Tuesday, their fourth meeting this year. Trump said last week the US would extend the trade truce agreed in Busan past its January 10 deadline, and Gray Media reports he said on Monday he had extended it.[^8][^7] On Sunday, though, he would not say whether Xi had agreed, and Beijing has not confirmed an extension.[^9]",
-        "Why it matters: a G20 declaration is not binding, but it shows whether the biggest economies can still agree on shared rules. My read: a summit with no joint text would be one more sign that trade is moving from common rules toward one-on-one deals, which matters for a trading country like Canada.",
-        "What next: watch for the final declaration or chair's statement on Tuesday, and whether both Washington and Beijing confirm a truce extension after the Trump-Xi dinner."
+        "The G20 summit at Trump National Doral Miami ended on Tuesday with a \"Doral Declaration\" issued in the names of every member present except Brazil, plus 17 guest countries.[^1][^3] South Africa, a member, was not invited by the US hosts.[^3][^5] The G20 normally publishes only texts that all members accept, so the South China Morning Post calls this a break with past practice.[^1]",
+        "The text says free and safe shipping through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to growth. It condemns using food as a trade weapon and says goods made with forced labour have no place in supply chains.[^2][^3] It affirms each country's right to choose its own energy mix and, at US request, uses the term \"Super Intelligence\" for AI.[^2] It does not name climate change, the war in Ukraine, the Iran war or tariffs.[^4][^5]",
+        "Brazil's foreign ministry said it could not recognise the text as a leaders' declaration, and Foreign Minister Mauro Vieira said Brazil was not told it would be published without its support.[^4] Open Magazine, citing Brazilian officials and press reports, says Brazil feared the forced-labour wording could be used to justify US tariffs, and that a reference to clean-energy commitments from Brazil's own G20 year was dropped.[^4]",
+        "After the summit, Trump and Xi Jinping met over dinner, their fourth meeting this year. No extension of the US-China trade truce, which ends on January 10, was announced.[^7] China's foreign ministry says Trump told Xi the US is willing to export more chips to China and that US policy on Taiwan has not changed; the White House had not given its own account.[^6]",
+        "My read: the declaration shows the biggest economies can still sign a shared text, but mostly by leaving out what divides them. Watch whether adopting texts without every member becomes a habit, since that would give hosts more power to steer the group. Britain hosts the G20 in 2027.[^3]"
       ],
-      "differences": "Trump says the summit will bring \"extraordinary results\" for the world economy.[^7] According to the SCMP, China, Brazil, Russia, Indonesia and the African Union object to US trade wording they see as weakening WTO rules.[^5]"
+      "differences": "The US and the signers present the declaration as the G20's shared position.[^3] Brazil says it is not a leaders' declaration, and Brazilian officials have described it as a statement by the chair.[^4]"
     },
     {
-      "id": "israel-oct7-inquiry",
-      "heading": "Israel's new government approves a state inquiry into the October 7 attack",
-      "date": "2026-12-14",
-      "status": "confirmed",
-      "summary": "Prime Minister Gadi Eisenkot's cabinet unanimously approved an independent state commission into the failures before and during Hamas's 2023 attack, which Benjamin Netanyahu had refused to set up.[^10][^11] Netanyahu's Likud party calls it biased.[^11]",
-      "lead": {
-        "title": "Eisenkot's cabinet approves state inquiry into October 7 massacre; Netanyahu had refused to do so",
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
-        "date": "2026-12-14"
-      },
-      "alsoReported": [
-        {
-          "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
-        }
-      ],
-      "eventId": "gaza",
-      "article": [
-        "On Monday, Israel's cabinet voted unanimously to set up a state commission of inquiry into the Hamas attack of October 7, 2023, and the years leading up to it.[^10] The vote came 1,164 days after the attack and days after Eisenkot's new government took office.[^10]",
-        "A state commission is the most independent kind of inquiry in Israel. The government sets what it covers, but the president of the Supreme Court chooses its members.[^10] The five-member panel will look at the period from the 2014 Gaza war to the return of the last hostage in January 2026, including policy toward Hamas, Qatari money sent to Gaza, and decisions made while Eisenkot himself was army chief.[^10][^11] It aims to publish interim findings within a year and a full report within two.[^10]",
-        "Netanyahu opposed a state commission, saying it would be biased against him, and pushed for other kinds of inquiry.[^10] Likud called the new panel \"a political and biased committee\" whose results are \"known in advance.\"[^11] Families of victims and former hostages had demanded a state inquiry for years, and the Times of Israel notes polls showing more than 70 percent public support.[^10]",
-        "Eisenkot also repeated his pledge to dismantle Hamas within 18 months.[^18] Why it matters: these commissions can make findings about named officials, and in the past they have led to senior resignations, most famously after the 1973 war. My read: the findings could shape Israeli politics for years, but they are at least a year away.",
-        "What next: the Supreme Court president names the members. The Times of Israel reports that former chief justice Esther Hayut is his first choice to chair it.[^10]"
-      ],
-      "differences": "Eisenkot's government and many bereaved families say only an independent state commission can find out what went wrong.[^10] Netanyahu and Likud say this panel is politically biased against him.[^10][^11]"
-    },
-    {
-      "id": "serbia-factory-blast",
-      "heading": "Blasts at a Serbian explosives factory kill 14 and injure more than 1,700",
-      "date": "2026-12-12",
+      "id": "ukraine-prisoner-swap",
+      "heading": "Ukraine and Russia begin the war's largest prisoner swap as missiles hit Kyiv",
+      "date": "2026-12-15",
       "status": "developing",
-      "summary": "A chain of explosions at a state-owned plant wrecked the town of Baric near Belgrade on Saturday. Officials say 14 people died and more than 1,700 were hurt; the cause is unknown and sabotage has not been ruled out.[^12][^13]",
+      "summary": "Each side handed over 500 prisoners in Belarus on Tuesday, the first stage of a US-brokered exchange of 3,404 people.[^9] Hours later, a Russian missile strike on Kyiv killed at least seven people, according to local officials.[^10][^11]",
       "lead": {
-        "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-        "outlet": "PBS NewsHour (The Associated Press)",
-        "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
-        "date": "2026-12-13"
+        "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+        "outlet": "ABC11 (The Associated Press)",
+        "url": "https://abc11.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/",
+        "date": "2026-12-15"
       },
       "alsoReported": [
         {
-          "title": "Serbia mourns as factory explosions death toll rises to 14",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+          "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93060"
         },
         {
-          "title": "14 dead, over 1,700 injured in blast at Serbian explosives factory",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Russia and Ukraine each handed over 500 prisoners of war in Belarus's Homel region on Tuesday, the first stage of what is expected to be the largest exchange of the nearly five-year war.[^9] Trump says the deal, finalised in a call with Vladimir Putin, covers 3,404 prisoners, 1,702 from each side. It grew out of US-mediated talks in Abu Dhabi, and the rest of the swap is due on Wednesday.[^9][^11]",
+        "Ukraine's prisoner coordination office said the returning soldiers included seriously ill and badly wounded men aged 27 to 62, some held since 2022, and that Ukraine had never got so many back at once.[^10] President Volodymyr Zelenskyy thanked the United States for its mediation.[^9][^11]",
+        "Hours later, Russian ballistic missiles struck Kyiv. The Kyiv Post and Al Jazeera, citing officials, report at least seven people killed in the capital; an earlier AP count was four.[^10][^11][^9] Deaths were also reported in Dnipro and other regions, and part of Kyiv's heating network was damaged.[^10][^11] Russia's defence ministry says it targeted a power substation in Kyiv and an oil refinery in Sumy region.[^11]",
+        "Background: the strikes came days after Russia confirmed three short holiday ceasefires, the first starting December 24.[^10] Germany's Chancellor Friedrich Merz says Ukraine, Europe and the US are ready for structured peace talks in the UAE or Switzerland.[^10] Zelenskyy says Russia is trying to keep peace from coming closer and urged partners to press Moscow.[^10][^9]",
+        "My read: prisoner swaps are one of the few things both sides reliably deliver. They ease real suffering and build a little trust, but they do not touch the core disputes over land and security guarantees. Watch whether the second stage goes ahead and whether the Christmas pause holds."
+      ],
+      "differences": "Russia's defence ministry says it hit energy and military-linked targets.[^11] Zelenskyy says the strikes hit energy sites, a shopping mall and cars, and accuses Moscow of trying to sabotage talks.[^11][^10]"
+    },
+    {
+      "id": "sudan-nyala-drone-strikes",
+      "heading": "Sudanese officials say army drone strikes killed at least 160 RSF fighters in Darfur",
+      "date": "2026-12-15",
+      "status": "developing",
+      "summary": "Officials told the AP that army drones hit a Rapid Support Forces training camp near Nyala during a roll call; the figures are not independently confirmed.[^12] The war is pulling in Sudan's neighbours.[^13]",
+      "lead": {
+        "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
+        "outlet": "KRMG (The Associated Press)",
+        "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/",
+        "date": "2026-12-15"
+      },
+      "alsoReported": [
+        {
+          "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
         }
       ],
       "eventId": null,
       "article": [
-        "Early on Saturday, a series of explosions hit the state-owned Prva Iskra explosives plant in Baric, a town of about 6,000 people some 30 km southwest of Belgrade.[^12] Officials say 14 people were killed, including a firefighter and a police officer, and 1,727 were injured, 121 of them children.[^14] The whole town was evacuated, and residents were told not to drink the tap water.[^13][^14]",
-        "The cause is not known. Serbia's caretaker defence minister, Bratislav Gasic, said sabotage has not been ruled out, and organised-crime prosecutors are leading the investigation.[^12][^13] The head of the military security agency said it could also have been a technical failure or human error.[^14] Acting President Aleksandar Cupic asked people not to speculate, and said security has been tightened at military and defence sites.[^13] Serbia held three days of national mourning.[^12]",
-        "Background: Serbia has a large ammunition industry. It suspended ammunition exports in June 2025, but the AP says they are believed to have resumed, and Russia has criticised Serbia after Serbian-made ammunition reached Ukraine.[^13] Al Jazeera notes that suspected sabotage elsewhere in Europe has recently been blamed on Russia, but no one has linked this blast to any group.[^12] Serbia is also between governments after an October election.[^13]",
-        "What next: firefighters could not go deep into the plant until 48 hours after the last explosion, so the search inside only starts this week.[^14] Expect early findings to be partial. My read: until investigators show evidence, treat any claim about the cause, in any direction, as a guess."
+        "Sudanese officials told the Associated Press that army drone strikes on a Rapid Support Forces (RSF) training camp outside Nyala, the capital of South Darfur, killed at least 160 fighters and wounded about 200 over the weekend.[^12] A military official said the fighters were gathered for a roll call when the strikes hit. An RSF-allied official said some civilians near the camp were also killed. Both spoke anonymously, and the numbers have not been independently confirmed.[^12]",
+        "Background: Sudan's war began in April 2023 as a power struggle between the army and the RSF, a paramilitary force. The AP says it has killed nearly 60,000 people, though aid groups think the real toll is higher, and has displaced about 13 million.[^12] Most atrocities, including massacres in el-Fasher last year, are blamed on the RSF; the army has also been accused of war crimes.[^12]",
+        "The fighting is spreading toward Sudan's borders. The RSF has shifted its focus to the Blue Nile region next to Ethiopia, and Sudan's government accuses Ethiopia of letting the RSF launch drones from its territory, which Ethiopia denies.[^12][^13] UN experts say the United Arab Emirates arms the RSF; the UAE denies it.[^12] Egypt, which backs the army, warned on December 8 that events on Sudan's eastern border threaten its security.[^13]",
+        "Why it matters: Sudan is the world's largest humanitarian crisis, with famine and disease in parts of the country.[^12] My read: no active peace talks are reported, and a war that draws in neighbours is harder to end. Watch the Blue Nile front and tension between Egypt and Ethiopia."
+      ],
+      "differences": "Sudan's government accuses Ethiopia and the UAE of backing the RSF; both deny it.[^12][^13]"
+    },
+    {
+      "id": "oil-four-month-low",
+      "heading": "Oil falls to a four-month low as fears of a weak economy outweigh attacks at sea",
+      "date": "2026-12-15",
+      "status": "developing",
+      "summary": "Brent crude fell about 2% to near $83 a barrel on Tuesday, its lowest since early August, as traders bet on weaker demand.[^14] Prices edged up on Wednesday, and attacks on tankers continue.[^15]",
+      "lead": {
+        "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+        "outlet": "WHBL (Reuters)",
+        "url": "https://whbl.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+        "date": "2026-12-15"
+      },
+      "alsoReported": [
+        {
+          "title": "Oil rebounds on US inventory draw, shipping tensions",
+          "outlet": "WTVB (Reuters)",
+          "url": "https://wtvbam.com/2026/12/15/oil-prices-edge-higher-on-us-inventory-draw/"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "Oil prices fell on Tuesday to their lowest level in about four months. By midday in New York, Brent crude, the main global benchmark, was down about 2% at near $83 a barrel, and US crude (WTI) was near $76, Reuters reported.[^14][^16] Prices recovered about 1% early on Wednesday in Asia after industry data showed an unexpected fall in US crude stocks.[^15]",
+        "Traders are weighing a weaker economy against supply risks. Tamas Varga of PVM Oil Associates told Reuters there is a sense that global stockpiles will build next year as supply grows faster than use.[^14] China's refineries processed less crude in November than a year earlier, the strong US dollar makes oil dearer for other buyers, and German investor confidence fell to a six-month low.[^14][^16]",
+        "The risks to supply have not gone away. A drone hit a tanker loading near Iraq's Basra port on Tuesday, which Iraq's oil ministry confirmed without saying who launched it.[^15] Britain's maritime security agency, UKMTO, reported an LNG tanker struck by an unidentified projectile in the Strait of Hormuz.[^14][^16] Commerzbank analysts warned that hopes of calmer conditions could prove premature.[^16]",
+        "Why it matters: oil prices feed into what people pay for fuel, flights and many goods. My read: prices are being pulled between a slowing world economy and a war zone at sea, so sharp moves in both directions are likely. Watch weekly US inventory data and any new attacks on shipping."
       ],
       "differences": null
     },
     {
-      "id": "oracle-ai-spending",
-      "heading": "Oracle's AI cloud sales jump 146%, but so does the cost of building it",
-      "date": "2026-12-14",
-      "status": "confirmed",
-      "summary": "Oracle, a major builder of AI data centres, reported faster growth than expected on Monday, but it spent $24.4 billion more cash than it brought in over the quarter.[^15][^16] Investors read results like these as a test of the AI spending boom.",
+      "id": "nvidia-china-chip-pause",
+      "heading": "Nvidia pauses China sales of AI chips that US rules still allow, Reuters reports",
+      "date": "2026-12-15",
+      "status": "developing",
+      "summary": "Nvidia told Chinese customers it is halting shipments of several export-compliant AI chips, sources told Reuters, a reversal of its push to sell in China.[^17] The reason and length of the pause are unknown.[^17][^18]",
       "lead": {
-        "title": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
-        "outlet": "The Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
-        "date": "2026-12-14"
+        "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+        "outlet": "Yahoo Finance (Reuters)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+        "date": "2026-12-15"
       },
       "alsoReported": [
         {
-          "title": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B",
-          "outlet": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+          "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+          "outlet": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "Oracle, the US company best known for business databases, now also rents out computing power for AI. On Monday it said revenue in its latest quarter rose 38% from a year earlier to $22.1 billion, and its cloud infrastructure revenue rose 146% to about $10 billion.[^15][^16] Both beat analysts' forecasts, and its shares rose about 3% in after-hours trading.[^16]",
-        "The costs are large. Oracle spent $30.8 billion on data centres and equipment in the quarter and still plans $90 to $95 billion this fiscal year.[^16] Its free cash flow, the cash left after that spending, was minus $24.4 billion, and it recently raised about $20 billion by selling shares and bonds.[^15] Its backlog of signed contracts fell to $638 billion from $664 billion in August, even though it signed $42 billion in new deals with customers including Google and Meta.[^16]",
-        "Background: tech companies are borrowing and spending heavily on data centres, betting that demand for AI will keep growing. The chips are part of the story too: Nvidia says it will now lease, not sell, its newest AI systems to overseas cloud firms, so they cannot be resold to China.[^17]",
-        "What next: Oracle expects free cash flow to turn positive again only in the second half of fiscal 2028.[^15] My read: strong sales show the demand is real for now. The open question is whether it grows fast enough, and long enough, to pay for the borrowing."
+        "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still allow, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters.[^17] It also cancelled small December shipments of its new RTX Pro 5500. The sources did not say why or for how long, and Nvidia did not immediately comment.[^17]",
+        "Background: since 2022 the US has blocked sales of Nvidia's most advanced chips to China, so the company sold weaker versions designed to fit the rules.[^18] That business grew fast: revenue from customers in China and Hong Kong was $11.05 billion last quarter, up from $2.97 billion a year earlier.[^17] Reuters reported in October that ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards.[^17]",
+        "The pause comes as US lawmakers of both parties question Nvidia about alleged diversion of its chips to China and about CEO Jensen Huang's relationship with a former executive of a Singapore cloud firm that US authorities have investigated.[^17][^18] It also points the other way from Trump's dinner with Xi: China's foreign ministry says Trump told Xi the US is willing to export more chips.[^6]",
+        "Why it matters: AI chips sit at the centre of the US-China technology race. My read: a company pulling back while its president talks of selling more shows that chip trade is now steered by politics as much as by written rules. Watch whether Washington requires licences for these chips and how Chinese buyers respond."
       ],
       "differences": null
+    },
+    {
+      "id": "colombia-cuts-ties-cuba-nicaragua",
+      "heading": "Colombia cuts diplomatic ties with Cuba and Nicaragua, citing human rights",
+      "date": "2026-12-14",
+      "status": "confirmed",
+      "summary": "President Abelardo de la Espriella gave Cuban and Nicaraguan diplomats 24 hours to leave, citing human-rights abuses.[^19][^20] Cuba's president says Colombia is following US policy.[^21]",
+      "lead": {
+        "title": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua, Gives Diplomats 24 Hours to Leave",
+        "outlet": "Latin Times",
+        "url": "https://www.latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
+        "date": "2026-12-14"
+      },
+      "alsoReported": [
+        {
+          "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua, orders diplomats to leave",
+          "outlet": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave-1.500785086"
+        },
+        {
+          "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of 'failed nation'",
+          "outlet": "WWBL (Fox News)",
+          "url": "https://www.wwbl.com/2026/12/15/colombia-expels-cuban-nicaraguan-diplomats-on-deadline-as-trump-warns-of-failed-nation/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Colombia's president, Abelardo de la Espriella, said in a televised address on Monday that Colombia is cutting diplomatic ties with Cuba and Nicaragua and giving their diplomats 24 hours to leave after formal notice.[^19][^20] He cited reports by the Inter-American Commission on Human Rights and UN bodies: for Cuba, arbitrary detention and persecution of opponents and journalists; for Nicaragua, political and religious persecution and stripping people of citizenship.[^19] He said the break targets the governments, not their people.[^20]",
+        "Cuban President Miguel Díaz-Canel condemned the move, calling it subordination to the US policy of isolating Cuba, according to Fox News.[^21] Nicaragua had not responded publicly by Tuesday.[^20][^21]",
+        "Background: de la Espriella took office in August and has moved Colombia closer to the Trump administration; Colombia also cut ties with Iran in September.[^20] His predecessor, Gustavo Petro, kept relations with both countries.[^20] Cuba hosted the talks that led to Colombia's 2016 peace deal with the FARC rebels.[^19][^20]",
+        "The break comes as Washington tightens pressure on Cuba, where fuel shortages are severe. At the G20, Trump called Cuba \"a very failed nation.\"[^21] My read: governments in Latin America are increasingly lining up for or against Washington, and Cuba is becoming more isolated. Watch whether other governments in the region follow Colombia."
+      ],
+      "differences": "Colombia's government says it is acting on human-rights grounds.[^19] Cuba's government says Colombia is following US orders.[^21][^20]"
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Euronews",
-      "title": "Russian defence ministry confirms holiday ceasefires",
-      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
-      "date": "2026-12-14",
+      "outlet": "South China Morning Post",
+      "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+      "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CBS News",
-      "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
-      "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
-      "date": "2026-12-14",
+      "outlet": "Prime Minister of Canada",
+      "title": "G20 Doral Declaration",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/g20-doral-declaration",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "NPR (The Associated Press)",
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "url": "https://knpr.org/npr/2026-12-15/putin-tells-the-g20-in-a-video-address-that-russia-is-open-to-peace-with-ukraine",
+      "outlet": "Garowe Online",
+      "title": "G20 Ends With Doral Declaration on Hormuz, Bab al-Mandab Shipping",
+      "url": "https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping",
       "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "TIME",
-      "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks",
-      "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/",
-      "date": "2026-12-14",
-      "singleSource": false
+      "outlet": "Open Magazine",
+      "title": "EXPLAINED | India backed the G20's Doral Declaration. Why did Brazil refuse?",
+      "url": "https://openthemagazine.com/world/explained-india-backed-the-g20s-doral-declaration-why-did-brazil-refuse",
+      "date": "2026-12-16",
+      "singleSource": true
     },
     {
       "id": 5,
-      "outlet": "South China Morning Post",
-      "title": "G20 risks first summit without joint declaration as China, developing nations defy the US",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
-      "date": "2026-12-14",
-      "singleSource": true
-    },
-    {
-      "id": 6,
-      "outlet": "South China Morning Post",
-      "title": "Xi warns G20 leaders against 'protectionism' ahead of bilateral meeting with Donald Trump",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-      "date": "2026-12-14",
+      "outlet": "National Herald",
+      "title": "G20 backs Trump's Doral Declaration as divisions over Ukraine and AI persist",
+      "url": "https://www.nationalheraldindia.com/international/g20-backs-donald-trumps-doral-declaration-as-divisions-over-ukraine-and-ai-persist",
+      "date": "2026-12-16",
       "singleSource": false
     },
     {
-      "id": 7,
-      "outlet": "Gray Media (NBC29)",
-      "title": "G20 opens in Miami. See what Trump laid out for world leaders.",
-      "url": "https://www.29news.com/2026/12/15/g20-opens-miami-see-what-trump-laid-out-world-leaders/",
-      "date": "2026-12-14",
+      "id": 6,
+      "outlet": "The Korea Times",
+      "title": "Trump, Xi discuss Korean Peninsula at G20 dinner",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner",
+      "date": "2026-12-16",
       "singleSource": true
     },
     {
-      "id": 8,
-      "outlet": "South China Morning Post",
-      "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
-      "date": "2026-12-10",
+      "id": 7,
+      "outlet": "JKN News",
+      "title": "Trump and Xi conclude dinner summit in Miami",
+      "url": "https://news.jkn.co.kr/editions/english/post/1170133",
+      "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "South China Morning Post",
-      "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20",
-      "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
-      "date": "2026-12-14",
+      "outlet": "ABC11 (The Associated Press)",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+      "url": "https://abc11.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "The Times of Israel",
-      "title": "Eisenkot's cabinet approves state inquiry into October 7 massacre; Netanyahu had refused to do so",
-      "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
-      "date": "2026-12-14",
+      "outlet": "Kyiv Post",
+      "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
+      "url": "https://www.kyivpost.com/post/93060",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Fox News",
-      "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-      "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
-      "date": "2026-12-14",
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+      "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "Al Jazeera",
-      "title": "Serbia mourns as factory explosions death toll rises to 14",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-      "date": "2026-12-13",
-      "singleSource": false
+      "outlet": "KRMG (The Associated Press)",
+      "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
+      "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/",
+      "date": "2026-12-15",
+      "singleSource": true
     },
     {
       "id": 13,
-      "outlet": "PBS NewsHour (The Associated Press)",
-      "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-      "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
-      "date": "2026-12-13",
+      "outlet": "Al Jazeera",
+      "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 14,
-      "outlet": "ABC News",
-      "title": "14 dead, over 1,700 injured in blast at Serbian explosives factory",
-      "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
-      "date": "2026-12-13",
+      "outlet": "WHBL (Reuters)",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://whbl.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 15,
-      "outlet": "The Motley Fool",
-      "title": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
-      "date": "2026-12-14",
+      "outlet": "WTVB (Reuters)",
+      "title": "Oil rebounds on US inventory draw, shipping tensions",
+      "url": "https://wtvbam.com/2026/12/15/oil-prices-edge-higher-on-us-inventory-draw/",
+      "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 16,
-      "outlet": "StockAnalysis",
-      "title": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B",
-      "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat",
-      "date": "2026-12-14",
+      "outlet": "Business Recorder (Reuters)",
+      "title": "Oil prices fall to four-month low as demand worries outweigh threats",
+      "url": "https://www.brecorder.com/news/40453688/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-threats",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 17,
-      "outlet": "South China Morning Post",
-      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-      "date": "2026-12-11",
+      "outlet": "Yahoo Finance (Reuters)",
+      "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 18,
-      "outlet": "The Times of Israel",
-      "title": "Dec. 14: US said working to build ties with Liberman; Israel, Jordan explore improving relations (live blog)",
-      "url": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+      "outlet": "Tom's Hardware",
+      "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 19,
+      "outlet": "Latin Times",
+      "title": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua, Gives Diplomats 24 Hours to Leave",
+      "url": "https://www.latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
       "date": "2026-12-14",
+      "singleSource": false
+    },
+    {
+      "id": 20,
+      "outlet": "Gulf News",
+      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua, orders diplomats to leave",
+      "url": "https://gulfnews.com/world/americas/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave-1.500785086",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 21,
+      "outlet": "WWBL (Fox News)",
+      "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of 'failed nation'",
+      "url": "https://www.wwbl.com/2026/12/15/colombia-expels-cuban-nicaraguan-diplomats-on-deadline-as-trump-warns-of-failed-nation/",
+      "date": "2026-12-15",
       "singleSource": false
     }
   ]
