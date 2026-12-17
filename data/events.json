@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-16",
+  "reviewed": "2026-12-17",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Oil fell to a four-month low on Dec 15, near $83 for Brent, on demand worries, despite a drone strike on a tanker near Basra and an LNG tanker hit by a projectile in Hormuz.[^524][^525] Iran's claim that five tankers hit mines is still unconfirmed; US Central Command denies it.[^515] Houthi-Saudi fighting continues.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "Iran's Revolutionary Guards said on Dec 16 that four tankers were on fire in Hormuz, two after hitting mines, and declared a \"new phase\" of control; Reuters could not verify it, and US Central Command says the main lanes are clear of mines.[^532] Brent oil hit a four-month low near $83 on Dec 15.[^524] Houthi-Saudi fighting continues.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -16,7 +16,7 @@
       "watch": [
         {
           "date": "2026-12-31",
-          "what": "Whether independent monitors confirm or rule out Iran's claimed mine strikes on tankers"
+          "what": "Whether independent monitors confirm Iran's claimed mine strikes and Dec 16 tanker fires"
         },
         {
           "date": "2026-12-31",
@@ -253,7 +253,8 @@
         511,
         515,
         524,
-        525
+        525,
+        532
       ]
     },
     {
@@ -262,17 +263,13 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The war's largest prisoner swap began Dec 15 with 500 freed by each side in Belarus; the US-brokered deal covers 3,404 people.[^526] Hours later a Russian missile strike killed at least seven in Kyiv.[^527] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516] EU leaders meet Dec 17-18 on a €45B loan.[^368]",
+      "standing": "The war's largest prisoner swap began Dec 15 with 500 freed by each side; the deal covers 3,404 people.[^526] Zelenskyy told Reuters he would step aside and not run again if that ended the war, but will not give up the rest of Donbas.[^534] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516] The EU moved its decision on a €45B loan for 2027 to a summit in late January.[^533]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
         "unlikely": "A full peace agreement settling borders and security guarantees in the coming months; the two sides still disagree on territory and on who would guarantee any deal."
       },
       "watch": [
-        {
-          "date": "2026-12-18",
-          "what": "EU summit on Dec 17-18: the €45B Ukraine loan and the 2028-2034 budget"
-        },
         {
           "date": "2026-12-17",
           "what": "Whether the second stage of the 1,702-for-1,702 prisoner swap is completed"
@@ -288,6 +285,10 @@
         {
           "date": "2027-01-08",
           "what": "Whether the Jan 6-8 Orthodox Christmas ceasefire holds"
+        },
+        {
+          "date": "2027-01-31",
+          "what": "EU summit in late January on the €45B Ukraine loan and the 2028-2034 budget"
         }
       ],
       "connects": [
@@ -484,7 +485,9 @@
         516,
         517,
         526,
-        527
+        527,
+        533,
+        534
       ]
     },
     {
@@ -918,7 +921,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Nvidia has paused China shipments of several AI chips that US rules still allow, sources told Reuters.[^530] Yet China's foreign ministry says Trump told Xi on Dec 15 the US is willing to export more chips.[^529] Oracle's AI cloud revenue rose 146% last quarter while it burned $24.4B in cash.[^521][^522] The G20 text, using the term \"Super Intelligence\" at US request, backs only voluntary AI principles.[^528]",
+      "standing": "DeepSeek released an upgraded model on Dec 14 that it says was trained on both Nvidia chips and Huawei's Ascend 950DT.[^535] Nvidia has paused China shipments of several AI chips US rules still allow, sources told Reuters.[^530] OpenAI posted a claimed AI-generated proof of Beal's conjecture, a math problem open since 1993; it has not been peer-reviewed.[^536] Oracle's AI cloud revenue rose 146% last quarter.[^521]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1163,11 +1166,17 @@
         523,
         528,
         529,
-        530
+        530,
+        535,
+        536
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-17",
+      "text": "Corrected the Ukraine event: the Dec 17-18 EU summit on the €45B loan was postponed on Dec 10, and the decision moves to a late-January summit.[^533] Daily review: no events added or removed, no status changes."
+    },
     {
       "date": "2026-12-13",
       "text": "Weekly review: all five events kept, with no status changes. The record El Niño and a large passport-data leak were tested; both stay in the World brief for now. Yemen's widening Houthi-Saudi fighting is followed under the Iran war.[^506]"
@@ -5267,6 +5276,46 @@
       "outlet": "Global News",
       "title": "Trump says U.S. will 'probably' make Canada deal as Carney says no progress",
       "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 532,
+      "outlet": "MarineLink (Reuters)",
+      "title": "Iran announces \"new phase of management\" as four tankers burn in Hormuz",
+      "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 533,
+      "outlet": "Al Jazeera",
+      "title": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
+      "url": "https://aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
+      "date": "2026-12-10",
+      "singleSource": false
+    },
+    {
+      "id": 534,
+      "outlet": "The Star (Reuters)",
+      "title": "Exclusive-Zelenskiy says he is ready to step aside if Russia stops the war",
+      "url": "https://www.thestar.com.my/news/world/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 535,
+      "outlet": "The Edge Malaysia",
+      "title": "China's DeepSeek releases AI upgrade trained on Nvidia, Huawei chips",
+      "url": "https://theedgemalaysia.com/node/829786",
+      "date": "2026-12-15",
+      "singleSource": false
+    },
+    {
+      "id": 536,
+      "outlet": "Unite.AI",
+      "title": "OpenAI releases model-generated proof of Beal's conjecture",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
       "date": "2026-12-15",
       "singleSource": false
     }

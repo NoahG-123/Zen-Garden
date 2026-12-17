@@ -1,366 +1,296 @@
 {
-  "date": "2026-12-16",
-  "summary": "A G20 text signed without Brazil, the war's biggest prisoner swap amid strikes on Kyiv, deadly drone strikes in Sudan, cheaper oil, Nvidia's China pause and Colombia's break with Cuba.",
+  "date": "2026-12-17",
+  "summary": "Iran claims four tankers burning in Hormuz, Zelenskyy offers to step aside, the UN fails again to pick a leader, a deadly Haiti offensive and an AI math claim.",
   "question": {
-    "type": "who-benefits",
-    "text": "A G20 text that leaves out climate and Ukraine, Nvidia pausing chip sales to China, Colombia cutting ties with Cuba: pick one. Who gains from it, who loses, and would the people involved describe the gains and losses the same way you do?"
+    "type": "how-do-we-know",
+    "text": "Iran says four tankers are burning, the UN counts 297 dead in Haiti, OpenAI says its AI proved a famous conjecture. Pick one claim. What would you need to see before you believed it, and who is in a position to check it?"
   },
   "read": {
-    "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+    "title": "What happens if the UN is left without a leader?",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+    "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader",
     "kind": "analysis",
-    "minutes": 11,
-    "summary": "An explainer on how Sudan's war is drawing in Ethiopia, Eritrea, Egypt and the UAE, and why the Blue Nile border region now matters. Each government's claims and denials are set side by side."
+    "minutes": 7,
+    "summary": "An opinion piece on what the UN Charter does and does not say about a gap at the top, and who might gain from one. Read it as one writer's argument, alongside today's news of the 11th failed vote."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "g20-doral-declaration",
-      "heading": "G20 ends with a declaration signed by every attending member except Brazil",
-      "date": "2026-12-15",
-      "status": "confirmed",
-      "summary": "The Miami summit closed with a \"Doral Declaration\" on shipping, energy and trade that Brazil refused to back, breaking the G20's habit of full agreement.[^1][^4] At dinner afterwards, China says Trump offered to sell it more chips.[^6]",
+      "id": "hormuz-four-tankers-claim",
+      "heading": "Iran says four tankers are burning in Hormuz and declares a 'new phase' of control",
+      "date": "2026-12-16",
+      "status": "disputed",
+      "summary": "Iran's Revolutionary Guards say four oil tankers caught fire in the Strait of Hormuz on Wednesday, two of them after hitting mines, and announced tighter control of shipping.[^1] Reuters could not verify the claim, and the US military says the main shipping lanes are clear of mines.[^1][^2]",
       "lead": {
-        "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
-        "outlet": "South China Morning Post",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+        "title": "Iran announces \"new phase of management\" as four tankers burn in Hormuz",
+        "outlet": "MarineLink (Reuters)",
+        "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
         "date": "2026-12-16"
       },
       "alsoReported": [
         {
-          "title": "EXPLAINED | India backed the G20's Doral Declaration. Why did Brazil refuse?",
-          "outlet": "Open Magazine",
-          "url": "https://openthemagazine.com/world/explained-india-backed-the-g20s-doral-declaration-why-did-brazil-refuse"
+          "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
+          "outlet": "Seatrade Maritime News",
+          "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
         },
         {
-          "title": "Trump, Xi discuss Korean Peninsula at G20 dinner",
-          "outlet": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner"
-        }
-      ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "The G20 summit at Trump National Doral Miami ended on Tuesday with a \"Doral Declaration\" issued in the names of every member present except Brazil, plus 17 guest countries.[^1][^3] South Africa, a member, was not invited by the US hosts.[^3][^5] The G20 normally publishes only texts that all members accept, so the South China Morning Post calls this a break with past practice.[^1]",
-        "The text says free and safe shipping through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to growth. It condemns using food as a trade weapon and says goods made with forced labour have no place in supply chains.[^2][^3] It affirms each country's right to choose its own energy mix and, at US request, uses the term \"Super Intelligence\" for AI.[^2] It does not name climate change, the war in Ukraine, the Iran war or tariffs.[^4][^5]",
-        "Brazil's foreign ministry said it could not recognise the text as a leaders' declaration, and Foreign Minister Mauro Vieira said Brazil was not told it would be published without its support.[^4] Open Magazine, citing Brazilian officials and press reports, says Brazil feared the forced-labour wording could be used to justify US tariffs, and that a reference to clean-energy commitments from Brazil's own G20 year was dropped.[^4]",
-        "After the summit, Trump and Xi Jinping met over dinner, their fourth meeting this year. No extension of the US-China trade truce, which ends on January 10, was announced.[^7] China's foreign ministry says Trump told Xi the US is willing to export more chips to China and that US policy on Taiwan has not changed; the White House had not given its own account.[^6]",
-        "My read: the declaration shows the biggest economies can still sign a shared text, but mostly by leaving out what divides them. Watch whether adopting texts without every member becomes a habit, since that would give hosts more power to steer the group. Britain hosts the G20 in 2027.[^3]"
-      ],
-      "differences": "The US and the signers present the declaration as the G20's shared position.[^3] Brazil says it is not a leaders' declaration, and Brazilian officials have described it as a statement by the chair.[^4]"
-    },
-    {
-      "id": "ukraine-prisoner-swap",
-      "heading": "Ukraine and Russia begin the war's largest prisoner swap as missiles hit Kyiv",
-      "date": "2026-12-15",
-      "status": "developing",
-      "summary": "Each side handed over 500 prisoners in Belarus on Tuesday, the first stage of a US-brokered exchange of 3,404 people.[^9] Hours later, a Russian missile strike on Kyiv killed at least seven people, according to local officials.[^10][^11]",
-      "lead": {
-        "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
-        "outlet": "ABC11 (The Associated Press)",
-        "url": "https://abc11.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/",
-        "date": "2026-12-15"
-      },
-      "alsoReported": [
-        {
-          "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
-          "outlet": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93060"
-        },
-        {
-          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "Russia and Ukraine each handed over 500 prisoners of war in Belarus's Homel region on Tuesday, the first stage of what is expected to be the largest exchange of the nearly five-year war.[^9] Trump says the deal, finalised in a call with Vladimir Putin, covers 3,404 prisoners, 1,702 from each side. It grew out of US-mediated talks in Abu Dhabi, and the rest of the swap is due on Wednesday.[^9][^11]",
-        "Ukraine's prisoner coordination office said the returning soldiers included seriously ill and badly wounded men aged 27 to 62, some held since 2022, and that Ukraine had never got so many back at once.[^10] President Volodymyr Zelenskyy thanked the United States for its mediation.[^9][^11]",
-        "Hours later, Russian ballistic missiles struck Kyiv. The Kyiv Post and Al Jazeera, citing officials, report at least seven people killed in the capital; an earlier AP count was four.[^10][^11][^9] Deaths were also reported in Dnipro and other regions, and part of Kyiv's heating network was damaged.[^10][^11] Russia's defence ministry says it targeted a power substation in Kyiv and an oil refinery in Sumy region.[^11]",
-        "Background: the strikes came days after Russia confirmed three short holiday ceasefires, the first starting December 24.[^10] Germany's Chancellor Friedrich Merz says Ukraine, Europe and the US are ready for structured peace talks in the UAE or Switzerland.[^10] Zelenskyy says Russia is trying to keep peace from coming closer and urged partners to press Moscow.[^10][^9]",
-        "My read: prisoner swaps are one of the few things both sides reliably deliver. They ease real suffering and build a little trust, but they do not touch the core disputes over land and security guarantees. Watch whether the second stage goes ahead and whether the Christmas pause holds."
-      ],
-      "differences": "Russia's defence ministry says it hit energy and military-linked targets.[^11] Zelenskyy says the strikes hit energy sites, a shopping mall and cars, and accuses Moscow of trying to sabotage talks.[^11][^10]"
-    },
-    {
-      "id": "sudan-nyala-drone-strikes",
-      "heading": "Sudanese officials say army drone strikes killed at least 160 RSF fighters in Darfur",
-      "date": "2026-12-15",
-      "status": "developing",
-      "summary": "Officials told the AP that army drones hit a Rapid Support Forces training camp near Nyala during a roll call; the figures are not independently confirmed.[^12] The war is pulling in Sudan's neighbours.[^13]",
-      "lead": {
-        "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
-        "outlet": "KRMG (The Associated Press)",
-        "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/",
-        "date": "2026-12-15"
-      },
-      "alsoReported": [
-        {
-          "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Sudanese officials told the Associated Press that army drone strikes on a Rapid Support Forces (RSF) training camp outside Nyala, the capital of South Darfur, killed at least 160 fighters and wounded about 200 over the weekend.[^12] A military official said the fighters were gathered for a roll call when the strikes hit. An RSF-allied official said some civilians near the camp were also killed. Both spoke anonymously, and the numbers have not been independently confirmed.[^12]",
-        "Background: Sudan's war began in April 2023 as a power struggle between the army and the RSF, a paramilitary force. The AP says it has killed nearly 60,000 people, though aid groups think the real toll is higher, and has displaced about 13 million.[^12] Most atrocities, including massacres in el-Fasher last year, are blamed on the RSF; the army has also been accused of war crimes.[^12]",
-        "The fighting is spreading toward Sudan's borders. The RSF has shifted its focus to the Blue Nile region next to Ethiopia, and Sudan's government accuses Ethiopia of letting the RSF launch drones from its territory, which Ethiopia denies.[^12][^13] UN experts say the United Arab Emirates arms the RSF; the UAE denies it.[^12] Egypt, which backs the army, warned on December 8 that events on Sudan's eastern border threaten its security.[^13]",
-        "Why it matters: Sudan is the world's largest humanitarian crisis, with famine and disease in parts of the country.[^12] My read: no active peace talks are reported, and a war that draws in neighbours is harder to end. Watch the Blue Nile front and tension between Egypt and Ethiopia."
-      ],
-      "differences": "Sudan's government accuses Ethiopia and the UAE of backing the RSF; both deny it.[^12][^13]"
-    },
-    {
-      "id": "oil-four-month-low",
-      "heading": "Oil falls to a four-month low as fears of a weak economy outweigh attacks at sea",
-      "date": "2026-12-15",
-      "status": "developing",
-      "summary": "Brent crude fell about 2% to near $83 a barrel on Tuesday, its lowest since early August, as traders bet on weaker demand.[^14] Prices edged up on Wednesday, and attacks on tankers continue.[^15]",
-      "lead": {
-        "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
-        "outlet": "WHBL (Reuters)",
-        "url": "https://whbl.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
-        "date": "2026-12-15"
-      },
-      "alsoReported": [
-        {
-          "title": "Oil rebounds on US inventory draw, shipping tensions",
-          "outlet": "WTVB (Reuters)",
-          "url": "https://wtvbam.com/2026/12/15/oil-prices-edge-higher-on-us-inventory-draw/"
+          "title": "4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
+          "outlet": "Xinhua (Chinese state media)",
+          "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "Oil prices fell on Tuesday to their lowest level in about four months. By midday in New York, Brent crude, the main global benchmark, was down about 2% at near $83 a barrel, and US crude (WTI) was near $76, Reuters reported.[^14][^16] Prices recovered about 1% early on Wednesday in Asia after industry data showed an unexpected fall in US crude stocks.[^15]",
-        "Traders are weighing a weaker economy against supply risks. Tamas Varga of PVM Oil Associates told Reuters there is a sense that global stockpiles will build next year as supply grows faster than use.[^14] China's refineries processed less crude in November than a year earlier, the strong US dollar makes oil dearer for other buyers, and German investor confidence fell to a six-month low.[^14][^16]",
-        "The risks to supply have not gone away. A drone hit a tanker loading near Iraq's Basra port on Tuesday, which Iraq's oil ministry confirmed without saying who launched it.[^15] Britain's maritime security agency, UKMTO, reported an LNG tanker struck by an unidentified projectile in the Strait of Hormuz.[^14][^16] Commerzbank analysts warned that hopes of calmer conditions could prove premature.[^16]",
-        "Why it matters: oil prices feed into what people pay for fuel, flights and many goods. My read: prices are being pulled between a slowing world economy and a war zone at sea, so sharp moves in both directions are likely. Watch weekly US inventory data and any new attacks on shipping."
+        "On Wednesday the navy of Iran's Revolutionary Guards said four oil tankers were on fire in the Strait of Hormuz. It said two exploded while transferring crude from ship to ship in the eastern part of the strait, and two in the western part were hit by naval mines.[^1] The Guards said two of the ships were under US military protection and had used \"unauthorised\" routes, and announced a \"new phase\" of monitoring and controlling traffic, with ship owners and captains responsible for following Iran's rules.[^1]",
+        "Reuters said it could not independently verify the report and noted that Iran has repeatedly announced similar incidents.[^1] No ship names were given. US Central Command has said US forces cleared the strait's main routes of mines earlier this year and that they remain clear.[^1] Chinese state media (Xinhua) carried the Guards' statement, including their word \"violating\" for the tankers.[^3]",
+        "Background: the strait, between Iran and Oman, carries a large share of the world's oil. Iran has in effect blockaded it since shortly after the US and Israel began a war against Iran in February, warning ships not to pass without its clearance.[^1] Some attacks are confirmed: the UK military's shipping office (UKMTO) verified tankers struck by projectiles off Oman on December 11 and 14. But it has admitted that many attacked ships do not report to it, so exact counts are uncertain.[^2]",
+        "Why it matters: every new report of a burning tanker can raise shipping insurance and oil prices, which reach Canadian drivers at the pump. The US is asking shipowners to send more ships through but is not adding protection for them.[^2]",
+        "What next: watch whether independent sources such as UKMTO, ship owners or satellite images confirm Wednesday's fires. My read: until they do, the claim is best treated as part of a pressure campaign as much as a report of fact."
       ],
-      "differences": null
+      "differences": "Iran's Revolutionary Guards say four tankers are burning, two from mines.[^1][^3] US Central Command says no ships have hit mines in the recognised lanes, though it does not deny that ships have been attacked.[^2] Reuters could not verify Iran's account.[^1]"
     },
     {
-      "id": "nvidia-china-chip-pause",
-      "heading": "Nvidia pauses China sales of AI chips that US rules still allow, Reuters reports",
+      "id": "zelenskyy-step-aside-offer",
+      "heading": "Zelenskyy says he would step aside if that ended the war, but won't give up Donbas",
       "date": "2026-12-15",
       "status": "developing",
-      "summary": "Nvidia told Chinese customers it is halting shipments of several export-compliant AI chips, sources told Reuters, a reversal of its push to sell in China.[^17] The reason and length of the pause are unknown.[^17][^18]",
+      "summary": "In a Reuters interview, Ukraine's president said he would leave office and not run again if Russia stopped the war, but would not hand over the rest of the Donbas region.[^4] He said the US has sent no new Patriot interceptors since September.[^4]",
       "lead": {
-        "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-        "outlet": "Yahoo Finance (Reuters)",
-        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
-        "date": "2026-12-15"
+        "title": "Exclusive-Zelenskiy says he is ready to step aside if Russia stops the war",
+        "outlet": "The Star (Reuters)",
+        "url": "https://www.thestar.com.my/news/world/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war",
+        "date": "2026-12-16"
       },
       "alsoReported": [
         {
-          "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
-          "outlet": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
-        }
-      ],
-      "eventId": "ai-race",
-      "article": [
-        "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still allow, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters.[^17] It also cancelled small December shipments of its new RTX Pro 5500. The sources did not say why or for how long, and Nvidia did not immediately comment.[^17]",
-        "Background: since 2022 the US has blocked sales of Nvidia's most advanced chips to China, so the company sold weaker versions designed to fit the rules.[^18] That business grew fast: revenue from customers in China and Hong Kong was $11.05 billion last quarter, up from $2.97 billion a year earlier.[^17] Reuters reported in October that ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards.[^17]",
-        "The pause comes as US lawmakers of both parties question Nvidia about alleged diversion of its chips to China and about CEO Jensen Huang's relationship with a former executive of a Singapore cloud firm that US authorities have investigated.[^17][^18] It also points the other way from Trump's dinner with Xi: China's foreign ministry says Trump told Xi the US is willing to export more chips.[^6]",
-        "Why it matters: AI chips sit at the centre of the US-China technology race. My read: a company pulling back while its president talks of selling more shows that chip trade is now steered by politics as much as by written rules. Watch whether Washington requires licences for these chips and how Chinese buyers respond."
-      ],
-      "differences": null
-    },
-    {
-      "id": "colombia-cuts-ties-cuba-nicaragua",
-      "heading": "Colombia cuts diplomatic ties with Cuba and Nicaragua, citing human rights",
-      "date": "2026-12-14",
-      "status": "confirmed",
-      "summary": "President Abelardo de la Espriella gave Cuban and Nicaraguan diplomats 24 hours to leave, citing human-rights abuses.[^19][^20] Cuba's president says Colombia is following US policy.[^21]",
-      "lead": {
-        "title": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua, Gives Diplomats 24 Hours to Leave",
-        "outlet": "Latin Times",
-        "url": "https://www.latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
-        "date": "2026-12-14"
-      },
-      "alsoReported": [
-        {
-          "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua, orders diplomats to leave",
-          "outlet": "Gulf News",
-          "url": "https://gulfnews.com/world/americas/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave-1.500785086"
+          "title": "Zelenskyy says he is ready to step down if Russia stops the war",
+          "outlet": "The Korea Times (Reuters)",
+          "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war"
         },
         {
-          "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of 'failed nation'",
-          "outlet": "WWBL (Fox News)",
-          "url": "https://www.wwbl.com/2026/12/15/colombia-expels-cuban-nicaraguan-diplomats-on-deadline-as-trump-warns-of-failed-nation/"
+          "title": "Witkoff and Kushner plan to attend Ukraine-Russia POW swap at Belarus-Ukraine border",
+          "outlet": "United24 Media",
+          "url": "https://united24media.com/war-in-ukraine/witkoff-and-kushner-plan-to-attend-ukraine-russia-pow-swap-at-belarus-ukraine-border-25255"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "Volodymyr Zelenskyy told Reuters on Tuesday that he would step down and not seek re-election if that meant Russia would end the war.[^4] His five-year term officially ended in 2024, but martial law bans elections during the war. He said any vote would need a ceasefire of at least 60 to 90 days first.[^4][^5]",
+        "The offer answers a line Vladimir Putin used at the G20 in Miami on Monday, where he said by video that Ukraine needs a \"legitimate\" government before any peace treaty can be signed.[^5] Zelenskyy called Putin's questions about his legitimacy a distraction and said he doubts Putin wants peace.[^4]",
+        "On terms, he said Ukraine will not give up the rest of eastern Donbas, which Russia demands, but is willing to freeze the fighting along the current front line. He said he declined Donald Trump's request to meet Putin in Moscow and would meet him in a neutral country or by video.[^4][^5] He also said the US has sent no new Patriot air-defence interceptors since September, while Russian missile and drone attacks on cities have grown since the summer.[^4]",
+        "The interview came as the war's largest prisoner swap began: 3,404 people in total, with the first 500 each way on Tuesday. US envoys Steve Witkoff and Jared Kushner planned to attend at the Belarus border, where Ukraine's negotiators were due to meet them.[^6][^5]",
+        "Why it matters: my read is that the offer takes away one argument Moscow uses but leaves the real dispute, over land and security guarantees, untouched. Watch whether Russia responds, and whether the Christmas and New Year ceasefires Trump brokered hold and lead to new talks.[^4]"
+      ],
+      "differences": "Putin says Ukraine needs a \"legitimate\" government before signing a treaty.[^5] Zelenskyy says that question is a distraction and offers to step aside, but says Russia's demand for all of Donbas is the real obstacle.[^4] Trump has pressed Kyiv for concessions, saying \"It takes two to tango.\"[^4]"
+    },
+    {
+      "id": "un-secretary-general-deadlock",
+      "heading": "UN Security Council fails for an 11th time to choose the next secretary-general",
+      "date": "2026-12-16",
+      "status": "developing",
+      "summary": "A secret straw poll on Wednesday again produced no candidate free of a veto from the five permanent members.[^7][^8] With António Guterres's term ending December 31, the UN may need a caretaker leader for the first time since 1961.[^7]",
+      "lead": {
+        "title": "Security Council fails to break deadlock over next UN secretary-general",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+        "date": "2026-12-17"
+      },
+      "alsoReported": [
+        {
+          "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
         }
       ],
       "eventId": null,
       "article": [
-        "Colombia's president, Abelardo de la Espriella, said in a televised address on Monday that Colombia is cutting diplomatic ties with Cuba and Nicaragua and giving their diplomats 24 hours to leave after formal notice.[^19][^20] He cited reports by the Inter-American Commission on Human Rights and UN bodies: for Cuba, arbitrary detention and persecution of opponents and journalists; for Nicaragua, political and religious persecution and stripping people of citizenship.[^19] He said the break targets the governments, not their people.[^20]",
-        "Cuban President Miguel Díaz-Canel condemned the move, calling it subordination to the US policy of isolating Cuba, according to Fox News.[^21] Nicaragua had not responded publicly by Tuesday.[^20][^21]",
-        "Background: de la Espriella took office in August and has moved Colombia closer to the Trump administration; Colombia also cut ties with Iran in September.[^20] His predecessor, Gustavo Petro, kept relations with both countries.[^20] Cuba hosted the talks that led to Colombia's 2016 peace deal with the FARC rebels.[^19][^20]",
-        "The break comes as Washington tightens pressure on Cuba, where fuel shortages are severe. At the G20, Trump called Cuba \"a very failed nation.\"[^21] My read: governments in Latin America are increasingly lining up for or against Washington, and Cuba is becoming more isolated. Watch whether other governments in the region follow Colombia."
+        "The UN secretary-general is chosen by the 15-member Security Council, then confirmed by the General Assembly. A candidate needs at least nine \"encourage\" votes and no \"discourage\" vote from any of the five permanent members, the US, China, Russia, the UK and France, each of which holds a veto.[^7][^9]",
+        "In Wednesday's 11th straw poll, according to diplomats speaking anonymously because the vote is secret, Costa Rica's Rebeca Grynspan, the UN trade chief, led with 10 encourage votes but drew 2 discourage votes from permanent members. The UAE's Lana Nusseibeh had 8 and 1; Argentina's Rafael Grossi, head of the UN nuclear agency, had 8 and 3.[^7][^8] Seven candidates remain.[^8]",
+        "Each front-runner faces objections. Criticism of the UAE's reported role in Sudan's civil war is seen as a major obstacle for Nusseibeh; the UAE denies supporting the RSF militia there.[^7][^9] Some US Republican lawmakers had urged a veto against Grynspan.[^9] By custom the post rotates, it is Latin America's turn, and there is pressure to choose a woman.[^8]",
+        "Guterres's term ends December 31. He said that without a deal the Council and General Assembly would probably pick a caretaker, under whom the UN would keep running but launch no new initiatives or quiet diplomacy.[^8] The only previous gap at the top came after Dag Hammarskjöld died in 1961.[^7] One opinion writer argues the UN Charter gives no clear rule for this.[^10]",
+        "What next: the Council's last working day before the holidays is Friday. In January five new elected members join, which could shift support.[^8] My read: a short caretaker period is now more likely than a last-minute deal."
       ],
-      "differences": "Colombia's government says it is acting on human-rights grounds.[^19] Cuba's government says Colombia is following US orders.[^21][^20]"
+      "differences": null
+    },
+    {
+      "id": "haiti-carrefour-offensive",
+      "heading": "UN says at least 297 died in nine days of an anti-gang offensive near Haiti's capital",
+      "date": "2026-12-15",
+      "status": "developing",
+      "summary": "The UN counted at least 297 people killed and 150 hurt from December 2 to 10 in Carrefour, where Haitian police, Salvadoran troops and a private security firm are fighting gangs.[^11][^12] The UN rights chief called for an independent investigation.[^11]",
+      "lead": {
+        "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+        "outlet": "La Nacion (AP)",
+        "url": "https://www.lanacion.com.ar/usa/un-rights-chief-denounces-killings-in-anti-gang-offensive-as-thousands-of-haitians-flee-nid15122026/",
+        "date": "2026-12-15"
+      },
+      "alsoReported": [
+        {
+          "title": "Nearly 300 killed in nine days in Haiti gangs crackdown: UN",
+          "outlet": "CTV News (AFP)",
+          "url": "https://www.ctvnews.ca/world/article/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Carrefour is a suburb just west of Port-au-Prince and a key road corridor that gangs have long controlled.[^11] Since early December, Haitian police, soldiers from El Salvador and Vectus Global, a private security company founded by Erik Prince, have been trying to retake it, reportedly using armed drones and gunfire from helicopters. The UN-backed Gang Suppression Force is not part of this offensive.[^11]",
+        "The UN recorded at least 297 deaths and 150 injuries between December 2 and 10 and says the true toll is likely higher because some areas are hard to reach.[^11][^12] The figures do not say how many were civilians, gang members or security forces. More than 16,000 people have fled Carrefour, by UN estimates.[^11]",
+        "Volker Türk, the UN human rights chief, said the high toll \"raises questions\" about how the operations were carried out and called for a swift, independent investigation, plus safe passage and aid for civilians.[^11] Haitian police, El Salvador's government and Vectus did not reply to AP's requests for comment. At the Security Council, Haiti's UN ambassador praised El Salvador's president, Nayib Bukele, for sending troops.[^11]",
+        "Background: El Salvador sent about 2,500 troops last month after four of its soldiers went missing in an October attack. Neither government has published the agreement under which they operate.[^11] Residents who fled describe gangs demanding money and threats to adults and children, and say food, water and medical care ran out inside the blocked area.[^11]",
+        "Why it matters: retaking ground from gangs is the stated goal of Haiti's government. My read: the open question is whether force used this way protects civilians or adds to their danger, which is what an independent inquiry would test."
+      ],
+      "differences": "The UN says the death toll raises questions about how the offensive was conducted.[^11] Haiti's UN ambassador praised the Salvadoran deployment.[^11] The governments involved had not answered the call for an inquiry when AP reported.[^11]"
+    },
+    {
+      "id": "openai-beal-conjecture-claim",
+      "heading": "OpenAI posts an AI-generated proof of Beal's conjecture, a math problem open since 1993",
+      "date": "2026-12-15",
+      "status": "disputed",
+      "summary": "OpenAI quietly published papers, written by an unreleased model, that claim to prove Beal's conjecture, a famous number-theory problem.[^13][^14] Part of the argument is machine-checked, but outside mathematicians have not yet reviewed it.[^13][^14]",
+      "lead": {
+        "title": "OpenAI releases model-generated proof of Beal's conjecture",
+        "outlet": "Unite.AI",
+        "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+        "date": "2026-12-15"
+      },
+      "alsoReported": [
+        {
+          "title": "OpenAI claims to solve $1 million math problem that stumped humans for 33 years",
+          "outlet": "The News",
+          "url": "https://www.thenews.com.pk/latest/1427780-openai-claims-to-solve-1-million-math-problem-that-stumped-humans-for-33-years"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "On December 14 and 15, OpenAI added four mathematics papers to its public GitHub repository without a blog post or announcement. They were produced by an unnamed, unreleased internal model.[^14][^13] The headline claim is a proof of Beal's conjecture, a problem posed in 1993 that generalises Fermat's Last Theorem.[^14]",
+        "In plain terms, the conjecture says that if two whole-number powers (each with an exponent of 3 or more) add up to a third such power, the three base numbers must share a prime factor. With equal exponents it becomes Fermat's Last Theorem.[^13] A prize of $1 million is attached, but it requires publication in a peer-reviewed journal and acceptance by mathematicians.[^14]",
+        "How strong is the claim? The central theorem is checked in Lean, software that verifies each logical step. But OpenAI's own notes say some steps, including certain inequalities and earlier published results it relies on, are not covered by the check.[^13] The News reports no execution logs or independent reviews yet.[^14] OpenAI itself says not every result is formalised and unformalised parts could contain errors.[^13]",
+        "This follows a September OpenAI claim on the Navier-Stokes equations, a separate $1 million problem, which mathematicians took seriously but which also set off a dispute over credit.[^15]",
+        "Why it matters: if it holds up, AI systems would be producing new results in pure mathematics, not just checking them. My read: the right stance for now is interest without certainty. The test is expert review, which usually takes months."
+      ],
+      "differences": null
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "South China Morning Post",
-      "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+      "outlet": "MarineLink (Reuters)",
+      "title": "Iran announces \"new phase of management\" as four tankers burn in Hormuz",
+      "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
       "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Prime Minister of Canada",
-      "title": "G20 Doral Declaration",
-      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/g20-doral-declaration",
-      "date": "2026-12-15",
+      "outlet": "Seatrade Maritime News",
+      "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
+      "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims",
+      "date": "2026-12-14",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Garowe Online",
-      "title": "G20 Ends With Doral Declaration on Hormuz, Bab al-Mandab Shipping",
-      "url": "https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping",
-      "date": "2026-12-15",
+      "outlet": "Xinhua (Chinese state media)",
+      "title": "4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
+      "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html",
+      "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Open Magazine",
-      "title": "EXPLAINED | India backed the G20's Doral Declaration. Why did Brazil refuse?",
-      "url": "https://openthemagazine.com/world/explained-india-backed-the-g20s-doral-declaration-why-did-brazil-refuse",
+      "outlet": "The Star (Reuters)",
+      "title": "Exclusive-Zelenskiy says he is ready to step aside if Russia stops the war",
+      "url": "https://www.thestar.com.my/news/world/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war",
       "date": "2026-12-16",
-      "singleSource": true
+      "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "National Herald",
-      "title": "G20 backs Trump's Doral Declaration as divisions over Ukraine and AI persist",
-      "url": "https://www.nationalheraldindia.com/international/g20-backs-donald-trumps-doral-declaration-as-divisions-over-ukraine-and-ai-persist",
+      "outlet": "The Korea Times (Reuters)",
+      "title": "Zelenskyy says he is ready to step down if Russia stops the war",
+      "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war",
       "date": "2026-12-16",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "The Korea Times",
-      "title": "Trump, Xi discuss Korean Peninsula at G20 dinner",
-      "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner",
-      "date": "2026-12-16",
-      "singleSource": true
+      "outlet": "United24 Media",
+      "title": "Witkoff and Kushner plan to attend Ukraine-Russia POW swap at Belarus-Ukraine border",
+      "url": "https://united24media.com/war-in-ukraine/witkoff-and-kushner-plan-to-attend-ukraine-russia-pow-swap-at-belarus-ukraine-border-25255",
+      "date": "2026-12-15",
+      "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "JKN News",
-      "title": "Trump and Xi conclude dinner summit in Miami",
-      "url": "https://news.jkn.co.kr/editions/english/post/1170133",
-      "date": "2026-12-16",
+      "outlet": "Al Jazeera",
+      "title": "Security Council fails to break deadlock over next UN secretary-general",
+      "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 8,
+      "outlet": "Euronews",
+      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+      "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+      "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "ABC11 (The Associated Press)",
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
-      "url": "https://abc11.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/",
-      "date": "2026-12-15",
+      "outlet": "KTAR (AP)",
+      "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
+      "url": "https://ktar.com/national-news/un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears",
+      "date": "2026-12-03",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Kyiv Post",
-      "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
-      "url": "https://www.kyivpost.com/post/93060",
-      "date": "2026-12-15",
-      "singleSource": false
+      "outlet": "Al Jazeera",
+      "title": "What happens if the UN is left without a leader?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader",
+      "date": "2026-12-10",
+      "singleSource": true
     },
     {
       "id": 11,
-      "outlet": "Al Jazeera",
-      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
-      "date": "2026-12-16",
+      "outlet": "La Nacion (AP)",
+      "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+      "url": "https://www.lanacion.com.ar/usa/un-rights-chief-denounces-killings-in-anti-gang-offensive-as-thousands-of-haitians-flee-nid15122026/",
+      "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "KRMG (The Associated Press)",
-      "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
-      "url": "https://krmg.com/2026/12/15/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say/",
+      "outlet": "CTV News (AFP)",
+      "title": "Nearly 300 killed in nine days in Haiti gangs crackdown: UN",
+      "url": "https://www.ctvnews.ca/world/article/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/",
       "date": "2026-12-15",
-      "singleSource": true
+      "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "Al Jazeera",
-      "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+      "outlet": "Unite.AI",
+      "title": "OpenAI releases model-generated proof of Beal's conjecture",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
       "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 14,
-      "outlet": "WHBL (Reuters)",
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
-      "url": "https://whbl.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/",
+      "outlet": "The News",
+      "title": "OpenAI claims to solve $1 million math problem that stumped humans for 33 years",
+      "url": "https://www.thenews.com.pk/latest/1427780-openai-claims-to-solve-1-million-math-problem-that-stumped-humans-for-33-years",
       "date": "2026-12-15",
       "singleSource": false
     },
     {
       "id": 15,
-      "outlet": "WTVB (Reuters)",
-      "title": "Oil rebounds on US inventory draw, shipping tensions",
-      "url": "https://wtvbam.com/2026/12/15/oil-prices-edge-higher-on-us-inventory-draw/",
-      "date": "2026-12-16",
-      "singleSource": false
-    },
-    {
-      "id": 16,
-      "outlet": "Business Recorder (Reuters)",
-      "title": "Oil prices fall to four-month low as demand worries outweigh threats",
-      "url": "https://www.brecorder.com/news/40453688/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-threats",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 17,
-      "outlet": "Yahoo Finance (Reuters)",
-      "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 18,
-      "outlet": "Tom's Hardware",
-      "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 19,
-      "outlet": "Latin Times",
-      "title": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua, Gives Diplomats 24 Hours to Leave",
-      "url": "https://www.latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
-      "date": "2026-12-14",
-      "singleSource": false
-    },
-    {
-      "id": 20,
-      "outlet": "Gulf News",
-      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua, orders diplomats to leave",
-      "url": "https://gulfnews.com/world/americas/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave-1.500785086",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 21,
-      "outlet": "WWBL (Fox News)",
-      "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of 'failed nation'",
-      "url": "https://www.wwbl.com/2026/12/15/colombia-expels-cuban-nicaraguan-diplomats-on-deadline-as-trump-warns-of-failed-nation/",
-      "date": "2026-12-15",
-      "singleSource": false
+      "outlet": "Scientific American",
+      "title": "OpenAI claims blockbuster math breakthrough amid swirl of controversy",
+      "url": "https://scientificamerican.com/article/openai-claims-blockbuster-math-breakthrough-amid-swirl-of-controversy",
+      "date": "2026-09-08",
+      "singleSource": true
     }
   ]
 }
