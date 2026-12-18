@@ -1,296 +1,203 @@
 {
-  "date": "2026-12-17",
-  "summary": "Iran claims four tankers burning in Hormuz, Zelenskyy offers to step aside, the UN fails again to pick a leader, a deadly Haiti offensive and an AI math claim.",
+  "date": "2026-12-18",
+  "summary": "Israeli fire kills four UN peacekeepers in Syria, the EU fines TikTok over addictive design, the Philippines removes its vice-president, and trade and climate money move.",
   "question": {
-    "type": "how-do-we-know",
-    "text": "Iran says four tankers are burning, the UN counts 297 dead in Haiti, OpenAI says its AI proved a famous conjecture. Pick one claim. What would you need to see before you believed it, and who is in a position to check it?"
+    "type": "second-order",
+    "text": "If TikTok really has to drop infinite scroll and limit night use for Europeans, what might change for users elsewhere, including Canada, and what new ways might apps find to hold attention instead?"
   },
   "read": {
-    "title": "What happens if the UN is left without a leader?",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader",
+    "title": "Addictive design on online platforms",
+    "outlet": "European Parliamentary Research Service",
+    "url": "https://epthinktank.eu/2026/05/06/addictive-design-on-online-platforms/",
     "kind": "analysis",
     "minutes": 7,
-    "summary": "An opinion piece on what the UN Charter does and does not say about a gap at the top, and who might gain from one. Read it as one writer's argument, alongside today's news of the 11th failed vote."
+    "summary": "A short, neutral briefing for EU lawmakers on what 'addictive design' means, what the research on teens shows and does not show, and how the law used against TikTok this week works."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "hormuz-four-tankers-claim",
-      "heading": "Iran says four tankers are burning in Hormuz and declares a 'new phase' of control",
+      "id": "israeli-shell-kills-un-peacekeepers-syria",
+      "heading": "Israeli artillery shell kills four Nepalese UN peacekeepers in southern Syria",
       "date": "2026-12-16",
-      "status": "disputed",
-      "summary": "Iran's Revolutionary Guards say four oil tankers caught fire in the Strait of Hormuz on Wednesday, two of them after hitting mines, and announced tighter control of shipping.[^1] Reuters could not verify the claim, and the US military says the main shipping lanes are clear of mines.[^1][^2]",
+      "status": "confirmed",
+      "summary": "An Israeli shell hit a UN observer post near Mount Hermon on Wednesday, killing four peacekeepers from Nepal and wounding several others.[^1][^2] Israel says the shell went off course by accident and has opened an investigation; Syria and Nepal condemned the strike.[^1][^2]",
       "lead": {
-        "title": "Iran announces \"new phase of management\" as four tankers burn in Hormuz",
-        "outlet": "MarineLink (Reuters)",
-        "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
-        "date": "2026-12-16"
-      },
-      "alsoReported": [
-        {
-          "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
-          "outlet": "Seatrade Maritime News",
-          "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
-        },
-        {
-          "title": "4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
-          "outlet": "Xinhua (Chinese state media)",
-          "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Wednesday the navy of Iran's Revolutionary Guards said four oil tankers were on fire in the Strait of Hormuz. It said two exploded while transferring crude from ship to ship in the eastern part of the strait, and two in the western part were hit by naval mines.[^1] The Guards said two of the ships were under US military protection and had used \"unauthorised\" routes, and announced a \"new phase\" of monitoring and controlling traffic, with ship owners and captains responsible for following Iran's rules.[^1]",
-        "Reuters said it could not independently verify the report and noted that Iran has repeatedly announced similar incidents.[^1] No ship names were given. US Central Command has said US forces cleared the strait's main routes of mines earlier this year and that they remain clear.[^1] Chinese state media (Xinhua) carried the Guards' statement, including their word \"violating\" for the tankers.[^3]",
-        "Background: the strait, between Iran and Oman, carries a large share of the world's oil. Iran has in effect blockaded it since shortly after the US and Israel began a war against Iran in February, warning ships not to pass without its clearance.[^1] Some attacks are confirmed: the UK military's shipping office (UKMTO) verified tankers struck by projectiles off Oman on December 11 and 14. But it has admitted that many attacked ships do not report to it, so exact counts are uncertain.[^2]",
-        "Why it matters: every new report of a burning tanker can raise shipping insurance and oil prices, which reach Canadian drivers at the pump. The US is asking shipowners to send more ships through but is not adding protection for them.[^2]",
-        "What next: watch whether independent sources such as UKMTO, ship owners or satellite images confirm Wednesday's fires. My read: until they do, the claim is best treated as part of a pressure campaign as much as a report of fact."
-      ],
-      "differences": "Iran's Revolutionary Guards say four tankers are burning, two from mines.[^1][^3] US Central Command says no ships have hit mines in the recognised lanes, though it does not deny that ships have been attacked.[^2] Reuters could not verify Iran's account.[^1]"
-    },
-    {
-      "id": "zelenskyy-step-aside-offer",
-      "heading": "Zelenskyy says he would step aside if that ended the war, but won't give up Donbas",
-      "date": "2026-12-15",
-      "status": "developing",
-      "summary": "In a Reuters interview, Ukraine's president said he would leave office and not run again if Russia stopped the war, but would not hand over the rest of the Donbas region.[^4] He said the US has sent no new Patriot interceptors since September.[^4]",
-      "lead": {
-        "title": "Exclusive-Zelenskiy says he is ready to step aside if Russia stops the war",
-        "outlet": "The Star (Reuters)",
-        "url": "https://www.thestar.com.my/news/world/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war",
-        "date": "2026-12-16"
-      },
-      "alsoReported": [
-        {
-          "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-          "outlet": "The Korea Times (Reuters)",
-          "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war"
-        },
-        {
-          "title": "Witkoff and Kushner plan to attend Ukraine-Russia POW swap at Belarus-Ukraine border",
-          "outlet": "United24 Media",
-          "url": "https://united24media.com/war-in-ukraine/witkoff-and-kushner-plan-to-attend-ukraine-russia-pow-swap-at-belarus-ukraine-border-25255"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "Volodymyr Zelenskyy told Reuters on Tuesday that he would step down and not seek re-election if that meant Russia would end the war.[^4] His five-year term officially ended in 2024, but martial law bans elections during the war. He said any vote would need a ceasefire of at least 60 to 90 days first.[^4][^5]",
-        "The offer answers a line Vladimir Putin used at the G20 in Miami on Monday, where he said by video that Ukraine needs a \"legitimate\" government before any peace treaty can be signed.[^5] Zelenskyy called Putin's questions about his legitimacy a distraction and said he doubts Putin wants peace.[^4]",
-        "On terms, he said Ukraine will not give up the rest of eastern Donbas, which Russia demands, but is willing to freeze the fighting along the current front line. He said he declined Donald Trump's request to meet Putin in Moscow and would meet him in a neutral country or by video.[^4][^5] He also said the US has sent no new Patriot air-defence interceptors since September, while Russian missile and drone attacks on cities have grown since the summer.[^4]",
-        "The interview came as the war's largest prisoner swap began: 3,404 people in total, with the first 500 each way on Tuesday. US envoys Steve Witkoff and Jared Kushner planned to attend at the Belarus border, where Ukraine's negotiators were due to meet them.[^6][^5]",
-        "Why it matters: my read is that the offer takes away one argument Moscow uses but leaves the real dispute, over land and security guarantees, untouched. Watch whether Russia responds, and whether the Christmas and New Year ceasefires Trump brokered hold and lead to new talks.[^4]"
-      ],
-      "differences": "Putin says Ukraine needs a \"legitimate\" government before signing a treaty.[^5] Zelenskyy says that question is a distraction and offers to step aside, but says Russia's demand for all of Donbas is the real obstacle.[^4] Trump has pressed Kyiv for concessions, saying \"It takes two to tango.\"[^4]"
-    },
-    {
-      "id": "un-secretary-general-deadlock",
-      "heading": "UN Security Council fails for an 11th time to choose the next secretary-general",
-      "date": "2026-12-16",
-      "status": "developing",
-      "summary": "A secret straw poll on Wednesday again produced no candidate free of a veto from the five permanent members.[^7][^8] With António Guterres's term ending December 31, the UN may need a caretaker leader for the first time since 1961.[^7]",
-      "lead": {
-        "title": "Security Council fails to break deadlock over next UN secretary-general",
+        "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+        "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+        "date": "2026-12-16"
+      },
+      "alsoReported": [
+        {
+          "title": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers",
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Wednesday an Israeli artillery shell struck a post of UNDOF, the UN force that has watched the Israel-Syria ceasefire line since 1974, in the Mount Hermon area of southern Syria. Four Nepalese peacekeepers died, two of them after being evacuated.[^1][^2] The UN chief, António Guterres, said 12 were injured; the Israeli military gave a lower early figure.[^1][^2]",
+        "Israel's military says a reserve battery about 10 km away fired the shell during routine operations. It was meant to fly over the UN post and land in open ground, but it came down about 1.3 km off target, for reasons not yet given.[^2] Prime Minister Gadi Eisenkot ordered a full inquiry and expressed deep regret, and Israel's northern commander paused all artillery and mortar fire on the Syrian and Lebanese fronts.[^1][^2]",
+        "Background: after Bashar al-Assad's government fell in December 2024, Israeli forces moved into the UN buffer zone and beyond, saying they needed to secure the border. Al Jazeera reports Israel has set up 11 bases there.[^1] The Times of Israel notes the army regularly fires shells into the zone to show presence, which has sometimes harmed civilians.[^2]",
+        "Reactions: Nepal's government called it a \"heinous attack\" and said there must be no impunity. Syria called it a \"blatant attack\" and asked Israel to return to the 1974 line.[^1] Guterres expressed \"profound sorrow\".[^1]",
+        "Why it matters: peacekeepers are supposed to be protected by all sides, and Nepal is one of the largest contributors of UN troops. My read: the inquiry's findings, and whether Israel changes how it fires near UN posts, will shape trust in the force and in Israel's presence in Syria."
+      ],
+      "differences": "Israel's military and government say the shell hit the post by accident and express regret.[^2] Syria's foreign ministry calls it a blatant attack and part of a wider Israeli escalation.[^1] Nepal demands accountability and an investigation.[^1]"
+    },
+    {
+      "id": "eu-fines-tiktok-addictive-design",
+      "heading": "EU fines TikTok €1.91 billion over 'addictive' design such as infinite scroll",
+      "date": "2026-12-17",
+      "status": "disputed",
+      "summary": "The European Commission says TikTok broke the Digital Services Act by ignoring the harm its design can do to young users, and fined it €1.91 billion.[^5][^6] TikTok says it strongly disagrees and will appeal.[^5]",
+      "lead": {
+        "title": "TikTok faces $2 billion fine from EU over 'addictive' design features",
+        "outlet": "ABC News",
+        "url": "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546",
         "date": "2026-12-17"
       },
       "alsoReported": [
         {
-          "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "outlet": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
         }
       ],
       "eventId": null,
       "article": [
-        "The UN secretary-general is chosen by the 15-member Security Council, then confirmed by the General Assembly. A candidate needs at least nine \"encourage\" votes and no \"discourage\" vote from any of the five permanent members, the US, China, Russia, the UK and France, each of which holds a veto.[^7][^9]",
-        "In Wednesday's 11th straw poll, according to diplomats speaking anonymously because the vote is secret, Costa Rica's Rebeca Grynspan, the UN trade chief, led with 10 encourage votes but drew 2 discourage votes from permanent members. The UAE's Lana Nusseibeh had 8 and 1; Argentina's Rafael Grossi, head of the UN nuclear agency, had 8 and 3.[^7][^8] Seven candidates remain.[^8]",
-        "Each front-runner faces objections. Criticism of the UAE's reported role in Sudan's civil war is seen as a major obstacle for Nusseibeh; the UAE denies supporting the RSF militia there.[^7][^9] Some US Republican lawmakers had urged a veto against Grynspan.[^9] By custom the post rotates, it is Latin America's turn, and there is pressure to choose a woman.[^8]",
-        "Guterres's term ends December 31. He said that without a deal the Council and General Assembly would probably pick a caretaker, under whom the UN would keep running but launch no new initiatives or quiet diplomacy.[^8] The only previous gap at the top came after Dag Hammarskjöld died in 1961.[^7] One opinion writer argues the UN Charter gives no clear rule for this.[^10]",
-        "What next: the Council's last working day before the holidays is Friday. In January five new elected members join, which could shift support.[^8] My read: a short caretaker period is now more likely than a last-minute deal."
+        "On Thursday the European Commission, the EU's executive, fined TikTok €1.91 billion (about US$2 billion) under the Digital Services Act (DSA), a 2022 law that sets duties for very large online platforms.[^6][^5] It found TikTok had neglected the effects of its design on users' physical and mental well-being, especially minors and vulnerable adults.[^6]",
+        "The features named are infinite scroll, autoplay, short videos and highly personalised feeds, which the Commission says push compulsive use and make it hard to stop.[^6] It says TikTok's own safeguards, such as screen-time limits, did not work. TikTok must send a plan to fix this by the end of May 2027, including turning off features like infinite scroll, real screen-time breaks and keeping minors off the app at night.[^7] The Commission says 15% of minors spend more than four hours a day on it.[^7]",
+        "TikTok said it \"strongly disagree[s]\" and will appeal to the EU courts, calling the decision political rather than based on evidence.[^5] It argues that time spent on an app is not the same as harm.[^7]",
+        "Background: this is the first DSA case about how an app is built, not about illegal posts or privacy. The law does not define \"addictive design\", which is one reason the appeal matters.[^8] A similar case against Meta's Instagram and Facebook is under way.[^7]",
+        "Why it matters: rules set in a market as large as the EU often spread, because companies may find one design simpler than several. My read: whether the courts back the Commission will decide if regulators can treat a feed's design itself as a safety risk."
+      ],
+      "differences": "The Commission says TikTok's design drives compulsive use and that its safeguards failed.[^6] TikTok says the decision is political, that it offered fixes that were ignored, and that time spent is not proof of harm.[^5][^7]"
+    },
+    {
+      "id": "philippines-sara-duterte-convicted",
+      "heading": "Philippine Senate convicts Vice-President Sara Duterte and bars her from office",
+      "date": "2026-12-17",
+      "status": "disputed",
+      "summary": "Senators voted 15 to 4 to convict Sara Duterte on a charge of unexplained wealth, removing her and barring her from public office for life, which would block a 2028 presidential run.[^9][^10] Her lawyers say the vote fell short of what the Constitution requires.[^10]",
+      "lead": {
+        "title": "Sara Duterte convicted, barred from office in historic impeachment vote",
+        "outlet": "The Philippine Star",
+        "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+        "date": "2026-12-17"
+      },
+      "alsoReported": [
+        {
+          "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms",
+          "outlet": "Latin Times",
+          "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Impeachment in the Philippines works like a trial: the House of Representatives brings charges and the Senate acts as the court. On Thursday 15 senator-judges voted to convict Vice-President Sara Duterte on the remaining charge, that she had wealth she could not explain and errors in her official asset declarations; 4 voted to acquit and 1 called for a mistrial.[^9][^10]",
+        "The penalty is removal from office and a lifetime ban from public office.[^9] She is the daughter of former president Rodrigo Duterte and had been seen as a leading contender for the 2028 presidential election.[^10] It is only the second impeachment trial in the country's history to reach a verdict, after a chief justice was removed in 2012.[^9]",
+        "The vote is being challenged. Four senators did not take part, so the Senate counted 20 eligible judges and needed 14 votes. Duterte's lawyers argue the Constitution requires two-thirds of all 24 senators, which would be 16.[^10] The Supreme Court rejected that argument 9 to 5 on December 9, but the defence says it is weighing further steps.[^10]",
+        "Duterte, who did not attend, denies having hidden wealth and calls the case political persecution.[^10] She may also face a separate criminal case over alleged threats against President Ferdinand Marcos Jr. Marcos must now nominate a member of Congress as vice-president, to be approved by both chambers.[^9]",
+        "My read: the verdict reshapes the 2028 race, but the legal fight over the vote count, and how her supporters respond, will decide how settled it is."
+      ],
+      "differences": "Supporters of the conviction say the evidence on her assets justified removal and the Supreme Court has upheld the 14-vote rule.[^9][^10] Duterte calls the case political persecution, and her lawyers say 16 votes were needed.[^10]"
+    },
+    {
+      "id": "eu-india-trade-deal-signed",
+      "heading": "EU and India sign a free trade deal after nearly 20 years of talks",
+      "date": "2026-12-16",
+      "status": "confirmed",
+      "summary": "Indian Prime Minister Narendra Modi and EU leaders signed a deal in Brussels that cuts tariffs on almost all goods traded between them.[^3] Both sides are seeking partners beyond the US after Donald Trump's tariffs.[^3][^4]",
+      "lead": {
+        "title": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US",
+        "outlet": "WSB-TV (AP)",
+        "url": "https://www.wsbtv.com/news/business/india-eu-sign-mother/LSV3YFS5JA5HTAKYYVHAIC5RPU/?outputType=amp",
+        "date": "2026-12-16"
+      },
+      "alsoReported": [
+        {
+          "title": "EU and India Sign Trade Agreement in Shift Away From Trump",
+          "outlet": "Bloomberg Government",
+          "url": "https://news.bgov.com/international-trade/eu-and-india-sign-trade-agreement-in-shift-away-from-trump"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "On Wednesday India and the European Union signed the free trade agreement they had agreed in principle in January, ending talks that began nearly two decades ago.[^3][^4] Modi called it the start of \"a new golden chapter\".[^3]",
+        "The deal removes tariffs, which are taxes on imports, on almost all goods between India and the EU's 27 countries, including textiles and medicines, and lowers India's high duties on European cars and wine.[^3] The EU expects its exporters to save about US$4.3 billion a year and its exports to India to rise 54% by 2037. Together the two economies make up almost a quarter of world output.[^3]",
+        "It is not in force yet: the European Parliament must approve it, which lawmakers expect in the first half of 2027.[^3]",
+        "Background: both sides have been hit by US tariffs and want more partners.[^4] Last month the US announced new tariffs on the EU, India, China and others, accusing them of overproducing factory goods.[^3] Modi came to Brussels after signing an interim deal with the US at the G20 and concluding talks with Canada.[^3][^4]",
+        "Why it matters: my read is that large economies are building trade links that do not run through Washington, which could slowly change where goods are made. AP's report does not describe opposition; deals like this often face resistance from farmers and some industries during ratification, so watch the European Parliament vote."
       ],
       "differences": null
     },
     {
-      "id": "haiti-carrefour-offensive",
-      "heading": "UN says at least 297 died in nine days of an anti-gang offensive near Haiti's capital",
-      "date": "2026-12-15",
-      "status": "developing",
-      "summary": "The UN counted at least 297 people killed and 150 hurt from December 2 to 10 in Carrefour, where Haitian police, Salvadoran troops and a private security firm are fighting gangs.[^11][^12] The UN rights chief called for an independent investigation.[^11]",
+      "id": "loss-and-damage-fund-first-payouts",
+      "heading": "UN 'loss and damage' climate fund makes its first payments: $84 million to five countries",
+      "date": "2026-12-17",
+      "status": "confirmed",
+      "summary": "A fund set up to help poorer countries recover from climate disasters approved $83.6 million for Jamaica, Somalia, Ivory Coast, Vanuatu and Armenia.[^11][^12] Campaigners say requests total about $2.9 billion, so this covers under 3% of demand.[^11]",
       "lead": {
-        "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-        "outlet": "La Nacion (AP)",
-        "url": "https://www.lanacion.com.ar/usa/un-rights-chief-denounces-killings-in-anti-gang-offensive-as-thousands-of-haitians-flee-nid15122026/",
-        "date": "2026-12-15"
+        "title": "New climate fund approves first tranche of $84m for five countries",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
+        "date": "2026-12-17"
       },
       "alsoReported": [
         {
-          "title": "Nearly 300 killed in nine days in Haiti gangs crackdown: UN",
-          "outlet": "CTV News (AFP)",
-          "url": "https://www.ctvnews.ca/world/article/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/"
+          "title": "Climate loss and damage fund approves 'historic' first payments",
+          "outlet": "The Korea Times (AFP)",
+          "url": "https://www.koreatimes.co.kr/world/20261217/climate-loss-and-damage-fund-approves-historic-first-payments"
         }
       ],
       "eventId": null,
       "article": [
-        "Carrefour is a suburb just west of Port-au-Prince and a key road corridor that gangs have long controlled.[^11] Since early December, Haitian police, soldiers from El Salvador and Vectus Global, a private security company founded by Erik Prince, have been trying to retake it, reportedly using armed drones and gunfire from helicopters. The UN-backed Gang Suppression Force is not part of this offensive.[^11]",
-        "The UN recorded at least 297 deaths and 150 injuries between December 2 and 10 and says the true toll is likely higher because some areas are hard to reach.[^11][^12] The figures do not say how many were civilians, gang members or security forces. More than 16,000 people have fled Carrefour, by UN estimates.[^11]",
-        "Volker Türk, the UN human rights chief, said the high toll \"raises questions\" about how the operations were carried out and called for a swift, independent investigation, plus safe passage and aid for civilians.[^11] Haitian police, El Salvador's government and Vectus did not reply to AP's requests for comment. At the Security Council, Haiti's UN ambassador praised El Salvador's president, Nayib Bukele, for sending troops.[^11]",
-        "Background: El Salvador sent about 2,500 troops last month after four of its soldiers went missing in an October attack. Neither government has published the agreement under which they operate.[^11] Residents who fled describe gangs demanding money and threats to adults and children, and say food, water and medical care ran out inside the blocked area.[^11]",
-        "Why it matters: retaking ground from gangs is the stated goal of Haiti's government. My read: the open question is whether force used this way protects civilians or adds to their danger, which is what an independent inquiry would test."
+        "\"Loss and damage\" means harm from climate change that cannot be prevented or adapted to, such as homes destroyed by stronger storms or land lost to rising seas. Countries agreed to create a fund for it at the 2022 UN climate summit in Egypt, after decades of resistance from rich, high-emitting nations.[^11]",
+        "On Thursday the fund's board, meeting in Manila, approved its first grants: $20 million for Jamaica to recover from Hurricane Melissa, $20 million for Somalia, $19 million for Ivory Coast, $18.2 million for Vanuatu and $6.4 million for Armenia after 2024 floods.[^11][^13] The money is for rebuilding infrastructure, restoring livelihoods and resettling displaced people.[^12] About $20 million has also been set aside for Nepal after deadly glacier floods in August.[^11]",
+        "The fund called it a \"historic operational milestone\".[^12] Critics say it is far too small: rich countries pledged about $820 million but the fund had received about $486 million by July, by UN figures.[^11] An ActionAid USA official called the payout a \"drop in the rising ocean\".[^11] The co-chair cautioned that it is \"not an emergency response fund\" and \"not humanitarian aid\".[^12]",
+        "Why it matters: this is the first time money has actually flowed from a fund built on the idea that countries which did least to cause warming should get help with its costs. My read: the size of future pledges will show whether that idea becomes a real system or stays mostly symbolic. The next round of approvals is due in March 2027.[^13]"
       ],
-      "differences": "The UN says the death toll raises questions about how the offensive was conducted.[^11] Haiti's UN ambassador praised the Salvadoran deployment.[^11] The governments involved had not answered the call for an inquiry when AP reported.[^11]"
+      "differences": null
     },
     {
-      "id": "openai-beal-conjecture-claim",
-      "heading": "OpenAI posts an AI-generated proof of Beal's conjecture, a math problem open since 1993",
-      "date": "2026-12-15",
-      "status": "disputed",
-      "summary": "OpenAI quietly published papers, written by an unreleased model, that claim to prove Beal's conjecture, a famous number-theory problem.[^13][^14] Part of the argument is machine-checked, but outside mathematicians have not yet reviewed it.[^13][^14]",
+      "id": "eu-ukraine-moldova-final-clusters",
+      "heading": "EU leaders back opening the last stages of Ukraine's and Moldova's membership talks",
+      "date": "2026-12-16",
+      "status": "developing",
+      "summary": "At a summit on Wednesday, EU leaders called for opening the remaining negotiating chapters, on farming and the environment, for Ukraine and Moldova by year's end.[^14] Hungary now agrees, but Slovakia still objects to the farm chapter.[^14]",
       "lead": {
-        "title": "OpenAI releases model-generated proof of Beal's conjecture",
-        "outlet": "Unite.AI",
-        "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
-        "date": "2026-12-15"
+        "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+        "date": "2026-12-17"
       },
-      "alsoReported": [
-        {
-          "title": "OpenAI claims to solve $1 million math problem that stumped humans for 33 years",
-          "outlet": "The News",
-          "url": "https://www.thenews.com.pk/latest/1427780-openai-claims-to-solve-1-million-math-problem-that-stumped-humans-for-33-years"
-        }
-      ],
-      "eventId": "ai-race",
+      "alsoReported": [],
+      "eventId": "ukraine-war",
       "article": [
-        "On December 14 and 15, OpenAI added four mathematics papers to its public GitHub repository without a blog post or announcement. They were produced by an unnamed, unreleased internal model.[^14][^13] The headline claim is a proof of Beal's conjecture, a problem posed in 1993 that generalises Fermat's Last Theorem.[^14]",
-        "In plain terms, the conjecture says that if two whole-number powers (each with an exponent of 3 or more) add up to a third such power, the three base numbers must share a prime factor. With equal exponents it becomes Fermat's Last Theorem.[^13] A prize of $1 million is attached, but it requires publication in a peer-reviewed journal and acceptance by mathematicians.[^14]",
-        "How strong is the claim? The central theorem is checked in Lean, software that verifies each logical step. But OpenAI's own notes say some steps, including certain inequalities and earlier published results it relies on, are not covered by the check.[^13] The News reports no execution logs or independent reviews yet.[^14] OpenAI itself says not every result is formalised and unformalised parts could contain errors.[^13]",
-        "This follows a September OpenAI claim on the Navier-Stokes equations, a separate $1 million problem, which mathematicians took seriously but which also set off a dispute over credit.[^15]",
-        "Why it matters: if it holds up, AI systems would be producing new results in pure mathematics, not just checking them. My read: the right stance for now is interest without certainty. The test is expert review, which usually takes months."
+        "Joining the EU means adopting its laws area by area, grouped into \"clusters\" that are negotiated one at a time. On Wednesday evening EU leaders agreed conclusions calling for the last two clusters, covering agriculture and the green agenda, to open for Ukraine and Moldova by the end of the year.[^14]",
+        "For years Hungary blocked this under Viktor Orbán. After Péter Magyar defeated him in April, Hungary let clusters open in June, July and October, and Magyar backed this week's conclusions after Ukraine passed a law on the rights of its ethnic Hungarian minority.[^14]",
+        "Farming is the hard part: Ukraine is a huge grain producer, and several countries worried about cheap imports. Most dropped their objections after the plan was changed to add transition periods, safeguards against import surges and a list of sensitive products. Slovakia has not, saying Ukraine must follow \"the same rules\" as everyone else.[^14] Formal approval is expected by written procedure, with a meeting to open the talks tentatively set for early next week.[^14]",
+        "Meanwhile, the second stage of the largest prisoner exchange of the war returned 502 people to each side on Tuesday, bringing the total to 1,002 Ukrainians in two days.[^15]",
+        "Why it matters: opening every chapter is not membership, which still needs years of reforms and every member's approval. My read: it is a signal to Moscow and to Ukrainians that Europe plans for Ukraine's future in the EU whatever happens in peace talks."
       ],
       "differences": null
     }
   ],
   "sources": [
-    {
-      "id": 1,
-      "outlet": "MarineLink (Reuters)",
-      "title": "Iran announces \"new phase of management\" as four tankers burn in Hormuz",
-      "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
-      "date": "2026-12-16",
-      "singleSource": false
-    },
-    {
-      "id": 2,
-      "outlet": "Seatrade Maritime News",
-      "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
-      "url": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims",
-      "date": "2026-12-14",
-      "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "Xinhua (Chinese state media)",
-      "title": "4 \"violating\" oil tankers explode in Hormuz Strait, says Iran's IRGC",
-      "url": "https://english.news.cn/20261217/841dfc824d074ec18683323c7d2be3cb/c.html",
-      "date": "2026-12-17",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "The Star (Reuters)",
-      "title": "Exclusive-Zelenskiy says he is ready to step aside if Russia stops the war",
-      "url": "https://www.thestar.com.my/news/world/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war",
-      "date": "2026-12-16",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "The Korea Times (Reuters)",
-      "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-      "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war",
-      "date": "2026-12-16",
-      "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "United24 Media",
-      "title": "Witkoff and Kushner plan to attend Ukraine-Russia POW swap at Belarus-Ukraine border",
-      "url": "https://united24media.com/war-in-ukraine/witkoff-and-kushner-plan-to-attend-ukraine-russia-pow-swap-at-belarus-ukraine-border-25255",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 7,
-      "outlet": "Al Jazeera",
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
-      "date": "2026-12-17",
-      "singleSource": false
-    },
-    {
-      "id": 8,
-      "outlet": "Euronews",
-      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
-      "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
-      "date": "2026-12-17",
-      "singleSource": false
-    },
-    {
-      "id": 9,
-      "outlet": "KTAR (AP)",
-      "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
-      "url": "https://ktar.com/national-news/un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears",
-      "date": "2026-12-03",
-      "singleSource": false
-    },
-    {
-      "id": 10,
-      "outlet": "Al Jazeera",
-      "title": "What happens if the UN is left without a leader?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader",
-      "date": "2026-12-10",
-      "singleSource": true
-    },
-    {
-      "id": 11,
-      "outlet": "La Nacion (AP)",
-      "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-      "url": "https://www.lanacion.com.ar/usa/un-rights-chief-denounces-killings-in-anti-gang-offensive-as-thousands-of-haitians-flee-nid15122026/",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 12,
-      "outlet": "CTV News (AFP)",
-      "title": "Nearly 300 killed in nine days in Haiti gangs crackdown: UN",
-      "url": "https://www.ctvnews.ca/world/article/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 13,
-      "outlet": "Unite.AI",
-      "title": "OpenAI releases model-generated proof of Beal's conjecture",
-      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "The News",
-      "title": "OpenAI claims to solve $1 million math problem that stumped humans for 33 years",
-      "url": "https://www.thenews.com.pk/latest/1427780-openai-claims-to-solve-1-million-math-problem-that-stumped-humans-for-33-years",
-      "date": "2026-12-15",
-      "singleSource": false
-    },
-    {
-      "id": 15,
-      "outlet": "Scientific American",
-      "title": "OpenAI claims blockbuster math breakthrough amid swirl of controversy",
-      "url": "https://scientificamerican.com/article/openai-claims-blockbuster-math-breakthrough-amid-swirl-of-controversy",
-      "date": "2026-09-08",
-      "singleSource": true
-    }
+    {"id": 1, "outlet": "Al Jazeera", "title": "Israeli fire kills at least four UN peacekeepers in southern Syria", "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria", "date": "2026-12-16", "singleSource": false},
+    {"id": 2, "outlet": "The Times of Israel", "title": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers", "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/", "date": "2026-12-16", "singleSource": false},
+    {"id": 3, "outlet": "WSB-TV (AP)", "title": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US", "url": "https://www.wsbtv.com/news/business/india-eu-sign-mother/LSV3YFS5JA5HTAKYYVHAIC5RPU/?outputType=amp", "date": "2026-12-16", "singleSource": false},
+    {"id": 4, "outlet": "Bloomberg Government", "title": "EU and India Sign Trade Agreement in Shift Away From Trump", "url": "https://news.bgov.com/international-trade/eu-and-india-sign-trade-agreement-in-shift-away-from-trump", "date": "2026-12-16", "singleSource": false},
+    {"id": 5, "outlet": "ABC News", "title": "TikTok faces $2 billion fine from EU over 'addictive' design features", "url": "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546", "date": "2026-12-17", "singleSource": false},
+    {"id": 6, "outlet": "European Commission", "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act", "date": "2026-12-17", "singleSource": false},
+    {"id": 7, "outlet": "StockAnalysis", "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll", "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/", "date": "2026-12-17", "singleSource": true},
+    {"id": 8, "outlet": "European Parliamentary Research Service", "title": "Addictive design on online platforms", "url": "https://epthinktank.eu/2026/05/06/addictive-design-on-online-platforms/", "date": "2026-05-06", "singleSource": false},
+    {"id": 9, "outlet": "The Philippine Star", "title": "Sara Duterte convicted, barred from office in historic impeachment vote", "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote", "date": "2026-12-17", "singleSource": false},
+    {"id": 10, "outlet": "Latin Times", "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms", "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941", "date": "2026-12-17", "singleSource": false},
+    {"id": 11, "outlet": "Al Jazeera", "title": "New climate fund approves first tranche of $84m for five countries", "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries", "date": "2026-12-17", "singleSource": false},
+    {"id": 12, "outlet": "The Korea Times (AFP)", "title": "Climate loss and damage fund approves 'historic' first payments", "url": "https://www.koreatimes.co.kr/world/20261217/climate-loss-and-damage-fund-approves-historic-first-payments", "date": "2026-12-17", "singleSource": false},
+    {"id": 13, "outlet": "The Express Gazette", "title": "UN loss and damage fund pays out for the first time, sending nearly $84m to five countries", "url": "https://www.express-gazette.com/climate-environment/un-loss-and-damage-fund-pays-out-for-the-first-time-sending-nearly-84m-to-five-countries-290246", "date": "2026-12-17", "singleSource": false},
+    {"id": 14, "outlet": "Euronews", "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters", "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters", "date": "2026-12-17", "singleSource": true},
+    {"id": 15, "outlet": "The Kyiv Independent", "title": "Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war", "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/", "date": "2026-12-16", "singleSource": false}
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-18",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Revolutionary Guards said on Dec 16 that four tankers were on fire in Hormuz, two after hitting mines, and declared a \"new phase\" of control; Reuters could not verify it, and US Central Command says the main lanes are clear of mines.[^532] Brent oil hit a four-month low near $83 on Dec 15.[^524] Houthi-Saudi fighting continues.[^506][^507] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "Iran's Revolutionary Guards claimed on Dec 16 that four tankers were burning in Hormuz, which Reuters could not verify.[^532] Separately, at least six ships were reported hit by drones or projectiles on Dec 15-16, several off the UAE port of Fujairah; three crew of the tanker Mulberry are reported missing.[^537] Brent oil hit a four-month low near $83 on Dec 15.[^524] The Senate has not acted on the House vote to end hostilities.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -254,7 +254,8 @@
         515,
         524,
         525,
-        532
+        532,
+        537
       ]
     },
     {
@@ -263,7 +264,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The war's largest prisoner swap began Dec 15 with 500 freed by each side; the deal covers 3,404 people.[^526] Zelenskyy told Reuters he would step aside and not run again if that ended the war, but will not give up the rest of Donbas.[^534] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516] The EU moved its decision on a €45B loan for 2027 to a summit in late January.[^533]",
+      "standing": "The war's largest prisoner swap returned 1,002 Ukrainians over Dec 15-16, with more stages promised.[^539] Zelenskyy told Reuters he would step aside if that ended the war, but will not give up the rest of Donbas.[^534] EU leaders on Dec 16 backed opening the final accession clusters for Ukraine and Moldova by year's end; Slovakia still objects on farming.[^538] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -271,8 +272,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-17",
-          "what": "Whether the second stage of the 1,702-for-1,702 prisoner swap is completed"
+          "date": "2026-12-31",
+          "what": "Whether the EU formally opens the last accession clusters for Ukraine and Moldova"
         },
         {
           "date": "2026-12-24",
@@ -487,7 +488,9 @@
         526,
         527,
         533,
-        534
+        534,
+        538,
+        539
       ]
     },
     {
@@ -496,7 +499,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Eisenkot's cabinet unanimously approved a state inquiry into the Oct 7 attack on Dec 14, which Netanyahu had refused; Netanyahu says such a panel is biased against him.[^518] Eisenkot, sworn in Dec 10 leading a minority government, backs the US 20-point Gaza plan.[^505][^486] Navi Pillay, who chaired the UN inquiry that accused Israel of genocide in Gaza, received the Nobel Peace Prize; Israel rejects the finding.[^501] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
+      "standing": "A Defence Ministry panel advanced over 3,000 West Bank settlement homes on Dec 16, the first such approvals under Eisenkot, who opposes a Palestinian state in the near term.[^540] His cabinet approved a state inquiry into Oct 7 on Dec 14, which Netanyahu had refused.[^518] Eisenkot backs the US 20-point Gaza plan.[^505][^486] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -702,7 +705,8 @@
         501,
         504,
         505,
-        518
+        518,
+        540
       ]
     },
     {
@@ -711,7 +715,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The G20 ended Dec 15 with a US-drafted \"Doral Declaration\" backed by every attending member except Brazil; it leaves out climate, Ukraine and tariffs.[^528] At dinner with Xi, no trade-truce extension was announced; China says Trump offered more chip exports.[^529] Trump threatens 50% car tariffs on Canada without a deal by Jan 1.[^531] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
+      "standing": "The Senate unanimously passed a ban on Chinese cars until at least 2042; the House must pass the amended bill.[^541] The US ambassador says the Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The G20 ended Dec 15 with a US-drafted declaration that leaves out climate, Ukraine and tariffs.[^528] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -912,7 +916,9 @@
         520,
         528,
         529,
-        531
+        531,
+        541,
+        542
       ]
     },
     {
@@ -921,7 +927,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "DeepSeek released an upgraded model on Dec 14 that it says was trained on both Nvidia chips and Huawei's Ascend 950DT.[^535] Nvidia has paused China shipments of several AI chips US rules still allow, sources told Reuters.[^530] OpenAI posted a claimed AI-generated proof of Beal's conjecture, a math problem open since 1993; it has not been peer-reviewed.[^536] Oracle's AI cloud revenue rose 146% last quarter.[^521]",
+      "standing": "CBS and the WSJ report a State Department cable documenting at least $1.2B in banned Nvidia chips smuggled to China via Taiwan; Commerce Secretary Lutnick calls it \"Fake News\" and faced senators on Dec 17.[^543] DeepSeek says its new model was trained on both Nvidia and Huawei chips.[^535] Nvidia has paused some China shipments, sources told Reuters.[^530] OpenAI posted a claimed AI proof of Beal's conjecture, not yet peer-reviewed.[^536]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1168,11 +1174,16 @@
         529,
         530,
         535,
-        536
+        536,
+        543
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-18",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for new tanker attacks, Ukraine's EU path and swap, West Bank settlement approvals, the Senate's Chinese car ban and a chip-smuggling report."
+    },
     {
       "date": "2026-12-17",
       "text": "Corrected the Ukraine event: the Dec 17-18 EU summit on the €45B loan was postponed on Dec 10, and the decision moves to a late-January summit.[^533] Daily review: no events added or removed, no status changes."
@@ -5318,6 +5329,62 @@
       "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
       "date": "2026-12-15",
       "singleSource": false
+    },
+    {
+      "id": 537,
+      "outlet": "Riviera Maritime Media",
+      "title": "Three missing after tankers hit in wave of attacks across the Middle East Gulf",
+      "url": "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907",
+      "date": "2026-12-17",
+      "singleSource": true
+    },
+    {
+      "id": 538,
+      "outlet": "Euronews",
+      "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+      "date": "2026-12-17",
+      "singleSource": true
+    },
+    {
+      "id": 539,
+      "outlet": "The Kyiv Independent",
+      "title": "Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+      "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 540,
+      "outlet": "The Times of Israel",
+      "title": "In a first under Eisenkot, Israel advances plans for over 3,000 settlement homes",
+      "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 541,
+      "outlet": "Yahoo News (The Detroit News)",
+      "title": "US Senate passes Chinese vehicle ban, bill likely headed to Trump",
+      "url": "https://www.yahoo.com/news/politics/articles/us-senate-passes-chinese-vehicle-234142747.html",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 542,
+      "outlet": "WRAL (AP)",
+      "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
+      "url": "https://wral.com/news/ap/57c00-trump-could-delay-50-tariffs-on-canadian-vehicles-us-ambassador-says",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 543,
+      "outlet": "The Decoder",
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "date": "2026-12-17",
+      "singleSource": true
     }
   ]
 }
