@@ -1,203 +1,296 @@
 {
-  "date": "2026-12-18",
-  "summary": "Israeli fire kills four UN peacekeepers in Syria, the EU fines TikTok over addictive design, the Philippines removes its vice-president, and trade and climate money move.",
+  "date": "2026-12-19",
+  "summary": "Iran hits a record number of ships, the UN turns to a caretaker chief, more people leave the US than arrive, Ebola surges amid war in Congo, and Canadian soil yields a new antibiotic.",
   "question": {
-    "type": "second-order",
-    "text": "If TikTok really has to drop infinite scroll and limit night use for Europeans, what might change for users elsewhere, including Canada, and what new ways might apps find to hold attention instead?"
+    "type": "assumption",
+    "text": "The White House calls migration turning negative \"a massive win\"; some economists call it a long-term weakness. What does each view assume a country's population is for, and which of those assumptions do you actually hold?"
   },
   "read": {
-    "title": "Addictive design on online platforms",
-    "outlet": "European Parliamentary Research Service",
-    "url": "https://epthinktank.eu/2026/05/06/addictive-design-on-online-platforms/",
+    "title": "Can a newly discovered Canadian antibiotic change the fight against tuberculosis?",
+    "outlet": "Open Magazine",
+    "url": "https://openthemagazine.com/world/can-a-newly-discovered-canadian-antibiotic-change-the-fight-against-tuberculosis",
     "kind": "analysis",
-    "minutes": 7,
-    "summary": "A short, neutral briefing for EU lawmakers on what 'addictive design' means, what the research on teens shows and does not show, and how the law used against TikTok this week works."
+    "minutes": 9,
+    "summary": "A clear explainer on why tuberculosis is so hard to treat, how drug resistance grows and where saskemycin fits, written with caution about how far a lab discovery is from a medicine."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "israeli-shell-kills-un-peacekeepers-syria",
-      "heading": "Israeli artillery shell kills four Nepalese UN peacekeepers in southern Syria",
-      "date": "2026-12-16",
-      "status": "confirmed",
-      "summary": "An Israeli shell hit a UN observer post near Mount Hermon on Wednesday, killing four peacekeepers from Nepal and wounding several others.[^1][^2] Israel says the shell went off course by accident and has opened an investigation; Syria and Nepal condemned the strike.[^1][^2]",
+      "id": "hormuz-record-ship-attacks",
+      "heading": "Iran hits a record eight ships in a day as eight nations demand safe passage",
+      "date": "2026-12-17",
+      "status": "developing",
+      "summary": "Iran struck eight vessels near the Strait of Hormuz on Thursday, the most in a single day since the war began, and its foreign minister said attacks will go on until the US offers a \"dignified agreement\".[^2][^3] Eight countries meeting in Berlin called for an end to attacks on shipping.[^4][^5]",
       "lead": {
-        "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
-        "outlet": "Al Jazeera",
-        "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
-        "date": "2026-12-16"
+        "title": "Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+        "outlet": "Stars and Stripes",
+        "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
+        "date": "2026-12-18"
       },
       "alsoReported": [
         {
-          "title": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers",
-          "outlet": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+          "title": "Strait of Hormuz latest: Iran hits record eight ships in a day as mines, fires and oil fears shake shipping",
+          "outlet": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009"
+        },
+        {
+          "title": "Eight nations urge end to attacks on commercial shipping",
+          "outlet": "Axar.az",
+          "url": "https://en.axar.az/news/world/1159888.html"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "On Thursday, Iran attacked eight vessels in and around the Strait of Hormuz, six of them tankers, the highest one-day total since the US and Israel began striking Iran on February 28.[^2][^3] A US-led maritime security centre (JMIC) counts at least 12 commercial ships attacked this week, including two tankers near Basra in Iraq.[^1] A separate attack near Djibouti, at the southern entrance to the Red Sea, left a tanker on fire and four sailors missing; no group has claimed it.[^1][^3]",
+        "Iran's Revolutionary Guards repeated that four tankers hit mines on Wednesday. The JMIC says no official report supports those mine claims.[^1] Iran's military also says it brought down a US drone near Qeshm Island, which has not been independently confirmed.[^2][^3] Foreign Minister Abbas Araghchi said the attacks will continue until the US agrees to a \"dignified agreement\" that protects Iran's interests.[^2][^3]",
+        "On Friday the foreign ministers of Germany, France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey met in Berlin and called for safe, unimpeded shipping through Hormuz and the Red Sea, warning that attacks threaten supplies of energy, fertilizer and food.[^5] Germany's foreign minister said \"Iran is holding global trade hostage\". Araghchi called the meeting provocative.[^4]",
+        "Background: the US enforces a naval blockade of Iranian ports and escorts ships through the strait; US Central Command says more than 4,500 ships have crossed under its protection.[^1] Traffic is still below last year's average of about 138 ships a day.[^1] Qatar says it is still mediating.[^1][^3]",
+        "Why it matters: about a fifth of the world's traded oil and gas normally passes here.[^3] Even so, oil prices moved only a little on Friday, with Brent near $90 a barrel.[^3] My read: markets seem to expect the strait to stay dangerous but open, and the risk is a single incident large enough to change that."
+      ],
+      "differences": "Iran says four tankers hit mines and that ships using \"unauthorized\" routes are targets.[^3] The US-led JMIC says no official report supports the mine claims.[^1] Eight countries, including Saudi Arabia and Pakistan, call the attacks a threat to world trade; Iran calls their meeting provocative.[^4][^5]"
+    },
+    {
+      "id": "un-caretaker-secretary-general",
+      "heading": "UN Security Council gives up on a new chief for now and turns to a caretaker",
+      "date": "2026-12-18",
+      "status": "developing",
+      "summary": "After 11 failed votes, Security Council members agreed to have a senior UN official, Catherine Pollard of Guyana, run the UN for about two months once Guterres leaves.[^6][^7] It is the first time since 1961 that the UN will lack a permanent leader.[^6]",
+      "lead": {
+        "title": "UN fails to choose a new secretary-general, caretaker proposed",
+        "outlet": "The Siasat Daily (AP)",
+        "url": "https://www.siasat.com/un-fails-to-choose-a-new-secretary-general-caretaker-proposed-3604073/",
+        "date": "2026-12-19"
+      },
+      "alsoReported": [
+        {
+          "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+          "outlet": "Yahoo News (Reuters)",
+          "url": "https://www.yahoo.com/news/articles/un-pick-caretaker-chief-no-224747880.html"
+        },
+        {
+          "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
+          "outlet": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
         }
       ],
       "eventId": null,
       "article": [
-        "On Wednesday an Israeli artillery shell struck a post of UNDOF, the UN force that has watched the Israel-Syria ceasefire line since 1974, in the Mount Hermon area of southern Syria. Four Nepalese peacekeepers died, two of them after being evacuated.[^1][^2] The UN chief, António Guterres, said 12 were injured; the Israeli military gave a lower early figure.[^1][^2]",
-        "Israel's military says a reserve battery about 10 km away fired the shell during routine operations. It was meant to fly over the UN post and land in open ground, but it came down about 1.3 km off target, for reasons not yet given.[^2] Prime Minister Gadi Eisenkot ordered a full inquiry and expressed deep regret, and Israel's northern commander paused all artillery and mortar fire on the Syrian and Lebanese fronts.[^1][^2]",
-        "Background: after Bashar al-Assad's government fell in December 2024, Israeli forces moved into the UN buffer zone and beyond, saying they needed to secure the border. Al Jazeera reports Israel has set up 11 bases there.[^1] The Times of Israel notes the army regularly fires shells into the zone to show presence, which has sometimes harmed civilians.[^2]",
-        "Reactions: Nepal's government called it a \"heinous attack\" and said there must be no impunity. Syria called it a \"blatant attack\" and asked Israel to return to the 1974 line.[^1] Guterres expressed \"profound sorrow\".[^1]",
-        "Why it matters: peacekeepers are supposed to be protected by all sides, and Nepal is one of the largest contributors of UN troops. My read: the inquiry's findings, and whether Israel changes how it fires near UN posts, will shape trust in the force and in Israel's presence in Syria."
+        "António Guterres's ten-year term as UN secretary-general ends on December 31. On Friday, the Security Council admitted it could not agree on a successor and said it would appoint a temporary caretaker instead.[^6][^7]",
+        "The proposed caretaker is Catherine Pollard, 66, from Guyana, an under-secretary-general who handles management and has worked at the UN since 1989.[^6] Council members will consult their governments and meet again on Monday. The full General Assembly of 193 countries must then approve the choice.[^6][^8] The term would likely be two months and could be extended. A caretaker would keep the UN running but would not make senior appointments or start diplomatic initiatives.[^6]",
+        "Why did it fail? A candidate needs enough votes on the 15-member Council and no veto from any of the five permanent members: the US, Russia, China, Britain and France. In 11 polls since July, none of the seven candidates cleared that bar.[^6][^8] By custom it is Latin America's turn; Costa Rica's Rebeca Grynspan led most polls, and the UAE's Lana Nusseibeh came second in the last one.[^6]",
+        "Background: the UN Charter says nothing about what happens if the post is empty.[^7] The only earlier gap came in 1961, after Dag Hammarskjöld died in office.[^6] The UN is also under pressure from deep budget cuts, including by the US, and has been sidelined in major wars.[^7] Panama's ambassador said the deadlock would \"do nothing but weaken the image of the organization.\"[^8]",
+        "What next: five new elected members join the Council in January, which could change the vote counts. My read: the race now restarts in the new year, and the question is whether the big powers will accept a compromise candidate or let the caretaker period run on."
       ],
-      "differences": "Israel's military and government say the shell hit the post by accident and express regret.[^2] Syria's foreign ministry calls it a blatant attack and part of a wider Israeli escalation.[^1] Nepal demands accountability and an investigation.[^1]"
+      "differences": null
     },
     {
-      "id": "eu-fines-tiktok-addictive-design",
-      "heading": "EU fines TikTok €1.91 billion over 'addictive' design such as infinite scroll",
+      "id": "us-net-migration-negative",
+      "heading": "More people left the US than moved there, a first in 72 years, census estimates show",
       "date": "2026-12-17",
-      "status": "disputed",
-      "summary": "The European Commission says TikTok broke the Digital Services Act by ignoring the harm its design can do to young users, and fined it €1.91 billion.[^5][^6] TikTok says it strongly disagrees and will appeal.[^5]",
+      "status": "confirmed",
+      "summary": "US Census Bureau estimates show net international migration turned negative, by about 28,000 people, in the year to July 1, and the population grew by just 0.15%.[^9] Seventeen states and Washington, D.C. lost people, the most since 1945.[^9][^10]",
       "lead": {
-        "title": "TikTok faces $2 billion fine from EU over 'addictive' design features",
-        "outlet": "ABC News",
-        "url": "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546",
+        "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+        "outlet": "ITV News (AP)",
+        "url": "https://www.itv.com/news/2026-12-17/us-population-grew-at-a-historically-slow-rate-as-migration-plunged-census-data-shows",
         "date": "2026-12-17"
       },
       "alsoReported": [
         {
-          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-          "outlet": "European Commission",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Thursday the European Commission, the EU's executive, fined TikTok €1.91 billion (about US$2 billion) under the Digital Services Act (DSA), a 2022 law that sets duties for very large online platforms.[^6][^5] It found TikTok had neglected the effects of its design on users' physical and mental well-being, especially minors and vulnerable adults.[^6]",
-        "The features named are infinite scroll, autoplay, short videos and highly personalised feeds, which the Commission says push compulsive use and make it hard to stop.[^6] It says TikTok's own safeguards, such as screen-time limits, did not work. TikTok must send a plan to fix this by the end of May 2027, including turning off features like infinite scroll, real screen-time breaks and keeping minors off the app at night.[^7] The Commission says 15% of minors spend more than four hours a day on it.[^7]",
-        "TikTok said it \"strongly disagree[s]\" and will appeal to the EU courts, calling the decision political rather than based on evidence.[^5] It argues that time spent on an app is not the same as harm.[^7]",
-        "Background: this is the first DSA case about how an app is built, not about illegal posts or privacy. The law does not define \"addictive design\", which is one reason the appeal matters.[^8] A similar case against Meta's Instagram and Facebook is under way.[^7]",
-        "Why it matters: rules set in a market as large as the EU often spread, because companies may find one design simpler than several. My read: whether the courts back the Commission will decide if regulators can treat a feed's design itself as a safety risk."
-      ],
-      "differences": "The Commission says TikTok's design drives compulsive use and that its safeguards failed.[^6] TikTok says the decision is political, that it offered fixes that were ignored, and that time spent is not proof of harm.[^5][^7]"
-    },
-    {
-      "id": "philippines-sara-duterte-convicted",
-      "heading": "Philippine Senate convicts Vice-President Sara Duterte and bars her from office",
-      "date": "2026-12-17",
-      "status": "disputed",
-      "summary": "Senators voted 15 to 4 to convict Sara Duterte on a charge of unexplained wealth, removing her and barring her from public office for life, which would block a 2028 presidential run.[^9][^10] Her lawyers say the vote fell short of what the Constitution requires.[^10]",
-      "lead": {
-        "title": "Sara Duterte convicted, barred from office in historic impeachment vote",
-        "outlet": "The Philippine Star",
-        "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
-        "date": "2026-12-17"
-      },
-      "alsoReported": [
-        {
-          "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms",
-          "outlet": "Latin Times",
-          "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Impeachment in the Philippines works like a trial: the House of Representatives brings charges and the Senate acts as the court. On Thursday 15 senator-judges voted to convict Vice-President Sara Duterte on the remaining charge, that she had wealth she could not explain and errors in her official asset declarations; 4 voted to acquit and 1 called for a mistrial.[^9][^10]",
-        "The penalty is removal from office and a lifetime ban from public office.[^9] She is the daughter of former president Rodrigo Duterte and had been seen as a leading contender for the 2028 presidential election.[^10] It is only the second impeachment trial in the country's history to reach a verdict, after a chief justice was removed in 2012.[^9]",
-        "The vote is being challenged. Four senators did not take part, so the Senate counted 20 eligible judges and needed 14 votes. Duterte's lawyers argue the Constitution requires two-thirds of all 24 senators, which would be 16.[^10] The Supreme Court rejected that argument 9 to 5 on December 9, but the defence says it is weighing further steps.[^10]",
-        "Duterte, who did not attend, denies having hidden wealth and calls the case political persecution.[^10] She may also face a separate criminal case over alleged threats against President Ferdinand Marcos Jr. Marcos must now nominate a member of Congress as vice-president, to be approved by both chambers.[^9]",
-        "My read: the verdict reshapes the 2028 race, but the legal fight over the vote count, and how her supporters respond, will decide how settled it is."
-      ],
-      "differences": "Supporters of the conviction say the evidence on her assets justified removal and the Supreme Court has upheld the 14-vote rule.[^9][^10] Duterte calls the case political persecution, and her lawyers say 16 votes were needed.[^10]"
-    },
-    {
-      "id": "eu-india-trade-deal-signed",
-      "heading": "EU and India sign a free trade deal after nearly 20 years of talks",
-      "date": "2026-12-16",
-      "status": "confirmed",
-      "summary": "Indian Prime Minister Narendra Modi and EU leaders signed a deal in Brussels that cuts tariffs on almost all goods traded between them.[^3] Both sides are seeking partners beyond the US after Donald Trump's tariffs.[^3][^4]",
-      "lead": {
-        "title": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US",
-        "outlet": "WSB-TV (AP)",
-        "url": "https://www.wsbtv.com/news/business/india-eu-sign-mother/LSV3YFS5JA5HTAKYYVHAIC5RPU/?outputType=amp",
-        "date": "2026-12-16"
-      },
-      "alsoReported": [
-        {
-          "title": "EU and India Sign Trade Agreement in Shift Away From Trump",
-          "outlet": "Bloomberg Government",
-          "url": "https://news.bgov.com/international-trade/eu-and-india-sign-trade-agreement-in-shift-away-from-trump"
+          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+          "outlet": "NPR (via KUOW)",
+          "url": "https://www.kuow.org/npr-news/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines"
         }
       ],
       "eventId": "us-politics-economy",
       "article": [
-        "On Wednesday India and the European Union signed the free trade agreement they had agreed in principle in January, ending talks that began nearly two decades ago.[^3][^4] Modi called it the start of \"a new golden chapter\".[^3]",
-        "The deal removes tariffs, which are taxes on imports, on almost all goods between India and the EU's 27 countries, including textiles and medicines, and lowers India's high duties on European cars and wine.[^3] The EU expects its exporters to save about US$4.3 billion a year and its exports to India to rise 54% by 2037. Together the two economies make up almost a quarter of world output.[^3]",
-        "It is not in force yet: the European Parliament must approve it, which lawmakers expect in the first half of 2027.[^3]",
-        "Background: both sides have been hit by US tariffs and want more partners.[^4] Last month the US announced new tariffs on the EU, India, China and others, accusing them of overproducing factory goods.[^3] Modi came to Brussels after signing an interim deal with the US at the G20 and concluding talks with Canada.[^3][^4]",
-        "Why it matters: my read is that large economies are building trade links that do not run through Washington, which could slowly change where goods are made. AP's report does not describe opposition; deals like this often face resistance from farmers and some industries during ratification, so watch the European Parliament vote."
+        "The US Census Bureau released its yearly population estimates this week. They show the country grew by about 508,000 people, or 0.15%, to 342.3 million in the year ending July 1, the slowest growth on record apart from the pandemic year of 2021.[^9]",
+        "The biggest change was migration. Net international migration, meaning people arriving minus people leaving, was a loss of more than 28,000 people. It was about 2.7 million in 2024 and 1.3 million the year after.[^9] The last year with more people leaving than arriving was 1954.[^9] All the growth now comes from births outnumbering deaths, said Lauren Bowers, who leads the bureau's population estimates branch.[^10]",
+        "Census researchers point to the Trump administration's immigration crackdown as a major cause, along with falling birth rates.[^10] Seventeen states and Washington, D.C. lost population, compared with five the year before; fast-growing Florida and Texas slowed sharply.[^9][^10]",
+        "Views differ on what it means. A White House spokeswoman called it \"a massive win for American workers and families.\"[^10] David Bier of the Cato Institute, a libertarian think tank, argued that a smaller population makes the US less powerful.[^10] A Brookings Institution economist said the whole US population could shrink during 2026, while noting that everyone is \"operating on incomplete information.\"[^10]",
+        "Why it matters: the US would join countries such as Japan, Italy and South Korea in facing an ageing, shrinking population.[^10] Fewer workers can affect wages, prices and how pensions are paid for. My read: the next estimates, which the bureau expects to be lower still, will show whether this is a blip or a trend.[^10]"
       ],
-      "differences": null
+      "differences": "The White House presents falling migration as a win for American workers.[^10] Some economists and the Cato Institute warn it means fewer workers and a weaker economy over time.[^10] Census researchers stress that these are estimates built on incomplete data.[^10]"
     },
     {
-      "id": "loss-and-damage-fund-first-payouts",
-      "heading": "UN 'loss and damage' climate fund makes its first payments: $84 million to five countries",
-      "date": "2026-12-17",
-      "status": "confirmed",
-      "summary": "A fund set up to help poorer countries recover from climate disasters approved $83.6 million for Jamaica, Somalia, Ivory Coast, Vanuatu and Armenia.[^11][^12] Campaigners say requests total about $2.9 billion, so this covers under 3% of demand.[^11]",
+      "id": "congo-ebola-truce-call",
+      "heading": "WHO chief visits Congo as Ebola passes 13,000 cases amid attacks on clinics",
+      "date": "2026-12-18",
+      "status": "developing",
+      "summary": "WHO head Tedros Adhanom Ghebreyesus is in the Democratic Republic of Congo calling for truces so health workers can reach patients.[^11] Official figures show 13,346 confirmed Ebola cases and 6,678 deaths since May, with 138 attacks on health care.[^12]",
       "lead": {
-        "title": "New climate fund approves first tranche of $84m for five countries",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
-        "date": "2026-12-17"
+        "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
+        "outlet": "WSLS (AP)",
+        "url": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/",
+        "date": "2026-12-18"
       },
       "alsoReported": [
         {
-          "title": "Climate loss and damage fund approves 'historic' first payments",
-          "outlet": "The Korea Times (AFP)",
-          "url": "https://www.koreatimes.co.kr/world/20261217/climate-loss-and-damage-fund-approves-historic-first-payments"
+          "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+          "outlet": "World Health Organization",
+          "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
         }
       ],
       "eventId": null,
       "article": [
-        "\"Loss and damage\" means harm from climate change that cannot be prevented or adapted to, such as homes destroyed by stronger storms or land lost to rising seas. Countries agreed to create a fund for it at the 2022 UN climate summit in Egypt, after decades of resistance from rich, high-emitting nations.[^11]",
-        "On Thursday the fund's board, meeting in Manila, approved its first grants: $20 million for Jamaica to recover from Hurricane Melissa, $20 million for Somalia, $19 million for Ivory Coast, $18.2 million for Vanuatu and $6.4 million for Armenia after 2024 floods.[^11][^13] The money is for rebuilding infrastructure, restoring livelihoods and resettling displaced people.[^12] About $20 million has also been set aside for Nepal after deadly glacier floods in August.[^11]",
-        "The fund called it a \"historic operational milestone\".[^12] Critics say it is far too small: rich countries pledged about $820 million but the fund had received about $486 million by July, by UN figures.[^11] An ActionAid USA official called the payout a \"drop in the rising ocean\".[^11] The co-chair cautioned that it is \"not an emergency response fund\" and \"not humanitarian aid\".[^12]",
-        "Why it matters: this is the first time money has actually flowed from a fund built on the idea that countries which did least to cause warming should get help with its costs. My read: the size of future pledges will show whether that idea becomes a real system or stays mostly symbolic. The next round of approvals is due in March 2027.[^13]"
+        "Tedros Adhanom Ghebreyesus, director-general of the World Health Organization, began his third visit to the Democratic Republic of Congo since the Ebola outbreak was declared in May. He met senior officials in Kinshasa on Friday and planned to visit the hardest-hit cities, Bunia and Beni, over the weekend.[^11][^12]",
+        "As of December 14, Congo's public health institute reported 13,346 confirmed cases and 6,678 deaths, about half of those infected.[^12] The outbreak has reached eight provinces and is described as the fastest-growing Ebola outbreak on record.[^11] It is caused by the Bundibugyo species of the virus, for which there is no approved vaccine or treatment; trials of two vaccine candidates and of treatments are under way.[^11][^12]",
+        "The outbreak is centred in eastern Congo, where dozens of armed groups are active and four of the eight affected provinces are in conflict.[^11] The WHO counts 138 attacks on health care since mid-May.[^12] Doctors Without Borders said its treatment centre in Beni was hit by arson twice on Wednesday; no one was hurt.[^11] Six in ten Ebola deaths have happened outside treatment centres, which makes the virus harder to contain.[^12]",
+        "Tedros said \"a pause in hostilities or a truce is needed in all affected areas\" and has asked the UN Security Council for truces of at least six months.[^11][^12] He said partners agreed on priorities such as safe access, protection for responders and paying front-line health workers, some of whom went on strike over late pay.[^11]",
+        "Why it matters: Ebola spreads through close contact, and outbreaks are controlled by finding and caring for each case. My read: in eastern Congo the limit is less medicine than security and trust, which is why the WHO is asking for peace rather than only money."
       ],
       "differences": null
     },
     {
-      "id": "eu-ukraine-moldova-final-clusters",
-      "heading": "EU leaders back opening the last stages of Ukraine's and Moldova's membership talks",
+      "id": "saskemycin-tb-antibiotic",
+      "heading": "McMaster scientists find a new antibiotic against tuberculosis in Saskatchewan soil",
       "date": "2026-12-16",
-      "status": "developing",
-      "summary": "At a summit on Wednesday, EU leaders called for opening the remaining negotiating chapters, on farming and the environment, for Ukraine and Moldova by year's end.[^14] Hungary now agrees, but Slovakia still objects to the farm chapter.[^14]",
+      "status": "confirmed",
+      "summary": "A team led by McMaster University reported in Nature a new antibiotic, saskemycin, from soil near Regina that kills the bacteria behind tuberculosis in lab tests.[^13][^14] It works in a new way, but it is years from any possible use in people.[^14]",
       "lead": {
-        "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
-        "outlet": "Euronews",
-        "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+        "title": "Researchers find antibiotic in Sask. soil that can target infectious diseases",
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
         "date": "2026-12-17"
       },
-      "alsoReported": [],
-      "eventId": "ukraine-war",
+      "alsoReported": [
+        {
+          "title": "Scientists found a powerful new antibiotic in a Canadian farmer's field",
+          "outlet": "ZME Science",
+          "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/"
+        }
+      ],
+      "eventId": null,
       "article": [
-        "Joining the EU means adopting its laws area by area, grouped into \"clusters\" that are negotiated one at a time. On Wednesday evening EU leaders agreed conclusions calling for the last two clusters, covering agriculture and the green agenda, to open for Ukraine and Moldova by the end of the year.[^14]",
-        "For years Hungary blocked this under Viktor Orbán. After Péter Magyar defeated him in April, Hungary let clusters open in June, July and October, and Magyar backed this week's conclusions after Ukraine passed a law on the rights of its ethnic Hungarian minority.[^14]",
-        "Farming is the hard part: Ukraine is a huge grain producer, and several countries worried about cheap imports. Most dropped their objections after the plan was changed to add transition periods, safeguards against import surges and a list of sensitive products. Slovakia has not, saying Ukraine must follow \"the same rules\" as everyone else.[^14] Formal approval is expected by written procedure, with a meeting to open the talks tentatively set for early next week.[^14]",
-        "Meanwhile, the second stage of the largest prisoner exchange of the war returned 502 people to each side on Tuesday, bringing the total to 1,002 Ukrainians in two days.[^15]",
-        "Why it matters: opening every chapter is not membership, which still needs years of reforms and every member's approval. My read: it is a signal to Moscow and to Ukrainians that Europe plans for Ukraine's future in the EU whatever happens in peace talks."
+        "Researchers led by Gerry Wright at McMaster University in Hamilton published a study in Nature this week describing saskemycin, an antibiotic made by a Streptomyces soil bacterium. The soil was collected more than 20 years ago from a farmer's field north of Regina.[^13][^14]",
+        "The team screened about 4,000 microbial extracts against the bacterium that causes tuberculosis (TB), working with Deborah Hung's group at the Broad Institute in the US. Saskemycin was more than 1,000 times as potent as the other promising candidates.[^14][^13] Wright called it the most potent antibiotic his lab has found. The project took more than 12 years.[^13]",
+        "It works in a new way. Antibiotics often attack the ribosome, the part of a cell that builds proteins. Saskemycin binds a pocket on the ribosome that no antibiotic in medical use targets, and other bacteria block that pocket, so it mostly spares them. In tests it left 32 common gut bacteria largely unharmed.[^13][^14] A modified version also worked against 8 of 11 hard-to-treat hospital bacteria.[^14]",
+        "There are clear limits. The drug struggled to reach TB bacteria hiding inside immune cells, though packing it in tiny fat particles helped. It showed no significant toxicity in human cell tests, but it has not been tested in animals or people, and it may take years, or never, to become a medicine.[^14][^15]",
+        "Why it matters: TB killed about 1.13 million people in 2025, according to the WHO, and drug-resistant forms are growing.[^13] New antibiotic classes are rare. My read: this is an important early step, and a reminder that slow, patient lab work and old samples can still pay off."
       ],
       "differences": null
     }
   ],
   "sources": [
-    {"id": 1, "outlet": "Al Jazeera", "title": "Israeli fire kills at least four UN peacekeepers in southern Syria", "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria", "date": "2026-12-16", "singleSource": false},
-    {"id": 2, "outlet": "The Times of Israel", "title": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers", "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/", "date": "2026-12-16", "singleSource": false},
-    {"id": 3, "outlet": "WSB-TV (AP)", "title": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US", "url": "https://www.wsbtv.com/news/business/india-eu-sign-mother/LSV3YFS5JA5HTAKYYVHAIC5RPU/?outputType=amp", "date": "2026-12-16", "singleSource": false},
-    {"id": 4, "outlet": "Bloomberg Government", "title": "EU and India Sign Trade Agreement in Shift Away From Trump", "url": "https://news.bgov.com/international-trade/eu-and-india-sign-trade-agreement-in-shift-away-from-trump", "date": "2026-12-16", "singleSource": false},
-    {"id": 5, "outlet": "ABC News", "title": "TikTok faces $2 billion fine from EU over 'addictive' design features", "url": "https://abcnews.com/Business/tiktok-faces-2-billion-fine-eu-addictive-design/story?id=138999546", "date": "2026-12-17", "singleSource": false},
-    {"id": 6, "outlet": "European Commission", "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act", "date": "2026-12-17", "singleSource": false},
-    {"id": 7, "outlet": "StockAnalysis", "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll", "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/", "date": "2026-12-17", "singleSource": true},
-    {"id": 8, "outlet": "European Parliamentary Research Service", "title": "Addictive design on online platforms", "url": "https://epthinktank.eu/2026/05/06/addictive-design-on-online-platforms/", "date": "2026-05-06", "singleSource": false},
-    {"id": 9, "outlet": "The Philippine Star", "title": "Sara Duterte convicted, barred from office in historic impeachment vote", "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote", "date": "2026-12-17", "singleSource": false},
-    {"id": 10, "outlet": "Latin Times", "title": "Senate Convicts Sara Duterte in 15–4 Vote, Barring Her From 2028 Race as Legal Fight Looms", "url": "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941", "date": "2026-12-17", "singleSource": false},
-    {"id": 11, "outlet": "Al Jazeera", "title": "New climate fund approves first tranche of $84m for five countries", "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries", "date": "2026-12-17", "singleSource": false},
-    {"id": 12, "outlet": "The Korea Times (AFP)", "title": "Climate loss and damage fund approves 'historic' first payments", "url": "https://www.koreatimes.co.kr/world/20261217/climate-loss-and-damage-fund-approves-historic-first-payments", "date": "2026-12-17", "singleSource": false},
-    {"id": 13, "outlet": "The Express Gazette", "title": "UN loss and damage fund pays out for the first time, sending nearly $84m to five countries", "url": "https://www.express-gazette.com/climate-environment/un-loss-and-damage-fund-pays-out-for-the-first-time-sending-nearly-84m-to-five-countries-290246", "date": "2026-12-17", "singleSource": false},
-    {"id": 14, "outlet": "Euronews", "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters", "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters", "date": "2026-12-17", "singleSource": true},
-    {"id": 15, "outlet": "The Kyiv Independent", "title": "Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war", "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/", "date": "2026-12-16", "singleSource": false}
+    {
+      "id": 1,
+      "outlet": "Stars and Stripes",
+      "title": "Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+      "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 2,
+      "outlet": "Democracy Now!",
+      "title": "Iran strikes eight vessels in Strait of Hormuz",
+      "url": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "IBTimes Australia",
+      "title": "Strait of Hormuz latest: Iran hits record eight ships in a day as mines, fires and oil fears shake shipping",
+      "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Axar.az",
+      "title": "Eight nations urge end to attacks on commercial shipping",
+      "url": "https://en.axar.az/news/world/1159888.html",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "The Nation (Pakistan)",
+      "title": "Pakistan, seven nations call for end to attacks on shipping in Hormuz, Red Sea",
+      "url": "https://www.nation.com.pk/19-Dec-2026/pakistan-seven-nations-call-end-attacks-shipping-hormuz-red-sea",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "The Siasat Daily (AP)",
+      "title": "UN fails to choose a new secretary-general, caretaker proposed",
+      "url": "https://www.siasat.com/un-fails-to-choose-a-new-secretary-general-caretaker-proposed-3604073/",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 7,
+      "outlet": "Yahoo News (Reuters)",
+      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+      "url": "https://www.yahoo.com/news/articles/un-pick-caretaker-chief-no-224747880.html",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 8,
+      "outlet": "The Kyiv Independent",
+      "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
+      "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 9,
+      "outlet": "ITV News (AP)",
+      "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+      "url": "https://www.itv.com/news/2026-12-17/us-population-grew-at-a-historically-slow-rate-as-migration-plunged-census-data-shows",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 10,
+      "outlet": "NPR (via KUOW)",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "url": "https://www.kuow.org/npr-news/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 11,
+      "outlet": "WSLS (AP)",
+      "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
+      "url": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 12,
+      "outlet": "World Health Organization",
+      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+      "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 13,
+      "outlet": "CP24",
+      "title": "Researchers find antibiotic in Sask. soil that can target infectious diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 14,
+      "outlet": "ZME Science",
+      "title": "Scientists found a powerful new antibiotic in a Canadian farmer's field",
+      "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 15,
+      "outlet": "Open Magazine",
+      "title": "Can a newly discovered Canadian antibiotic change the fight against tuberculosis?",
+      "url": "https://openthemagazine.com/world/can-a-newly-discovered-canadian-antibiotic-change-the-fight-against-tuberculosis",
+      "date": "2026-12-17",
+      "singleSource": true
+    }
   ]
 }

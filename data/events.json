@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran's Revolutionary Guards claimed on Dec 16 that four tankers were burning in Hormuz, which Reuters could not verify.[^532] Separately, at least six ships were reported hit by drones or projectiles on Dec 15-16, several off the UAE port of Fujairah; three crew of the tanker Mulberry are reported missing.[^537] Brent oil hit a four-month low near $83 on Dec 15.[^524] The Senate has not acted on the House vote to end hostilities.[^482]",
+      "standing": "A US-led maritime centre counted at least 12 commercial ships attacked near Hormuz in the week to Dec 17, plus a tanker set on fire near Djibouti; it says no official report backs Iran's claims of mine strikes.[^544] Iran's foreign minister says attacks will continue until the US offers a \"dignified agreement\". Eight countries, including Saudi Arabia and Pakistan, called in Berlin on Dec 18 for an end to attacks on shipping.[^545] The Senate has not acted on the House war powers vote.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -255,7 +255,9 @@
         524,
         525,
         532,
-        537
+        537,
+        544,
+        545
       ]
     },
     {
@@ -715,7 +717,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Senate unanimously passed a ban on Chinese cars until at least 2042; the House must pass the amended bill.[^541] The US ambassador says the Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The G20 ended Dec 15 with a US-drafted declaration that leaves out climate, Ukraine and tariffs.[^528] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
+      "standing": "Census estimates show more people left the US than arrived in the year to July 1, a first since 1954, and growth of just 0.15%.[^546] The Senate passed a ban on Chinese cars until at least 2042.[^541] The US ambassador says the Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -918,7 +920,8 @@
         529,
         531,
         541,
-        542
+        542,
+        546
       ]
     },
     {
@@ -927,7 +930,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "CBS and the WSJ report a State Department cable documenting at least $1.2B in banned Nvidia chips smuggled to China via Taiwan; Commerce Secretary Lutnick calls it \"Fake News\" and faced senators on Dec 17.[^543] DeepSeek says its new model was trained on both Nvidia and Huawei chips.[^535] Nvidia has paused some China shipments, sources told Reuters.[^530] OpenAI posted a claimed AI proof of Beal's conjecture, not yet peer-reviewed.[^536]",
+      "standing": "Reuters reports Chinese firms are exploring US data centres for computing power as smuggling routes tighten.[^548] Trump says his commerce and treasury secretaries have \"straightened out\" a public clash over chip controls.[^547] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543] DeepSeek says its new model was trained on Nvidia and Huawei chips.[^535] OpenAI's claimed Beal proof is not yet peer-reviewed.[^536]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1175,11 +1178,17 @@
         530,
         535,
         536,
-        543
+        543,
+        547,
+        548
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-19",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for record ship attacks near Hormuz, negative US net migration, and the US fight over chip controls."
+    },
     {
       "date": "2026-12-18",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for new tanker attacks, Ukraine's EU path and swap, West Bank settlement approvals, the Senate's Chinese car ban and a chip-smuggling report."
@@ -5385,6 +5394,46 @@
       "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
       "date": "2026-12-17",
       "singleSource": true
+    },
+    {
+      "id": 544,
+      "outlet": "Stars and Stripes",
+      "title": "Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+      "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 545,
+      "outlet": "Axar.az",
+      "title": "Eight nations urge end to attacks on commercial shipping",
+      "url": "https://en.axar.az/news/world/1159888.html",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 546,
+      "outlet": "ITV News (AP)",
+      "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+      "url": "https://www.itv.com/news/2026-12-17/us-population-grew-at-a-historically-slow-rate-as-migration-plunged-census-data-shows",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
+      "id": 547,
+      "outlet": "Lufkin Daily News (Reuters)",
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "url": "https://lufkindailynews.com/news_reuters/top_news/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute/article_767706dd-20aa-5760-876e-dfb207ba82b5.html",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 548,
+      "outlet": "The Kathmandu Post (Reuters)",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "url": "https://kathmandupost.com/world/2026/12/17/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us",
+      "date": "2026-12-17",
+      "singleSource": false
     }
   ]
 }
