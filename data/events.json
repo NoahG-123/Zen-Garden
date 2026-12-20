@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "events": [
     {
       "id": "iran-war",
@@ -266,7 +266,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The war's largest prisoner swap returned 1,002 Ukrainians over Dec 15-16, with more stages promised.[^539] Zelenskyy told Reuters he would step aside if that ended the war, but will not give up the rest of Donbas.[^534] EU leaders on Dec 16 backed opening the final accession clusters for Ukraine and Moldova by year's end; Slovakia still objects on farming.[^538] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
+      "standing": "Romania says Russian drones from Crimea hit three cargo ships in its waters near Sulina on Dec 18; Russia denies attacking merchant ships.[^549] The largest prisoner swap of the war returned 1,002 Ukrainians over Dec 15-16.[^539] EU leaders backed opening Ukraine's final accession clusters by year's end; Slovakia objects on farming.[^538] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -492,7 +492,8 @@
         533,
         534,
         538,
-        539
+        539,
+        549
       ]
     },
     {
@@ -501,7 +502,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "A Defence Ministry panel advanced over 3,000 West Bank settlement homes on Dec 16, the first such approvals under Eisenkot, who opposes a Palestinian state in the near term.[^540] His cabinet approved a state inquiry into Oct 7 on Dec 14, which Netanyahu had refused.[^518] Eisenkot backs the US 20-point Gaza plan.[^505][^486] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
+      "standing": "Netanyahu's camp held its biggest protest yet against the Eisenkot government on Dec 19; police say 29 officers were hurt.[^550] A Defence Ministry panel advanced over 3,000 West Bank settlement homes on Dec 16.[^540] The cabinet approved a state inquiry into Oct 7 on Dec 14.[^518] Eisenkot backs the US 20-point Gaza plan.[^505][^486] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -708,7 +709,8 @@
         504,
         505,
         518,
-        540
+        540,
+        550
       ]
     },
     {
@@ -717,7 +719,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Census estimates show more people left the US than arrived in the year to July 1, a first since 1954, and growth of just 0.15%.[^546] The Senate passed a ban on Chinese cars until at least 2042.[^541] The US ambassador says the Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
+      "standing": "Trump told South Korea's president on Dec 18 that the 28,500 US troops there may leave unless the trade gap shrinks; the defence law limits cuts.[^551] Census estimates show more people left the US than arrived in the year to July 1, a first since 1954.[^546] The Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -921,7 +923,8 @@
         531,
         541,
         542,
-        546
+        546,
+        551
       ]
     },
     {
@@ -930,7 +933,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Reuters reports Chinese firms are exploring US data centres for computing power as smuggling routes tighten.[^548] Trump says his commerce and treasury secretaries have \"straightened out\" a public clash over chip controls.[^547] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543] DeepSeek says its new model was trained on Nvidia and Huawei chips.[^535] OpenAI's claimed Beal proof is not yet peer-reviewed.[^536]",
+      "standing": "Reuters reports Huawei aims to ship over 2 million AI chips in 2027, limited by memory supply.[^552] Chinese firms are exploring US data centres for computing power as smuggling routes tighten.[^548] Trump says his commerce and treasury secretaries have settled a clash over chip controls.[^547] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543] OpenAI's claimed Beal proof is not yet peer-reviewed.[^536]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1180,11 +1183,16 @@
         536,
         543,
         547,
-        548
+        548,
+        552
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "Weekly review: all five events kept, with no status changes. Tested and left in the World brief: Romania's Black Sea ship strikes (followed under Ukraine), El Niño's growing toll, and UNIFIL's exit from Lebanon."
+    },
     {
       "date": "2026-12-19",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for record ship attacks near Hormuz, negative US net migration, and the US fight over chip controls."
@@ -5434,6 +5442,38 @@
       "url": "https://kathmandupost.com/world/2026/12/17/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us",
       "date": "2026-12-17",
       "singleSource": false
+    },
+    {
+      "id": 549,
+      "outlet": "ABC News (AP)",
+      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 550,
+      "outlet": "Al Jazeera",
+      "title": "Thousands join Israel's biggest protest yet against new government",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 551,
+      "outlet": "Action News Jax (AP)",
+      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.actionnewsjax.com/news/politics/trump-says-meeting/7E2RB4JHOQ4VXFOTIT5SIK4B4Q/",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 552,
+      "outlet": "The Standard (Reuters)",
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "url": "https://www.thestandard.com.hk/innovation/article/351731/Huawei-targets-over-2-million-AI-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+      "date": "2026-12-18",
+      "singleSource": true
     }
   ]
 }

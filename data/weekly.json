@@ -1,6 +1,15 @@
 {
   "reads": [
     {
+      "date": "2026-12-20",
+      "title": "The world in 2027",
+      "outlet": "Chatham House – The World Today",
+      "url": "https://www.chathamhouse.org/publications/the-world-today/2026-12/world-2027",
+      "kind": "analysis",
+      "minutes": 21,
+      "summary": "Sixteen Chatham House experts each preview a region or issue for 2027: Trump and US–China trade, Iran and the Gulf, Ukraine's funding, AI rules, critical minerals, global health. One think tank's view."
+    },
+    {
       "date": "2026-12-13",
       "title": "Recursive Self-Denial: US Tech Controls at a Crossroads",
       "outlet": "Rhodium Group",
@@ -35,15 +44,6 @@
       "kind": "analysis",
       "minutes": 35,
       "summary": "A year after the Trump plan for Gaza, this report checks all 20 points: what got done, what stalled and why, and three possible paths to 2027. It's a think-tank view, so read it as one side's argument."
-    },
-    {
-      "date": "2026-11-15",
-      "title": "A New Dawn For Mathematical Progress",
-      "outlet": "Noema Magazine",
-      "url": "https://www.noemamag.com/a-new-dawn-for-mathematical-progress/",
-      "kind": "analysis",
-      "minutes": 20,
-      "summary": "As AI systems start solving famous maths problems, what counts as progress in mathematics? A historical essay that argues humans keep a real role. Read it as one writer's argument."
     }
   ]
 }

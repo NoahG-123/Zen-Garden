@@ -1,172 +1,190 @@
 {
-  "date": "2026-12-19",
-  "summary": "Iran hits a record number of ships, the UN turns to a caretaker chief, more people leave the US than arrive, Ebola surges amid war in Congo, and Canadian soil yields a new antibiotic.",
+  "date": "2026-12-20",
+  "summary": "Drones hit ships in NATO waters, Trump ties troops in Korea to trade, the UN plans its Lebanon exit, the EU fines TikTok's design, Manila ousts its VP and El Niño's toll grows.",
   "question": {
-    "type": "assumption",
-    "text": "The White House calls migration turning negative \"a massive win\"; some economists call it a long-term weakness. What does each view assume a country's population is for, and which of those assumptions do you actually hold?"
+    "type": "how-do-we-know",
+    "text": "Romania says \"there is no doubt\" Russia sent the drones; Russia denies it. If you could not see the debris yourself, what kinds of evidence would you need before you believed either side, and whose word would you accept, and why?"
   },
   "read": {
-    "title": "Can a newly discovered Canadian antibiotic change the fight against tuberculosis?",
-    "outlet": "Open Magazine",
-    "url": "https://openthemagazine.com/world/can-a-newly-discovered-canadian-antibiotic-change-the-fight-against-tuberculosis",
+    "title": "America's difficult choices in the Strait of Hormuz",
+    "outlet": "Brookings Institution",
+    "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/",
     "kind": "analysis",
-    "minutes": 9,
-    "summary": "A clear explainer on why tuberculosis is so hard to treat, how drug resistance grows and where saskemycin fits, written with caution about how far a lab discovery is from a medicine."
+    "minutes": 10,
+    "summary": "A Brookings Iran expert lays out the US options in the Hormuz standoff (stay the course, walk away, or negotiate) and argues for talks. One analyst's view, but a clear map of the choices."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "hormuz-record-ship-attacks",
-      "heading": "Iran hits a record eight ships in a day as eight nations demand safe passage",
-      "date": "2026-12-17",
-      "status": "developing",
-      "summary": "Iran struck eight vessels near the Strait of Hormuz on Thursday, the most in a single day since the war began, and its foreign minister said attacks will go on until the US offers a \"dignified agreement\".[^2][^3] Eight countries meeting in Berlin called for an end to attacks on shipping.[^4][^5]",
-      "lead": {
-        "title": "Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
-        "outlet": "Stars and Stripes",
-        "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
-        "date": "2026-12-18"
-      },
-      "alsoReported": [
-        {
-          "title": "Strait of Hormuz latest: Iran hits record eight ships in a day as mines, fires and oil fears shake shipping",
-          "outlet": "IBTimes Australia",
-          "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009"
-        },
-        {
-          "title": "Eight nations urge end to attacks on commercial shipping",
-          "outlet": "Axar.az",
-          "url": "https://en.axar.az/news/world/1159888.html"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Thursday, Iran attacked eight vessels in and around the Strait of Hormuz, six of them tankers, the highest one-day total since the US and Israel began striking Iran on February 28.[^2][^3] A US-led maritime security centre (JMIC) counts at least 12 commercial ships attacked this week, including two tankers near Basra in Iraq.[^1] A separate attack near Djibouti, at the southern entrance to the Red Sea, left a tanker on fire and four sailors missing; no group has claimed it.[^1][^3]",
-        "Iran's Revolutionary Guards repeated that four tankers hit mines on Wednesday. The JMIC says no official report supports those mine claims.[^1] Iran's military also says it brought down a US drone near Qeshm Island, which has not been independently confirmed.[^2][^3] Foreign Minister Abbas Araghchi said the attacks will continue until the US agrees to a \"dignified agreement\" that protects Iran's interests.[^2][^3]",
-        "On Friday the foreign ministers of Germany, France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey met in Berlin and called for safe, unimpeded shipping through Hormuz and the Red Sea, warning that attacks threaten supplies of energy, fertilizer and food.[^5] Germany's foreign minister said \"Iran is holding global trade hostage\". Araghchi called the meeting provocative.[^4]",
-        "Background: the US enforces a naval blockade of Iranian ports and escorts ships through the strait; US Central Command says more than 4,500 ships have crossed under its protection.[^1] Traffic is still below last year's average of about 138 ships a day.[^1] Qatar says it is still mediating.[^1][^3]",
-        "Why it matters: about a fifth of the world's traded oil and gas normally passes here.[^3] Even so, oil prices moved only a little on Friday, with Brent near $90 a barrel.[^3] My read: markets seem to expect the strait to stay dangerous but open, and the risk is a single incident large enough to change that."
-      ],
-      "differences": "Iran says four tankers hit mines and that ships using \"unauthorized\" routes are targets.[^3] The US-led JMIC says no official report supports the mine claims.[^1] Eight countries, including Saudi Arabia and Pakistan, call the attacks a threat to world trade; Iran calls their meeting provocative.[^4][^5]"
-    },
-    {
-      "id": "un-caretaker-secretary-general",
-      "heading": "UN Security Council gives up on a new chief for now and turns to a caretaker",
+      "id": "black-sea-ship-drone-strikes",
+      "heading": "Drones hit three cargo ships in Romanian waters, and Romania blames Russia",
       "date": "2026-12-18",
-      "status": "developing",
-      "summary": "After 11 failed votes, Security Council members agreed to have a senior UN official, Catherine Pollard of Guyana, run the UN for about two months once Guterres leaves.[^6][^7] It is the first time since 1961 that the UN will lack a permanent leader.[^6]",
+      "status": "disputed",
+      "summary": "Drones struck three merchant ships near the Romanian port of Sulina on Friday, setting two on fire.[^1][^2] Romania's president says the drones were Russian and launched from Crimea; Russia has repeatedly denied attacking merchant ships.[^1]",
       "lead": {
-        "title": "UN fails to choose a new secretary-general, caretaker proposed",
-        "outlet": "The Siasat Daily (AP)",
-        "url": "https://www.siasat.com/un-fails-to-choose-a-new-secretary-general-caretaker-proposed-3604073/",
+        "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+        "outlet": "ABC News (AP)",
+        "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
         "date": "2026-12-19"
       },
       "alsoReported": [
         {
-          "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
-          "outlet": "Yahoo News (Reuters)",
-          "url": "https://www.yahoo.com/news/articles/un-pick-caretaker-chief-no-224747880.html"
-        },
-        {
-          "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
-          "outlet": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
+          "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
         }
       ],
-      "eventId": null,
+      "eventId": "ukraine-war",
       "article": [
-        "António Guterres's ten-year term as UN secretary-general ends on December 31. On Friday, the Security Council admitted it could not agree on a successor and said it would appoint a temporary caretaker instead.[^6][^7]",
-        "The proposed caretaker is Catherine Pollard, 66, from Guyana, an under-secretary-general who handles management and has worked at the UN since 1989.[^6] Council members will consult their governments and meet again on Monday. The full General Assembly of 193 countries must then approve the choice.[^6][^8] The term would likely be two months and could be extended. A caretaker would keep the UN running but would not make senior appointments or start diplomatic initiatives.[^6]",
-        "Why did it fail? A candidate needs enough votes on the 15-member Council and no veto from any of the five permanent members: the US, Russia, China, Britain and France. In 11 polls since July, none of the seven candidates cleared that bar.[^6][^8] By custom it is Latin America's turn; Costa Rica's Rebeca Grynspan led most polls, and the UAE's Lana Nusseibeh came second in the last one.[^6]",
-        "Background: the UN Charter says nothing about what happens if the post is empty.[^7] The only earlier gap came in 1961, after Dag Hammarskjöld died in office.[^6] The UN is also under pressure from deep budget cuts, including by the US, and has been sidelined in major wars.[^7] Panama's ambassador said the deadlock would \"do nothing but weaken the image of the organization.\"[^8]",
-        "What next: five new elected members join the Council in January, which could change the vote counts. My read: the race now restarts in the new year, and the question is whether the big powers will accept a compromise candidate or let the caretaker period run on."
+        "On Friday, drones hit three commercial ships in the Black Sea close to Sulina, a Romanian port where the Danube River meets the sea.[^1][^2] One was a Panama-flagged tanker carrying oil and chemicals from Turkey to the Ukrainian river port of Izmail; it caught fire. The other two, flagged in Cyprus and Togo, were hit a few kilometres from the entrance to the Sulina canal.[^1][^2] Reports differ on the tanker's captain: Euronews said he was still missing on Friday evening, while the AP later reported all crew accounted for.[^1][^2]",
+        "Romania's president, Nicușor Dan, said \"there is no doubt\" the drones were Russian and launched from Crimea, pointing to their flight paths and to debris from earlier attacks.[^1][^2] Russia has repeatedly denied involvement in such strikes.[^1] The EU's Council president, António Costa, called the attacks \"reckless\", and Ursula von der Leyen announced extra EU money for search and rescue in the region.[^2] On Saturday a Romanian F-16 shot down a drone that had entered Romanian airspace.[^1]",
+        "Some background: Romania is a member of NATO and the EU. Since October, a string of drone strikes on ships off Romania and Bulgaria has left dozens of people dead or missing, according to the AP.[^1] The Danube ports, including Izmail, are one of Ukraine's main routes for exporting grain and other goods, so ships heading there are part of Ukraine's economic lifeline. Romania also says it has foiled Russia-linked sabotage plots in recent months.[^1]",
+        "Why it matters: the attacks happened inside the waters of a NATO member, which raises the stakes even when no one claims responsibility. My read is that the likeliest path is more pressure on NATO to protect shipping lanes in the western Black Sea, rather than any direct clash."
       ],
-      "differences": null
+      "differences": "Romania's president says the flight paths and debris prove the drones were Russian.[^1] Russia has repeatedly denied attacking merchant ships.[^1] Outlets also differ on whether the tanker captain was found.[^1][^2]"
     },
     {
-      "id": "us-net-migration-negative",
-      "heading": "More people left the US than moved there, a first in 72 years, census estimates show",
-      "date": "2026-12-17",
-      "status": "confirmed",
-      "summary": "US Census Bureau estimates show net international migration turned negative, by about 28,000 people, in the year to July 1, and the population grew by just 0.15%.[^9] Seventeen states and Washington, D.C. lost people, the most since 1945.[^9][^10]",
+      "id": "trump-south-korea-troops",
+      "heading": "Trump says US troops may leave South Korea unless the trade gap shrinks",
+      "date": "2026-12-18",
+      "status": "developing",
+      "summary": "Meeting South Korea's president Lee Jae Myung at Mar-a-Lago on Friday, Donald Trump said the roughly 28,500 US troops in South Korea may have to leave unless Seoul cuts its trade surplus and pays more for them.[^3][^4] He also said he expects to meet Kim Jong Un next year.[^4]",
       "lead": {
-        "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-        "outlet": "ITV News (AP)",
-        "url": "https://www.itv.com/news/2026-12-17/us-population-grew-at-a-historically-slow-rate-as-migration-plunged-census-data-shows",
-        "date": "2026-12-17"
+        "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit",
+        "outlet": "The Korea Herald",
+        "url": "https://koreaherald.com/article/10974551",
+        "date": "2026-12-19"
       },
       "alsoReported": [
         {
-          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-          "outlet": "NPR (via KUOW)",
-          "url": "https://www.kuow.org/npr-news/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines"
+          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+          "outlet": "Action News Jax (AP)",
+          "url": "https://www.actionnewsjax.com/news/politics/trump-says-meeting/7E2RB4JHOQ4VXFOTIT5SIK4B4Q/"
         }
       ],
       "eventId": "us-politics-economy",
       "article": [
-        "The US Census Bureau released its yearly population estimates this week. They show the country grew by about 508,000 people, or 0.15%, to 342.3 million in the year ending July 1, the slowest growth on record apart from the pandemic year of 2021.[^9]",
-        "The biggest change was migration. Net international migration, meaning people arriving minus people leaving, was a loss of more than 28,000 people. It was about 2.7 million in 2024 and 1.3 million the year after.[^9] The last year with more people leaving than arriving was 1954.[^9] All the growth now comes from births outnumbering deaths, said Lauren Bowers, who leads the bureau's population estimates branch.[^10]",
-        "Census researchers point to the Trump administration's immigration crackdown as a major cause, along with falling birth rates.[^10] Seventeen states and Washington, D.C. lost population, compared with five the year before; fast-growing Florida and Texas slowed sharply.[^9][^10]",
-        "Views differ on what it means. A White House spokeswoman called it \"a massive win for American workers and families.\"[^10] David Bier of the Cato Institute, a libertarian think tank, argued that a smaller population makes the US less powerful.[^10] A Brookings Institution economist said the whole US population could shrink during 2026, while noting that everyone is \"operating on incomplete information.\"[^10]",
-        "Why it matters: the US would join countries such as Japan, Italy and South Korea in facing an ageing, shrinking population.[^10] Fewer workers can affect wages, prices and how pensions are paid for. My read: the next estimates, which the bureau expects to be lower still, will show whether this is a blip or a trend.[^10]"
-      ],
-      "differences": "The White House presents falling migration as a win for American workers.[^10] Some economists and the Cato Institute warn it means fewer workers and a weaker economy over time.[^10] Census researchers stress that these are estimates built on incomplete data.[^10]"
-    },
-    {
-      "id": "congo-ebola-truce-call",
-      "heading": "WHO chief visits Congo as Ebola passes 13,000 cases amid attacks on clinics",
-      "date": "2026-12-18",
-      "status": "developing",
-      "summary": "WHO head Tedros Adhanom Ghebreyesus is in the Democratic Republic of Congo calling for truces so health workers can reach patients.[^11] Official figures show 13,346 confirmed Ebola cases and 6,678 deaths since May, with 138 attacks on health care.[^12]",
-      "lead": {
-        "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-        "outlet": "WSLS (AP)",
-        "url": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/",
-        "date": "2026-12-18"
-      },
-      "alsoReported": [
-        {
-          "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
-          "outlet": "World Health Organization",
-          "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Tedros Adhanom Ghebreyesus, director-general of the World Health Organization, began his third visit to the Democratic Republic of Congo since the Ebola outbreak was declared in May. He met senior officials in Kinshasa on Friday and planned to visit the hardest-hit cities, Bunia and Beni, over the weekend.[^11][^12]",
-        "As of December 14, Congo's public health institute reported 13,346 confirmed cases and 6,678 deaths, about half of those infected.[^12] The outbreak has reached eight provinces and is described as the fastest-growing Ebola outbreak on record.[^11] It is caused by the Bundibugyo species of the virus, for which there is no approved vaccine or treatment; trials of two vaccine candidates and of treatments are under way.[^11][^12]",
-        "The outbreak is centred in eastern Congo, where dozens of armed groups are active and four of the eight affected provinces are in conflict.[^11] The WHO counts 138 attacks on health care since mid-May.[^12] Doctors Without Borders said its treatment centre in Beni was hit by arson twice on Wednesday; no one was hurt.[^11] Six in ten Ebola deaths have happened outside treatment centres, which makes the virus harder to contain.[^12]",
-        "Tedros said \"a pause in hostilities or a truce is needed in all affected areas\" and has asked the UN Security Council for truces of at least six months.[^11][^12] He said partners agreed on priorities such as safe access, protection for responders and paying front-line health workers, some of whom went on strike over late pay.[^11]",
-        "Why it matters: Ebola spreads through close contact, and outbreaks are controlled by finding and caring for each case. My read: in eastern Congo the limit is less medicine than security and trust, which is why the WHO is asking for peace rather than only money."
+        "On Friday, Donald Trump hosted South Korea's president, Lee Jae Myung, at his Florida resort, Mar-a-Lago. He linked the future of the roughly 28,500 American troops based in South Korea to the two countries' trade gap: \"if we can't, we'll have to leave,\" he said.[^3][^4] He also asked Seoul to pay much more toward the cost of hosting them, more than 2.5 times its current contribution, according to The Korea Herald.[^3]",
+        "The numbers matter here. US census data show the US bought about $81 billion more in goods from South Korea than it sold there through October, up from $56 billion for all of 2025.[^4] South Korea pays about $1.1 billion to $1.2 billion this year under a 2024 cost-sharing deal; outlets convert the won figure slightly differently.[^3][^4] Trump said 45,000 US soldiers are in Korea, which The Korea Herald says overstates the real number by more than half.[^3]",
+        "Lee answered that every country must take responsibility for its own defence. He said South Korea is raising defence spending toward 3.5% of GDP and wants to take back wartime command of allied forces by 2028.[^3][^4] Trump also said he hopes to meet North Korea's leader, Kim Jong Un, next year, which would be their first meeting since 2019.[^4]",
+        "What happens next is uncertain. The annual US defence law limits how far a president can cut troop numbers in Korea, so a big withdrawal could need Congress, which Democrats will control from January.[^4] Democratic senator Andy Kim called the threat \"reckless\".[^4] My read: the comments look like pressure for a trade and cost deal, but they also push allies to plan for a smaller US role, which is a change in itself."
       ],
       "differences": null
     },
     {
-      "id": "saskemycin-tb-antibiotic",
-      "heading": "McMaster scientists find a new antibiotic against tuberculosis in Saskatchewan soil",
-      "date": "2026-12-16",
+      "id": "unifil-lebanon-withdrawal",
+      "heading": "UN agrees how its 48-year peacekeeping mission in Lebanon will wind down",
+      "date": "2026-12-18",
       "status": "confirmed",
-      "summary": "A team led by McMaster University reported in Nature a new antibiotic, saskemycin, from soil near Regina that kills the bacteria behind tuberculosis in lab tests.[^13][^14] It works in a new way, but it is years from any possible use in people.[^14]",
+      "summary": "The UN Security Council approved a French plan for UN peacekeepers to leave southern Lebanon in phases during 2027, keeping some tasks such as clearing mines.[^5][^6] Lebanon welcomed it cautiously; Israel says the force failed to stop Hezbollah.[^5][^6]",
       "lead": {
-        "title": "Researchers find antibiotic in Sask. soil that can target infectious diseases",
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
-        "date": "2026-12-17"
+        "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+        "date": "2026-12-18"
       },
       "alsoReported": [
         {
-          "title": "Scientists found a powerful new antibiotic in a Canadian farmer's field",
-          "outlet": "ZME Science",
-          "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/"
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "outlet": "Cyprus Mail (Reuters)",
+          "url": "https://cyprus-mail.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon"
         }
       ],
       "eventId": null,
       "article": [
-        "Researchers led by Gerry Wright at McMaster University in Hamilton published a study in Nature this week describing saskemycin, an antibiotic made by a Streptomyces soil bacterium. The soil was collected more than 20 years ago from a farmer's field north of Regina.[^13][^14]",
-        "The team screened about 4,000 microbial extracts against the bacterium that causes tuberculosis (TB), working with Deborah Hung's group at the Broad Institute in the US. Saskemycin was more than 1,000 times as potent as the other promising candidates.[^14][^13] Wright called it the most potent antibiotic his lab has found. The project took more than 12 years.[^13]",
-        "It works in a new way. Antibiotics often attack the ribosome, the part of a cell that builds proteins. Saskemycin binds a pocket on the ribosome that no antibiotic in medical use targets, and other bacteria block that pocket, so it mostly spares them. In tests it left 32 common gut bacteria largely unharmed.[^13][^14] A modified version also worked against 8 of 11 hard-to-treat hospital bacteria.[^14]",
-        "There are clear limits. The drug struggled to reach TB bacteria hiding inside immune cells, though packing it in tiny fat particles helped. It showed no significant toxicity in human cell tests, but it has not been tested in animals or people, and it may take years, or never, to become a medicine.[^14][^15]",
-        "Why it matters: TB killed about 1.13 million people in 2025, according to the WHO, and drug-resistant forms are growing.[^13] New antibiotic classes are rare. My read: this is an important early step, and a reminder that slow, patient lab work and old samples can still pay off."
+        "On Friday the UN Security Council adopted a French-drafted resolution setting out how its peacekeeping force in Lebanon, UNIFIL, will leave. Thirteen members voted in favour, and Russia and China abstained.[^5] The force's mandate ends on December 31, and a vote in August 2025 had already decided it would wind down, with the withdrawal finishing by the end of 2027.[^5][^6]",
+        "During 2027 the peacekeepers can keep some limited jobs: helping Lebanon's army clear mines and unexploded weapons south of the Litani River, supporting Lebanon's navy, and passing messages between the Lebanese and Israeli armies to avoid clashes.[^5][^6] The Council is due to decide by the end of March what kind of international support, if any, follows.[^5] UNIFIL was created after Israel's 1978 invasion of southern Lebanon and now has about 7,500 personnel from 45 countries.[^5]",
+        "The reactions show how differently each side sees the force. Lebanon's prime minister, Nawaf Salam, said the plan helps prevent a security vacuum but regretted that it did not secure a lasting ceasefire.[^5] Hezbollah said the resolution does not demand an Israeli withdrawal and warned that any foreign force without a UN mandate and Lebanese consent would be treated as an occupier.[^5] Israel's UN ambassador, Danny Danon, said UNIFIL failed to stop Hezbollah building a stronghold and that disarming the group is Lebanon's job.[^6] The US wants a US-led channel with Israel and Lebanon to become the main way the two armies coordinate.[^6]",
+        "Why it matters: fighting between Israel and Hezbollah resumed in March, and Israeli troops still hold parts of southern Lebanon.[^5] My read is that the peacekeepers' exit shifts responsibility onto Lebanon's army and onto US diplomacy, and whether that holds is an open question."
+      ],
+      "differences": "Lebanon calls the plan a safeguard against a security vacuum, Hezbollah says it ignores Israel's occupation, and Israel says the UN force failed to stop Hezbollah's build-up.[^5][^6]"
+    },
+    {
+      "id": "eu-tiktok-addictive-design-fine",
+      "heading": "EU fines TikTok a record €1.9 billion over 'addictive' design",
+      "date": "2026-12-17",
+      "status": "confirmed",
+      "summary": "The European Commission fined TikTok €1.9 billion under its Digital Services Act and ordered it to disable features such as infinite scroll and to keep minors off the app at night.[^7][^8] TikTok says it will appeal.[^7]",
+      "lead": {
+        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+        "outlet": "KUOW (NPR/AP)",
+        "url": "https://www.kuow.org/npr-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design",
+        "date": "2026-12-17"
+      },
+      "alsoReported": [
+        {
+          "title": "EU fines TikTok €1.91B for addictive design and orders app changes",
+          "outlet": "The Next Web",
+          "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Thursday the European Commission, the EU's executive body, fined TikTok €1.9 billion (about US$2 billion). It is the largest fine yet under the Digital Services Act (DSA), the EU law in force since 2023 that requires big platforms to assess and reduce the risks they create for users.[^7][^8] The fine is more than twice all earlier DSA penalties combined, according to the AP.[^7]",
+        "The Commission found that TikTok did not properly deal with the harm its design can do to users' physical and mental wellbeing, especially children and vulnerable adults. It pointed to infinite scroll, autoplay and personalised feeds.[^8] TikTok must disable such features, add screen-time breaks that work, and keep minors off the app at night. It has until the end of May 2027 to submit a plan, or face daily penalties.[^7][^8]",
+        "TikTok says it \"strongly\" disagrees, acted in good faith and will appeal to the EU courts; it calls the decision political.[^7][^8] The case is not the only one. The Commission has brought similar charges against Facebook and Instagram, and TikTok still faces separate charges over its recommendation system and children's privacy.[^7]",
+        "Why it matters for the reader: this is one of the first times a government has punished an app not for a piece of content but for how the app itself is built to hold attention. Several countries are going further with age limits: Australia bans social media for under-16s, Greece's ban for under-15s starts January 1, and Britain, France and Spain are planning their own.[^7] My read: the appeal could take years, but the idea that design can be regulated is now on the table in many places."
+      ],
+      "differences": null
+    },
+    {
+      "id": "sara-duterte-removed",
+      "heading": "Philippine Senate removes Vice President Sara Duterte and bars her from office",
+      "date": "2026-12-17",
+      "status": "confirmed",
+      "summary": "Fifteen senators voted to convict Sara Duterte over undeclared wealth, one more than needed, removing her as vice president and barring her from public office for life.[^9][^10][^11] She had been the front runner for the 2028 presidential election.[^10]",
+      "lead": {
+        "title": "Philippines' Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
+        "outlet": "South China Morning Post",
+        "url": "https://scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+        "date": "2026-12-17"
+      },
+      "alsoReported": [
+        {
+          "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+        },
+        {
+          "title": "Sara Duterte ousted as Philippine VP, barred from politics after conviction",
+          "outlet": "News Tribune (Bloomberg)",
+          "url": "https://www.newstribune.com/news/2026/dec/18/sara-duterte-ousted-as-philippine-vp-barred-from/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "On Thursday the Philippine Senate voted 15 to 4, with one abstention, to convict Vice President Sara Duterte at the end of a 23-week impeachment trial, one vote more than the 14 needed.[^9][^10] Impeachment is a process in which one house of the legislature charges an official and the other holds a trial. The House had brought four charges, including misuse of public funds and a threat against President Ferdinand Marcos Jr., but only one, about undeclared wealth, reached a verdict.[^9] Prosecutors say she failed to disclose about $13 million in assets.[^9]",
+        "The sentence removes her from office and disqualifies her from holding any public office in the Philippines, according to Bloomberg.[^11] She denied hiding wealth and had called the trial political persecution.[^9] In her defence she said she and her husband kept their money separate, an argument senators rejected.[^10] Her lawyer said they respect the decision; an appeal to the Supreme Court would be difficult.[^11]",
+        "The background is a feud between two political families. The Marcos and Duterte families allied to win the 2022 election, but the alliance broke down within about a year.[^9] Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court in The Hague on charges of crimes against humanity.[^9] Sara Duterte had been the leading candidate to succeed Marcos in 2028.[^10]",
+        "What comes next: Marcos must choose a new vice president from among members of Congress, and both houses must approve the choice.[^11] Rival marches took place in Manila, and police deployed more than 3,500 officers.[^9][^11] My read: supporters see a political purge and critics see accountability, and that split will shape the 2028 race."
+      ],
+      "differences": "Duterte and her supporters call the trial political persecution; business groups and rights activists called the verdict a step for accountability and democratic institutions.[^9][^11]"
+    },
+    {
+      "id": "el-nino-latin-america-toll",
+      "heading": "El Niño floods and landslides have now killed over 200 people across Latin America",
+      "date": "2026-12-17",
+      "status": "developing",
+      "summary": "A landslide in Peru's Andes killed at least 19 people, adding to an El Niño toll that one count puts at 228 deaths in five Latin American countries since mid-year.[^12][^13] Forecasters expect the event to strengthen into early 2027.[^13]",
+      "lead": {
+        "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
+        "outlet": "ThePrint (Reuters)",
+        "url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
+        "date": "2026-12-17"
+      },
+      "alsoReported": [
+        {
+          "title": "El Niño golpea a América Latina al cierre de 2026: estos cinco países ya suman más de 200 muertos",
+          "outlet": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "After heavy rain, a landslide hit the Ascensión district of Huancavelica, in Peru's Andes, on Wednesday night, killing at least 19 people, eight of them children, and injuring 12, according to regional officials.[^12] Peru is under a nationwide state of emergency over El Niño and on December 13 declared a 90-day health emergency because of a dengue surge linked to it.[^12]",
+        "El Niño is a natural warming of the surface of the Pacific Ocean near the equator that shifts rain and heat around the world. On the coasts of Peru and Ecuador it usually brings heavy rain. Bloomberg Línea, adding up figures from national agencies and the Pan American Health Organization, counts at least 228 deaths in five countries: about 83 in Peru, 63 in Ecuador, 46 in Brazil, 23 in Guatemala and 13 in Chile.[^13] This total comes from one outlet's count and the periods differ by country.[^13]",
+        "The damage is also economic. Ecuador has declared a 90-day national emergency and is seeking about US$980 million from international lenders, and Brazil puts its losses at about US$3.3 billion, mostly in farming.[^13] A regional climate centre, CIIFEN, expects the event to strengthen between December and February, with more rain on the Ecuador and Peru coasts and drier weather in Central America.[^13]",
+        "Why it matters: this El Niño comes on top of a warming climate, so its heat and rain arrive on a higher baseline. My read: the next two months matter most, for food prices, disease such as dengue, and the budgets of countries already short of money."
       ],
       "differences": null
     }
@@ -174,121 +192,105 @@
   "sources": [
     {
       "id": 1,
-      "outlet": "Stars and Stripes",
-      "title": "Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
-      "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
-      "date": "2026-12-18",
+      "outlet": "ABC News (AP)",
+      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Democracy Now!",
-      "title": "Iran strikes eight vessels in Strait of Hormuz",
-      "url": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz",
-      "date": "2026-12-18",
+      "outlet": "Euronews",
+      "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+      "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "IBTimes Australia",
-      "title": "Strait of Hormuz latest: Iran hits record eight ships in a day as mines, fires and oil fears shake shipping",
-      "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+      "outlet": "The Korea Herald",
+      "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit",
+      "url": "https://koreaherald.com/article/10974551",
       "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Axar.az",
-      "title": "Eight nations urge end to attacks on commercial shipping",
-      "url": "https://en.axar.az/news/world/1159888.html",
-      "date": "2026-12-19",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "The Nation (Pakistan)",
-      "title": "Pakistan, seven nations call for end to attacks on shipping in Hormuz, Red Sea",
-      "url": "https://www.nation.com.pk/19-Dec-2026/pakistan-seven-nations-call-end-attacks-shipping-hormuz-red-sea",
-      "date": "2026-12-19",
-      "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "The Siasat Daily (AP)",
-      "title": "UN fails to choose a new secretary-general, caretaker proposed",
-      "url": "https://www.siasat.com/un-fails-to-choose-a-new-secretary-general-caretaker-proposed-3604073/",
-      "date": "2026-12-19",
-      "singleSource": false
-    },
-    {
-      "id": 7,
-      "outlet": "Yahoo News (Reuters)",
-      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
-      "url": "https://www.yahoo.com/news/articles/un-pick-caretaker-chief-no-224747880.html",
+      "outlet": "Action News Jax (AP)",
+      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "url": "https://www.actionnewsjax.com/news/politics/trump-says-meeting/7E2RB4JHOQ4VXFOTIT5SIK4B4Q/",
       "date": "2026-12-18",
       "singleSource": false
     },
     {
+      "id": 5,
+      "outlet": "Al Jazeera",
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "Cyprus Mail (Reuters)",
+      "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+      "url": "https://cyprus-mail.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon",
+      "date": "2026-12-18",
+      "singleSource": false
+    },
+    {
+      "id": 7,
+      "outlet": "KUOW (NPR/AP)",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "url": "https://www.kuow.org/npr-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design",
+      "date": "2026-12-17",
+      "singleSource": false
+    },
+    {
       "id": 8,
-      "outlet": "The Kyiv Independent",
-      "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
-      "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
-      "date": "2026-12-19",
+      "outlet": "The Next Web",
+      "title": "EU fines TikTok €1.91B for addictive design and orders app changes",
+      "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
+      "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "ITV News (AP)",
-      "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-      "url": "https://www.itv.com/news/2026-12-17/us-population-grew-at-a-historically-slow-rate-as-migration-plunged-census-data-shows",
+      "outlet": "Al Jazeera",
+      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
       "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "NPR (via KUOW)",
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "url": "https://www.kuow.org/npr-news/2026-12-17/u-s-population-growth-slows-sharply-as-17-states-and-washington-d-c-see-declines",
+      "outlet": "South China Morning Post",
+      "title": "Philippines' Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
+      "url": "https://scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
       "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "WSLS (AP)",
-      "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-      "url": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/",
+      "outlet": "News Tribune (Bloomberg)",
+      "title": "Sara Duterte ousted as Philippine VP, barred from politics after conviction",
+      "url": "https://www.newstribune.com/news/2026/dec/18/sara-duterte-ousted-as-philippine-vp-barred-from/",
       "date": "2026-12-18",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "World Health Organization",
-      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
-      "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "outlet": "ThePrint (Reuters)",
+      "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
+      "url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
       "date": "2026-12-17",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "CP24",
-      "title": "Researchers find antibiotic in Sask. soil that can target infectious diseases",
-      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
-      "date": "2026-12-17",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "ZME Science",
-      "title": "Scientists found a powerful new antibiotic in a Canadian farmer's field",
-      "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/",
-      "date": "2026-12-18",
-      "singleSource": false
-    },
-    {
-      "id": 15,
-      "outlet": "Open Magazine",
-      "title": "Can a newly discovered Canadian antibiotic change the fight against tuberculosis?",
-      "url": "https://openthemagazine.com/world/can-a-newly-discovered-canadian-antibiotic-change-the-fight-against-tuberculosis",
+      "outlet": "Bloomberg Línea",
+      "title": "El Niño golpea a América Latina al cierre de 2026: estos cinco países ya suman más de 200 muertos",
+      "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
       "date": "2026-12-17",
       "singleSource": true
     }
