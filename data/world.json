@@ -1,190 +1,179 @@
 {
-  "date": "2026-12-20",
-  "summary": "Drones hit ships in NATO waters, Trump ties troops in Korea to trade, the UN plans its Lebanon exit, the EU fines TikTok's design, Manila ousts its VP and El Niño's toll grows.",
+  "date": "2026-12-21",
+  "summary": "A Hezbollah rally in Beirut ends in gunfire, the US reportedly blames Russia for a Serbian blast, Ebola outruns peace in Congo, Saudi-Houthi strikes spread, and France curbs protests.",
   "question": {
-    "type": "how-do-we-know",
-    "text": "Romania says \"there is no doubt\" Russia sent the drones; Russia denies it. If you could not see the debris yourself, what kinds of evidence would you need before you believed either side, and whose word would you accept, and why?"
+    "type": "other-side",
+    "text": "Hezbollah says its weapons protect Lebanon while Israel holds part of the south; Lebanon's government says only the state should be armed. Can you state each side's best argument so its own supporters would agree with your wording?"
   },
   "read": {
-    "title": "America's difficult choices in the Strait of Hormuz",
-    "outlet": "Brookings Institution",
-    "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/",
+    "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
     "kind": "analysis",
-    "minutes": 10,
-    "summary": "A Brookings Iran expert lays out the US options in the Hormuz standoff (stay the course, walk away, or negotiate) and argues for talks. One analyst's view, but a clear map of the choices."
+    "minutes": 6,
+    "summary": "A reporter's notebook from Beirut on how a dispute over seized weapons became a test of Lebanon's balance between Hezbollah, the government and their foreign backers. Useful background for today's rally."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "black-sea-ship-drone-strikes",
-      "heading": "Drones hit three cargo ships in Romanian waters, and Romania blames Russia",
-      "date": "2026-12-18",
-      "status": "disputed",
-      "summary": "Drones struck three merchant ships near the Romanian port of Sulina on Friday, setting two on fire.[^1][^2] Romania's president says the drones were Russian and launched from Crimea; Russia has repeatedly denied attacking merchant ships.[^1]",
+      "id": "hezbollah-beirut-rally-shooting",
+      "heading": "Huge Hezbollah rally in Beirut against disarmament ends with two people shot dead",
+      "date": "2026-12-20",
+      "status": "developing",
+      "summary": "Tens of thousands of Hezbollah supporters rallied in central Beirut on Sunday against the government's push to disarm the group.[^1][^2] Afterwards, gunfire killed two people in the Cola district; the army says it arrested the shooter, and the motive is not yet known.[^1][^2]",
       "lead": {
-        "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-        "outlet": "ABC News (AP)",
-        "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-        "date": "2026-12-19"
+        "title": "Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally",
+        "outlet": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+        "date": "2026-12-20"
       },
       "alsoReported": [
         {
-          "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
+          "title": "Gunfire kills two, wounds several at Hezbollah rally in Beirut",
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "On Sunday, Hezbollah supporters filled the area near Lebanon's government headquarters and parliament in Beirut. A security source told The National the crowd was about 200,000; it was the largest protest since daily demonstrations began about three weeks ago.[^1] As people headed home, gunmen opened fire in the Cola district, killing two. Reports of the wounded range from three to eleven.[^1][^2] The army says it arrested the shooter. It is not yet clear who he is or why he fired.[^2]",
+        "Background: Hezbollah is a Shiite political party with its own armed wing, backed by Iran. It began firing rockets at Israel in early March, after the killing of Iran's supreme leader; Israel then invaded and now holds a strip of south Lebanon.[^1] A US-brokered framework calls for Hezbollah to disarm, Israel to withdraw and the Lebanese army to take control of the south, but neither side has moved much.[^1] This month's protests began after the government sent a case about seized Hezbollah explosives to its top national-security court.[^3][^2]",
+        "Hezbollah leader Naim Qassem called for the US ambassador to be expelled and accused President Joseph Aoun of giving in to US and Israeli pressure; he said the group does not want internal strife.[^1] Hezbollah says the seized explosives were meant for use against Israeli troops in the south.[^2] Aoun and Prime Minister Nawaf Salam say they will not back down on disarming all non-state groups; Salam ordered a fast investigation into the shooting.[^2][^1]",
+        "Why it matters: Lebanon's peace has long rested on its religious communities avoiding open confrontation, and this standoff tests that balance.[^3] My read: both sides say they want to avoid violence, so the likeliest path is more protests and pressure rather than fighting, but a single incident like Sunday's could change that quickly."
+      ],
+      "differences": "Hezbollah says its weapons defend Lebanon while Israel occupies part of the south and calls the government's moves a US-Israeli plan.[^1] The government says only the state should hold weapons and that no one is above the law.[^1][^2] Casualty reports also differ: The National cites 11 wounded, ABC between three and five.[^1][^2]"
+    },
+    {
+      "id": "serbia-factory-blast-russia",
+      "heading": "US intelligence reportedly blames Russia for deadly blast at Serbian explosives plant",
+      "date": "2026-12-19",
+      "status": "disputed",
+      "summary": "The New York Times reports that US intelligence believes Russia's military spy agency caused the Dec 12 explosions at the Prva Iskra plant near Belgrade, which killed at least 14 to 16 people.[^4][^5] Serbia has not named a cause, and Russia calls the claims unacceptable.[^4]",
+      "lead": {
+        "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+        "date": "2026-12-20"
+      },
+      "alsoReported": [
+        {
+          "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
+          "outlet": "Kyiv Independent",
+          "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "On Friday, drones hit three commercial ships in the Black Sea close to Sulina, a Romanian port where the Danube River meets the sea.[^1][^2] One was a Panama-flagged tanker carrying oil and chemicals from Turkey to the Ukrainian river port of Izmail; it caught fire. The other two, flagged in Cyprus and Togo, were hit a few kilometres from the entrance to the Sulina canal.[^1][^2] Reports differ on the tanker's captain: Euronews said he was still missing on Friday evening, while the AP later reported all crew accounted for.[^1][^2]",
-        "Romania's president, Nicușor Dan, said \"there is no doubt\" the drones were Russian and launched from Crimea, pointing to their flight paths and to debris from earlier attacks.[^1][^2] Russia has repeatedly denied involvement in such strikes.[^1] The EU's Council president, António Costa, called the attacks \"reckless\", and Ursula von der Leyen announced extra EU money for search and rescue in the region.[^2] On Saturday a Romanian F-16 shot down a drone that had entered Romanian airspace.[^1]",
-        "Some background: Romania is a member of NATO and the EU. Since October, a string of drone strikes on ships off Romania and Bulgaria has left dozens of people dead or missing, according to the AP.[^1] The Danube ports, including Izmail, are one of Ukraine's main routes for exporting grain and other goods, so ships heading there are part of Ukraine's economic lifeline. Romania also says it has foiled Russia-linked sabotage plots in recent months.[^1]",
-        "Why it matters: the attacks happened inside the waters of a NATO member, which raises the stakes even when no one claims responsibility. My read is that the likeliest path is more pressure on NATO to protect shipping lanes in the western Black Sea, rather than any direct clash."
+        "Shortly after 3 a.m. on December 12, explosions tore through the Prva Iskra factory in Barič, about 30 km southwest of Belgrade. The plant makes high-powered explosives for military and civilian use.[^4][^5] Reported tolls range from at least 14 to at least 16 dead, with roughly 1,700 to 1,800 people injured and thousands evacuated.[^4][^5] Serbia held three days of mourning.[^5]",
+        "On December 19 The New York Times, citing unnamed American officials and an allied intelligence official, reported that Washington believes the blasts were deliberate sabotage by the GRU, Russia's military intelligence service.[^4][^5] No evidence has been made public. Serbia's caretaker defence minister, Bratislav Gašić, said investigators have not ruled out sabotage. Russia's foreign ministry spokesperson called the speculation \"unacceptable\" and said Serbia should share findings once its investigation ends.[^4]",
+        "Why it would be surprising: Serbia is one of Russia's closest traditional partners in Europe.[^4] But Serbia's arms industry matters to the war in Ukraine. Serbia denies supplying Kyiv directly, yet Serbian-made ammunition has reached Ukraine through other countries, and Russia's foreign intelligence service had earlier accused Serbian firms linked to Prva Iskra of supplying Ukraine.[^5] A security think tank, the IISS, says Russian sabotage in Europe rose 16% this year.[^5]",
+        "What could happen next: the key question is what Serbia's own investigation finds and whether it says so publicly. My read: this is a single-source intelligence claim for now, and it should be treated as unproven until Serbia or others show evidence."
       ],
-      "differences": "Romania's president says the flight paths and debris prove the drones were Russian.[^1] Russia has repeatedly denied attacking merchant ships.[^1] Outlets also differ on whether the tanker captain was found.[^1][^2]"
+      "differences": "US officials, speaking anonymously to the NYT, say Russia's GRU was behind the blasts.[^4] Russia rejects the claims, and Serbia has not named a cause.[^4] Euronews reports at least 16 dead; the Kyiv Independent reports at least 14.[^4][^5]"
     },
     {
-      "id": "trump-south-korea-troops",
-      "heading": "Trump says US troops may leave South Korea unless the trade gap shrinks",
-      "date": "2026-12-18",
+      "id": "congo-ebola-truce-appeal",
+      "heading": "WHO chief ends Congo visit pleading for truces as Ebola cases pass 13,500",
+      "date": "2026-12-20",
       "status": "developing",
-      "summary": "Meeting South Korea's president Lee Jae Myung at Mar-a-Lago on Friday, Donald Trump said the roughly 28,500 US troops in South Korea may have to leave unless Seoul cuts its trade surplus and pays more for them.[^3][^4] He also said he expects to meet Kim Jong Un next year.[^4]",
+      "summary": "WHO head Tedros Adhanom Ghebreyesus ended his third visit to eastern Congo during this outbreak, asking for truces of at least six months so health workers can reach patients.[^7][^6] WHO counts 13,566 confirmed cases and 6,800 deaths since May.[^7]",
       "lead": {
-        "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit",
-        "outlet": "The Korea Herald",
-        "url": "https://koreaherald.com/article/10974551",
+        "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+        "date": "2026-12-20"
+      },
+      "alsoReported": [
+        {
+          "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+          "outlet": "Al Jazeera (AP)",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "The World Health Organization says the Democratic Republic of the Congo (DRC) had reported 13,566 confirmed Ebola cases and 6,800 deaths as of December 18.[^7] Ebola is a severe viral disease that spreads through contact with the body fluids of sick people. The outbreak was declared on May 15, and Al Jazeera calls it the DRC's fastest-growing on record and the second-deadliest Ebola outbreak in history.[^7][^8]",
+        "The main obstacle is fighting. Eastern DRC has seen years of violence, including clashes between the army and the M23 rebel group.[^6][^8] WHO says 138 attacks on health care since May have killed seven people.[^7] In Mabalako, Tedros said cases doubled and deaths tripled after two attacks in November displaced about 34,000 people; five patients and around 1,000 high-risk contacts fled, which made tracing the virus much harder.[^6]",
+        "WHO's own data show the link: Tedros told the UN Security Council earlier this month that spread has stopped in four provinces without violence but continues in the four with it.[^8] He has now asked for humanitarian truces of at least six months in North Kivu, Ituri and Haut-Uélé, plus safe corridors for medical staff. \"We need peace to stop Ebola,\" he said.[^7] He also opened a fifth vaccine trial site in Ituri.[^7]",
+        "Why it matters: survival can reach 80% with timely care, but WHO says six in ten deaths happen outside treatment centres.[^7] My read: without some pause in fighting, the outbreak is likely to keep growing into 2027, and no armed group has yet publicly agreed to a truce in the sources checked."
+      ],
+      "differences": null
+    },
+    {
+      "id": "saudi-houthi-strikes-sanaa",
+      "heading": "Houthis say Saudi strikes killed 10 near Sanaa; Riyadh says it hit a port and boats",
+      "date": "2026-12-19",
+      "status": "disputed",
+      "summary": "Yemen's Houthi authorities say a Saudi strike on a gas station north of Sanaa killed 10 people and injured 33.[^9][^10] The Saudi-led coalition did not report strikes on Sanaa; it says it hit Houthi assets at Ras Isa port, and on Sunday said the Houthis attacked a gas site in Jeddah.[^9]",
+      "lead": {
+        "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+        "outlet": "Euronews (AFP)",
+        "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+        "date": "2026-12-20"
+      },
+      "alsoReported": [
+        {
+          "title": "Yemen's Houthis say Saudi strikes kill 10 in Sanaa",
+          "outlet": "The New Arab",
+          "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "On Saturday, the Houthi-run health ministry said Saudi aircraft struck a main road and a gas station north of Sanaa, Yemen's capital, killing 10 and injuring 33; an earlier count was seven dead.[^10][^9] The Saudi-led coalition did not mention Sanaa. Its spokesperson said it targeted Houthi \"vital assets\" at the Red Sea port of Ras Isa and three vessels it says were smuggling supplies there.[^9][^10]",
+        "The Houthis said they had hit three power stations in Saudi Arabia's Jazan region and earlier targeted energy sites in Riyadh, and they told Saudi Red Sea ports to evacuate.[^10] On Sunday the coalition said a Houthi drone struck a gas storage site in Jeddah and promised a \"firm response.\"[^9] These are claims from each side, and the sources checked could not independently confirm the damage or casualties.",
+        "Background: the Houthis, an armed movement aligned with Iran, took Sanaa in 2014, and a Saudi-led coalition intervened in 2015. A truce from 2022 calmed the war for years, but it broke down in July; since then the two sides have traded increasingly heavy strikes, and the Houthis declared a naval blockade of Saudi Arabia.[^10][^9]",
+        "Why it matters: this is one front of the wider conflict around Iran, and it threatens Red Sea shipping and Gulf energy supplies on top of the trouble near Hormuz. My read: both sides are now hitting energy targets, which raises the risk of wider damage to oil and gas markets and to civilians in Yemen, where the humanitarian situation was already severe."
+      ],
+      "differences": "The Houthis say the strikes hit a gas station and killed civilians near Sanaa.[^9][^10] The Saudi-led coalition did not report any strike on Sanaa and describes its targets as Houthi military assets and smuggling boats at Ras Isa.[^9][^10]"
+    },
+    {
+      "id": "france-cost-of-living-protests",
+      "heading": "France deploys 70,000 police and bans city-centre marches as cost-of-living protests go on",
+      "date": "2026-12-19",
+      "status": "confirmed",
+      "summary": "France put 70,000 police on duty for Saturday's nationwide cost-of-living protests and banned marches in city centres.[^11][^12] The Interior Ministry counted about 73,000 protesters, far fewer than at the November peak, and about 370 people were briefly detained.[^11]",
+      "lead": {
+        "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
         "date": "2026-12-19"
       },
       "alsoReported": [
         {
-          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-          "outlet": "Action News Jax (AP)",
-          "url": "https://www.actionnewsjax.com/news/politics/trump-says-meeting/7E2RB4JHOQ4VXFOTIT5SIK4B4Q/"
+          "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+          "outlet": "CTV News (AP)",
+          "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
         }
       ],
-      "eventId": "us-politics-economy",
+      "eventId": null,
       "article": [
-        "On Friday, Donald Trump hosted South Korea's president, Lee Jae Myung, at his Florida resort, Mar-a-Lago. He linked the future of the roughly 28,500 American troops based in South Korea to the two countries' trade gap: \"if we can't, we'll have to leave,\" he said.[^3][^4] He also asked Seoul to pay much more toward the cost of hosting them, more than 2.5 times its current contribution, according to The Korea Herald.[^3]",
-        "The numbers matter here. US census data show the US bought about $81 billion more in goods from South Korea than it sold there through October, up from $56 billion for all of 2025.[^4] South Korea pays about $1.1 billion to $1.2 billion this year under a 2024 cost-sharing deal; outlets convert the won figure slightly differently.[^3][^4] Trump said 45,000 US soldiers are in Korea, which The Korea Herald says overstates the real number by more than half.[^3]",
-        "Lee answered that every country must take responsibility for its own defence. He said South Korea is raising defence spending toward 3.5% of GDP and wants to take back wartime command of allied forces by 2028.[^3][^4] Trump also said he hopes to meet North Korea's leader, Kim Jong Un, next year, which would be their first meeting since 2019.[^4]",
-        "What happens next is uncertain. The annual US defence law limits how far a president can cut troop numbers in Korea, so a big withdrawal could need Congress, which Democrats will control from January.[^4] Democratic senator Andy Kim called the threat \"reckless\".[^4] My read: the comments look like pressure for a trade and cost deal, but they also push allies to plan for a smaller US role, which is a change in itself."
+        "On Saturday, unions, students and other groups called for new protests across France over rising living costs.[^12][^11] Paris courts blocked a planned march through the city centre and allowed only a stationary rally in Vincennes, on the eastern edge of the city, and Interior Minister Laurent Nuñez banned demonstrations in city centres and near shopping malls.[^11] Police dispersed small crowds that gathered anyway.[^12]",
+        "The Interior Ministry counted about 73,000 protesters nationwide, including 5,500 in Paris, and about 370 people were briefly detained.[^11] That is far below the peak on November 5, when the ministry counted 575,000 and the CGT union 1.6 million.[^11] The CGT urged people to boycott the approved rally, and the Yellow Vests movement called the march ban a \"declaration of war.\"[^11]",
+        "Background: the protests began months ago outside secondary schools and grew. On October 17 they turned violent; chambers of commerce say almost 2,500 businesses were damaged, and President Macron admitted failings in preparation.[^11] Nuñez criticised what he called the organisers' \"insurrectionist\" tone and online calls for looting.[^11]",
+        "Why it matters: legal experts and civil-rights groups question whether bans this broad are proportionate, and dozens of internal investigations into alleged police violence are open.[^11] My read: the smaller turnout suggests the movement is losing size for now, but the questions about the right to protest and about living costs remain unsettled."
       ],
-      "differences": null
+      "differences": "The government says the bans protect town centres from violence and looting.[^11] Unions, the Yellow Vests and some legal experts say they go too far and limit the right to protest.[^11] Turnout counts also differ: the ministry's November peak of 575,000 compares with the CGT's 1.6 million.[^11]"
     },
     {
-      "id": "unifil-lebanon-withdrawal",
-      "heading": "UN agrees how its 48-year peacekeeping mission in Lebanon will wind down",
+      "id": "nvidia-neocloud-vetting",
+      "heading": "Nvidia asks AI cloud firms to check who their customers rent chips to",
       "date": "2026-12-18",
-      "status": "confirmed",
-      "summary": "The UN Security Council approved a French plan for UN peacekeepers to leave southern Lebanon in phases during 2027, keeping some tasks such as clearing mines.[^5][^6] Lebanon welcomed it cautiously; Israel says the force failed to stop Hezbollah.[^5][^6]",
+      "status": "developing",
+      "summary": "CNBC reports, from documents it reviewed, that Nvidia now asks \"neoclouds\" (companies that rent out its AI chips) to vet users further down the chain and report suspected export-control breaches.[^13] It follows a US rule limiting Chinese firms' remote access to advanced chips.[^13]",
       "lead": {
-        "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+        "title": "Nvidia asks AI clouds to vet their customers' customers, CNBC reports",
+        "outlet": "The Next Web",
+        "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
         "date": "2026-12-18"
       },
-      "alsoReported": [
-        {
-          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
-          "outlet": "Cyprus Mail (Reuters)",
-          "url": "https://cyprus-mail.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon"
-        }
-      ],
-      "eventId": null,
+      "alsoReported": [],
+      "eventId": "ai-race",
       "article": [
-        "On Friday the UN Security Council adopted a French-drafted resolution setting out how its peacekeeping force in Lebanon, UNIFIL, will leave. Thirteen members voted in favour, and Russia and China abstained.[^5] The force's mandate ends on December 31, and a vote in August 2025 had already decided it would wind down, with the withdrawal finishing by the end of 2027.[^5][^6]",
-        "During 2027 the peacekeepers can keep some limited jobs: helping Lebanon's army clear mines and unexploded weapons south of the Litani River, supporting Lebanon's navy, and passing messages between the Lebanese and Israeli armies to avoid clashes.[^5][^6] The Council is due to decide by the end of March what kind of international support, if any, follows.[^5] UNIFIL was created after Israel's 1978 invasion of southern Lebanon and now has about 7,500 personnel from 45 countries.[^5]",
-        "The reactions show how differently each side sees the force. Lebanon's prime minister, Nawaf Salam, said the plan helps prevent a security vacuum but regretted that it did not secure a lasting ceasefire.[^5] Hezbollah said the resolution does not demand an Israeli withdrawal and warned that any foreign force without a UN mandate and Lebanese consent would be treated as an occupier.[^5] Israel's UN ambassador, Danny Danon, said UNIFIL failed to stop Hezbollah building a stronghold and that disarming the group is Lebanon's job.[^6] The US wants a US-led channel with Israel and Lebanon to become the main way the two armies coordinate.[^6]",
-        "Why it matters: fighting between Israel and Hezbollah resumed in March, and Israeli troops still hold parts of southern Lebanon.[^5] My read is that the peacekeepers' exit shifts responsibility onto Lebanon's army and onto US diplomacy, and whether that holds is an open question."
-      ],
-      "differences": "Lebanon calls the plan a safeguard against a security vacuum, Hezbollah says it ignores Israel's occupation, and Israel says the UN force failed to stop Hezbollah's build-up.[^5][^6]"
-    },
-    {
-      "id": "eu-tiktok-addictive-design-fine",
-      "heading": "EU fines TikTok a record €1.9 billion over 'addictive' design",
-      "date": "2026-12-17",
-      "status": "confirmed",
-      "summary": "The European Commission fined TikTok €1.9 billion under its Digital Services Act and ordered it to disable features such as infinite scroll and to keep minors off the app at night.[^7][^8] TikTok says it will appeal.[^7]",
-      "lead": {
-        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-        "outlet": "KUOW (NPR/AP)",
-        "url": "https://www.kuow.org/npr-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design",
-        "date": "2026-12-17"
-      },
-      "alsoReported": [
-        {
-          "title": "EU fines TikTok €1.91B for addictive design and orders app changes",
-          "outlet": "The Next Web",
-          "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Thursday the European Commission, the EU's executive body, fined TikTok €1.9 billion (about US$2 billion). It is the largest fine yet under the Digital Services Act (DSA), the EU law in force since 2023 that requires big platforms to assess and reduce the risks they create for users.[^7][^8] The fine is more than twice all earlier DSA penalties combined, according to the AP.[^7]",
-        "The Commission found that TikTok did not properly deal with the harm its design can do to users' physical and mental wellbeing, especially children and vulnerable adults. It pointed to infinite scroll, autoplay and personalised feeds.[^8] TikTok must disable such features, add screen-time breaks that work, and keep minors off the app at night. It has until the end of May 2027 to submit a plan, or face daily penalties.[^7][^8]",
-        "TikTok says it \"strongly\" disagrees, acted in good faith and will appeal to the EU courts; it calls the decision political.[^7][^8] The case is not the only one. The Commission has brought similar charges against Facebook and Instagram, and TikTok still faces separate charges over its recommendation system and children's privacy.[^7]",
-        "Why it matters for the reader: this is one of the first times a government has punished an app not for a piece of content but for how the app itself is built to hold attention. Several countries are going further with age limits: Australia bans social media for under-16s, Greece's ban for under-15s starts January 1, and Britain, France and Spain are planning their own.[^7] My read: the appeal could take years, but the idea that design can be regulated is now on the table in many places."
-      ],
-      "differences": null
-    },
-    {
-      "id": "sara-duterte-removed",
-      "heading": "Philippine Senate removes Vice President Sara Duterte and bars her from office",
-      "date": "2026-12-17",
-      "status": "confirmed",
-      "summary": "Fifteen senators voted to convict Sara Duterte over undeclared wealth, one more than needed, removing her as vice president and barring her from public office for life.[^9][^10][^11] She had been the front runner for the 2028 presidential election.[^10]",
-      "lead": {
-        "title": "Philippines' Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
-        "outlet": "South China Morning Post",
-        "url": "https://scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
-        "date": "2026-12-17"
-      },
-      "alsoReported": [
-        {
-          "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/amp/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
-        },
-        {
-          "title": "Sara Duterte ousted as Philippine VP, barred from politics after conviction",
-          "outlet": "News Tribune (Bloomberg)",
-          "url": "https://www.newstribune.com/news/2026/dec/18/sara-duterte-ousted-as-philippine-vp-barred-from/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Thursday the Philippine Senate voted 15 to 4, with one abstention, to convict Vice President Sara Duterte at the end of a 23-week impeachment trial, one vote more than the 14 needed.[^9][^10] Impeachment is a process in which one house of the legislature charges an official and the other holds a trial. The House had brought four charges, including misuse of public funds and a threat against President Ferdinand Marcos Jr., but only one, about undeclared wealth, reached a verdict.[^9] Prosecutors say she failed to disclose about $13 million in assets.[^9]",
-        "The sentence removes her from office and disqualifies her from holding any public office in the Philippines, according to Bloomberg.[^11] She denied hiding wealth and had called the trial political persecution.[^9] In her defence she said she and her husband kept their money separate, an argument senators rejected.[^10] Her lawyer said they respect the decision; an appeal to the Supreme Court would be difficult.[^11]",
-        "The background is a feud between two political families. The Marcos and Duterte families allied to win the 2022 election, but the alliance broke down within about a year.[^9] Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court in The Hague on charges of crimes against humanity.[^9] Sara Duterte had been the leading candidate to succeed Marcos in 2028.[^10]",
-        "What comes next: Marcos must choose a new vice president from among members of Congress, and both houses must approve the choice.[^11] Rival marches took place in Manila, and police deployed more than 3,500 officers.[^9][^11] My read: supporters see a political purge and critics see accountability, and that split will shape the 2028 race."
-      ],
-      "differences": "Duterte and her supporters call the trial political persecution; business groups and rights activists called the verdict a step for accountability and democratic institutions.[^9][^11]"
-    },
-    {
-      "id": "el-nino-latin-america-toll",
-      "heading": "El Niño floods and landslides have now killed over 200 people across Latin America",
-      "date": "2026-12-17",
-      "status": "developing",
-      "summary": "A landslide in Peru's Andes killed at least 19 people, adding to an El Niño toll that one count puts at 228 deaths in five Latin American countries since mid-year.[^12][^13] Forecasters expect the event to strengthen into early 2027.[^13]",
-      "lead": {
-        "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
-        "outlet": "ThePrint (Reuters)",
-        "url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
-        "date": "2026-12-17"
-      },
-      "alsoReported": [
-        {
-          "title": "El Niño golpea a América Latina al cierre de 2026: estos cinco países ya suman más de 200 muertos",
-          "outlet": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "After heavy rain, a landslide hit the Ascensión district of Huancavelica, in Peru's Andes, on Wednesday night, killing at least 19 people, eight of them children, and injuring 12, according to regional officials.[^12] Peru is under a nationwide state of emergency over El Niño and on December 13 declared a 90-day health emergency because of a dengue surge linked to it.[^12]",
-        "El Niño is a natural warming of the surface of the Pacific Ocean near the equator that shifts rain and heat around the world. On the coasts of Peru and Ecuador it usually brings heavy rain. Bloomberg Línea, adding up figures from national agencies and the Pan American Health Organization, counts at least 228 deaths in five countries: about 83 in Peru, 63 in Ecuador, 46 in Brazil, 23 in Guatemala and 13 in Chile.[^13] This total comes from one outlet's count and the periods differ by country.[^13]",
-        "The damage is also economic. Ecuador has declared a 90-day national emergency and is seeking about US$980 million from international lenders, and Brazil puts its losses at about US$3.3 billion, mostly in farming.[^13] A regional climate centre, CIIFEN, expects the event to strengthen between December and February, with more rain on the Ecuador and Peru coasts and drier weather in Central America.[^13]",
-        "Why it matters: this El Niño comes on top of a warming climate, so its heat and rain arrive on a higher baseline. My read: the next two months matter most, for food prices, disease such as dengue, and the budgets of countries already short of money."
+        "According to compliance documents reviewed by CNBC and summarised by The Next Web, Nvidia is asking neoclouds, the smaller cloud companies that rent out its AI chips by the hour, to do three new things: check not only their own customers but those customers' customers, report suspected export-control breaches, and give Nvidia records of these checks when asked.[^13] Nvidia declined to comment.[^13]",
+        "The reason is a US rule that took effect on November 19 limiting Chinese companies' remote access to advanced AI chips. Export controls stop certain chips from being sold to China, but renting computing power from a data centre elsewhere was a way around them.[^13] Nvidia's demand also builds on a compliance overhaul it announced on November 30, which makes its chip-tracking tool mandatory for neoclouds outside the US.[^13]",
+        "There is a tension here. On December 3, Nvidia CEO Jensen Huang told a Senate committee it was \"nearly impossible\" for a chipmaker to know who uses its chips several layers down.[^13] The new demand pushes that job onto the cloud firms. Some say deals are slowing: one Singapore reseller told CNBC small purchases now take 8 to 12 months, and thousands of chips meant for data centres serving Chinese customers went back on sale.[^13]",
+        "Why it matters: the AI race between the US and China is now fought partly through paperwork, by deciding who may rent computing power. My read: tighter checks will make smuggling and renting harder but more costly for honest buyers too, and how strictly they are enforced is still unclear. This rests on one outlet's review of documents, so details may change."
       ],
       "differences": null
     }
@@ -192,106 +181,106 @@
   "sources": [
     {
       "id": 1,
-      "outlet": "ABC News (AP)",
-      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-      "date": "2026-12-19",
+      "outlet": "The National",
+      "title": "Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Euronews",
-      "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-      "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-      "date": "2026-12-19",
+      "outlet": "ABC News (Australia)",
+      "title": "Gunfire kills two, wounds several at Hezbollah rally in Beirut",
+      "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "The Korea Herald",
-      "title": "'We'll have to leave': Trump ties future of US troops in Korea to trade deficit",
-      "url": "https://koreaherald.com/article/10974551",
-      "date": "2026-12-19",
+      "outlet": "Al Jazeera",
+      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+      "url": "https://aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
+      "date": "2026-12-11",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Action News Jax (AP)",
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://www.actionnewsjax.com/news/politics/trump-says-meeting/7E2RB4JHOQ4VXFOTIT5SIK4B4Q/",
-      "date": "2026-12-18",
+      "outlet": "Euronews",
+      "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+      "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera",
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
-      "date": "2026-12-18",
+      "outlet": "Kyiv Independent",
+      "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
+      "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Cyprus Mail (Reuters)",
-      "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
-      "url": "https://cyprus-mail.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon",
-      "date": "2026-12-18",
+      "outlet": "Euronews",
+      "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
+      "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "KUOW (NPR/AP)",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "url": "https://www.kuow.org/npr-news/2026-12-17/the-eu-fines-tiktok-2-billion-over-its-addictive-design",
-      "date": "2026-12-17",
+      "outlet": "World Health Organization",
+      "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+      "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "The Next Web",
-      "title": "EU fines TikTok €1.91B for addictive design and orders app changes",
-      "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
-      "date": "2026-12-17",
+      "outlet": "Al Jazeera (AP)",
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+      "date": "2026-12-10",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Al Jazeera",
-      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
-      "url": "https://www.aljazeera.com/amp/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
-      "date": "2026-12-17",
+      "outlet": "Euronews (AFP)",
+      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "date": "2026-12-20",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "South China Morning Post",
-      "title": "Philippines' Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
-      "url": "https://scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
-      "date": "2026-12-17",
+      "outlet": "The New Arab",
+      "title": "Yemen's Houthis say Saudi strikes kill 10 in Sanaa",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "News Tribune (Bloomberg)",
-      "title": "Sara Duterte ousted as Philippine VP, barred from politics after conviction",
-      "url": "https://www.newstribune.com/news/2026/dec/18/sara-duterte-ousted-as-philippine-vp-barred-from/",
-      "date": "2026-12-18",
+      "outlet": "Euronews",
+      "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+      "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "ThePrint (Reuters)",
-      "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
-      "url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
-      "date": "2026-12-17",
+      "outlet": "CTV News (AP)",
+      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+      "date": "2026-12-19",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "Bloomberg Línea",
-      "title": "El Niño golpea a América Latina al cierre de 2026: estos cinco países ya suman más de 200 muertos",
-      "url": "https://www.bloomberglinea.com/latinoamerica/el-nino-golpea-a-america-latina-al-cierre-de-2026-estos-cinco-paises-ya-suman-mas-de-200-muertos/",
-      "date": "2026-12-17",
+      "outlet": "The Next Web",
+      "title": "Nvidia asks AI clouds to vet their customers' customers, CNBC reports",
+      "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+      "date": "2026-12-18",
       "singleSource": true
     }
   ]

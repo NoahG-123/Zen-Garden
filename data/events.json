@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "A US-led maritime centre counted at least 12 commercial ships attacked near Hormuz in the week to Dec 17, plus a tanker set on fire near Djibouti; it says no official report backs Iran's claims of mine strikes.[^544] Iran's foreign minister says attacks will continue until the US offers a \"dignified agreement\". Eight countries, including Saudi Arabia and Pakistan, called in Berlin on Dec 18 for an end to attacks on shipping.[^545] The Senate has not acted on the House war powers vote.[^482]",
+      "standing": "Saudi-Houthi strikes are widening: the Houthis say a Saudi strike killed 10 near Sanaa on Dec 19, and the coalition says a Houthi drone hit a Jeddah gas site on Dec 20.[^553] In Beirut, two people were shot dead after a huge Hezbollah rally against disarmament.[^554] A US-led centre counted at least 12 ships attacked near Hormuz in the week to Dec 17.[^544] The Senate has not acted on the House war powers vote.[^482]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -257,7 +257,9 @@
         532,
         537,
         544,
-        545
+        545,
+        553,
+        554
       ]
     },
     {
@@ -266,7 +268,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Romania says Russian drones from Crimea hit three cargo ships in its waters near Sulina on Dec 18; Russia denies attacking merchant ships.[^549] The largest prisoner swap of the war returned 1,002 Ukrainians over Dec 15-16.[^539] EU leaders backed opening Ukraine's final accession clusters by year's end; Slovakia objects on farming.[^538] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
+      "standing": "The NYT reports US intelligence blames Russia's GRU for the Dec 12 blast at a Serbian explosives plant that killed at least 14 to 16; Russia rejects this.[^555] Romania says Russian drones hit three ships in its waters on Dec 18; Russia denies it.[^549] 1,002 Ukrainians came home in a Dec 15-16 swap.[^539] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -493,7 +495,8 @@
         534,
         538,
         539,
-        549
+        549,
+        555
       ]
     },
     {
@@ -933,7 +936,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Reuters reports Huawei aims to ship over 2 million AI chips in 2027, limited by memory supply.[^552] Chinese firms are exploring US data centres for computing power as smuggling routes tighten.[^548] Trump says his commerce and treasury secretaries have settled a clash over chip controls.[^547] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543] OpenAI's claimed Beal proof is not yet peer-reviewed.[^536]",
+      "standing": "CNBC reports Nvidia now asks cloud firms renting its chips to vet their customers' customers and report export breaches.[^556] Reuters reports Huawei aims to ship over 2 million AI chips in 2027, limited by memory supply.[^552] Chinese firms are exploring US data centres for computing power.[^548] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
@@ -1184,11 +1187,16 @@
         543,
         547,
         548,
-        552
+        552,
+        556
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-21",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for Saudi-Houthi strikes and the Beirut rally shooting (Iran war), the reported US finding on Serbia's plant blast (Ukraine) and Nvidia's new chip-rental checks (AI race)."
+    },
     {
       "date": "2026-12-20",
       "text": "Weekly review: all five events kept, with no status changes. Tested and left in the World brief: Romania's Black Sea ship strikes (followed under Ukraine), El Niño's growing toll, and UNIFIL's exit from Lebanon."
@@ -5472,6 +5480,38 @@
       "outlet": "The Standard (Reuters)",
       "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
       "url": "https://www.thestandard.com.hk/innovation/article/351731/Huawei-targets-over-2-million-AI-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+      "date": "2026-12-18",
+      "singleSource": true
+    },
+    {
+      "id": 553,
+      "outlet": "Euronews (AFP)",
+      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 554,
+      "outlet": "The National",
+      "title": "Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 555,
+      "outlet": "Euronews",
+      "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+      "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 556,
+      "outlet": "The Next Web",
+      "title": "Nvidia asks AI clouds to vet their customers' customers, CNBC reports",
+      "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
       "date": "2026-12-18",
       "singleSource": true
     }
