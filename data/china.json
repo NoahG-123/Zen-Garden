@@ -1,1 +1,61 @@
-{"date": "2026-12-21", "summary": "Youth unemployment eases for a third month, and Beijing tells officials for the first time to track how AI affects jobs.", "body": ["Jobs for young people: The jobless rate for city residents aged 16 to 24 who are not in school fell to 16.7% in November, from 17.2% in October, according to the National Bureau of Statistics as reported by the South China Morning Post.[^1] It is the third monthly fall in a row and 0.2 points lower than a year ago.[^1] That still means about one in six young job seekers in cities has no work, and Beijing calls steadying the job market a top priority.[^1]", "AI and work: The readout from this month's Central Economic Work Conference, the yearly meeting where leaders set economic priorities, for the first time told officials to monitor, assess and respond to AI's effect on jobs, according to a summary of reporting by the business outlet Yicai.[^2] Employment comes up 12 times in the readout, against four last year, and leaders listed support for small firms, gig workers and unpaid wages.[^2] One economist quoted, Cai Fang, warned that the jobs AI creates and the jobs it destroys arrive at different times.[^2]", "My read: China is pushing hard to spread AI across its economy while worrying about what that does to entry-level work, the same tension students elsewhere face. It was otherwise a quiet weekend for daily-life news in the sources checked."], "differences": null, "reads": [], "sources": [{"id": 1, "outlet": "South China Morning Post", "title": "China's youth unemployment rate falls again as Beijing steps up jobs push", "url": "https://scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push", "date": "2026-12-18", "singleSource": false}, {"id": 2, "outlet": "Chinascope (citing Yicai)", "title": "China Puts Jobs on Par With Domestic Demand, and Takes First Steps on AI's Employment Impact", "url": "https://chinascope.org/archives/41745", "date": "2026-12-16", "singleSource": true}]}
+{
+  "date": "2026-12-22",
+  "summary": "China reports its first MERS cases since 2015 in Urumqi, the US blacklists 47 firms accused of funnelling AI chips to China, and Chinese AI firms race to build their own supply chain.",
+  "body": [
+    "Health: China has reported three confirmed cases of MERS, a coronavirus that causes severe lung illness and usually spreads from camels, in Urumqi, the capital of Xinjiang. They are the country's first since 2015.[^1][^2] A 79-year-old woman with serious chronic illnesses died; the other two patients are aged 54 and 83.[^1][^3] None had left the area, touched camels or met known patients, so the source is still unknown.[^1][^2] Officials traced 367 contacts and found no new infections, and the WHO sees no sign of sustained spread between people and recommends no travel limits.[^2] Urumqi began emergency screening on November 30.[^3]",
+    "Chips: The US Commerce Department added 47 companies, including chip resellers, logistics firms and cloud providers in places such as Singapore, Malaysia, Taiwan and Hong Kong, to its trade blacklist on Friday, accusing them of funnelling advanced AI chips or computing power to unauthorised users, including in China, Caixin reports.[^4] On Monday the US Congress passed a package that would restrict the most advanced chips from going to China; it now needs President Trump's signature (see World).[^5]",
+    "What it means inside China: Caixin reports Chinese AI firms are racing to rebuild their supply chains. Huawei reportedly shipped over a million Ascend AI chips this year, and UBS forecasts Chinese-made AI chips will hold 83% of the domestic market in 2027, though home-grown high-speed memory and chipmaking machines are still years from mass production.[^6] My read: each new US restriction pushes Chinese companies toward home-grown chips that are improving but still behind, which may make AI services in China costlier for now."
+  ],
+  "differences": null,
+  "reads": [],
+  "sources": [
+    {
+      "id": 1,
+      "outlet": "Al Jazeera (AFP)",
+      "title": "China confirms three MERS cases to WHO",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 2,
+      "outlet": "Newsweek",
+      "title": "China confirms first MERS cases since 2015, one dead as mystery deepens",
+      "url": "https://newsweek.com/china-reports-first-mers-cases-since-2015-one-dead-as-mystery-deepens-12844228",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "The Standard (Hong Kong)",
+      "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
+      "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead",
+      "date": "2026-12-19",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Caixin Global",
+      "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
+      "url": "https://www.caixinglobal.com/2026-12-21/us-blacklists-entities-supplying-china-with-ai-chips-cloud-compute-102517467.html",
+      "date": "2026-12-21",
+      "singleSource": true
+    },
+    {
+      "id": 5,
+      "outlet": "Quartz",
+      "title": "House passed 331-0 bill restricting advanced AI chip exports to adversaries",
+      "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "Caixin Global",
+      "title": "Cover Story: China's AI Industry Races to Rebuild Its Chip Supply Chain",
+      "url": "https://www.caixinglobal.com/2026-12-21/cover-story-chinas-ai-industry-races-to-rebuild-its-chip-supply-chain-102517386.html",
+      "date": "2026-12-21",
+      "singleSource": true
+    }
+  ]
+}

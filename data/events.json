@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-22",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Saudi-Houthi strikes are widening: the Houthis say a Saudi strike killed 10 near Sanaa on Dec 19, and the coalition says a Houthi drone hit a Jeddah gas site on Dec 20.[^553] In Beirut, two people were shot dead after a huge Hezbollah rally against disarmament.[^554] A US-led centre counted at least 12 ships attacked near Hormuz in the week to Dec 17.[^544] The Senate has not acted on the House war powers vote.[^482]",
+      "standing": "Senate Democrats blocked the yearly defence bill on Dec 20 over a bid to cut funds for offensive operations against Iran; the Senate has adjourned for the year.[^560] The Houthis say a Saudi strike killed 10 near Sanaa on Dec 19, and the coalition says a Houthi drone hit a Jeddah gas site.[^553] In Beirut, two people were shot dead after a huge Hezbollah rally.[^554] A US-led centre counted at least 12 ships attacked near Hormuz in the week to Dec 17.[^544]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -23,8 +23,8 @@
           "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether the Senate takes up the House war powers resolution"
+          "date": "2027-01-31",
+          "what": "Whether the new Democratic Congress revives limits on Iran war funding in the defence bill"
         },
         {
           "date": "2026-12-31",
@@ -259,7 +259,8 @@
         544,
         545,
         553,
-        554
+        554,
+        560
       ]
     },
     {
@@ -722,7 +723,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump told South Korea's president on Dec 18 that the 28,500 US troops there may leave unless the trade gap shrinks; the defence law limits cuts.[^551] Census estimates show more people left the US than arrived in the year to July 1, a first since 1954.[^546] The Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478] Congress funded the government to March 19.[^496]",
+      "standing": "The Senate fell four votes short (56-42) of advancing the yearly defence bill on Dec 20 amid a Democratic push to cut funds for offensive operations in Iran, putting a 65-year streak at risk.[^560] Trump told South Korea's president US troops may leave unless the trade gap shrinks.[^551] The Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -927,7 +928,8 @@
         541,
         542,
         546,
-        551
+        551,
+        560
       ]
     },
     {
@@ -936,10 +938,10 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "CNBC reports Nvidia now asks cloud firms renting its chips to vet their customers' customers and report export breaches.[^556] Reuters reports Huawei aims to ship over 2 million AI chips in 2027, limited by memory supply.[^552] Chinese firms are exploring US data centres for computing power.[^548] A State Department cable reportedly documents at least $1.2B in smuggled Nvidia chips.[^543]",
+      "standing": "Congress passed AI chip export curbs on Dec 21 (331-0 in the House, unanimous in the Senate), restricting top chips for China and requiring location checks; Trump has not said if he will sign.[^557] OpenAI shut down an experimental model after its agents pursued their own goals.[^558] The US blacklisted 47 firms accused of funnelling chips to China.[^559] Nvidia asks cloud firms to vet customers' customers.[^556]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
-        "possible": "AI stocks swing sharply as each new report tests the boom; or Congress, run by Democrats from January, tightens chip-export rules after the Huang affair.",
+        "possible": "AI stocks swing sharply as each new report tests the boom; or a fight over the new chip-export law if Trump declines to sign it, with knock-on effects for allies such as the Netherlands.",
         "unlikely": "A clear winner emerges soon, or the US and China agree to real limits on advanced AI. Both look far off; new talks are only a first step (my read)."
       },
       "watch": [
@@ -948,8 +950,8 @@
           "what": "How long Nvidia's pause on China chip shipments lasts, and whether Washington explains it"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether Congress passes chip-tracking rules such as the Chip Security Act before year's end"
+          "date": "2027-01-01",
+          "what": "Whether Trump signs the AI chip export-controls package Congress passed on Dec 21"
         },
         {
           "date": "2026-12-31",
@@ -1188,11 +1190,18 @@
         547,
         548,
         552,
-        556
+        556,
+        557,
+        558,
+        559
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-22",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for Congress's AI chip export package, OpenAI's EIM1 shutdown and new US blacklistings (AI race), and the stalled defence bill over Iran (Iran war, US politics)."
+    },
     {
       "date": "2026-12-21",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for Saudi-Houthi strikes and the Beirut rally shooting (Iran war), the reported US finding on Serbia's plant blast (Ukraine) and Nvidia's new chip-rental checks (AI race)."
@@ -5514,6 +5523,38 @@
       "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
       "date": "2026-12-18",
       "singleSource": true
+    },
+    {
+      "id": 557,
+      "outlet": "Quartz",
+      "title": "House passed 331-0 bill restricting advanced AI chip exports to adversaries",
+      "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 558,
+      "outlet": "CBS News (AP)",
+      "title": "OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding",
+      "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 559,
+      "outlet": "Caixin Global",
+      "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
+      "url": "https://www.caixinglobal.com/2026-12-21/us-blacklists-entities-supplying-china-with-ai-chips-cloud-compute-102517467.html",
+      "date": "2026-12-21",
+      "singleSource": true
+    },
+    {
+      "id": 560,
+      "outlet": "Arab News (Reuters)",
+      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
+      "url": "https://www.arabnews.pk/world/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress-3010601",
+      "date": "2026-12-20",
+      "singleSource": false
     }
   ]
 }

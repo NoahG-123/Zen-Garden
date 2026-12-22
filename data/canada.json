@@ -1,1 +1,37 @@
-{"date": "2026-12-21", "summary": "A quiet weekend: Toronto braces for a smaller provincial cheque, the Jan 1 US auto-tariff threat may slip, and Ottawa says exports beyond the US are up over 30%.", "body": ["Toronto and Queen's Park: Premier Doug Ford's government has not renewed the three-year \"New Deal\" that gave Toronto $1.2 billion in operating support; it expires at year's end.[^1] A memo from Ford's chief of staff promises \"a hard look\" at how the province funds cities.[^1] Mayor Olivia Chow says the province is set to pull about half a billion dollars from Toronto next year, and the city's budget chief warned of deep cuts when the draft 2027 budget comes out on January 14.[^1] The province says Toronto has \"a spending problem, not a revenue problem.\"[^1] Chow warned some services may suffer, so this fight shapes what the city, including the TTC, can afford next year.[^1]", "Trade: The US ambassador, Pete Hoekstra, says Trump's January 1 deadline to raise tariffs on Canadian cars and parts to 50% could be pushed back for a short time if talks make progress; no order imposing the higher rate has been issued.[^2] Prime Minister Mark Carney says talks made no progress at the G20 and he will not accept a bad deal; negotiators were to keep meeting.[^2]", "Exports: The Canadian Press reports, citing the trade minister's office, that exports to countries other than the US reached $225.5 billion from January to October, up more than 30% from a year earlier.[^3] The government aims to double non-US exports within a decade; Conservatives say many of the new trade agreements are non-binding.[^3] My read: the number is real progress, but the US still buys most of what Canada sells, so the auto-tariff deadline matters more for Ontario jobs right now."], "differences": "On city funding, Toronto says the province is not paying its share, while Ontario says the city must control its own spending.[^1]", "reads": [], "sources": [{"id": 1, "outlet": "CP24 (CTV News)", "title": "Ford says Toronto needs to tighten belt as memo indicates 'hard look' coming for municipal funding", "url": "https://www.cp24.com/politics/toronto-city-hall/2026/12/17/ford-says-toronto-needs-to-tighten-belt-as-memo-indicates-hard-look-coming-for-municipal-funding/", "date": "2026-12-17", "singleSource": false}, {"id": 2, "outlet": "ABC News (AP)", "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says", "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826", "date": "2026-12-17", "singleSource": false}, {"id": 3, "outlet": "iNFOnews (The Canadian Press)", "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries", "url": "https://infonews.ca/news/8014898/non-us-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/", "date": "2026-12-20", "singleSource": true}]}
+{
+  "date": "2026-12-22",
+  "summary": "A year-end Reuters report says Carney traded climate rules for growth, the ethics watchdog closes its Telesat review with a $100 fine, and the Jan 1 auto-tariff threat still looms.",
+  "body": [
+    "Climate policy: A Reuters year-end report says 2026 was the year Prime Minister Mark Carney's government rolled back major Trudeau-era climate measures. It scrapped a planned cap on oil and gas emissions, repealed the electric-vehicle sales mandate, eased clean-electricity rules and, with Alberta, backed a proposed new oil pipeline to the Pacific coast.[^1] Carney has acknowledged Canada will miss its 2030 target but says he still backs net zero by 2050.[^1] Environment Minister Julie Dabrusin calls it a change toward \"durable, lasting and unifying policy\"; critics, including a former federal climate adviser and young protesters, call it a retreat.[^1] Oil and gas produce about 30% of Canada's emissions and the energy sector is nearly 10% of the economy, which is the trade-off at the heart of the debate.[^1]",
+    "Ethics: Ethics Commissioner Konrad von Finckenstein says Carney should have disclosed his friendship with Telesat CEO Daniel Goldberg in his first filing as prime minister in March 2025, about 18 months before he did. He issued a $100 penalty and set up an ethics screen between the two.[^2] He declined to open a full investigation, finding no evidence Carney took part in decisions on Telesat, a satellite company that won a $2.3-billion military contract in August. Carney accepted the error.[^2]",
+    "Trade: The threat to raise US tariffs on Canadian cars and parts to 50% on January 1 still stands. The US ambassador says it could slip if talks show progress, and Carney says Canada won't sign \"a bad deal.\"[^3] My read: for Ontario, where most of Canada's auto industry is, the next ten days matter more than the year-end reviews."
+  ],
+  "differences": "On climate, the government says it is building policy that can last and still aims for net zero by 2050; environmentalists say dropping the oil and gas cap and the EV mandate means turning away from Canada's climate goals.[^1]",
+  "reads": [],
+  "sources": [
+    {
+      "id": 1,
+      "outlet": "BNN Bloomberg (Reuters)",
+      "title": "Mark Carney faces climate backlash as he tries to protect Canada's economy",
+      "url": "https://bnnbloomberg.ca/business/politics/2026/12/21/mark-carney-faces-climate-backlash-as-he-tries-to-protect-canadas-economy",
+      "date": "2026-12-21",
+      "singleSource": true
+    },
+    {
+      "id": 2,
+      "outlet": "BNN Bloomberg (CTV News)",
+      "title": "Ethics commissioner looking into Carney's friendship with CEO rules out further investigation into prime minister",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/ethics-commissioner-looking-into-carneys-friendship-with-ceo-rules-out-further-investigation-into-prime-minister/",
+      "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "Castanet (The Canadian Press)",
+      "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
+      "url": "https://www.castanet.net/edition/news-story-641468-4-.htm",
+      "date": "2026-12-17",
+      "singleSource": false
+    }
+  ]
+}
