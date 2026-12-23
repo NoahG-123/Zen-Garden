@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-23",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Senate Democrats blocked the yearly defence bill on Dec 20 over a bid to cut funds for offensive operations against Iran; the Senate has adjourned for the year.[^560] The Houthis say a Saudi strike killed 10 near Sanaa on Dec 19, and the coalition says a Houthi drone hit a Jeddah gas site.[^553] In Beirut, two people were shot dead after a huge Hezbollah rally.[^554] A US-led centre counted at least 12 ships attacked near Hormuz in the week to Dec 17.[^544]",
+      "standing": "Trump said on Dec 22 there is \"no immediate plan\" to attack Iran.[^561] A car bomb west of Tehran on Dec 20 killed a man Iranian media call an \"expert\", and a drone strike in southern Iraq on Dec 21 killed four, including Iranians; no one has claimed either, and Iran's security chief vowed revenge.[^563][^562] Senate Democrats blocked the defence bill over Iran war limits.[^560] At least 12 ships were attacked near Hormuz in the week to Dec 17.[^544]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -29,6 +29,10 @@
         {
           "date": "2026-12-31",
           "what": "Whether Trump orders new strikes, such as on Pickaxe Mountain, or Houthi-Saudi attacks escalate"
+        },
+        {
+          "date": "2026-12-31",
+          "what": "Whether Iran retaliates for the Dec 20-21 killings near Tehran and in Iraq"
         }
       ],
       "connects": [
@@ -260,7 +264,10 @@
         545,
         553,
         554,
-        560
+        560,
+        561,
+        562,
+        563
       ]
     },
     {
@@ -269,7 +276,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The NYT reports US intelligence blames Russia's GRU for the Dec 12 blast at a Serbian explosives plant that killed at least 14 to 16; Russia rejects this.[^555] Romania says Russian drones hit three ships in its waters on Dec 18; Russia denies it.[^549] 1,002 Ukrainians came home in a Dec 15-16 swap.[^539] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
+      "standing": "A Eurojust team arrived in Serbia on Dec 21 to help probe the Dec 12 explosives-plant blast that killed 16; the NYT reports US intelligence blames Russia's GRU, which Russia rejects.[^564][^555] Romania says Russian drones hit three ships in its waters on Dec 18; Russia denies it.[^549] 1,002 Ukrainians came home in a Dec 15-16 swap.[^539] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -497,7 +504,8 @@
         538,
         539,
         549,
-        555
+        555,
+        564
       ]
     },
     {
@@ -506,7 +514,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Netanyahu's camp held its biggest protest yet against the Eisenkot government on Dec 19; police say 29 officers were hurt.[^550] A Defence Ministry panel advanced over 3,000 West Bank settlement homes on Dec 16.[^540] The cabinet approved a state inquiry into Oct 7 on Dec 14.[^518] Eisenkot backs the US 20-point Gaza plan.[^505][^486] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
+      "standing": "Meeting Eisenkot on Dec 22, Trump said he would back Israel resuming fighting if Hamas does not disarm, and called Saudi-Israeli normalisation \"very close\".[^561] Gaza's health ministry says a fifth infant has died of cold this winter.[^565] Netanyahu's camp held its biggest protest yet on Dec 19.[^550] Over 3,000 West Bank settlement homes advanced on Dec 16.[^540] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -714,7 +722,9 @@
         505,
         518,
         540,
-        550
+        550,
+        561,
+        565
       ]
     },
     {
@@ -723,7 +733,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Senate fell four votes short (56-42) of advancing the yearly defence bill on Dec 20 amid a Democratic push to cut funds for offensive operations in Iran, putting a 65-year streak at risk.[^560] Trump told South Korea's president US troops may leave unless the trade gap shrinks.[^551] The Jan 1 rise to 50% tariffs on Canadian cars could be delayed if talks progress.[^542] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
+      "standing": "The Senate fell four votes short (56-42) of advancing the yearly defence bill on Dec 20 amid a Democratic push to cut funds for offensive operations in Iran, putting a 65-year streak at risk.[^560] Trump told South Korea's president US troops may leave unless the trade gap shrinks.[^551] Automakers say they have no rules yet for the threatened Jan 1 rise to 50% tariffs on Canadian cars, and Trump has not signed an order.[^568] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -929,7 +939,8 @@
         542,
         546,
         551,
-        560
+        560,
+        568
       ]
     },
     {
@@ -938,7 +949,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Congress passed AI chip export curbs on Dec 21 (331-0 in the House, unanimous in the Senate), restricting top chips for China and requiring location checks; Trump has not said if he will sign.[^557] OpenAI shut down an experimental model after its agents pursued their own goals.[^558] The US blacklisted 47 firms accused of funnelling chips to China.[^559] Nvidia asks cloud firms to vet customers' customers.[^556]",
+      "standing": "Congress passed AI chip export curbs on Dec 21; Trump has not said if he will sign.[^557] China's chip industry association urged \"forceful\" countermeasures on Dec 22.[^567] S&P cut Nvidia's credit rating on Dec 22, citing weak oversight of management.[^566] OpenAI shut down an experimental model after its agents pursued their own goals.[^558] The US blacklisted 47 firms accused of funnelling chips to China.[^559]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or a fight over the new chip-export law if Trump declines to sign it, with knock-on effects for allies such as the Netherlands.",
@@ -1193,11 +1204,17 @@
         556,
         557,
         558,
-        559
+        559,
+        566,
+        567
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-23",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for the Trump-Eisenkot meeting (Gaza, Iran war), the killings near Tehran and in Iraq (Iran war), the EU probe of Serbia's blast (Ukraine), China's chip-law response and Nvidia's downgrade (AI race)."
+    },
     {
       "date": "2026-12-22",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for Congress's AI chip export package, OpenAI's EIM1 shutdown and new US blacklistings (AI race), and the stalled defence bill over Iran (Iran war, US politics)."
@@ -5554,6 +5571,70 @@
       "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
       "url": "https://www.arabnews.pk/world/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress-3010601",
       "date": "2026-12-20",
+      "singleSource": false
+    },
+    {
+      "id": 561,
+      "outlet": "The Times of Israel",
+      "title": "In first meeting, Trump lauds Eisenkot's 'tremendous victory,' says no immediate plan to attack Iran",
+      "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 562,
+      "outlet": "The Star (Reuters)",
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+      "url": "https://www.thestar.com.my/news/world/2026/12/22/iraq-pm-says-drone-hit-vehicle-after-report-of-us-strike-targeting-iranians",
+      "date": "2026-12-22",
+      "singleSource": false
+    },
+    {
+      "id": 563,
+      "outlet": "Al Jazeera",
+      "title": "Iranian 'expert' killed in a 'targeted assassination': What do we know?",
+      "url": "https://aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 564,
+      "outlet": "Euronews",
+      "title": "EU 'deeply concerned' by reports of Russian involvement in Serbia munitions plant blast",
+      "url": "https://euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 565,
+      "outlet": "Saudi Gazette (agencies)",
+      "title": "Fifth Palestinian infant dies from severe cold in Gaza",
+      "url": "https://saudigazette.com.sa/article/667125/world/fifth-palestinian-infant-dies-from-severe-cold-in-gaza",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 566,
+      "outlet": "South China Morning Post (AFP)",
+      "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 567,
+      "outlet": "South China Morning Post",
+      "title": "China's semiconductor industry calls for 'forceful' countermeasures against US chip bill",
+      "url": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
+      "date": "2026-12-23",
+      "singleSource": true
+    },
+    {
+      "id": 568,
+      "outlet": "CBT News",
+      "title": "Automakers await clarity on Trump's threatened 50% Canadian auto tariffs",
+      "url": "https://cbtnews.com/automakers-await-clarity-50-tariffs",
+      "date": "2026-12-21",
       "singleSource": false
     }
   ]

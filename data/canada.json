@@ -1,37 +1,53 @@
 {
-  "date": "2026-12-22",
-  "summary": "A year-end Reuters report says Carney traded climate rules for growth, the ethics watchdog closes its Telesat review with a $100 fine, and the Jan 1 auto-tariff threat still looms.",
+  "date": "2026-12-23",
+  "summary": "A quieter pre-holiday stretch: airport workers protest Ottawa's plan to lease big airports to private investors, and the Jan 1 auto-tariff threat still has no paperwork behind it.",
   "body": [
-    "Climate policy: A Reuters year-end report says 2026 was the year Prime Minister Mark Carney's government rolled back major Trudeau-era climate measures. It scrapped a planned cap on oil and gas emissions, repealed the electric-vehicle sales mandate, eased clean-electricity rules and, with Alberta, backed a proposed new oil pipeline to the Pacific coast.[^1] Carney has acknowledged Canada will miss its 2030 target but says he still backs net zero by 2050.[^1] Environment Minister Julie Dabrusin calls it a change toward \"durable, lasting and unifying policy\"; critics, including a former federal climate adviser and young protesters, call it a retreat.[^1] Oil and gas produce about 30% of Canada's emissions and the energy sector is nearly 10% of the economy, which is the trade-off at the heart of the debate.[^1]",
-    "Ethics: Ethics Commissioner Konrad von Finckenstein says Carney should have disclosed his friendship with Telesat CEO Daniel Goldberg in his first filing as prime minister in March 2025, about 18 months before he did. He issued a $100 penalty and set up an ethics screen between the two.[^2] He declined to open a full investigation, finding no evidence Carney took part in decisions on Telesat, a satellite company that won a $2.3-billion military contract in August. Carney accepted the error.[^2]",
-    "Trade: The threat to raise US tariffs on Canadian cars and parts to 50% on January 1 still stands. The US ambassador says it could slip if talks show progress, and Carney says Canada won't sign \"a bad deal.\"[^3] My read: for Ontario, where most of Canada's auto industry is, the next ten days matter more than the year-end reviews."
+    "Airports: Workers and community groups held a \"day of action\" on Monday at Toronto Pearson, Montreal-Trudeau, Calgary and Vancouver airports, organised by the union Unifor.[^1] They oppose Prime Minister Mark Carney's plan to let private investors run major airports on 40- to 50-year leases, with Ottawa keeping ownership. Today the airports are run by not-for-profit authorities that paid Ottawa $556 million in rent last year.[^1] Carney says private investment would \"unlock their true value\" and bring in tens of billions of dollars for regional airports and other infrastructure; unions warn of higher fares, pressure on workers and fewer regional flights.[^1] Organisers said they would not deliberately disrupt holiday travel.[^1]",
+    "Trade: Canadian Press editors voted US tariffs, and Ottawa's search for new trading partners, the news story of 2026, the second year in a row.[^2] The threat to raise US tariffs on Canadian-built vehicles from 25% to 50% on January 1 still stands, but automakers say they have received no implementing rules, and as of Monday Trump had not signed an order to make it legal.[^4][^3] US Trade Representative Jamieson Greer says talks are at the \"five-yard line,\" and the US ambassador says the date could slip if talks progress.[^4] Statistics Canada data show US demand supported about 27,000 Canadian auto assembly jobs in 2024.[^3] Most of Canada's car plants are in Ontario.",
+    "Economy: Statistics Canada publishes October's GDP figures this morning. RBC expects growth of about 0.1%, after a 0.3% drop in September, and sees some risk to its fourth-quarter forecast.[^5] My read: for an Ontario reader, the auto-tariff decision in the next ten days matters more than the GDP number."
   ],
-  "differences": "On climate, the government says it is building policy that can last and still aims for net zero by 2050; environmentalists say dropping the oil and gas cap and the EV mandate means turning away from Canada's climate goals.[^1]",
+  "differences": "On airports, the government says long leases will raise money and improve airports while Ottawa keeps ownership; unions and a Canadian Labour Congress report say private operators would need more revenue, meaning higher costs for travellers.[^1]",
   "reads": [],
   "sources": [
     {
       "id": 1,
-      "outlet": "BNN Bloomberg (Reuters)",
-      "title": "Mark Carney faces climate backlash as he tries to protect Canada's economy",
-      "url": "https://bnnbloomberg.ca/business/politics/2026/12/21/mark-carney-faces-climate-backlash-as-he-tries-to-protect-canadas-economy",
+      "outlet": "Castanet (The Canadian Press)",
+      "title": "Airport workers to protest privatization at four major Canadian airports today",
+      "url": "https://www.castanetkamloops.net/edition/news-story-641869-4-.htm",
       "date": "2026-12-21",
-      "singleSource": true
+      "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "BNN Bloomberg (CTV News)",
-      "title": "Ethics commissioner looking into Carney's friendship with CEO rules out further investigation into prime minister",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/ethics-commissioner-looking-into-carneys-friendship-with-ceo-rules-out-further-investigation-into-prime-minister/",
-      "date": "2026-12-20",
+      "outlet": "InfoNews (The Canadian Press)",
+      "title": "How news editors across the country picked U.S. tariffs as CP's top 2026 story",
+      "url": "https://infonews.ca/news/8016472/how-news-editors-across-the-country-picked-us-tariffs-as-cps-top-2026-story/",
+      "date": "2026-12-22",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Castanet (The Canadian Press)",
-      "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra",
-      "url": "https://www.castanet.net/edition/news-story-641468-4-.htm",
-      "date": "2026-12-17",
+      "outlet": "Money.ca",
+      "title": "U.S. Ambassador Hoekstra sees 'high probability' of 50% auto tariffs on Canadian vehicles in January",
+      "url": "https://money.ca/news/economy/canada-auto-tariffs-hoekstra-trade-deal-2027",
+      "date": "2026-12-22",
       "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "CBT News",
+      "title": "Automakers await clarity on Trump's threatened 50% Canadian auto tariffs",
+      "url": "https://cbtnews.com/automakers-await-clarity-50-tariffs",
+      "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "RBC Economics",
+      "title": "Canadian economy stabilizes in October but Q4 momentum looks soft",
+      "url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
+      "date": "2026-12-18",
+      "singleSource": true
     }
   ]
 }

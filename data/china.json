@@ -1,61 +1,45 @@
 {
-  "date": "2026-12-22",
-  "summary": "China reports its first MERS cases since 2015 in Urumqi, the US blacklists 47 firms accused of funnelling AI chips to China, and Chinese AI firms race to build their own supply chain.",
+  "date": "2026-12-23",
+  "summary": "China's chip industry urges Beijing to hit back at the new US chip law, big Chinese tech firms line up Intel AI chips as Nvidia stumbles, and DeepSeek may start charging users.",
   "body": [
-    "Health: China has reported three confirmed cases of MERS, a coronavirus that causes severe lung illness and usually spreads from camels, in Urumqi, the capital of Xinjiang. They are the country's first since 2015.[^1][^2] A 79-year-old woman with serious chronic illnesses died; the other two patients are aged 54 and 83.[^1][^3] None had left the area, touched camels or met known patients, so the source is still unknown.[^1][^2] Officials traced 367 contacts and found no new infections, and the WHO sees no sign of sustained spread between people and recommends no travel limits.[^2] Urumqi began emergency screening on November 30.[^3]",
-    "Chips: The US Commerce Department added 47 companies, including chip resellers, logistics firms and cloud providers in places such as Singapore, Malaysia, Taiwan and Hong Kong, to its trade blacklist on Friday, accusing them of funnelling advanced AI chips or computing power to unauthorised users, including in China, Caixin reports.[^4] On Monday the US Congress passed a package that would restrict the most advanced chips from going to China; it now needs President Trump's signature (see World).[^5]",
-    "What it means inside China: Caixin reports Chinese AI firms are racing to rebuild their supply chains. Huawei reportedly shipped over a million Ascend AI chips this year, and UBS forecasts Chinese-made AI chips will hold 83% of the domestic market in 2027, though home-grown high-speed memory and chipmaking machines are still years from mass production.[^6] My read: each new US restriction pushes Chinese companies toward home-grown chips that are improving but still behind, which may make AI services in China costlier for now."
+    "Chips and trade: The China Semiconductor Industry Association, the main industry body, said on Tuesday it \"fully supports\" the government taking \"all necessary measures\" against the US chip-export package Congress passed this week, which it called \"extreme legislation.\"[^1] It asked for \"necessary and forceful\" countermeasures if Chinese firms are seriously harmed, targeted sanctions on foreign groups that push the restrictions, and a review of tariffs on US-made chips.[^1] The bill still needs President Trump's signature (see World and Events).",
+    "Who supplies China's AI: Reuters, citing three people familiar with the matter, reports that ByteDance (owner of TikTok and Douyin), Alibaba and Tencent are among firms that have committed to buy more than 2 million of Intel's new Crescent Island AI chips, possibly worth over US$20 billion, though no firm orders have been placed.[^2] The opening comes as Nvidia struggles in China amid a smuggling scandal; S&P cut Nvidia's credit rating on Tuesday, citing weak oversight of management.[^2][^4]",
+    "Daily life: DeepSeek, the Chinese AI start-up whose free chatbot is widely used in China, plans to start charging users of its website and app for the first time, according to the Chinese tech outlet LatePost.[^3] Free use would stay the default but be capped, with pay-as-you-go charges beyond that; no prices or start date have been reported, and DeepSeek reportedly plans to list on the Shanghai stock market next year.[^3] My read: free AI in China was partly a race for users; a move to charging suggests the cost of computing, made higher by US chip limits, is starting to reach ordinary people."
   ],
   "differences": null,
   "reads": [],
   "sources": [
     {
       "id": 1,
-      "outlet": "Al Jazeera (AFP)",
-      "title": "China confirms three MERS cases to WHO",
-      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
-      "date": "2026-12-21",
-      "singleSource": false
+      "outlet": "South China Morning Post",
+      "title": "China's semiconductor industry calls for 'forceful' countermeasures against US chip bill",
+      "url": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
+      "date": "2026-12-23",
+      "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "Newsweek",
-      "title": "China confirms first MERS cases since 2015, one dead as mystery deepens",
-      "url": "https://newsweek.com/china-reports-first-mers-cases-since-2015-one-dead-as-mystery-deepens-12844228",
-      "date": "2026-12-20",
-      "singleSource": false
+      "outlet": "South China Morning Post (Reuters)",
+      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+      "date": "2026-12-22",
+      "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "The Standard (Hong Kong)",
-      "title": "Three MERS cases confirmed in Urumqi, leaving one dead",
-      "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead",
-      "date": "2026-12-19",
-      "singleSource": false
+      "outlet": "South China Morning Post",
+      "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+      "date": "2026-12-21",
+      "singleSource": true
     },
     {
       "id": 4,
-      "outlet": "Caixin Global",
-      "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
-      "url": "https://www.caixinglobal.com/2026-12-21/us-blacklists-entities-supplying-china-with-ai-chips-cloud-compute-102517467.html",
-      "date": "2026-12-21",
-      "singleSource": true
-    },
-    {
-      "id": 5,
-      "outlet": "Quartz",
-      "title": "House passed 331-0 bill restricting advanced AI chip exports to adversaries",
-      "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
-      "date": "2026-12-21",
+      "outlet": "South China Morning Post (AFP)",
+      "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+      "date": "2026-12-23",
       "singleSource": false
-    },
-    {
-      "id": 6,
-      "outlet": "Caixin Global",
-      "title": "Cover Story: China's AI Industry Races to Rebuild Its Chip Supply Chain",
-      "url": "https://www.caixinglobal.com/2026-12-21/cover-story-chinas-ai-industry-races-to-rebuild-its-chip-supply-chain-102517386.html",
-      "date": "2026-12-21",
-      "singleSource": true
     }
   ]
 }
