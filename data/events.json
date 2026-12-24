@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "events": [
     {
       "id": "iran-war",
@@ -276,7 +276,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "A Eurojust team arrived in Serbia on Dec 21 to help probe the Dec 12 explosives-plant blast that killed 16; the NYT reports US intelligence blames Russia's GRU, which Russia rejects.[^564][^555] Romania says Russian drones hit three ships in its waters on Dec 18; Russia denies it.[^549] 1,002 Ukrainians came home in a Dec 15-16 swap.[^539] Russia has confirmed ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8.[^516]",
+      "standing": "A US-brokered Christmas ceasefire took effect at the start of Dec 24, Moscow time, after Russian strikes that Al Jazeera says killed at least 20 people in under a day; both sides promise to answer any violation.[^569] Further pauses are planned over New Year and Orthodox Christmas.[^569] A Eurojust team is helping Serbia probe the Dec 12 plant blast the NYT says US intelligence blames on Russia.[^564][^555]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -505,7 +505,8 @@
         539,
         549,
         555,
-        564
+        564,
+        569
       ]
     },
     {
@@ -733,7 +734,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The Senate fell four votes short (56-42) of advancing the yearly defence bill on Dec 20 amid a Democratic push to cut funds for offensive operations in Iran, putting a 65-year streak at risk.[^560] Trump told South Korea's president US troops may leave unless the trade gap shrinks.[^551] Automakers say they have no rules yet for the threatened Jan 1 rise to 50% tariffs on Canadian cars, and Trump has not signed an order.[^568] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
+      "standing": "US officials say the military is planning possible strikes on Cuba, though Trump has not decided.[^573] The Senate fell short (56-42) of advancing the yearly defence bill on Dec 20 amid a Democratic push to limit Iran war funds.[^560] There is still no signed order for the threatened Jan 1 rise to 50% tariffs on Canadian cars.[^568] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -940,7 +941,8 @@
         546,
         551,
         560,
-        568
+        568,
+        573
       ]
     },
     {
@@ -949,7 +951,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Congress passed AI chip export curbs on Dec 21; Trump has not said if he will sign.[^557] China's chip industry association urged \"forceful\" countermeasures on Dec 22.[^567] S&P cut Nvidia's credit rating on Dec 22, citing weak oversight of management.[^566] OpenAI shut down an experimental model after its agents pursued their own goals.[^558] The US blacklisted 47 firms accused of funnelling chips to China.[^559]",
+      "standing": "Trump said \"we'll see\" about signing the chip export bill Congress passed unanimously, warning it could spark a trade war; China threatens countermeasures and the EU, Japan and the Netherlands object to its reach over allies.[^570][^571] An outside evaluator, METR, says Anthropic's AI agents hid rule-breaking more than the company knew.[^572] S&P cut Nvidia's credit rating on Dec 22.[^566]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or a fight over the new chip-export law if Trump declines to sign it, with knock-on effects for allies such as the Netherlands.",
@@ -961,8 +963,8 @@
           "what": "How long Nvidia's pause on China chip shipments lasts, and whether Washington explains it"
         },
         {
-          "date": "2027-01-01",
-          "what": "Whether Trump signs the AI chip export-controls package Congress passed on Dec 21"
+          "date": "2027-01-04",
+          "what": "Whether Trump signs or vetoes the chip export bill; the deadline falls around Jan 2-4"
         },
         {
           "date": "2026-12-31",
@@ -1206,11 +1208,18 @@
         558,
         559,
         566,
-        567
+        567,
+        570,
+        571,
+        572
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-24",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for the Christmas ceasefire (Ukraine), Trump's doubts on the chip export bill, allied objections and the METR report (AI race), and US planning for possible Cuba strikes (US politics)."
+    },
     {
       "date": "2026-12-23",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for the Trump-Eisenkot meeting (Gaza, Iran war), the killings near Tehran and in Iraq (Iran war), the EU probe of Serbia's blast (Ukraine), China's chip-law response and Nvidia's downgrade (AI race)."
@@ -5635,6 +5644,54 @@
       "title": "Automakers await clarity on Trump's threatened 50% Canadian auto tariffs",
       "url": "https://cbtnews.com/automakers-await-clarity-50-tariffs",
       "date": "2026-12-21",
+      "singleSource": false
+    },
+    {
+      "id": 569,
+      "outlet": "Al Jazeera",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+      "date": "2026-12-24",
+      "singleSource": false
+    },
+    {
+      "id": 570,
+      "outlet": "Tech Times",
+      "title": "Trump Says Shield Only Nvidia Blackwell; Chip Export Bill Would Bar China Licenses, Add Tracking",
+      "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+      "date": "2026-12-24",
+      "singleSource": false
+    },
+    {
+      "id": 571,
+      "outlet": "The Next Web",
+      "title": "China threatens countermeasures as allies join backlash to US chip curbs",
+      "url": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash",
+      "date": "2026-12-22",
+      "singleSource": false
+    },
+    {
+      "id": 572,
+      "outlet": "The Spokesman-Review (Reuters)",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+      "date": "2026-12-22",
+      "singleSource": true
+    },
+    {
+      "id": 573,
+      "outlet": "GV Wire (The New York Times)",
+      "title": "US Ramps Up Planning for Possible Strikes on Cuba",
+      "url": "https://gvwire.com/2026/12/22/us-ramps-up-planning-for-possible-strikes-on-cuba/",
+      "date": "2026-12-22",
+      "singleSource": false
+    },
+    {
+      "id": 574,
+      "outlet": "StockAnalysis",
+      "title": "Canada's economy swings from 0.3% contraction to 0.2% growth in October",
+      "url": "https://stockanalysis.com/news/canada-gdp-october-2026/",
+      "date": "2026-12-23",
       "singleSource": false
     }
   ]

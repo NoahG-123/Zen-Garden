@@ -1,44 +1,52 @@
 {
-  "date": "2026-12-23",
-  "summary": "China's chip industry urges Beijing to hit back at the new US chip law, big Chinese tech firms line up Intel AI chips as Nvidia stumbles, and DeepSeek may start charging users.",
+  "date": "2026-12-24",
+  "summary": "Beijing threatens countermeasures over the US chip bill, a Chinese AI lab launches a model tuned for home-grown chips, and Urumqi tracks a rare MERS cluster.",
   "body": [
-    "Chips and trade: The China Semiconductor Industry Association, the main industry body, said on Tuesday it \"fully supports\" the government taking \"all necessary measures\" against the US chip-export package Congress passed this week, which it called \"extreme legislation.\"[^1] It asked for \"necessary and forceful\" countermeasures if Chinese firms are seriously harmed, targeted sanctions on foreign groups that push the restrictions, and a review of tariffs on US-made chips.[^1] The bill still needs President Trump's signature (see World and Events).",
-    "Who supplies China's AI: Reuters, citing three people familiar with the matter, reports that ByteDance (owner of TikTok and Douyin), Alibaba and Tencent are among firms that have committed to buy more than 2 million of Intel's new Crescent Island AI chips, possibly worth over US$20 billion, though no firm orders have been placed.[^2] The opening comes as Nvidia struggles in China amid a smuggling scandal; S&P cut Nvidia's credit rating on Tuesday, citing weak oversight of management.[^2][^4]",
-    "Daily life: DeepSeek, the Chinese AI start-up whose free chatbot is widely used in China, plans to start charging users of its website and app for the first time, according to the Chinese tech outlet LatePost.[^3] Free use would stay the default but be capped, with pay-as-you-go charges beyond that; no prices or start date have been reported, and DeepSeek reportedly plans to list on the Shanghai stock market next year.[^3] My read: free AI in China was partly a race for users; a move to charging suggests the cost of computing, made higher by US chip limits, is starting to reach ordinary people."
+    "Chips and trade: China's commerce ministry said the chip-export bill passed by the US Congress seeks a \"fleeting technological monopoly\" and that China could take countermeasures if it becomes law; it did not say what they would be.[^1] The Financial Times reports that China's state planner asked the memory-chip makers CXMT and YMTC to report their stocks of chipmaking machines and spare parts, as reported by The Next Web, which has not confirmed it.[^2] The bill still awaits President Trump's signature, and the US-China trade truce runs out on January 10 (see World).[^2]",
+    "AI at home: Moonshot AI, the Beijing start-up behind the Kimi chatbot, released Kimi K3.2 Flash on Tuesday, a faster, cheaper model with a context window of 1 million tokens, meaning it can take in very long documents at once.[^3] It is built to run on Chinese chips, Huawei's Ascend and Alibaba's T-Head, and is rolling out to Kimi's app and website.[^3] My read: Chinese labs are designing around US chip limits, which is exactly what the new US bill is trying to slow.",
+    "Daily life: In Urumqi, the capital of Xinjiang, health authorities have traced 367 contacts of three MERS patients, one of whom died; as of December 16, 281 had finished two weeks of observation with no new infections, and the source of infection is still unknown.[^4] The WHO advises against travel restrictions on China.[^4]"
   ],
   "differences": null,
-  "reads": [],
+  "reads": [
+    {
+      "title": "5 trends defining China's AI industry in 2026, and what to expect next year",
+      "outlet": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+      "kind": "analysis",
+      "summary": "A year-end look at how Chinese AI labs narrowed the gap with US rivals in 2026, and the chip limits and safety questions they face in 2027."
+    }
+  ],
   "sources": [
     {
       "id": 1,
-      "outlet": "South China Morning Post",
-      "title": "China's semiconductor industry calls for 'forceful' countermeasures against US chip bill",
-      "url": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
-      "date": "2026-12-23",
-      "singleSource": true
+      "outlet": "KUOW (NPR / AP)",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "url": "https://www.kuow.org/npr-news/2026-12-22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "date": "2026-12-22",
+      "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "South China Morning Post (Reuters)",
-      "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-      "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+      "outlet": "The Next Web",
+      "title": "China threatens countermeasures as allies join backlash to US chip curbs",
+      "url": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash",
       "date": "2026-12-22",
       "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "South China Morning Post",
-      "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
-      "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
-      "date": "2026-12-21",
+      "outlet": "TechNode",
+      "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+      "date": "2026-12-22",
       "singleSource": true
     },
     {
       "id": 4,
-      "outlet": "South China Morning Post (AFP)",
-      "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-      "date": "2026-12-23",
+      "outlet": "Al Jazeera",
+      "title": "MERS cases confirmed in China: Here's what you need to know",
+      "url": "https://aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+      "date": "2026-12-22",
       "singleSource": false
     }
   ]

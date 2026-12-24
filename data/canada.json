@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-23",
-  "summary": "A quieter pre-holiday stretch: airport workers protest Ottawa's plan to lease big airports to private investors, and the Jan 1 auto-tariff threat still has no paperwork behind it.",
+  "date": "2026-12-24",
+  "summary": "The economy grew 0.2% in October but likely slipped again in November, the Jan 1 auto-tariff threat still hangs unresolved, and storms threaten holiday travel.",
   "body": [
-    "Airports: Workers and community groups held a \"day of action\" on Monday at Toronto Pearson, Montreal-Trudeau, Calgary and Vancouver airports, organised by the union Unifor.[^1] They oppose Prime Minister Mark Carney's plan to let private investors run major airports on 40- to 50-year leases, with Ottawa keeping ownership. Today the airports are run by not-for-profit authorities that paid Ottawa $556 million in rent last year.[^1] Carney says private investment would \"unlock their true value\" and bring in tens of billions of dollars for regional airports and other infrastructure; unions warn of higher fares, pressure on workers and fewer regional flights.[^1] Organisers said they would not deliberately disrupt holiday travel.[^1]",
-    "Trade: Canadian Press editors voted US tariffs, and Ottawa's search for new trading partners, the news story of 2026, the second year in a row.[^2] The threat to raise US tariffs on Canadian-built vehicles from 25% to 50% on January 1 still stands, but automakers say they have received no implementing rules, and as of Monday Trump had not signed an order to make it legal.[^4][^3] US Trade Representative Jamieson Greer says talks are at the \"five-yard line,\" and the US ambassador says the date could slip if talks progress.[^4] Statistics Canada data show US demand supported about 27,000 Canadian auto assembly jobs in 2024.[^3] Most of Canada's car plants are in Ontario.",
-    "Economy: Statistics Canada publishes October's GDP figures this morning. RBC expects growth of about 0.1%, after a 0.3% drop in September, and sees some risk to its fourth-quarter forecast.[^5] My read: for an Ontario reader, the auto-tariff decision in the next ten days matters more than the GDP number."
+    "Economy: Statistics Canada said on Wednesday that the economy grew 0.2% in October, after shrinking 0.3% in September; it was the biggest monthly gain since June.[^1] Much of the boost was one-off: oil sands plants in Alberta restarted after maintenance, pushing mining and oil and gas up 3.2%, and factories rose 1.3%.[^1][^2] Stores and wholesalers fell, and Statistics Canada's early estimate shows output dipping 0.1% in November.[^1] Better Dwelling notes that the November number will be revised on January 29, two days after the Bank of Canada's next rate decision.[^2] The Bank raised its rate to 2.75% on December 9, mainly because of energy-driven inflation.[^3]",
+    "Trade: With eight days to go, there is still no deal and no signed US order behind Trump's threat to raise tariffs on Canadian-built cars, trucks and parts to 50% on January 1.[^4] Prime Minister Mark Carney told Radio-Canada the two sides are \"almost there, but we're not there yet\", and that a deal may not be signed until the new year.[^3] The US ambassador says the date could slip if talks progress.[^3] Most of Canada's car plants are in Ontario.",
+    "Weather: Southern Ontario, including Toronto, is forecast to get rain and unusually mild temperatures before a cold turn on Christmas Day, while northern Ontario is under a winter storm warning; storms elsewhere in Canada may disrupt holiday travel.[^5] Otherwise it is a quiet pre-holiday day in Ottawa. My read: the tariff decision next week matters far more to Ontario jobs than one month's GDP."
   ],
-  "differences": "On airports, the government says long leases will raise money and improve airports while Ottawa keeps ownership; unions and a Canadian Labour Congress report say private operators would need more revenue, meaning higher costs for travellers.[^1]",
+  "differences": null,
   "reads": [],
   "sources": [
     {
       "id": 1,
-      "outlet": "Castanet (The Canadian Press)",
-      "title": "Airport workers to protest privatization at four major Canadian airports today",
-      "url": "https://www.castanetkamloops.net/edition/news-story-641869-4-.htm",
-      "date": "2026-12-21",
+      "outlet": "StockAnalysis",
+      "title": "Canada's economy swings from 0.3% contraction to 0.2% growth in October",
+      "url": "https://stockanalysis.com/news/canada-gdp-october-2026/",
+      "date": "2026-12-23",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "InfoNews (The Canadian Press)",
-      "title": "How news editors across the country picked U.S. tariffs as CP's top 2026 story",
-      "url": "https://infonews.ca/news/8016472/how-news-editors-across-the-country-picked-us-tariffs-as-cps-top-2026-story/",
-      "date": "2026-12-22",
+      "outlet": "Better Dwelling",
+      "title": "Canadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip",
+      "url": "https://betterdwelling.com/canadian-gdp-rises-0-2-on-oil-restarts-before-november-flash-dip/",
+      "date": "2026-12-23",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Money.ca",
-      "title": "U.S. Ambassador Hoekstra sees 'high probability' of 50% auto tariffs on Canadian vehicles in January",
-      "url": "https://money.ca/news/economy/canada-auto-tariffs-hoekstra-trade-deal-2027",
+      "outlet": "Yahoo Finance Canada (Money.ca)",
+      "title": "Carney says Canada-U.S. trade deal is 'almost there' as Trump's 50% auto tariff threatens 27,000 Canadian jobs",
+      "url": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html",
       "date": "2026-12-22",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "CBT News",
-      "title": "Automakers await clarity on Trump's threatened 50% Canadian auto tariffs",
-      "url": "https://cbtnews.com/automakers-await-clarity-50-tariffs",
-      "date": "2026-12-21",
+      "outlet": "The Boston Report",
+      "title": "Carney Faces Jan. 1 Deadline on 50% U.S. Auto Tariffs With No Trade Deal Yet",
+      "url": "https://thebostonreport.com/2026/12/23/canada-auto-tariffs-january-1-deadline-carney/",
+      "date": "2026-12-23",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "RBC Economics",
-      "title": "Canadian economy stabilizes in October but Q4 momentum looks soft",
-      "url": "https://www.rbc.com/en/economics/forward-guidance/canadian-economy-stabilizes-in-october-but-q4-momentum-looks-soft/",
-      "date": "2026-12-18",
-      "singleSource": true
+      "outlet": "InfoNews (The Canadian Press)",
+      "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
+      "url": "https://infonews.ca/news/8017176/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/",
+      "date": "2026-12-23",
+      "singleSource": false
     }
   ]
 }
