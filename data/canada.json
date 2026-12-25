@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-24",
-  "summary": "The economy grew 0.2% in October but likely slipped again in November, the Jan 1 auto-tariff threat still hangs unresolved, and storms threaten holiday travel.",
+  "date": "2026-12-25",
+  "summary": "A quiet Christmas in Ottawa: Carney's holiday message calls for unity, while the threatened Jan 1 US tariff on Canadian cars is still unresolved a week out.",
   "body": [
-    "Economy: Statistics Canada said on Wednesday that the economy grew 0.2% in October, after shrinking 0.3% in September; it was the biggest monthly gain since June.[^1] Much of the boost was one-off: oil sands plants in Alberta restarted after maintenance, pushing mining and oil and gas up 3.2%, and factories rose 1.3%.[^1][^2] Stores and wholesalers fell, and Statistics Canada's early estimate shows output dipping 0.1% in November.[^1] Better Dwelling notes that the November number will be revised on January 29, two days after the Bank of Canada's next rate decision.[^2] The Bank raised its rate to 2.75% on December 9, mainly because of energy-driven inflation.[^3]",
-    "Trade: With eight days to go, there is still no deal and no signed US order behind Trump's threat to raise tariffs on Canadian-built cars, trucks and parts to 50% on January 1.[^4] Prime Minister Mark Carney told Radio-Canada the two sides are \"almost there, but we're not there yet\", and that a deal may not be signed until the new year.[^3] The US ambassador says the date could slip if talks progress.[^3] Most of Canada's car plants are in Ontario.",
-    "Weather: Southern Ontario, including Toronto, is forecast to get rain and unusually mild temperatures before a cold turn on Christmas Day, while northern Ontario is under a winter storm warning; storms elsewhere in Canada may disrupt holiday travel.[^5] Otherwise it is a quiet pre-holiday day in Ottawa. My read: the tariff decision next week matters far more to Ontario jobs than one month's GDP."
+    "Quiet day: Parliament is on its winter break and there was little federal or provincial news. In his Christmas message, Prime Minister Mark Carney thanked Canadians who took in families fleeing wildfires and helped people experiencing homelessness, and said \"we are stronger together\".[^1][^2]",
+    "Trade: The one live issue is the US threat to raise tariffs on Canadian-built cars and trucks from 25% to 50% on January 1, and to put 50% on auto parts.[^3] As of December 22 there was still no signed US order, and the US ambassador has said the date could slip if talks progress.[^4] Because US-made content is exempt, the real rate today is about half the headline rate; doubling it would push it to roughly 25%.[^3] Carney says the two sides are \"almost there\" but that Canada will not sign a bad deal.[^3] Statistics Canada counts about 27,000 assembly jobs supported by US demand, most of them in Ontario.[^4]",
+    "Also relevant: the US and China extended their trade truce to July 10 (see World), which removes one source of uncertainty for global trade in early 2027. My read: for Ontario, the next week's auto decision matters far more than anything else on the calendar."
   ],
   "differences": null,
-  "reads": [],
+  "reads": [
+    {
+      "title": "U.S.-Canada auto tariff fight could escalate in January",
+      "outlet": "Transport Topics (Bloomberg)",
+      "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
+      "kind": "news",
+      "summary": "A clear rundown of what a 50% auto tariff would actually mean, how CUSMA exemptions work, and why talks stalled after August."
+    }
+  ],
   "sources": [
     {
       "id": 1,
-      "outlet": "StockAnalysis",
-      "title": "Canada's economy swings from 0.3% contraction to 0.2% growth in October",
-      "url": "https://stockanalysis.com/news/canada-gdp-october-2026/",
-      "date": "2026-12-23",
+      "outlet": "Office of the Prime Minister",
+      "title": "Statement by Prime Minister Carney on Christmas",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/24/statement-prime-minister-carney-christmas",
+      "date": "2026-12-24",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Better Dwelling",
-      "title": "Canadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip",
-      "url": "https://betterdwelling.com/canadian-gdp-rises-0-2-on-oil-restarts-before-november-flash-dip/",
-      "date": "2026-12-23",
+      "outlet": "CTV News (The Canadian Press)",
+      "title": "Canadians are 'stronger together,' Carney says in Christmas message",
+      "url": "https://www.ctvnews.ca/politics/article/canadians-are-stronger-together-carney-says-in-christmas-message/",
+      "date": "2026-12-24",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Yahoo Finance Canada (Money.ca)",
-      "title": "Carney says Canada-U.S. trade deal is 'almost there' as Trump's 50% auto tariff threatens 27,000 Canadian jobs",
-      "url": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html",
-      "date": "2026-12-22",
+      "outlet": "Transport Topics (Bloomberg)",
+      "title": "U.S.-Canada auto tariff fight could escalate in January",
+      "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
+      "date": "2026-12-21",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "The Boston Report",
-      "title": "Carney Faces Jan. 1 Deadline on 50% U.S. Auto Tariffs With No Trade Deal Yet",
-      "url": "https://thebostonreport.com/2026/12/23/canada-auto-tariffs-january-1-deadline-carney/",
-      "date": "2026-12-23",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "InfoNews (The Canadian Press)",
-      "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
-      "url": "https://infonews.ca/news/8017176/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas/",
-      "date": "2026-12-23",
+      "outlet": "Money.ca",
+      "title": "50% auto tariffs loom for Canada Jan. 1",
+      "url": "https://money.ca/news/economy/canada-auto-tariffs-hoekstra-trade-deal-2027",
+      "date": "2026-12-22",
       "singleSource": false
     }
   ]

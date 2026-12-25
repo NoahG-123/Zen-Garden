@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
-  "summary": "Beijing threatens countermeasures over the US chip bill, a Chinese AI lab launches a model tuned for home-grown chips, and Urumqi tracks a rare MERS cluster.",
+  "date": "2026-12-25",
+  "summary": "Beijing welcomes a six-month trade truce extension even as Trump says he will sign US chip curbs, and a new survey says over half of China's people now use generative AI.",
   "body": [
-    "Chips and trade: China's commerce ministry said the chip-export bill passed by the US Congress seeks a \"fleeting technological monopoly\" and that China could take countermeasures if it becomes law; it did not say what they would be.[^1] The Financial Times reports that China's state planner asked the memory-chip makers CXMT and YMTC to report their stocks of chipmaking machines and spare parts, as reported by The Next Web, which has not confirmed it.[^2] The bill still awaits President Trump's signature, and the US-China trade truce runs out on January 10 (see World).[^2]",
-    "AI at home: Moonshot AI, the Beijing start-up behind the Kimi chatbot, released Kimi K3.2 Flash on Tuesday, a faster, cheaper model with a context window of 1 million tokens, meaning it can take in very long documents at once.[^3] It is built to run on Chinese chips, Huawei's Ascend and Alibaba's T-Head, and is rolling out to Kimi's app and website.[^3] My read: Chinese labs are designing around US chip limits, which is exactly what the new US bill is trying to slow.",
-    "Daily life: In Urumqi, the capital of Xinjiang, health authorities have traced 367 contacts of three MERS patients, one of whom died; as of December 16, 281 had finished two weeks of observation with no new infections, and the source of infection is still unknown.[^4] The WHO advises against travel restrictions on China.[^4]"
+    "Trade and chips: China's commerce ministry confirmed the extension of the US-China trade truce to July 10, 2027, saying it brings more certainty and stability and that talks will continue.[^1] The truce keeps China's rare earth exports flowing and its soybean purchase pledges in place.[^1] But on December 24, President Trump said he would sign the US bill limiting sales of advanced AI chips to Chinese companies.[^2] Beijing has threatened countermeasures, and Reuters reported it is weighing a ban on rare earth exports, as cited by StockAnalysis.[^1]",
+    "AI in daily life: The China Internet Network Information Center, a state-run body, says 711 million people in China used generative AI tools by the end of September 2026, or 50.6% of the population and nearly two in three internet users, as reported by TechNode.[^3] That is 109 million more than at the end of 2025.[^3] Separately, the analytics firm OneLittleWeb counts nearly 3 billion visits to DeepSeek's website in the 12 months to October; TechNode reports DeepSeek leads AI-tool web traffic inside China, ahead of ByteDance's Doubao.[^4]",
+    "My read: AI chatbots are becoming as ordinary in China as messaging apps, mostly through home-grown tools, which is part of why US chip limits matter so much to Beijing."
   ],
   "differences": null,
   "reads": [
@@ -19,35 +19,35 @@
   "sources": [
     {
       "id": 1,
-      "outlet": "KUOW (NPR / AP)",
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "url": "https://www.kuow.org/npr-news/2026-12-22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "date": "2026-12-22",
+      "outlet": "StockAnalysis",
+      "title": "US and China push trade truce deadline from January 10 to July 10 as chip bill tensions linger",
+      "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
+      "date": "2026-12-24",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "The Next Web",
-      "title": "China threatens countermeasures as allies join backlash to US chip curbs",
-      "url": "https://thenextweb.com/news/us-chip-curbs-china-eu-japan-asml-backlash",
-      "date": "2026-12-22",
-      "singleSource": true
+      "outlet": "ABC News",
+      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "date": "2026-12-24",
+      "singleSource": false
     },
     {
       "id": 3,
       "outlet": "TechNode",
-      "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
-      "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
-      "date": "2026-12-22",
+      "title": "More than half of China's population now uses generative AI",
+      "url": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/",
+      "date": "2026-12-24",
       "singleSource": true
     },
     {
       "id": 4,
-      "outlet": "Al Jazeera",
-      "title": "MERS cases confirmed in China: Here's what you need to know",
-      "url": "https://aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
-      "date": "2026-12-22",
-      "singleSource": false
+      "outlet": "TechNode",
+      "title": "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak",
+      "url": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/",
+      "date": "2026-12-24",
+      "singleSource": true
     }
   ]
 }
