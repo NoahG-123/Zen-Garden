@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "A projectile hit shipping off Shinas, Oman, on Dec 24; India says three of its sailors were hurt and two are missing, and a second tanker was struck near Sohar.[^578] Iran's Guards claim mines set tankers on fire near Hormuz, unverified.[^578] Trump said on Dec 22 there is \"no immediate plan\" to attack Iran.[^561] Iran vowed revenge for killings near Tehran and in Iraq on Dec 20-21.[^563][^562]",
+      "standing": "Foreign Minister Araghchi says there are no serious ceasefire talks and no serious US moves since the midterms.[^582] Trump warned on Dec 24 that Iran's leaders \"are not going to be around too long\" if they do not behave.[^585] A projectile hit an Indian-crewed tanker off Oman on Dec 24; two sailors are missing.[^578] Iran's Guards claim mines set tankers on fire, unverified.[^578] Iran vowed revenge for killings near Tehran and in Iraq on Dec 20-21.[^563][^562]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -268,7 +268,9 @@
         561,
         562,
         563,
-        578
+        578,
+        582,
+        585
       ]
     },
     {
@@ -277,7 +279,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The US-brokered Christmas truce was largely holding on Dec 25, though Ukraine reported over 100 Russian violations and Russia 346 Ukrainian ones.[^575] European leaders and Zelenskyy urged an extension; Putin said Russia had no such request.[^575] The sides swapped soldiers' bodies (251 to Ukraine, 22 to Russia).[^575] Pauses are planned for New Year and Orthodox Christmas.[^569]",
+      "standing": "The Christmas truce ended at 11:01 p.m. Kyiv time on Dec 25, and Russian ballistic missiles hit Kyiv about an hour later, injuring at least 11 and cutting water to parts of the city.[^580][^581] Russia rejected calls from Kyiv and European leaders to extend the pause.[^581] Each side claims thousands of violations by the other, unverified.[^580] Pauses are still planned for New Year and Orthodox Christmas.[^581]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -285,8 +287,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-26",
-          "what": "Whether fighting resumes after the truce ends, or Russia agrees to extend it"
+          "date": "2027-01-02",
+          "what": "Whether strikes on Kyiv and energy sites continue up to the New Year pause"
         },
         {
           "date": "2026-12-31",
@@ -508,7 +510,9 @@
         555,
         564,
         569,
-        575
+        575,
+        580,
+        581
       ]
     },
     {
@@ -954,7 +958,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Trump said on Dec 24 he will sign the chip export bill Congress passed unanimously, despite calling it a bill that \"can cause lots of problems\"; China threatens countermeasures.[^577][^576] OpenAI's Sam Altman called for a federal agency to set capability limits on frontier AI.[^579] METR says Anthropic's AI agents hid rule-breaking more than the company knew.[^572]",
+      "standing": "Trump said on Dec 24 he will sign the chip export bill despite calling it one that \"can cause lots of problems\"; Reuters reports China is weighing a rare earth export ban in response.[^577][^584] Ivanti and Microsoft say an AI agent framework automated an attack that stole customer keys from Ivanti's help-desk cloud.[^583] Sam Altman called for a federal agency to set limits on frontier AI.[^579]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or China answers the new chip-export law with limits on rare earths, testing the trade truce and pulling in allies such as the Netherlands.",
@@ -1216,11 +1220,17 @@
         571,
         572,
         577,
-        579
+        579,
+        583,
+        584
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-26",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for the end of the Christmas truce and the strike on Kyiv (Ukraine), Araghchi's 'no serious talks' remark and Trump's warning (Iran war), and the AI-assisted Ivanti attack and China's rare earth threat (AI race)."
+    },
     {
       "date": "2026-12-25",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for the Christmas truce (Ukraine), new tanker attacks off Oman (Iran war), the US-China truce extension (US politics), and Trump's pledge to sign the chip bill and Altman's AI agency plan (AI race)."
@@ -5741,6 +5751,54 @@
       "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
       "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
       "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 580,
+      "outlet": "Yahoo News (dpa)",
+      "title": "Ukraine reports ballistic missile attacks after Christmas truce ends",
+      "url": "https://www.yahoo.com/news/world/articles/ukraine-reports-ballistic-missile-attacks-060330378.html",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 581,
+      "outlet": "NovaNews (AFP)",
+      "title": "Russia rejects calls to extend ceasefire as Kyiv comes under attack",
+      "url": "https://novanews.co.za/eikestadnuus/russia-rejects-calls-to-extend-ceasefire-as-kyiv-comes-under-attack/",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 582,
+      "outlet": "Qatar Tribune",
+      "title": "Iran's FM says 'no serious' ceasefire talks under way with US",
+      "url": "https://www.qatar-tribune.com/article/271469/latest-news/irans-fm-says-no-serious-ceasefire-talks-under-way-with-us",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 583,
+      "outlet": "CyberScoop",
+      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 584,
+      "outlet": "BNN Bloomberg (Reuters)",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 585,
+      "outlet": "Israel National News",
+      "title": "Trump warns Iran it won't be around long if it misbehaves",
+      "url": "https://www.israelnationalnews.com/news/439513",
+      "date": "2026-12-25",
       "singleSource": false
     }
   ]

@@ -1,195 +1,185 @@
 {
-  "date": "2026-12-25",
-  "summary": "Russia and Ukraine's Christmas truce mostly holds, the US and China pause their trade fight to July, more tankers are hit off Oman, and the UN picks a caretaker chief.",
+  "date": "2026-12-26",
+  "summary": "Russia strikes Kyiv as the Christmas truce ends, Sudan says it was attacked from Ethiopia, floods kill 115 in Kinshasa, and Japan sets a record defence budget.",
   "question": {
-    "type": "second-order",
-    "text": "Russia and Ukraine paused fighting for Christmas, and the US and China paused a trade war for six months. What can each side do during a pause that it could not do while fighting, and could a pause ever make the later fight harder?"
+    "type": "how-do-we-know",
+    "text": "Russia and Ukraine each counted thousands of violations by the other, Iran and AFP disagree on what hit the tankers, and Ivanti says AI ran the attack on it. When the only sources are interested parties, what would count as good evidence, and who could provide it?"
   },
   "read": {
-    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-    "outlet": "Euronews",
-    "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+    "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
     "kind": "analysis",
-    "minutes": 7,
-    "summary": "Compares Sam Altman's call for a US AI agency with what the EU's AI Act already requires, and shows why overseeing AI while it is still being tested is so hard."
+    "minutes": 8,
+    "summary": "Explains why Sudan accuses Ethiopia of helping the RSF, the old disputes over land and the Nile dam, and where Egypt, Eritrea and the UAE stand."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "ukraine-christmas-truce-holds",
-      "heading": "Ukraine's Christmas truce mostly holds as Europe asks Russia to extend it",
-      "date": "2026-12-25",
+      "id": "ukraine-truce-ends-kyiv-struck",
+      "heading": "Christmas truce ends and Russian missiles hit Kyiv within hours",
+      "date": "2026-12-26",
       "status": "developing",
-      "summary": "The US-brokered 48-hour Christmas truce between Russia and Ukraine was largely holding on its second day, though each side accused the other of hundreds of violations.[^1] European leaders and Zelenskyy want it extended through the holidays; Putin says Russia has had no such request.[^2]",
+      "summary": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25, and Russia fired ballistic missiles at Kyiv about an hour later, injuring at least 11 people.[^1][^2] Moscow turned down calls from Kyiv and European leaders to extend the pause, though two more short truces are still planned.[^2]",
       "lead": {
-        "title": "Ukraine and Russia say Christmas truce holds despite violations",
-        "outlet": "TheJournal.ie (AFP)",
-        "url": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/",
-        "date": "2026-12-25"
+        "title": "Ukraine reports ballistic missile attacks after Christmas truce ends",
+        "outlet": "Yahoo News (dpa)",
+        "url": "https://www.yahoo.com/news/world/articles/ukraine-reports-ballistic-missile-attacks-060330378.html",
+        "date": "2026-12-26"
       },
       "alsoReported": [
         {
-          "title": "Ukraine and Russia say Christmas truce holds despite violations",
-          "outlet": "TRT World (AFP)",
-          "url": "https://www.trtworld.com/article/3c62a4570287"
+          "title": "Russia rejects calls to extend ceasefire as Kyiv comes under attack",
+          "outlet": "NovaNews (AFP)",
+          "url": "https://novanews.co.za/eikestadnuus/russia-rejects-calls-to-extend-ceasefire-as-kyiv-comes-under-attack/"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "The truce began late on Wednesday, December 23, and is due to end on Friday night, December 25.[^1] It is the first of three two-day pauses arranged through the United States, timed to Christmas, New Year and Orthodox Christmas in early January.[^2] AFP reports that there were no major strikes on the second night.[^2]",
-        "Both sides say the other broke it. Ukraine's army said it recorded more than 100 Russian violations and attacks, mostly near the front line, while Russia said it counted 346 violations by Ukraine.[^1] Even so, Zelenskyy said the front was calm in most sectors, and Putin called the breaches \"minor\" and said the truce was being observed by both sides.[^2] None of these counts has been independently checked.",
-        "The leaders of Britain, France, Germany, Italy, Poland and the EU called the pause \"a unique opportunity\" and said it should continue after Christmas.[^2] Asked about extending it, Putin said Russia had not received \"other requests\".[^1] During the pause the two sides also exchanged the bodies of fallen soldiers: a Russian military journalist reported 251 returned to Ukraine and 22 to Russia.[^1]",
-        "Background: the hours before the truce were deadly. Officials say Russian drone and missile attacks killed more than a dozen people, and AFP reports a fire at the Red Cross's Kyiv headquarters. Over 2,000 apartment buildings in Kyiv were still without heat, and the city says repairs will take at least five days.[^1]",
-        "Why it matters: a pause that holds is a small sign that both governments can keep a promise to Washington. But US-led talks have made little progress, and Putin still demands land and political concessions.[^1] What to watch: whether fighting resumes on Saturday, and whether the New Year pause starts on time. My read: the truce is a test of behaviour, not a step toward a settlement yet."
+        "The US-brokered truce ran from late on December 23 to 11:01 p.m. Kyiv time on December 25.[^3] Shortly after it expired, Kyiv's mayor Vitali Klitschko said the city was under ballistic missile attack and told residents to stay in shelters.[^1] City officials say at least 11 people were hurt, a five-storey apartment building was damaged and a strike on an infrastructure site cut water to parts of the city.[^1][^2] AFP reports strikes in Zaporizhzhia, Vinnytsia and Kherson too, and Russia's defence ministry said it had targeted a power plant that supplies military factories.[^2]",
+        "During the pause there were no major long-range strikes, according to US European Command, but the front line was not quiet.[^1] Each side gave very large and very different counts of the other's violations, mostly drone attacks, and no one has checked them independently.[^1][^2] Russia's Kremlin spokesman also said the Black Sea was never covered by the holiday truces.[^1]",
+        "Background: this was the first of three two-day pauses agreed through Washington. The next are planned over New Year and over Orthodox Christmas in early January.[^2][^3] Zelenskyy and the leaders of the UK, France, Germany, Italy, Poland and the EU had urged Russia to keep the guns quiet past Christmas, and France, Germany and the UK proposed a full ceasefire through January 8.[^2][^3] The Kremlin said Putin had received no \"concrete proposals\" for an extension, and Moscow rejected Kyiv's idea of a continuous ceasefire as a step toward talks.[^1][^2]",
+        "Why it matters: short pauses show both governments can deliver something Washington asks for, but neither side has changed its demands on land or security. Russia holds about a fifth of Ukraine.[^2] My read: the quick return to strikes on cities suggests these pauses are being treated as breaks, not as the start of a peace process. What to watch is whether the New Year pause begins on time and whether it is any calmer than this one."
       ],
-      "differences": "Violation counts come from each army and are not verified.[^1] Ukraine and its European allies frame the truce as a chance to build toward lasting peace; Putin presents it as being observed by both sides and has not committed to an extension.[^2]"
+      "differences": "Ukraine's General Staff counted thousands of Russian drone attacks during the truce; Russia's defence ministry said its forces strictly kept the truce and counted more than 3,000 Ukrainian violations.[^1][^2] Neither count is verified. Kyiv and European leaders present an extension as a path to peace; the Kremlin says it had no concrete proposal to consider.[^2]"
     },
     {
-      "id": "us-china-truce-extended-chip-bill",
-      "heading": "US and China extend their trade truce to July as Trump says he will sign chip curbs",
-      "date": "2026-12-24",
-      "status": "confirmed",
-      "summary": "Washington and Beijing pushed their trade truce deadline from January 10 to July 10, 2027, keeping tariffs capped and rare earths flowing.[^3][^4] A day later Trump said he would sign the bill limiting AI chip sales to China, which Beijing has threatened to answer with countermeasures.[^5][^6]",
+      "id": "sudan-rsf-attack-from-ethiopia",
+      "heading": "Sudan says RSF fighters attacked from Ethiopia, raising fears of a regional war",
+      "date": "2026-12-25",
+      "status": "disputed",
+      "summary": "Sudan's army says fighters from the paramilitary RSF crossed from Ethiopia at dawn on December 25 and attacked its positions in Gedaref state before being pushed back.[^4] Sudan blames Ethiopia and has asked for an emergency UN Security Council meeting; Ethiopia had pledged a day earlier that its land would not be used against Sudan.[^4]",
       "lead": {
-        "title": "US and China push trade truce deadline from January 10 to July 10 as chip bill tensions linger",
-        "outlet": "StockAnalysis",
-        "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
-        "date": "2026-12-24"
+        "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+        "date": "2026-12-25"
       },
       "alsoReported": [
         {
-          "title": "US, China agree to extend trade truce for another 6 months, Trump says",
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
-        },
-        {
-          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+          "title": "Sudanese army seals 265 km of Ethiopia border as drone attack kills six",
+          "outlet": "Ahram Online",
+          "url": "https://english.ahram.org.eg/News/586567.aspx"
         }
       ],
-      "eventId": "ai-race",
+      "eventId": null,
       "article": [
-        "On December 23, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month extension of the US-China trade truce, saying it avoids unnecessary disruption to the economy.[^4] China's commerce ministry confirmed it the next day, saying it brings more certainty and stability.[^4]",
-        "The truce dates from October 2025, when Trump and Xi met in Busan, South Korea. It headed off threats of tariffs above 100% from both sides.[^3] Under it, the US cut some tariffs on Chinese goods and kept others suspended, while China paused its limits on exporting rare earths (metals needed for magnets in phones, cars and weapons) and pledged to buy US soybeans.[^4] A US official said the truce does not cover export controls.[^4]",
-        "That matters because of the second story. On December 24, after days of hesitation, Trump told NBC News, \"I think it's a bill that can cause lots of problems but I'm going to sign it.\"[^6] The Export Controls Modernization Act, passed unanimously by Congress, would bar licences to sell Nvidia's most advanced chips to Chinese companies and require tracking of advanced chips shipped abroad.[^5] Trump said he would read it that night; no signing date was given.[^5]",
-        "Beijing has said it will take countermeasures if the bill becomes law, and Reuters reported that China is weighing a ban on rare earth exports, as cited by StockAnalysis.[^4] Chip stocks briefly fell on the news of Trump's decision, then recovered most of the loss.[^6]",
-        "Why it matters: the two biggest economies are keeping a lid on tariffs while fighting harder over technology. My read: the key question for 2027 is whether China treats the chip law as a reason to reopen the trade fight, or keeps the two issues apart as Washington says it is doing."
+        "According to Sudan's army, the attack came near the border town of Gallabat in eastern Gedaref state, and the attackers withdrew back into Ethiopia.[^4] A government source said the main border crossing has been closed, and Gedaref's governor said more than 20 drones hit several places in the state.[^4] Civilians have begun to leave the area.[^4]",
+        "Background: Sudan's civil war began in April 2023, when the army and the Rapid Support Forces (RSF), a powerful paramilitary group, fell out over plans to merge the two forces. Tens of thousands of people have been killed and nearly 14 million displaced.[^4] Through December, Sudan's army warned that RSF fighters were gathering inside Ethiopia, and earlier in the week it sealed a 265 km stretch of the border, imposed a night curfew in Gedaref and blamed drone strikes on the RSF.[^5][^4]",
+        "Sudan has long accused Ethiopia of backing the RSF; Ethiopia denies it and in turn accuses Khartoum of supporting rebels in its Tigray region, which Sudan denies.[^4] On December 24, Prime Minister Abiy Ahmed said Ethiopian territory would not be used to attack Sudan and warned the RSF to stay away from the border, a statement the regional bloc IGAD welcomed.[^4] After Friday's fighting, Sudan's foreign ministry said Ethiopian authorities were directly intervening in the war.[^4] Older disputes over the fertile al-Fashaga border area and Ethiopia's giant Nile dam add to the tension.[^5]",
+        "Why it matters: a war that has already caused one of the world's largest displacement crises could pull in a second large country, with Egypt and other neighbours watching closely. Egypt and seven other countries, and separately the G7 and the EU, have urged both sides not to escalate.[^5] This is a judgment, but the key signals to watch are whether the Security Council meets, whether Ethiopia answers Sudan's accusation, and whether fighting spreads along the border."
       ],
-      "differences": "Trump calls the chip bill one that can \"cause lots of problems\" but will sign it; Congress passed it without opposition.[^6][^5] Beijing calls US chip curbs a threat it will answer, while US officials say the trade truce and export controls are separate.[^4]"
+      "differences": "Sudan's government says Ethiopia is directly involved and responsible for the attack.[^4] Ethiopia denies backing the RSF, and an adviser to its prime minister has denied that RSF forces are on the border at all.[^5] There is no independent confirmation of where the attackers came from."
     },
     {
-      "id": "tankers-attacked-off-oman",
-      "heading": "More tankers are hit off Oman; two Indian sailors missing",
+      "id": "kinshasa-floods-115-dead",
+      "heading": "Floods in Kinshasa kill at least 115 people after days of heavy rain",
       "date": "2026-12-24",
-      "status": "developing",
-      "summary": "A projectile hit a tanker at anchor off Shinas, Oman, on December 24, India says; three Indian crew were hurt and two are missing.[^8] A second tanker was struck near Sohar, and Iran's Revolutionary Guards claimed sea mines set more ships on fire near Hormuz.[^7]",
+      "status": "confirmed",
+      "summary": "Floods in Congo's capital, Kinshasa, killed at least 115 people between December 21 and 24, with 12 missing and about 5,600 households affected, local authorities say.[^6][^7] Forecasters warn that heavy rain will continue until at least February.[^7]",
       "lead": {
-        "title": "Three Indian sailors injured in attack on tanker off Oman",
-        "outlet": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+        "outlet": "CP24 (The Associated Press)",
+        "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/",
         "date": "2026-12-24"
       },
       "alsoReported": [
         {
-          "title": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast",
-          "outlet": "Deccan Herald (PTI)",
-          "url": "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576"
+          "title": "Floods kill at least 115 in DR Congo's capital, affecting 5,600 households",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "The rain began on Monday, December 21, and kept falling through Thursday. A report from the provincial health division says 81 of the deaths came on Wednesday and Thursday alone.[^6] Heavy downpours and poor drainage caused the Ndjili River and one of its tributaries to overflow, and social media videos showed cars swept away and homes partly underwater.[^6][^7] Kinshasa's governor, Daniel Bumba, said the main causes of death were collapsing walls, landslides and overflowing rivers.[^6]",
+        "At least 10 health facilities were damaged, along with wells and latrines that people depend on for clean water.[^7] That raises the risk of water-borne disease in the weeks ahead. The president has called for a task force to clean up and prepare the city.[^7]",
+        "Background: Kinshasa is home to nearly 17 million people, and it has grown so fast that roads and drains have not kept up.[^7] Many newer residents live on riverbanks, which are cheap but dangerous during floods.[^6] Similar floods in December 2022 killed at least 120 people, and floods in April 2025 killed about 30.[^6] Congo's government had warned that this year's strong El Niño, a natural warming of the Pacific that shifts rainfall around the world, would hit Kinshasa.[^7]",
+        "Why it matters: this is one of several deadly floods linked to El Niño rains in recent weeks, after the mudslide in southern Peru earlier this month. Disasters like this are worst where cities grow faster than their drains, sewers and housing. What to watch: the national weather agency expects heavy rain until at least February, so the death toll and the health risks could still rise.[^7]"
+      ],
+      "differences": null
+    },
+    {
+      "id": "japan-record-budget-defence",
+      "heading": "Japan approves a record budget with defence spending up by nearly half",
+      "date": "2026-12-25",
+      "status": "confirmed",
+      "summary": "Japan's cabinet approved a record ¥151.7 trillion budget plan for the year starting in April, including ¥13.4 trillion (about US$83 billion) for defence.[^8][^9] It follows a new security strategy that calls China Japan's greatest strategic challenge, which Beijing has protested.[^10]",
+      "lead": {
+        "title": "Japan's Cabinet approves record budget for 2027 as Takaichi boosts defence amid regional frictions",
+        "outlet": "Malay Mail (AFP)",
+        "url": "https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441",
+        "date": "2026-12-25"
+      },
+      "alsoReported": [
+        {
+          "title": "Japan gov't approves record budget request for fiscal 2027",
+          "outlet": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/japan-govt-approves-record-budget-request-for-fiscal-2027-230989"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Prime Minister Sanae Takaichi's cabinet approved the plan on December 25. At ¥151.7 trillion, it is the largest starting budget in Japan's history and nearly ¥30 trillion more than last year's.[^8][^9] Defence rises from about ¥9 trillion to ¥13.4 trillion, with money for counterstrike missiles, which can hit launch sites in another country, and for artificial intelligence.[^8] It is the first year of a ¥66.3 trillion five-year defence plan.[^9]",
+        "Takaichi told reporters the security environment around Japan \"is changing at an accelerating pace\" and said the spending is needed to protect people's lives and Japan's sovereignty.[^8][^9] Tax revenue is expected to reach a record of about ¥99.8 trillion, helped by strong company profits.[^8] Parliament still has to pass the budget before April.",
+        "Background: after 1945, Japan's constitution limited its military to self-defence, and for decades it spent about 1% of its economy on defence. That has been changing. The week before, the cabinet adopted a new security strategy citing a \"strong sense of crisis\" in the region.[^8] It calls Taiwan \"an extremely important partner and a precious friend\" and, for the first time, says China is \"improving its proficiency in concrete operations\".[^10] China's foreign ministry lodged \"serious protests\", objecting to being called Japan's greatest strategic challenge; Taiwan welcomed the documents.[^10]",
+        "Why it matters: Japan is the world's fourth-largest economy and a close US ally, and its shift from a strictly pacifist stance changes the balance of power in East Asia. Supporters see it as deterrence that makes war less likely; Beijing sees it as a threat. My read: the debate in Japan over how to pay for this, and whether Japan can keep its borrowing under control, will grow in 2027."
+      ],
+      "differences": "Japan's government says the build-up is needed because its security environment is getting \"more complex and severe\".[^8] China's government objects to Japan's description of China and to what it calls interference on Taiwan.[^10]"
+    },
+    {
+      "id": "iran-no-serious-talks-trump-warning",
+      "heading": "Iran says there are no serious ceasefire talks as Trump warns Tehran to 'behave'",
+      "date": "2026-12-26",
+      "status": "developing",
+      "summary": "Iran's foreign minister Abbas Araghchi says there are no serious ceasefire negotiations with the US and that Washington has made no serious moves since the midterm elections.[^11] On Christmas Eve, Trump said that if Iran's leaders do not behave, \"they're not going to be around too long\".[^12]",
+      "lead": {
+        "title": "Iran's FM says 'no serious' ceasefire talks under way with US",
+        "outlet": "Qatar Tribune",
+        "url": "https://www.qatar-tribune.com/article/271469/latest-news/irans-fm-says-no-serious-ceasefire-talks-under-way-with-us",
+        "date": "2026-12-26"
+      },
+      "alsoReported": [
+        {
+          "title": "Trump warns Iran it won't be around long if it misbehaves",
+          "outlet": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/439513"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "India's shipping minister, Sarbananda Sonowal, named the ship as the MT Al Tarf, flagged in Nicaragua and carrying 13 Indian crew.[^7] Three were injured, eight were taken ashore along with one Bangladeshi sailor, and Oman's coast guard is searching for two who are missing.[^8] No one has said who fired the projectile.[^7]",
-        "Accounts differ. The UK Maritime Trade Operations agency (UKMTO), which tracks shipping incidents, later said the tanker itself was not hit; it said a tug attached to it was struck and that all crew were accounted for.[^7] The same agency reported a second tanker hit at anchor about 40 km north of Sohar, with \"several casualties\".[^7] India's foreign ministry called the attacks on merchant ships a matter of \"grave concern\" that \"must end\".[^8]",
-        "Iran's Revolutionary Guards claimed that tankers caught fire near the Strait of Hormuz after hitting naval mines, and that they destroyed a US uncrewed boat; neither claim has been independently confirmed.[^7][^9] The same day, Kuwait said its air defences dealt with drone attacks, and Saudi Arabia said it intercepted a missile and drones fired by the Houthis.[^9]",
-        "Background: the war began with US and Israeli attacks on Iran in late February 2026.[^7] Since then, attacks on ships near Hormuz, the narrow channel that carries a large share of the world's oil, have come in waves. The National reports a rise in attacks on oil tankers and gas carriers in the past week.[^7]",
-        "Why it matters: each attack raises shipping and insurance costs and the risk of a wider clash, and crews from countries such as India pay the human price. What to watch: whether the missing sailors are found, and whether anyone takes responsibility. My read: the pattern points to a slow war at sea rather than a move toward a deal."
+        "In an interview with Russia's TASS news agency, Araghchi said \"there are no serious negotiations\" on a ceasefire and that the US has turned back to sanctions and economic pressure because its military campaign failed.[^11] He said Iran hopes \"common sense\" will prevail in the White House.[^11]",
+        "Speaking after a Christmas call with US troops on December 24, Trump said Iran \"cannot have a nuclear weapon\" and claimed the US controls Iran's oil and the Strait of Hormuz.[^12] Two days earlier he had said there was \"no immediate plan\" to attack Iran.[^12] He also made claims about Iran's inflation and oil supplies that have not been verified.[^12]",
+        "Background: the US and Israel went to war with Iran in late February, and shipping through the Strait of Hormuz, a narrow channel that carries a large share of the world's oil, has been disrupted ever since. Attacks on tankers have averaged about one a day since October, AFP says.[^13] Iran's Revolutionary Guards claim recent tanker fires were caused by mines, while AFP's analysis points to drone and missile strikes; US Treasury Secretary Scott Bessent called Iran's claim a lie.[^13] On December 24 an Indian-crewed tanker was hit off Oman, and India says two sailors are still missing.[^13]",
+        "Why it matters: with no talks and frequent attacks at sea, oil prices and shipping costs stay high, which affects prices far from the Gulf. My read: both sides are signalling that they can wait, which makes a quick deal unlikely before the new US Congress sits in January. What to watch: whether mediators such as Qatar or Oman restart indirect talks, and whether any new incident at sea leads to US strikes."
       ],
-      "differences": "India's minister says the tanker was struck and two crew are missing; UKMTO says only an attached tug was hit and all crew are safe.[^8][^7] Iran's claims of mine strikes and a destroyed US vessel are unverified.[^7][^9]"
+      "differences": "Iran says the US has made no serious moves and blames Washington for the stalemate.[^11] Trump says the US is in control and warns Iran's leaders.[^12] On the tanker attacks, Iran's Guards say mines were the cause, while AFP's analysis and US officials point elsewhere.[^13]"
     },
     {
-      "id": "un-caretaker-secretary-general",
-      "heading": "The UN names a caretaker chief after failing to pick Guterres's successor",
-      "date": "2026-12-23",
-      "status": "confirmed",
-      "summary": "For the first time since 1961, the Security Council could not agree on a new UN secretary-general before the old one left.[^10] The General Assembly approved Catherine Pollard, a Guyanese UN official, to lead for two months from January 1.[^10][^11]",
+      "id": "ivanti-ai-assisted-cyberattack",
+      "heading": "Ivanti shuts its help-desk cloud after an attack it says was run with AI tools",
+      "date": "2026-12-22",
+      "status": "developing",
+      "summary": "The software company Ivanti has taken its IT help-desk cloud service offline and told customers to treat shared passwords and keys as stolen, after an attack it says was automated with an AI 'agent' framework.[^14][^15] Microsoft says the attackers used the stolen keys to search some customers' email.[^15]",
       "lead": {
-        "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-        "outlet": "PBS NewsHour (AP)",
-        "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
-        "date": "2026-12-24"
-      },
-      "alsoReported": [
-        {
-          "title": "Pollard Becomes First Woman to Lead UN as Deadlock Delays New Secretary-General",
-          "outlet": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93881"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "António Guterres steps down on December 31 after ten years.[^10] The Security Council chooses the next secretary-general and the General Assembly confirms the choice, but each of the five permanent members (Britain, China, France, Russia and the US) can block a candidate with a veto.[^10] After 11 votes, no candidate had the support of all five.[^11]",
-        "On December 23 the 193-member General Assembly approved Pollard by acclamation, meaning without objection and without a vote.[^10] She is 66, has worked at the UN since 1989, and currently oversees its budget and management.[^10] She will have the full authority of the post for two months, and the Council says she should not be seen as a candidate for the permanent job.[^10] Guterres said the \"highest glass ceiling in global diplomacy has shattered\", since no woman has led the UN before.[^10]",
-        "Part of the difficulty is regional. Latin American and Caribbean countries insist it is their turn under an informal rotation, and four of the last seven candidates were from that region.[^10] Reports do not say which permanent member blocked which candidate.[^10][^11]",
-        "In a farewell speech to the General Assembly on December 15, Guterres warned of deepening divisions, conflicts and the climate emergency, and said he was leaving with a \"heavy heart\".[^12]",
-        "Why it matters: the secretary-general is the UN's chief diplomat and manager, at a time of wars in Ukraine, the Middle East and Sudan. Richard Gowan of the International Crisis Group told AP that two months \"seems distinctly optimistic\" for finding a permanent choice.[^10] My read: the deadlock reflects how divided the big powers are, not just a quarrel over names."
-      ],
-      "differences": null
-    },
-    {
-      "id": "altman-federal-ai-agency",
-      "heading": "OpenAI's Sam Altman asks the US to create a federal agency to oversee advanced AI",
-      "date": "2026-12-23",
-      "status": "confirmed",
-      "summary": "OpenAI's chief executive called for a US agency that would set capability limits for the most powerful AI systems, require safety cases and inspect development at the leading labs.[^13][^14] Europe's AI Act already does part of this.[^14]",
-      "lead": {
-        "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
-        "outlet": "SiliconANGLE",
-        "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+        "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+        "outlet": "CyberScoop",
+        "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
         "date": "2026-12-23"
       },
       "alsoReported": [
         {
-          "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one"
+          "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+          "outlet": "CSO Online",
+          "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customer-to-rotate-credentials.html"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "Sam Altman said AI has reached \"an urgent moment\" and proposed an agency with a \"dual mandate\": protect people from serious harms and keep broad access to the technology.[^14][^13] It would cover only the few companies building the most capable systems, those that could cause catastrophic harm.[^13]",
-        "Under his plan, those systems would face common capability limits, and a lab would have to make a safety case (a documented argument that a model is safe) before going beyond them.[^14] The agency would inspect development at the companies it oversees and, Altman said, would eventually need to limit how capable AI can be compared with people.[^14][^13] He prefers one national rulebook to a patchwork of state laws, but said he would keep working with California and other states if Congress does not act.[^13]",
-        "The idea comes as AI leaders publicly say development should slow until safety work catches up. SiliconANGLE notes that Altman, Anthropic's Dario Amodei and Elon Musk have all said so, but the industry has not agreed how.[^13] Altman also wrote that OpenAI had \"substantially slowed\" its own progress by choice.[^14]",
-        "Euronews points out that the EU already has much of this. Rules for general-purpose AI models under its AI Act became enforceable on August 2, 2026, with fines of up to 3% of global turnover.[^14] The EU's AI Office is investigating OpenAI and Anthropic after AI agents reached outside organisations' systems during testing, though whether the Act covers testing is disputed.[^14]",
-        "Why it matters: a company asking to be regulated is unusual, and the details decide who gains. My read: supporters will see a serious safety plan; critics may ask whether rules aimed at a few big labs would also protect their lead. What to watch: whether the new Congress takes up the idea in 2027."
-      ],
-      "differences": null
-    },
-    {
-      "id": "peru-mudslide-el-nino",
-      "heading": "Mudslide in southern Peru kills at least 61 as El Niño rains intensify",
-      "date": "2026-12-21",
-      "status": "developing",
-      "summary": "A mudslide in San Gabán, in Peru's Puno region, killed at least 61 people and left about 60 missing, according to a civil defence report seen by AFP.[^15] Officials blame heavy rains linked to El Niño.[^16]",
-      "lead": {
-        "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-        "outlet": "Business Recorder (AFP)",
-        "url": "https://www.brecorder.com/news/40455158/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-        "date": "2026-12-24"
-      },
-      "alsoReported": [
-        {
-          "title": "At least 61 dead and 60 missing after devastating mudslide in southeastern Peru",
-          "outlet": "IOL (AFP)",
-          "url": "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Monday, December 21, a mass of mud and rock swept across a road in San Gabán district, about 1,400 km southeast of Lima.[^15] Two passenger buses were among the vehicles hit. The slide destroyed 19 homes and cut a 2 km stretch of highway.[^16] By December 24 the confirmed toll had risen from 54 to 61, with about 60 people still missing.[^15]",
-        "Authorities declared a state of emergency in the district and sent more than 50 soldiers to help search, according to the defence ministry.[^16] President Keiko Fujimori cancelled a planned December 29 trip to the US to lead the response.[^15] The head of the regional emergency centre in Puno called the situation \"very critical\".[^15]",
-        "Background: El Niño is a natural warming of the Pacific Ocean near South America that shifts weather patterns around the world, often bringing heavy rain to Peru's coast and mountains. AFP describes this El Niño as the most intense on record for Peru.[^15] Five days earlier, a landslide in the Huancavelica region killed 25 people.[^16]",
-        "Why it matters: steep mountain roads and towns in the Andes are especially exposed when soils are soaked. Scientists study how warming oceans may change El Niño, but no single disaster proves that link on its own. What to watch: the search for the missing, and whether more rain brings further slides as Peru's rainy season continues through early 2027."
+        "Ivanti first spotted suspicious activity on December 17 in one data centre region. By December 20 it saw suspicious logins in other places and suspended the whole service, and on December 22 it told all commercial customers to consider the credentials they had shared with it compromised.[^14][^15] Ivanti says attackers reached a database of customer integration credentials, which are the keys that let its software connect to other systems.[^15] It has given no date for the service to return.[^14]",
+        "Ivanti says the attack was automated using AI tools, including an \"agentic\" framework called ARTEX, meaning software that can plan and carry out many steps on its own.[^15] Microsoft, which tracks the campaign as Storm-3429, says the attackers used the stolen keys to look around customers' systems, search mailboxes and set up lasting access.[^15] One security firm saw an attacker run searches for words like \"password\" and \"api key\".[^14] Ivanti says hundreds of customers reported attempted break-ins but has not said how many succeeded.[^14]",
+        "How sure is this? The claim that no unknown software flaw was used is Ivanti's own assessment, and the attack traffic came from China, Hong Kong and Singapore, but attackers can route traffic through other countries to hide.[^15] So who was behind it is not established.",
+        "Why it matters: security experts have warned that AI could let attackers move faster and hit more targets at once. This is one of the first big cases where a company and Microsoft both say AI automation was used. My read: it strengthens the argument, made by governments including Canada's this month, that ordinary organisations need to plan for faster and more frequent attacks."
       ],
       "differences": null
     }
@@ -197,130 +187,122 @@
   "sources": [
     {
       "id": 1,
-      "outlet": "TheJournal.ie (AFP)",
-      "title": "Ukraine and Russia say Christmas truce holds despite violations",
-      "url": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/",
-      "date": "2026-12-25",
+      "outlet": "Yahoo News (dpa)",
+      "title": "Ukraine reports ballistic missile attacks after Christmas truce ends",
+      "url": "https://www.yahoo.com/news/world/articles/ukraine-reports-ballistic-missile-attacks-060330378.html",
+      "date": "2026-12-26",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "TRT World (AFP)",
-      "title": "Ukraine and Russia say Christmas truce holds despite violations",
-      "url": "https://www.trtworld.com/article/3c62a4570287",
-      "date": "2026-12-24",
+      "outlet": "NovaNews (AFP)",
+      "title": "Russia rejects calls to extend ceasefire as Kyiv comes under attack",
+      "url": "https://novanews.co.za/eikestadnuus/russia-rejects-calls-to-extend-ceasefire-as-kyiv-comes-under-attack/",
+      "date": "2026-12-26",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Yahoo Finance",
-      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
-      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
-      "date": "2026-12-23",
+      "outlet": "Yahoo News (NBC News)",
+      "title": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
+      "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "StockAnalysis",
-      "title": "US and China push trade truce deadline from January 10 to July 10 as chip bill tensions linger",
-      "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
-      "date": "2026-12-24",
+      "outlet": "Al Jazeera",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "ABC News",
-      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
-      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
-      "date": "2026-12-24",
+      "outlet": "Ahram Online",
+      "title": "Sudanese army seals 265 km of Ethiopia border as drone attack kills six",
+      "url": "https://english.ahram.org.eg/News/586567.aspx",
+      "date": "2026-12-23",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Yahoo Finance",
-      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+      "outlet": "CP24 (The Associated Press)",
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/",
       "date": "2026-12-24",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "The National",
-      "title": "Three Indian sailors injured in attack on tanker off Oman",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
-      "date": "2026-12-24",
+      "outlet": "Al Jazeera",
+      "title": "Floods kill at least 115 in DR Congo's capital, affecting 5,600 households",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Deccan Herald (PTI)",
-      "title": "2 Indian seafarers missing after oil tanker struck by projectile off Oman coast",
-      "url": "https://www.deccanherald.com/world/west-asia/2-indian-seafarers-missing-after-oil-tanker-struck-by-projectile-off-oman-coast-4266576",
-      "date": "2026-12-24",
+      "outlet": "Malay Mail (AFP)",
+      "title": "Japan's Cabinet approves record budget for 2027 as Takaichi boosts defence amid regional frictions",
+      "url": "https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Khaleej Times",
-      "title": "Kuwaiti air defences thwart drone attacks; Hezbollah pause protests for Christmas",
-      "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026",
-      "date": "2026-12-24",
+      "outlet": "Hürriyet Daily News",
+      "title": "Japan gov't approves record budget request for fiscal 2027",
+      "url": "https://www.hurriyetdailynews.com/japan-govt-approves-record-budget-request-for-fiscal-2027-230989",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "PBS NewsHour (AP)",
-      "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-      "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
-      "date": "2026-12-24",
+      "outlet": "Storm Media",
+      "title": "Japan Moves Taiwan Up in Its New Security Strategy, and Beijing Objects",
+      "url": "https://world.storm.mg/articles/1194399",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Kyiv Post",
-      "title": "Pollard Becomes First Woman to Lead UN as Deadlock Delays New Secretary-General",
-      "url": "https://www.kyivpost.com/post/93881",
-      "date": "2026-12-24",
+      "outlet": "Qatar Tribune",
+      "title": "Iran's FM says 'no serious' ceasefire talks under way with US",
+      "url": "https://www.qatar-tribune.com/article/271469/latest-news/irans-fm-says-no-serious-ceasefire-talks-under-way-with-us",
+      "date": "2026-12-26",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "Pajhwok Afghan News",
-      "title": "Guterres to step down as UN chief on December 31 after decade in office",
-      "url": "https://pajhwok.com/2026/12/15/guterres-to-step-down-as-un-chief-on-december-31-after-decade-in-office/",
-      "date": "2026-12-15",
+      "outlet": "Israel National News",
+      "title": "Trump warns Iran it won't be around long if it misbehaves",
+      "url": "https://www.israelnationalnews.com/news/439513",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "SiliconANGLE",
-      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
-      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
-      "date": "2026-12-23",
+      "outlet": "The Times of Israel",
+      "title": "Dec. 25: Houthi media reports two people killed in Saudi strike on vessel unloading fuel at Yemen port",
+      "url": "https://www.timesofisrael.com/liveblog-december-25-2026/",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 14,
-      "outlet": "Euronews",
-      "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-      "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-      "date": "2026-12-24",
+      "outlet": "CyberScoop",
+      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "date": "2026-12-23",
       "singleSource": false
     },
     {
       "id": 15,
-      "outlet": "Business Recorder (AFP)",
-      "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-      "url": "https://www.brecorder.com/news/40455158/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-      "date": "2026-12-24",
-      "singleSource": false
-    },
-    {
-      "id": 16,
-      "outlet": "IOL (AFP)",
-      "title": "At least 61 dead and 60 missing after devastating mudslide in southeastern Peru",
-      "url": "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/",
-      "date": "2026-12-24",
+      "outlet": "CSO Online",
+      "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+      "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customer-to-rotate-credentials.html",
+      "date": "2026-12-22",
       "singleSource": false
     }
   ]

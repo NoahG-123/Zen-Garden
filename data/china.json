@@ -1,52 +1,36 @@
 {
-  "date": "2026-12-25",
-  "summary": "Beijing welcomes a six-month trade truce extension even as Trump says he will sign US chip curbs, and a new survey says over half of China's people now use generative AI.",
+  "date": "2026-12-26",
+  "summary": "Beijing weighs a rare earth export ban to answer the US chip bill, and some Chinese universities open approved gateways past the Great Firewall for research.",
   "body": [
-    "Trade and chips: China's commerce ministry confirmed the extension of the US-China trade truce to July 10, 2027, saying it brings more certainty and stability and that talks will continue.[^1] The truce keeps China's rare earth exports flowing and its soybean purchase pledges in place.[^1] But on December 24, President Trump said he would sign the US bill limiting sales of advanced AI chips to Chinese companies.[^2] Beijing has threatened countermeasures, and Reuters reported it is weighing a ban on rare earth exports, as cited by StockAnalysis.[^1]",
-    "AI in daily life: The China Internet Network Information Center, a state-run body, says 711 million people in China used generative AI tools by the end of September 2026, or 50.6% of the population and nearly two in three internet users, as reported by TechNode.[^3] That is 109 million more than at the end of 2025.[^3] Separately, the analytics firm OneLittleWeb counts nearly 3 billion visits to DeepSeek's website in the 12 months to October; TechNode reports DeepSeek leads AI-tool web traffic inside China, ahead of ByteDance's Doubao.[^4]",
-    "My read: AI chatbots are becoming as ordinary in China as messaging apps, mostly through home-grown tools, which is part of why US chip limits matter so much to Beijing."
+    "Chips and rare earths: Reuters, citing two people familiar with the matter, reports that Beijing is considering broad new limits on rare earth exports, possibly an outright ban, if the US bill restricting China's access to advanced AI chips and chipmaking tools becomes law.[^1] China is also weighing controls on foreign-made chip machines that contain Chinese rare earths.[^1] Reuters could not confirm that any decision has been made.[^1] Rare earths are metals used in the magnets inside electric cars, wind turbines and phones; the IEA says China produced 91% of the world's refined supply for magnets in 2024.[^1] President Trump said on December 24 that he will sign the bills even though they \"can cause lots of problems\", and Beijing has vowed \"resolute countermeasures\".[^2]",
+    "Daily life online: China blocks many foreign websites, including Google and Wikipedia, behind what is called the Great Firewall, and commercial VPNs that get around it have become less reliable. The South China Morning Post reports that nearly 10 universities announced controlled gateways in December alone, letting students reach approved overseas academic sites; some notices stress that unapproved VPNs are still banned.[^3] One university in Shaanxi province launched its system on December 17 with a six-page rulebook.[^3]",
+    "My read: both stories show the same tension. China wants access to foreign technology and research while keeping control over what flows in, and the chip fight makes that balance harder to hold."
   ],
   "differences": null,
-  "reads": [
-    {
-      "title": "5 trends defining China's AI industry in 2026, and what to expect next year",
-      "outlet": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-      "kind": "analysis",
-      "summary": "A year-end look at how Chinese AI labs narrowed the gap with US rivals in 2026, and the chip limits and safety questions they face in 2027."
-    }
-  ],
+  "reads": [],
   "sources": [
     {
       "id": 1,
-      "outlet": "StockAnalysis",
-      "title": "US and China push trade truce deadline from January 10 to July 10 as chip bill tensions linger",
-      "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
-      "date": "2026-12-24",
-      "singleSource": false
+      "outlet": "BNN Bloomberg (Reuters)",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "date": "2026-12-23",
+      "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "ABC News",
-      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
-      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
-      "date": "2026-12-24",
+      "outlet": "South China Morning Post",
+      "title": "Trump says he'll sign sweeping chip bills as China vows 'resolute countermeasures'",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "TechNode",
-      "title": "More than half of China's population now uses generative AI",
-      "url": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/",
-      "date": "2026-12-24",
-      "singleSource": true
-    },
-    {
-      "id": 4,
-      "outlet": "TechNode",
-      "title": "DeepSeek draws nearly 3 billion web visits as traffic surpasses its breakout peak",
-      "url": "https://technode.com/2026/12/24/deepseek-draws-nearly-3-billion-web-visits-as-traffic-surpasses-its-breakout-peak/",
-      "date": "2026-12-24",
+      "outlet": "South China Morning Post",
+      "title": "School VPNs? Why some Chinese universities are helping students bypass 'Great Firewall'",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379056/school-vpns-why-some-chinese-universities-are-helping-students-bypass-great-firewall",
+      "date": "2026-12-23",
       "singleSource": true
     }
   ]
