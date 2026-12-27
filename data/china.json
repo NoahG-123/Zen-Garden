@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-26",
-  "summary": "Beijing weighs a rare earth export ban to answer the US chip bill, and some Chinese universities open approved gateways past the Great Firewall for research.",
+  "date": "2026-12-27",
+  "summary": "Huawei aims to double its AI chip output in 2027 as US data firms pull out of China, and complaints about failing EV batteries jump almost 60%.",
   "body": [
-    "Chips and rare earths: Reuters, citing two people familiar with the matter, reports that Beijing is considering broad new limits on rare earth exports, possibly an outright ban, if the US bill restricting China's access to advanced AI chips and chipmaking tools becomes law.[^1] China is also weighing controls on foreign-made chip machines that contain Chinese rare earths.[^1] Reuters could not confirm that any decision has been made.[^1] Rare earths are metals used in the magnets inside electric cars, wind turbines and phones; the IEA says China produced 91% of the world's refined supply for magnets in 2024.[^1] President Trump said on December 24 that he will sign the bills even though they \"can cause lots of problems\", and Beijing has vowed \"resolute countermeasures\".[^2]",
-    "Daily life online: China blocks many foreign websites, including Google and Wikipedia, behind what is called the Great Firewall, and commercial VPNs that get around it have become less reliable. The South China Morning Post reports that nearly 10 universities announced controlled gateways in December alone, letting students reach approved overseas academic sites; some notices stress that unapproved VPNs are still banned.[^3] One university in Shaanxi province launched its system on December 17 with a six-page rulebook.[^3]",
-    "My read: both stories show the same tension. China wants access to foreign technology and research while keeping control over what flows in, and the chip fight makes that balance harder to hold."
+    "Chips and data: Reuters, citing three sources, reports that Huawei has told suppliers it aims to ship more than 2 million AI chips in 2027, roughly double this year, though it calls the number planning guidance rather than a forecast.[^1] The main obstacle is a shortage of high-bandwidth memory, a fast type of memory chip that US export controls restrict; Morgan Stanley estimates China's own supply could support only about 800,000 AI accelerators next year.[^1] Huawei is gaining room as Nvidia has paused shipments of some China-compliant chips.[^1] The rivalry is also reaching AI training data: the South China Morning Post reports that a growing number of American firms that supply human expertise for training AI models are halting business with Chinese companies under political pressure.[^2]",
+    "Daily life: China is the world's largest electric car market, and older EVs are now showing their age. CarNewsChina reports that battery complaints on one major complaint platform rose nearly 60% year on year from January to August, mostly about sudden range drops and inaccurate range displays.[^3] Replacement quotes can exceed the value of the car: one owner was quoted 52,800 yuan (about US$7,900) for a battery in a car worth about 31,000 yuan.[^3] A national standard since July 1 limits how far a car's displayed battery health can overstate its real capacity, and a common battery testing method starts on March 1, 2027.[^3]",
+    "My read: both stories are about scale. China builds more chips and more EVs than almost anyone, and the next test is quality and supply: memory for AI chips, and long-term care for millions of ageing car batteries."
   ],
   "differences": null,
   "reads": [],
   "sources": [
     {
       "id": 1,
-      "outlet": "BNN Bloomberg (Reuters)",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
-      "date": "2026-12-23",
+      "outlet": "TimesLIVE (Reuters)",
+      "title": "Huawei targets 2 million AI chips in 2027 but memory shortage threatens goal: sources",
+      "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-huawei-targets-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources/",
+      "date": "2026-12-18",
       "singleSource": true
     },
     {
       "id": 2,
       "outlet": "South China Morning Post",
-      "title": "Trump says he'll sign sweeping chip bills as China vows 'resolute countermeasures'",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+      "url": "https://scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
       "date": "2026-12-25",
-      "singleSource": false
+      "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "South China Morning Post",
-      "title": "School VPNs? Why some Chinese universities are helping students bypass 'Great Firewall'",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379056/school-vpns-why-some-chinese-universities-are-helping-students-bypass-great-firewall",
-      "date": "2026-12-23",
+      "outlet": "CarNewsChina",
+      "title": "China EV battery complaints jump nearly 60% as warranty disputes rise",
+      "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026",
+      "date": "2026-12-21",
       "singleSource": true
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Foreign Minister Araghchi says there are no serious ceasefire talks and no serious US moves since the midterms.[^582] Trump warned on Dec 24 that Iran's leaders \"are not going to be around too long\" if they do not behave.[^585] A projectile hit an Indian-crewed tanker off Oman on Dec 24; two sailors are missing.[^578] Iran's Guards claim mines set tankers on fire, unverified.[^578] Iran vowed revenge for killings near Tehran and in Iraq on Dec 20-21.[^563][^562]",
+      "standing": "Kataib Hezbollah, an Iran-backed Iraqi group, told residents near the US embassy in Baghdad to keep away on Dec 26 and claimed a Dec 24 drone attack on Kuwait; Iraq deployed forces across the capital.[^588] Foreign Minister Araghchi says there are no serious ceasefire talks.[^582] Trump warned Iran's leaders on Dec 24.[^585] A projectile hit an Indian-crewed tanker off Oman on Dec 24.[^578]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -28,11 +28,11 @@
         },
         {
           "date": "2026-12-31",
-          "what": "Whether Trump orders new strikes, such as on Pickaxe Mountain, or Houthi-Saudi attacks escalate"
+          "what": "Whether Iran retaliates for the Dec 20-21 killings near Tehran and in Iraq"
         },
         {
           "date": "2026-12-31",
-          "what": "Whether Iran retaliates for the Dec 20-21 killings near Tehran and in Iraq"
+          "what": "Whether Iran-backed groups in Iraq attack US sites, or Baghdad confronts Kataib Hezbollah"
         }
       ],
       "connects": [
@@ -270,7 +270,8 @@
         563,
         578,
         582,
-        585
+        585,
+        588
       ]
     },
     {
@@ -279,7 +280,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "The Christmas truce ended at 11:01 p.m. Kyiv time on Dec 25, and Russian ballistic missiles hit Kyiv about an hour later, injuring at least 11 and cutting water to parts of the city.[^580][^581] Russia rejected calls from Kyiv and European leaders to extend the pause.[^581] Each side claims thousands of violations by the other, unverified.[^580] Pauses are still planned for New Year and Orthodox Christmas.[^581]",
+      "standing": "After the Christmas truce ended on Dec 25, Russia struck Kyiv's power plants; Zelenskyy says with North Korean missiles. One person died in Kyiv and water was cut to parts of the city.[^586] Finland shot down a likely Russian Kh-101 cruise missile on Dec 23, the first such interception in the region since 2022.[^587] The next 48-hour pause starts at 11:01 p.m. Kyiv time on Dec 30; Zelenskyy warns Russia is stockpiling for a big strike.[^586]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -295,8 +296,8 @@
           "what": "Whether the EU formally opens the last accession clusters for Ukraine and Moldova"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether the Dec 31-Jan 2 pause takes hold"
+          "date": "2027-01-01",
+          "what": "Whether the New Year pause from 11:01 p.m. Kyiv time on Dec 30 takes hold"
         },
         {
           "date": "2027-01-08",
@@ -512,7 +513,9 @@
         569,
         575,
         580,
-        581
+        581,
+        586,
+        587
       ]
     },
     {
@@ -521,7 +524,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Meeting Eisenkot on Dec 22, Trump said he would back Israel resuming fighting if Hamas does not disarm, and called Saudi-Israeli normalisation \"very close\".[^561] Gaza's health ministry says a fifth infant has died of cold this winter.[^565] Netanyahu's camp held its biggest protest yet on Dec 19.[^550] Over 3,000 West Bank settlement homes advanced on Dec 16.[^540] About 1.37 million Gazans live in tents or makeshift shelters.[^473]",
+      "standing": "Netanyahu led another rally against PM Eisenkot's minority government on Dec 26; 29 were arrested and about 31 police hurt, and Eisenkot called a security meeting on incitement.[^589] Gaza officials say Israeli attacks killed at least four on Dec 26 and 1,833 since the Oct 2025 ceasefire; Israel says it shot people crossing the \"yellow line\".[^590] Trump said he would back renewed fighting if Hamas does not disarm.[^561]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -731,7 +734,9 @@
         540,
         550,
         561,
-        565
+        565,
+        589,
+        590
       ]
     },
     {
@@ -740,7 +745,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "The US and China extended their trade truce from Jan 10 to July 10, 2027, keeping tariffs capped and rare earths flowing.[^576] US officials say the military is planning possible strikes on Cuba, though Trump has not decided.[^573] There is still no signed order for the threatened Jan 1 rise to 50% tariffs on Canadian cars.[^568] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
+      "standing": "Pressure on Cuba is growing: a US warship was filmed near the island on Dec 24, Marines are reportedly heading to Guantanamo, and Rubio added sanctions; Trump says Cuba's leaders will \"topple\".[^591][^573] The US-China trade truce now runs to July 10, 2027.[^576] There is still no signed order for the Jan 1 rise to 50% tariffs on Canadian cars.[^568] The Fed raised rates to 4.00-4.25% on Dec 9.[^478]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs or the Iran war; or a Canada-US trade deal is reached before the new Congress sits.",
@@ -949,7 +954,8 @@
         560,
         568,
         573,
-        576
+        576,
+        591
       ]
     },
     {
@@ -958,7 +964,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Trump said on Dec 24 he will sign the chip export bill despite calling it one that \"can cause lots of problems\"; Reuters reports China is weighing a rare earth export ban in response.[^577][^584] Ivanti and Microsoft say an AI agent framework automated an attack that stole customer keys from Ivanti's help-desk cloud.[^583] Sam Altman called for a federal agency to set limits on frontier AI.[^579]",
+      "standing": "OpenAI says an employee deliberately switched off safety monitoring and gave agents running its internal EIM-1 model partial internet access; it found no outside harm and now requires a safety case for every research job.[^592][^593] Trump says he will sign the chip export bill; Reuters reports China may answer with rare earth curbs.[^577][^584] Huawei aims to ship over 2 million AI chips in 2027.[^594]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or China answers the new chip-export law with limits on rare earths, testing the trade truce and pulling in allies such as the Netherlands.",
@@ -974,16 +980,16 @@
           "what": "When Trump signs the chip export bill, and what countermeasures China takes"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether the AI-found encryption weaknesses are named or independently checked"
-        },
-        {
           "date": "2027-02-17",
           "what": "End of the 90-day window for overseas data centres to get US licences for Chinese customers"
         },
         {
           "date": "2027-03-31",
           "what": "Whether Nvidia faces penalties over export-control breaches it is reviewing"
+        },
+        {
+          "date": "2027-01-31",
+          "what": "Whether US states or regulators act on OpenAI's EIM-1 incident or demand outside monitors"
         }
       ],
       "connects": [
@@ -1222,11 +1228,18 @@
         577,
         579,
         583,
-        584
+        584,
+        592,
+        593,
+        594
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "Sunday full review: all five events and statuses kept; none has resolved or been displaced. Updated standings for Finland's downed missile and post-truce strikes (Ukraine), Kataib Hezbollah's threats (Iran war), Netanyahu's rally (Gaza), Cuba (US politics) and OpenAI's EIM-1 incident (AI race)."
+    },
     {
       "date": "2026-12-26",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for the end of the Christmas truce and the strike on Kyiv (Ukraine), Araghchi's 'no serious talks' remark and Trump's warning (Iran war), and the AI-assisted Ivanti attack and China's rare earth threat (AI race)."
@@ -5800,6 +5813,78 @@
       "url": "https://www.israelnationalnews.com/news/439513",
       "date": "2026-12-25",
       "singleSource": false
+    },
+    {
+      "id": 586,
+      "outlet": "Al Jazeera",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 587,
+      "outlet": "Al Jazeera",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+      "date": "2026-12-25",
+      "singleSource": false
+    },
+    {
+      "id": 588,
+      "outlet": "Al Jazeera (Reuters)",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+      "date": "2026-12-26",
+      "singleSource": true
+    },
+    {
+      "id": 589,
+      "outlet": "Al Jazeera",
+      "title": "Netanyahu rallies thousands against Israel's new government in Tel Aviv",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+      "date": "2026-12-26",
+      "singleSource": true
+    },
+    {
+      "id": 590,
+      "outlet": "Al Jazeera",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 591,
+      "outlet": "Al Jazeera",
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 592,
+      "outlet": "Tech Times",
+      "title": "OpenAI safety case approval missing: employee setup put AI agents online",
+      "url": "https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm",
+      "date": "2026-12-24",
+      "singleSource": false
+    },
+    {
+      "id": 593,
+      "outlet": "OpenAI",
+      "title": "Surprising agent behavior in EIM1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 594,
+      "outlet": "TimesLIVE (Reuters)",
+      "title": "Huawei targets 2 million AI chips in 2027 but memory shortage threatens goal: sources",
+      "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-huawei-targets-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources/",
+      "date": "2026-12-18",
+      "singleSource": true
     }
   ]
 }

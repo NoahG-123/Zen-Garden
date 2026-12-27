@@ -1,44 +1,52 @@
 {
-  "date": "2026-12-26",
-  "summary": "A quiet Boxing Day in Ottawa, with six days left before the threatened US tariff rise on Canadian cars and still no deal or written US order.",
+  "date": "2026-12-27",
+  "summary": "A quiet holiday weekend: the Bank of Canada says there is enough cash after a jump in withdrawals, and the January 1 auto tariff deadline is five days away.",
   "body": [
-    "Quiet day: Parliament is on its winter break and there was no major federal or Ontario announcement over Christmas. The one deadline that matters is January 1, when President Trump has threatened to raise US tariffs on Canadian-built cars, trucks and parts to 50%.[^1][^2]",
-    "Where things stand: the threat comes from an August 24 social-media post, and automakers told The Detroit News they still have not been told how the tariff would work; some doubt it can start without formal paperwork.[^1] US Trade Representative Jamieson Greer said on December 15 a deal was \"on the five-yard line\", while Prime Minister Mark Carney says Canada will not \"sign a bad deal to avoid a worse outcome for the American auto industry\".[^1] The US ambassador has said the date could be pushed back if talks move forward.[^1] Estimates of today's real tariff rate vary, because US-made parts are exempt; The Detroit News puts it at about 7%.[^1] Statistics Canada says US demand supported about 27,000 Canadian car-making jobs in 2024,.[^2]",
-    "Also relevant: the AI-assisted attack on the software company Ivanti (see World) comes two weeks after Ottawa released a cyber-defence plan and warned that China and Russia are preparing online attacks on things like water, power and transport. Its tip sheet suggests keeping some cash and paper copies of key records in case of disruptions.[^3] My read: for an Ontario student, the auto decision next week is the story to follow; it affects jobs in towns like Oshawa, Windsor and Alliston."
+    "Quiet weekend: Parliament is on its winter break and there was no major federal or Ontario announcement. The Bank of Canada said on December 24 that banks are asking it for more bank notes than the usual holiday rush, and that it has \"adequate cash on hand\" to meet the demand.[^1] The jump follows Ottawa's December 15 advice to keep a small amount of emergency cash in small bills in case a cyberattack disrupts digital payments. Some people reported empty ATMs online, which CTV could not verify, and none of the Toronto branches it called had a shortage.[^1] A financial planner suggested estimating a few days of essential costs rather than withdrawing large sums.[^1]",
+    "Abroad, Prime Minister Mark Carney condemned the \"highly likely\" Russian cruise missile that Finland shot down (see World), calling it \"Russia's latest provocation\", and Foreign Affairs Minister Anita Anand said Canada stands with Finland, a fellow NATO member.[^2]",
+    "The deadline to watch is still January 1, when President Trump has threatened to double US tariffs on Canadian-built cars, trucks and parts to 50%.[^3] As of mid-December there was no formal US order, talks were stuck on steel, aluminum and autos, and Carney said he would not \"sign a bad deal\" to avoid it.[^3] Statistics Canada says US demand supported about 27,000 Canadian auto assembly jobs in 2024, and Ontario has about 82% of the country's vehicle and parts manufacturing jobs.[^4] My read: for an Ontario student, this is the story to follow this week."
   ],
-  "differences": "The US side says a deal is close; at the G20 Carney said talks had not moved since November, then spoke more positively a few days later.[^2] Estimates of the real tariff rate depend on how US-made parts are counted.[^1]",
+  "differences": "US officials have called a deal close, while Carney said in December that talks were basically where they had been a month earlier.[^3][^4] The US ambassador has said there is a \"high probability\" the higher tariff starts on or soon after January 1.[^4]",
   "reads": [
     {
-      "title": "The U.S.-Canada trade fight has led to a threatened 50% auto tariff",
-      "outlet": "Quartz",
-      "url": "https://qz.com/how-the-us-canada-trade-fight-ended-up-up-with-threats-of-50-auto",
+      "title": "Are banks running out of cash? Bank of Canada says withdrawals are above regular holiday demand",
+      "outlet": "CP24 (CTV News)",
+      "url": "https://www.cp24.com/news/canada/2026/12/24/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
       "kind": "news",
-      "summary": "A dated timeline of the trade fight since March 2025, from the first tariffs and Ontario's ad to the August collapse and the January 1 auto threat."
+      "summary": "What the Bank of Canada and banks say about cash supply, why demand jumped after Ottawa's cyber advice, and how much cash experts say is sensible to keep."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CPA Practice Advisor (The Detroit News)",
-      "title": "Autos in the Dark on Potential 50% Tariffs on Canada, Hoping for Delay",
-      "url": "https://www.cpapracticeadvisor.com/2026/12/22/autos-in-the-dark-on-potential-50-tariffs-on-canada-hoping-for-delay/196601/",
-      "date": "2026-12-22",
+      "outlet": "CP24 (CTV News)",
+      "title": "Are banks running out of cash? Bank of Canada says cash withdrawals over and above regular holiday demand",
+      "url": "https://www.cp24.com/news/canada/2026/12/24/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
+      "date": "2026-12-24",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Turkville",
-      "title": "Canada seeks auto deal with US before January 1",
-      "url": "https://turkville.ca/en/news/canada-is-seeking-a-deal-before-trump-s-january-1-deadline-for-a-50-percent-tariff-on-automobiles",
-      "date": "2026-12-23",
+      "outlet": "CP24 (The Canadian Press)",
+      "title": "Carney condemns 'highly likely' cruise missile from Russia into Finnish airspace",
+      "url": "https://www.cp24.com/news/canada/2026/12/25/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace/",
+      "date": "2026-12-25",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "CP24 (The Canadian Press)",
-      "title": "Feds urge Canadians to keep emergency cash amid rise in cyberattacks",
-      "url": "https://www.cp24.com/news/canada/2026/12/15/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/",
-      "date": "2026-12-15",
+      "outlet": "Money.ca",
+      "title": "Canada-U.S. trade deal stalls at the 'five-yard line' as 50% auto tariff deadline looms Jan. 1",
+      "url": "https://money.ca/news/economy/canada-us-trade-deal-tariffs-stalemate",
+      "date": "2026-12-16",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Yahoo Finance Canada",
+      "title": "Trump's 50% auto tariffs hit Jan. 1 with 27,000 Canadian jobs on the line as Carney refuses to rush a deal",
+      "url": "https://ca.finance.yahoo.com/news/trumps-50-auto-tariffs-hit-133000642.html",
+      "date": "2026-12-17",
       "singleSource": false
     }
   ]

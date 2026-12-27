@@ -1,6 +1,15 @@
 {
   "reads": [
     {
+      "date": "2026-12-27",
+      "title": "Conflicts to Watch in 2027",
+      "outlet": "Council on Foreign Relations",
+      "url": "https://www.cfr.org/report/conflicts-to-watch-in-2027/",
+      "kind": "analysis",
+      "minutes": 25,
+      "summary": "About 650 US officials and experts rank 30 possible crises for 2027 by likelihood and impact: Ukraine, Iran, an AI-enabled cyberattack, Cuba, Taiwan. A US view; read it as a map of worries."
+    },
+    {
       "date": "2026-12-20",
       "title": "The world in 2027",
       "outlet": "Chatham House – The World Today",
@@ -35,15 +44,6 @@
       "kind": "analysis",
       "minutes": 25,
       "summary": "The IEA's yearly outlook calls this year's Hormuz disruption the largest energy supply shock on record and traces how it pushes countries toward energy security and electrification. Dense; the IEA's view."
-    },
-    {
-      "date": "2026-11-22",
-      "title": "The Gaza Plan: Delivered, Stalled, Reversed",
-      "outlet": "Middle East Institute",
-      "url": "https://mei.edu/wp-content/uploads/2026/11/AbuMousa-Katulis-Gaza-Plan-One-Year-Later-webpage.pdf",
-      "kind": "analysis",
-      "minutes": 35,
-      "summary": "A year after the Trump plan for Gaza, this report checks all 20 points: what got done, what stalled and why, and three possible paths to 2027. It's a think-tank view, so read it as one side's argument."
     }
   ]
 }
