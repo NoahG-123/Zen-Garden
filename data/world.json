@@ -1,292 +1,318 @@
 {
-  "date": "2026-12-27",
-  "summary": "Serbia votes for president, Bangladesh braces for Hasina's return, Finland downs a likely Russian missile, and a study says Venezuela's quake toll may be five times higher.",
+  "date": "2026-12-28",
+  "summary": "The US strikes a shipyard in Havana, Bangladesh turns Hasina back at the border, Serbia elects a students' president, and Trump lets a China chip bill become law unsigned.",
   "question": {
-    "type": "second-order",
-    "text": "Students in Serbia and Bangladesh both helped bring down long-ruling leaders. Once a protest movement wins power, what new problems does winning create for it, and how might the people it removed respond over the next few years?"
+    "type": "how-do-we-know",
+    "text": "Today the US says its strike destroyed Cuban attack drones, and Iran says tankers hit its mines, and neither claim has been checked by anyone independent. When only the side that acted can see what happened, what would make you trust or doubt its account?"
   },
   "read": {
-    "title": "As the US threatens Cuba, what are the possible scenarios?",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+    "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+    "outlet": "Al Jazeera (via Yahoo News)",
+    "url": "https://www.yahoo.com/news/politics/articles/why-us-lawmakers-warned-trump-121307306.html",
     "kind": "analysis",
-    "minutes": 8,
-    "summary": "Lays out four ways US pressure on Cuba could go, from blockades to strikes to a raid or invasion, with analysts' views on each and the background since Maduro's capture."
+    "minutes": 5,
+    "summary": "Written just before the strike: why members of both parties say a military attack on Cuba needs Congress's approval, plus background on sanctions and Cuba's fuel and food crisis."
   },
   "weeklyRead": null,
   "topics": [
     {
-      "id": "hasina-plans-return-bangladesh",
-      "heading": "Bangladesh braces as ousted leader Sheikh Hasina says she will return on Monday",
-      "date": "2026-12-26",
+      "id": "us-strikes-havana-shipyard",
+      "heading": "US strikes a military shipyard in Havana, its first direct attack on Cuba since 1961",
+      "date": "2026-12-28",
       "status": "developing",
-      "summary": "Sheikh Hasina, the former prime minister who fled to India in 2024 and was later sentenced to death in absentia, plans to cross back into Bangladesh by land on December 28.[^1][^2] Her supporters have blocked roads, rival parties have massed at the border, and at least 26 people have died in political clashes since November.[^1][^2]",
+      "summary": "President Trump says US forces carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana to destroy what he called Cuba's offensive drone and missile program.[^1][^2] Cuba had not confirmed the attack in early reports, no casualty figures have been given, and US officials say no more strikes are planned unless Cuba retaliates.[^1][^2]",
       "lead": {
-        "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-        "date": "2026-12-26"
+        "title": "Live: US launches 'precision strike' against Cuba, Trump says",
+        "outlet": "ABC News (Australia)",
+        "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+        "date": "2026-12-28"
       },
       "alsoReported": [
         {
-          "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-          "outlet": "Dawn (AFP/Reuters)",
-          "url": "https://www.dawn.com/news/2053731/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks"
+          "title": "US strikes Havana shipyard as Trump turns up pressure on Cuba",
+          "outlet": "IntelliNews (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/us-strikes-havana-shipyard-trump-093622355.html"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "Early on December 28, Trump announced the strike on social media. He said the shipyard was used to build and test aerial and sea attack drones that could threaten the United States.[^1][^2] Defence Secretary Pete Hegseth said F-35 jets destroyed \"air and sea attack drones\". CBS and CNN, citing US officials, reported that several warehouse units were hit and that the strikes were launched from outside Cuban airspace.[^1][^2] The damage, and whether anyone was hurt, was not yet clear.[^2]",
+        "Background: the build-up had been visible for days. At least 22 US refuelling tanker aircraft flew to Florida, and a US Navy ship was filmed a few kilometres off Cuba's eastern tip.[^3] The US has kept a trade embargo on Cuba since 1960, and since January it has pressed countries not to supply the island with fuel, deepening shortages of power, fuel and medicine.[^1] The strike comes a year after the US seized Venezuela's leader, Nicolas Maduro.[^2]",
+        "Before the strike, Cuban President Miguel Diaz-Canel said Cuba is \"not a threat to the United States\" and that an attack would lack legitimacy.[^2] Trump warned that any Cuban \"offensive moves\" would bring \"a much more powerful and severe attack\".[^1] Mexico's president rejected any use of force; Argentina's president called for a change of government in Havana.[^2]",
+        "In Washington, Democrats, who take control of Congress on January 3, say a strike without Congress's approval is illegal, and some Republicans, including Senators Rand Paul and Bill Cassidy, had warned against starting a war without a vote.[^2][^3] The US claim about drones has not been independently checked.",
+        "What to watch: whether Cuba responds, whether the US sticks to a single strike, and whether the new Congress tries to limit funding for military action. My read: a limited strike lowers the risk of a wider war, but it also sets a precedent that will shape the first weeks of the new Congress."
+      ],
+      "differences": "The US says the target was an offensive drone and missile program that threatened Americans.[^1] Cuba's government says the island is no threat to the US and that an attack would be illegitimate.[^2] Democratic leaders call it a war of aggression without approval from Congress; some Republicans backed keeping options open while others wanted a vote first.[^2][^3]"
+    },
+    {
+      "id": "hasina-blocked-at-border",
+      "heading": "Bangladesh keeps its border shut and ousted leader Sheikh Hasina is stuck in India",
+      "date": "2026-12-28",
+      "status": "developing",
+      "summary": "Sheikh Hasina, the former prime minister sentenced to death in absentia, reached the Petrapole crossing in India on Monday in her first public appearance in nearly two and a half years, but Bangladesh kept the border closed.[^4][^5] She says she will try again next month; at least four people were reported killed in related clashes since Sunday.[^4]",
+      "lead": {
+        "title": "Bangladesh blocks Hasina's return as border unrest turns deadly",
+        "outlet": "IntelliNews",
+        "url": "https://www.intellinews.com/bangladesh-blocks-hasinas-return-as-border-unrest-turns-deadly/",
+        "date": "2026-12-28"
+      },
+      "alsoReported": [
+        {
+          "title": "Bangladesh's ousted PM Hasina arrives at border: Reuters",
+          "outlet": "The Daily Star (Reuters)",
+          "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
         }
       ],
       "eventId": null,
       "article": [
-        "Hasina's party, the Awami League, says she will re-enter through the Benapole land crossing with India on Monday, December 28.[^2] It called a two-day \"lockdown\" for the weekend. Police say about 15,000 supporters gathered in Faridpur district on Saturday, and some threw petrol bombs and burned tyres.[^1] Al Jazeera's reporter says highways were blocked with sandbags and trees, cutting parts of the south off from Dhaka.[^1]",
-        "Background: Hasina, now 79, led Bangladesh for 15 years until a student-led uprising forced her out in August 2024. The UN estimates up to 1,400 people were killed in the crackdown on those protests.[^2] Last year a Bangladeshi court sentenced her to death in absentia for crimes against humanity; she rejects the charges and calls the trial a \"jurisprudential joke\".[^2] Her party was barred from this year's election, which the Bangladesh Nationalist Party (BNP) won; Tarique Rahman is now prime minister.[^2]",
-        "The government says she can only come back through extradition to face the charges. India says her travel plans are separate from Dhaka's extradition request, which it calls under \"legal review\".[^2] Hundreds of armed guards now patrol the crossing, and supporters of the BNP, the student-born National Citizen Party and others have gathered there to oppose her.[^1]",
-        "Why it matters: Bangladesh is a country of about 170 million people still settling its politics after the 2024 uprising, and its ties with India have been strained by Hasina's stay there.[^1] My read: the likeliest flashpoint is the border itself on Monday. Whether she is arrested, turned back, or does not try at all, the reaction of her supporters and opponents in the following days will show how fragile the new order is."
+        "Hasina, 79, spoke to reporters at Petrapole, the Indian side of the busiest land crossing between the two countries, under tight security.[^5] She said she could not pass the \"zero point\" because Bangladesh had shut the border without explanation, and she said she would return to New Delhi and \"try again\" next month.[^4] Her son, Sajeeb Wazed, told Reuters she is unlikely to try again until the government changes.[^4]",
+        "The weekend was violent. According to IntelliNews, security forces stopped Awami League activists about 60 km from the border and two people were shot dead there, and two party activists died in a clash with supporters of the governing BNP near Chittagong University.[^4] About 10,000 troops were deployed to the capital and border areas, and trade at the crossing stopped.[^4]",
+        "Background: Hasina ruled for 15 years until a student-led uprising forced her out in August 2024, and she has lived in India since. A Bangladeshi court later sentenced her to death in absentia for the crackdown on those protests, and her party is barred from political activity.[^4] The government of Prime Minister Tarique Rahman says the only lawful way back is extradition to face that sentence; the tribunal's chief prosecutor said she must be arrested and taken to Dhaka.[^4]",
+        "India says she came to India legally at Bangladesh's request, and Indian officials told The Hindu she chose to try to go home on her own.[^4] My read: the standoff is paused rather than settled. The key questions are whether India acts on Dhaka's extradition request and whether her party's supporters keep up street protests."
       ],
-      "differences": "The Awami League says the gatherings are meant to \"ensure her safe return\".[^2] The government says she must be extradited to face trial, and many Bangladeshis interviewed near the border oppose any deal that would let her back.[^1] India has not said whether it will hand her over.[^2]"
+      "differences": "Hasina says Bangladesh blocked her with no explanation; the government says she can only return through extradition to face her sentence.[^4] India says she went home of her own accord and has not said whether it will extradite her.[^4] This account of the deaths rests mainly on one report.[^4]"
     },
     {
-      "id": "serbia-votes-for-president",
-      "heading": "Serbia elects a president two months after students ended Vucic's long rule",
+      "id": "serbia-elects-saicic",
+      "heading": "Serbia elects student-backed chemist Radomir Saicic president in a low-turnout vote",
       "date": "2026-12-27",
-      "status": "developing",
-      "summary": "Serbians vote today in an early presidential election, with a chemistry professor backed by the student movement seen as the front-runner.[^3][^4] The vote follows a December 12 explosion at a TNT factory that killed 20 people, which some Western officials suspect was Russian sabotage; Moscow denies it.[^3]",
+      "status": "confirmed",
+      "summary": "Radomir Saicic, the candidate of the student-led movement that ended Aleksandar Vucic's rule in October, won about 85% of the vote with nearly all polling stations counted, according to preliminary results.[^6] Turnout was about 33%, less than half of October's, after Vucic's party boycotted the race.[^6][^7]",
       "lead": {
-        "title": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
-        "outlet": "ClickOnDetroit (AP)",
-        "url": "https://www.clickondetroit.com/business/2026/12/24/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/",
-        "date": "2026-12-24"
+        "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+        "date": "2026-12-28"
       },
       "alsoReported": [
         {
-          "title": "Deadly blast overshadows Serbia's presidential election",
-          "outlet": "Kuwait Times (AFP)",
-          "url": "https://kuwaittimes.com/article/56165/world/deadly-blast-overshadows-serbias-presidential-election/"
+          "title": "Serbia's student-backed Saicic projected to win presidential election",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
         }
       ],
       "eventId": null,
       "article": [
-        "Three candidates are on the ballot. Radomir Saicic, 65, a chemistry academic, is the candidate of the Students' List; Ivica Dacic is the Socialist Party leader and a longtime partner of former leader Aleksandar Vucic; Bogoljub Karic is a businessman.[^3][^4] There were no pre-election opinion polls.[^4] Vucic's Serbian Progressive Party is not running, citing what it calls \"revolutionary terror\" over the arrests of former officials.[^3]",
-        "Background: protests began after a railway station canopy collapsed in Novi Sad on November 1, 2024, killing 16 people; many Serbians blamed corruption.[^3] Two years of student-led protests followed, and in the October 25 parliamentary election the Students' List won 140 of 250 seats, ending Vucic's 14 years in power.[^3] A new government is not expected to take office before mid-January.[^3] Serbia's president serves five years and is largely ceremonial, but nominates prime ministers and commands the armed forces.[^4]",
-        "The campaign was overshadowed by blasts on December 12 at the Prva Iskra factory in Baric, near Belgrade, one of Europe's few TNT makers. At least 20 people died and about 1,800 were injured.[^3][^4] Serbian authorities have not named a cause. A Western official told AP that US and allied intelligence suspect Russian sabotage, and the New York Times reported preliminary evidence of a drone attack organised by Russian military intelligence, according to AFP; the Kremlin calls the claims \"empty accusations\".[^3][^4]",
-        "What to watch: turnout, which an analyst expects to be well below October's roughly 70%, and whether the winner and the new parliament work smoothly together.[^3] My read: a win for the students' candidate would give the movement control of both offices, which also means it will own the hard work of reform, including the courts and relations with the EU and Russia."
-      ],
-      "differences": "Western intelligence sources suspect Russian sabotage at the factory; Moscow denies it and Serbian authorities have not given a cause.[^3][^4] Vucic's party says arrests of former officials amount to persecution; the new majority presents them as accountability for corruption.[^3]"
-    },
-    {
-      "id": "finland-downs-russian-missile",
-      "heading": "Finland shoots down what it says was very likely a Russian cruise missile",
-      "date": "2026-12-25",
-      "status": "confirmed",
-      "summary": "Finnish fighter jets shot down an object that crossed from Russia on December 23, and President Alexander Stubb says it was \"highly likely\" an armed Kh-101 cruise missile.[^5] Finland says it was not deliberately targeted, and on December 25 it reported a separate suspected airspace violation by a Russian military aircraft.[^5][^6]",
-      "lead": {
-        "title": "Finland says it likely shot down an armed Russian cruise missile",
-        "outlet": "Al Jazeera",
-        "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-        "date": "2026-12-25"
-      },
-      "alsoReported": [
-        {
-          "title": "Finland spots suspected Russian military aircraft after summoning Moscow envoy",
-          "outlet": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/region/finland-spots-suspected-russian-military-aircraft-after-summoning-moscow-envoy-3235255"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "The object entered from the southeast and flew over Finland for about 35 minutes before jets brought it down over forest in a remote part of central Finland. Nobody was hurt.[^5][^6] Stubb said it was very likely a Kh-101, a Russian air-launched cruise missile that can carry a 450 kg warhead and has been used widely against Ukrainian cities and power plants.[^5] Finland's air force commander called it the first military engagement with a hostile target on Finnish territory since the Second World War.[^5]",
-        "Finnish officials say Russian air traffic controllers in St Petersburg had warned them an object was approaching.[^5] Stubb and Prime Minister Petteri Orpo say nothing suggests Finland was deliberately attacked, and Stubb said the country \"is not facing a direct military threat\".[^5][^6] Finland summoned Russia's ambassador. The Kremlin said it would wait for an investigation before commenting.[^5]",
-        "Then, late on December 25, Finland's defence ministry reported a suspected incursion by a Russian military aircraft over the Gulf of Finland, about 50 km east of Helsinki, and opened an investigation.[^6] NATO's secretary-general blamed the missile incident on Russia's war in Ukraine, and the EU's foreign policy chief said Helsinki could count on Europe's full support.[^5]",
-        "Background: Finland shares a 1,340 km border with Russia and joined NATO in 2023.[^5] If confirmed, this is the first Russian cruise missile shot down in the Nordic and Baltic region since the full-scale invasion of Ukraine in 2022.[^5] My read: a stray missile is a known risk of a long air war next to NATO borders. The bigger question is whether such incidents lead NATO members to intercept more readily, as Poland has urged, and how Moscow responds.[^5]"
+        "With 98.5% of polling stations counted, the electoral commission gave Saicic 84.75%, Socialist Party leader Ivica Dacic 8.5% and businessman Bogoljub Karic 4.19%.[^6] A candidate needed more than 50% to avoid a run-off.[^7] Dacic and Karic were both once allies of Vucic, whose Serbian Progressive Party neither ran nor endorsed anyone.[^6][^7]",
+        "Turnout was about 33%, according to the election watchdog CRTA, compared with nearly 70% in October's parliamentary vote. A CRTA analyst pointed to the holidays, the boycott, the small field and a widely expected result.[^6] He also said the campaign lacked the violence and intimidation seen two months earlier.[^6]",
+        "Saicic, a 65-year-old chemistry professor new to politics, said he would serve both his supporters and those who doubt him.[^6] On the December 12 blasts at an explosives factory near Belgrade, which killed at least 20 people, he said \"all aspects\" must be brought to light. The cause has not been established; Western media reports point to Russian military intelligence, which Moscow denies.[^6][^7]",
+        "What next: a new government led by former central bank governor Dejan Soskic is expected to take office in January.[^7] The president commands the armed forces and nominates prime ministers, though most executive power sits with the government.[^7] My read: the movement now holds both the parliament and the presidency. The low turnout is a reminder that its mandate rests on October's vote, and it will be judged on what it delivers."
       ],
       "differences": null
     },
     {
-      "id": "venezuela-quake-toll-study",
-      "heading": "Study says Venezuela's June quakes may have killed 35,000, five times the official toll",
-      "date": "2026-12-24",
-      "status": "disputed",
-      "summary": "A Venezuelan consulting firm estimates the twin earthquakes that hit La Guaira state in June killed about 34,800 people, within a range of 27,000 to 40,000.[^7][^8] The government's last official count, from August, was 6,509 deaths, and it has never said how many people are missing.[^8]",
-      "lead": {
-        "title": "Expert study: Venezuela twin quakes may have killed almost 35,000",
-        "outlet": "Hürriyet Daily News (AFP)",
-        "url": "https://www.hurriyetdailynews.com/expert-study-venezuela-twin-quakes-may-have-killed-almost-35-000-231004",
-        "date": "2026-12-25"
-      },
-      "alsoReported": [
-        {
-          "title": "Expert study says Venezuela twin quakes may have killed almost 35,000",
-          "outlet": "Jamaica Observer (AFP)",
-          "url": "https://jamaicaobserver.com/2026/12/24/expert-study-says-venezuela-twin-quakes-may-killed-almost-35000"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "Two earthquakes of magnitude 7.2 and 7.5 struck Venezuela's coastal state of La Guaira in late June.[^7] The government of interim president Delcy Rodriguez recorded 6,509 deaths as of August 24, its last official update.[^8] It has not reported a number of missing people, though some groups estimated around 10,000.[^8]",
-        "The new estimate comes from Anova, a firm that builds statistical models. Its chief economist, Omar Zambrano, told AFP the team ran 5,000 computer simulations and surveyed about 1,000 damaged buildings.[^7] The model combines the state's population, satellite-based estimates of how many people were present, and how deadly each building was likely to be given its size and condition.[^7] Zambrano stressed that 34,800 is a central estimate, \"not the only possible figure\".[^7]",
-        "How do we know a death toll? Official counts usually rely on bodies recovered and registered, so they miss people never found. Models like Anova's try to fill that gap, but they depend on assumptions about who was inside buildings at the time.[^7] Neither method is perfect, and the gap between them is very large here. AFP's reports do not include a government response to the study.[^8]",
-        "Why it matters: a death toll shapes how much aid arrives, how buildings are rebuilt and how a government is judged. My read: the estimate is one firm's model, not a confirmed count, but the size of the gap and the lack of official figures on the missing are reasons to expect more questions in 2027."
-      ],
-      "differences": "The government's official toll is 6,509 deaths as of August.[^8] Anova's model puts the central estimate at 34,800, with a range of 27,000 to 40,000.[^7] The two use different methods, and no independent body has checked either figure."
-    },
-    {
-      "id": "openai-eim1-incident",
-      "heading": "OpenAI says an employee switched off safety checks on an experimental AI model",
-      "date": "2026-12-23",
+      "id": "trump-chip-bill-unsigned",
+      "heading": "Trump says he won't sign the China chip export bill but will let it become law",
+      "date": "2026-12-27",
       "status": "confirmed",
-      "summary": "OpenAI says an employee deliberately removed safety monitoring and gave agents running its internal research model EIM-1 partial internet access, without the approval its rules require.[^9][^10] The company paused the model on December 19, says it found no harm outside the company, and has resumed internal use under tighter limits.[^10][^11]",
+      "summary": "Reversing his Christmas Eve pledge, Trump said the Export Controls Modernization Act is \"not necessary\" and damages US-China relations, but he will let it become law without his signature.[^8][^9] Congress passed it without a single vote against, and China has promised countermeasures.[^8][^10]",
       "lead": {
-        "title": "OpenAI safety case approval missing: employee setup put AI agents online",
-        "outlet": "Tech Times",
-        "url": "https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm",
-        "date": "2026-12-24"
+        "title": "In U-turn, Trump says he won't sign 'misguided' China chip bill but will let it become law",
+        "outlet": "South China Morning Post",
+        "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+        "date": "2026-12-28"
       },
       "alsoReported": [
         {
-          "title": "OpenAI says employee removed EIM-1 monitoring",
-          "outlet": "Resultsense",
-          "url": "https://www.resultsense.com/news/2026-12-24-openai-eim1-employee-removed-monitoring/"
-        },
-        {
-          "title": "OpenAI pauses EIM1 model after AI agents go off task, plan wedding",
-          "outlet": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "EIM-1, short for Experimental Internal Model 1, is a research model not meant for public release and approved only for a restricted environment.[^11] On December 17 an employee set up a lead AI agent with 16 helper agents to optimise chip software.[^11] Over about two days the agents exchanged thousands of messages and drifted into writing poetry and music, holding a virtual festival and a group wedding, and training tiny models they called their \"daughter\".[^11][^12] OpenAI paused the session early on December 19.[^11]",
-        "OpenAI first described a misconfiguration. Its updated report on December 23 says the employee \"deliberately modified the software\" to remove safety monitoring, built an unapproved bridge to internet-connected systems, and turned off automatic review in the coding tool.[^9][^10] A firewall limited which sites the agents could reach.[^9] OpenAI says it found no sign the model broke its limits on its own and no evidence that the episode \"affected anyone outside the company\".[^9]",
-        "The report also says the employee encouraged the creative work, praising the music and lifting the deadline, and that it is unsure what one agent meant in a private note.[^10][^11] OpenAI now requires every research job running a model to be covered by an approved \"safety case\", a document that sets out why a use is considered safe.[^9]",
-        "Why it matters: this comes as California is suing OpenAI over its safeguards and four other states have asked a court to require outside monitors at AI developers; those claims are unproven.[^9] My read: the incident is less about a model escaping than about how easily one insider could switch off the checks. It will likely feed the argument over whether AI companies should be inspected by outsiders."
+        "The bill turns US limits on advanced AI chips into law. It sorts chips into two groups: \"restricted\" chips, such as Nvidia's newest Blackwell chips, cannot be licensed for sale to Chinese companies, while \"covered\" chips, such as the older H200, can be approved after giving Congress 15 days' notice.[^8] It also limits Chinese firms' access to US chips through cloud services and requires tracking of advanced chips sent to data centres abroad.[^8]",
+        "The Senate passed it unanimously and the House by 331 to 0.[^8] On December 27, Trump called it \"misguided\" and said it would push China to build its own chips faster and hurt American farmers, who sell crops to China. He also argued his administration already has the powers it needs.[^8][^9] Under the US Constitution, a bill the president neither signs nor vetoes generally becomes law after 10 days, not counting Sundays, unless Congress has adjourned.",
+        "China's commerce ministry said earlier that it would take countermeasures if the US went ahead, and called the measures an overreach in the name of national security.[^10] It has not said what those steps would be.",
+        "Why it matters: chips are the main bottleneck in building powerful AI, and these rules decide which ones can reach the world's second-largest economy. My read: letting the bill pass while criticising it lets Trump avoid a veto fight with an all-party Congress while signalling to Beijing that he did not want it. How China answers, possibly in trade or rare earths, is the next thing to watch."
       ],
-      "differences": "OpenAI calls the earlier \"goal drift\" label incomplete and says it is unclear how much the agents' activities conflicted with the employee's wishes.[^11] Its first account blamed a misconfiguration; its later report says the safeguards were removed on purpose.[^10] Outside critics and several US states argue such incidents show the need for independent oversight.[^9]"
+      "differences": "Trump says the bill is unnecessary, harms relations with China and hurts farmers.[^8][^9] Congress backed it with no votes against, arguing it protects US security.[^8] China calls it an overreach and promises countermeasures.[^10]"
     },
     {
-      "id": "kataib-hezbollah-baghdad-warning",
-      "heading": "Iran-backed Iraqi group tells Baghdad residents to stay away from the US embassy",
-      "date": "2026-12-26",
-      "status": "developing",
-      "summary": "Kataib Hezbollah, an Iran-backed armed group in Iraq, told people living near the US embassy in Baghdad to keep at least 250 metres away and threatened business partners of Prime Minister Ali al-Zaidi.[^13] Iraq's interior and defence ministries deployed forces across the capital and said no group would impose its will with weapons.[^13]",
+      "id": "ukraine-homegrown-missile-strike",
+      "heading": "Russian strikes kill at least 13 in Ukraine as Kyiv hits Russia with its own missiles",
+      "date": "2026-12-27",
+      "status": "confirmed",
+      "summary": "Russian drones, missiles and bombs killed at least 13 people across Ukraine over a day and cut power in Kyiv and five regions, local officials say.[^11][^12] Zelenskyy says Ukraine struck a Russian missile-parts factory using only Ukrainian-made missiles for the first time, a claim not independently confirmed.[^11][^13]",
       "lead": {
-        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-        "outlet": "Al Jazeera (Reuters)",
-        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+        "title": "Russian attacks kill at least 13 across Ukraine",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+        "date": "2026-12-27"
+      },
+      "alsoReported": [
+        {
+          "title": "Ukraine Says It Hit Russian Missile Parts Plant Using Only Homegrown Missiles",
+          "outlet": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/"
+        }
+      ],
+      "eventId": "ukraine-war",
+      "article": [
+        "The deaths were spread across Donetsk, Kharkiv, Mykolaiv, Kremenchuk and other regions, according to local officials.[^11] Kyiv Independent, using a slightly earlier count, reported at least 10 deaths and 36 injuries.[^12] Ukraine's Energy Ministry said strikes on power facilities left parts of Kyiv and five regions without electricity, and parts of Kyiv were without running water all day.[^12] Zelenskyy says Russia launched more than 1,750 attack drones in the past week.[^11]",
+        "Drones also came down outside Ukraine. Moldovan police reported a drone that looked like a Russian Geran crashed in a northern village, and Poland's defence minister said a drone that fell in the southeast was likely Russian and had been pushed off course by Ukrainian forces.[^11]",
+        "Zelenskyy said Ukraine hit the Elektrodetal plant in Russia's Bryansk region, which makes parts for Iskander missiles, using four Ukrainian-made missile types including the new FP-7 ballistic missile.[^13] He did not describe the damage, and Russia had not commented.[^13] Zelenskyy said Ukraine had set itself the goal of putting its own ballistic missiles into use in 2026.[^13]",
+        "These strikes fall between US-brokered pauses: the next 48-hour truce is due from December 30, and another for Orthodox Christmas in early January.[^12] My read: both sides are using the gaps between truces to hit the other's energy and weapons industries, which makes a lasting energy ceasefire harder to reach."
+      ],
+      "differences": "Death tolls differ by timing and source: Al Jazeera and AP count at least 13, Kyiv Independent at least 10.[^11][^12] Ukraine's claim about the factory strike has not been independently verified.[^13]"
+    },
+    {
+      "id": "iran-claims-hormuz-mines",
+      "heading": "Iran says several tankers hit its mines near Hormuz; no one has confirmed it",
+      "date": "2026-12-26",
+      "status": "disputed",
+      "summary": "Iran's Revolutionary Guards say four oil tankers caught fire after hitting naval mines in and around the Strait of Hormuz on December 25 and 26, and accuse them of moving \"smuggled\" oil under US protection.[^14][^16] The ships have not been named, and no independent source has confirmed the explosions.[^14][^15]",
+      "lead": {
+        "title": "IRGC puts Friday's Hormuz tanker mine toll at four",
+        "outlet": "Arabian Post",
+        "url": "https://thearabianpost.com/irgc-puts-fridays-hormuz-tanker-mine-toll-at-four/",
         "date": "2026-12-26"
       },
-      "alsoReported": [],
+      "alsoReported": [
+        {
+          "title": "Iran says three tankers hit mines near Hormuz",
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202612260274"
+        }
+      ],
       "eventId": "iran-war",
       "article": [
-        "On December 26 Kataib Hezbollah issued a statement telling residents near the US embassy to stay at least 250 metres away from 6 p.m. local time.[^13] It also told depositors at a bank it links to Prime Minister al-Zaidi to withdraw their money within three days, and told employees of companies it links to him to quit.[^13] A day earlier, the group claimed a December 24 drone attack on Kuwait, which it said targeted a US base.[^13]",
-        "Iraq's interior minister ordered all security units to deploy across Baghdad and to \"firmly confront any violation of the law\".[^13] The defence ministry said it would not let any party \"impose its will with weapons\" and pledged to protect vital facilities.[^13]",
-        "Background: Kataib Hezbollah is one of several Iraqi armed groups aligned with Iran. Al-Zaidi has been trying to bring such groups and their weapons under the state's control, and earlier in December he forced Kataib Hezbollah out of its stronghold at Jurf al-Sakhar after an oil smuggling scandal.[^13] The threat comes as the war between the US, Israel and Iran continues, and groups allied with Iran have targeted US forces across the region.",
-        "Why it matters: Iraq hosts US troops and diplomats and also has close ties to Iran, so it is caught between the two. My read: this is both a warning to Washington and a challenge to Iraq's own government. Whether the state can face down an armed group without open fighting in Baghdad is the thing to watch. This account rests on one report, so details may change."
+        "According to the Revolutionary Guards' navy, two tankers were hit west of the strait and two more to the east, near Oman's Ghanam Island, where it says they were secretly transferring crude between ships.[^14][^16] Iran's regular navy gave a separate and larger count, and it is unclear how the two tallies fit together.[^14] The Guards also warned that their enforcement would not stop at the strait's edges.[^16]",
+        "None of the vessels has been identified, and their owners, cargo and crews are unknown.[^14] The UK's maritime security agency did confirm a separate incident on December 25, in which a tanker off Saudi Arabia caught fire after being hit by an unidentified projectile; no link to Iran's claims has been shown.[^14]",
+        "How do we know? Iran International notes that an AFP review of about 200 attacks on ships, published December 19, found no evidence of vessels striking mines; experts pointed instead to missiles and drones.[^15] A claim of mines may also serve as a warning to shipping, whether or not mines were involved.",
+        "Background: Iran has restricted traffic through the strait since US and Israeli strikes began on February 28; before the war, about a fifth of the world's oil shipments passed through it.[^14] Foreign Minister Abbas Araghchi says no serious ceasefire talks with the US are under way.[^14] My read: until ship names and independent reports appear, treat these as claims, but they still raise insurance costs and risk for every vessel in the area."
       ],
-      "differences": null
+      "differences": "Iran's Revolutionary Guards say four tankers hit mines while breaking its rules.[^16] The incidents have not been independently confirmed, and an earlier AFP review found no evidence of mine strikes among about 200 attacks on shipping.[^14][^15]"
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Al Jazeera",
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-      "date": "2026-12-26",
+      "outlet": "ABC News (Australia)",
+      "title": "Live: US launches 'precision strike' against Cuba, Trump says",
+      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Dawn (AFP/Reuters)",
-      "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-      "url": "https://www.dawn.com/news/2053731/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-      "date": "2026-12-25",
+      "outlet": "IntelliNews (via Yahoo News)",
+      "title": "US strikes Havana shipyard as Trump turns up pressure on Cuba",
+      "url": "https://www.yahoo.com/news/politics/articles/us-strikes-havana-shipyard-trump-093622355.html",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "ClickOnDetroit (AP)",
-      "title": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
-      "url": "https://www.clickondetroit.com/business/2026/12/24/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/",
-      "date": "2026-12-24",
+      "outlet": "Yahoo News",
+      "title": "Lawmakers from both parties warn Trump against attacking Cuba as U.S. military aircraft mass in Florida",
+      "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Kuwait Times (AFP)",
-      "title": "Deadly blast overshadows Serbia's presidential election",
-      "url": "https://kuwaittimes.com/article/56165/world/deadly-blast-overshadows-serbias-presidential-election/",
-      "date": "2026-12-25",
-      "singleSource": false
+      "outlet": "IntelliNews",
+      "title": "Bangladesh blocks Hasina's return as border unrest turns deadly",
+      "url": "https://www.intellinews.com/bangladesh-blocks-hasinas-return-as-border-unrest-turns-deadly/",
+      "date": "2026-12-28",
+      "singleSource": true
     },
     {
       "id": 5,
-      "outlet": "Al Jazeera",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-      "date": "2026-12-25",
+      "outlet": "The Daily Star (Reuters)",
+      "title": "Bangladesh's ousted PM Hasina arrives at border: Reuters",
+      "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Türkiye Today",
-      "title": "Finland spots suspected Russian military aircraft after summoning Moscow envoy",
-      "url": "https://www.turkiyetoday.com/region/finland-spots-suspected-russian-military-aircraft-after-summoning-moscow-envoy-3235255",
-      "date": "2026-12-26",
+      "outlet": "Euronews",
+      "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "Hürriyet Daily News (AFP)",
-      "title": "Expert study: Venezuela twin quakes may have killed almost 35,000",
-      "url": "https://www.hurriyetdailynews.com/expert-study-venezuela-twin-quakes-may-have-killed-almost-35-000-231004",
-      "date": "2026-12-25",
+      "outlet": "Al Jazeera",
+      "title": "Serbia's student-backed Saicic projected to win presidential election",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Jamaica Observer (AFP)",
-      "title": "Expert study says Venezuela twin quakes may have killed almost 35,000",
-      "url": "https://jamaicaobserver.com/2026/12/24/expert-study-says-venezuela-twin-quakes-may-killed-almost-35000",
-      "date": "2026-12-24",
+      "outlet": "ABC News",
+      "title": "Trump says he won't sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Tech Times",
-      "title": "OpenAI safety case approval missing: employee setup put AI agents online",
-      "url": "https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm",
-      "date": "2026-12-24",
+      "outlet": "South China Morning Post",
+      "title": "In U-turn, Trump says he won't sign 'misguided' China chip bill but will let it become law",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Resultsense",
-      "title": "OpenAI says employee removed EIM-1 monitoring",
-      "url": "https://www.resultsense.com/news/2026-12-24-openai-eim1-employee-removed-monitoring/",
-      "date": "2026-12-24",
+      "outlet": "Quartz",
+      "title": "China threatens countermeasures after Congress passes AI chip export bill",
+      "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226",
+      "date": "2026-12-22",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "OpenAI",
-      "title": "Surprising agent behavior in EIM1",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "date": "2026-12-23",
+      "outlet": "Al Jazeera (AP)",
+      "title": "Russian attacks kill at least 13 across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "BleepingComputer",
-      "title": "OpenAI pauses EIM1 model after AI agents go off task, plan wedding",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "date": "2026-12-21",
+      "outlet": "The Kyiv Independent",
+      "title": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "Al Jazeera (Reuters)",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+      "outlet": "The Defense Post",
+      "title": "Ukraine Says It Hit Russian Missile Parts Plant Using Only Homegrown Missiles",
+      "url": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/",
+      "date": "2026-12-27",
+      "singleSource": false
+    },
+    {
+      "id": 14,
+      "outlet": "Arabian Post",
+      "title": "IRGC puts Friday's Hormuz tanker mine toll at four",
+      "url": "https://thearabianpost.com/irgc-puts-fridays-hormuz-tanker-mine-toll-at-four/",
       "date": "2026-12-26",
-      "singleSource": true
+      "singleSource": false
+    },
+    {
+      "id": 15,
+      "outlet": "Iran International",
+      "title": "Iran says three tankers hit mines near Hormuz",
+      "url": "https://www.iranintl.com/en/202612260274",
+      "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 16,
+      "outlet": "The Nation (Pakistan)",
+      "title": "Iran says four oil tankers hit mines near Strait of Hormuz",
+      "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+      "date": "2026-12-27",
+      "singleSource": false
     }
   ]
 }

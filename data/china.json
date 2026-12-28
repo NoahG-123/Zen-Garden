@@ -1,37 +1,52 @@
 {
-  "date": "2026-12-27",
-  "summary": "Huawei aims to double its AI chip output in 2027 as US data firms pull out of China, and complaints about failing EV batteries jump almost 60%.",
+  "date": "2026-12-28",
+  "summary": "A US chip law is going ahead without Trump's signature as Beijing promises countermeasures, and new data show AI-driven electronics profits doubling while furniture and car makers slump.",
   "body": [
-    "Chips and data: Reuters, citing three sources, reports that Huawei has told suppliers it aims to ship more than 2 million AI chips in 2027, roughly double this year, though it calls the number planning guidance rather than a forecast.[^1] The main obstacle is a shortage of high-bandwidth memory, a fast type of memory chip that US export controls restrict; Morgan Stanley estimates China's own supply could support only about 800,000 AI accelerators next year.[^1] Huawei is gaining room as Nvidia has paused shipments of some China-compliant chips.[^1] The rivalry is also reaching AI training data: the South China Morning Post reports that a growing number of American firms that supply human expertise for training AI models are halting business with Chinese companies under political pressure.[^2]",
-    "Daily life: China is the world's largest electric car market, and older EVs are now showing their age. CarNewsChina reports that battery complaints on one major complaint platform rose nearly 60% year on year from January to August, mostly about sudden range drops and inaccurate range displays.[^3] Replacement quotes can exceed the value of the car: one owner was quoted 52,800 yuan (about US$7,900) for a battery in a car worth about 31,000 yuan.[^3] A national standard since July 1 limits how far a car's displayed battery health can overstate its real capacity, and a common battery testing method starts on March 1, 2027.[^3]",
-    "My read: both stories are about scale. China builds more chips and more EVs than almost anyone, and the next test is quality and supply: memory for AI chips, and long-term care for millions of ageing car batteries."
+    "Chips: Trump says he will let the Export Controls Modernization Act become law without signing it, calling it \"misguided\" and harmful to US-China relations (see World).[^1] The law blocks sales of Nvidia's most advanced chips to Chinese companies and limits access through cloud services.[^2] China's commerce ministry has said it will take countermeasures if the US goes ahead, calling the rules an overreach, but has not said what they would be.[^3] My read: the law matters less for what it adds, since most of these limits already existed as rules, than because a future president cannot quietly reverse them.",
+    "Economy and daily life: official data released on December 27 show profits at larger Chinese industrial firms rose 14.8% in the first 11 months of 2026, but only 4.9% in November, down from 20.1% in October, Reuters reports.[^4] The split is sharp. Makers of computers, phones and other electronics more than doubled their profits on demand linked to AI, which the statistics bureau credits to computing chips. Furniture makers' profits fell 41.7% and carmakers' 28.5%, pointing to weak spending at home.[^4] Policymakers have promised to boost domestic demand and seek \"more balanced trade\".[^4] For ordinary families, that gap between a booming tech sector and slower spending on homes, furniture and cars is a big part of how the economy feels."
   ],
-  "differences": null,
-  "reads": [],
+  "differences": "Trump says the chip law hurts US-China relations and US farmers; Congress passed it with no votes against; Beijing calls it an overreach.[^1][^2][^3]",
+  "reads": [
+    {
+      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "outlet": "Sixth Tone",
+      "url": "https://www.sixthtone.com/news/1019346/china%E2%80%99s-2026-in-buzzwords%3A-the-year-ai-got-a-word-in",
+      "kind": "news",
+      "summary": "The year's top Chinese buzzwords, from 'token' to 'hand-rubbed' (made without AI) and 'big result' (small daily wins), and what they say about work and young people."
+    }
+  ],
   "sources": [
     {
       "id": 1,
-      "outlet": "TimesLIVE (Reuters)",
-      "title": "Huawei targets 2 million AI chips in 2027 but memory shortage threatens goal: sources",
-      "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-huawei-targets-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources/",
-      "date": "2026-12-18",
-      "singleSource": true
+      "outlet": "South China Morning Post",
+      "title": "In U-turn, Trump says he won't sign 'misguided' China chip bill but will let it become law",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "date": "2026-12-28",
+      "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "South China Morning Post",
-      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
-      "url": "https://scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-      "date": "2026-12-25",
-      "singleSource": true
+      "outlet": "ABC News",
+      "title": "Trump says he won't sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "date": "2026-12-27",
+      "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "CarNewsChina",
-      "title": "China EV battery complaints jump nearly 60% as warranty disputes rise",
-      "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026",
-      "date": "2026-12-21",
-      "singleSource": true
+      "outlet": "Quartz",
+      "title": "China threatens countermeasures after Congress passes AI chip export bill",
+      "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226",
+      "date": "2026-12-22",
+      "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Free Malaysia Today (Reuters)",
+      "title": "China's industrial profit growth slows to 3-month low in November",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+      "date": "2026-12-27",
+      "singleSource": false
     }
   ]
 }
