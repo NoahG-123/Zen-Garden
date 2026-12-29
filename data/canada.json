@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-28",
-  "summary": "Ottawa urged diplomacy and warned Canadians off non-essential trips to Cuba hours before the US strike on Havana, while the January 1 auto tariff deadline is four days away.",
+  "date": "2026-12-29",
+  "summary": "Carney says Canada is \"deeply concerned\" by the US strike on Cuba and Canadians there are told to shelter in place, while the January 1 auto tariff threat still has no formal order.",
   "body": [
-    "Cuba: on Sunday, before the US strike on Havana (see World), Foreign Affairs Minister Anita Anand called on \"all parties\" to find a diplomatic solution that respects international law, including state sovereignty, and to protect civilians.[^1][^2] Her statement also criticised Cuba's government for restricting political rights and holding hundreds of political prisoners, and backed a peaceful, Cuban-led transition.[^1] Canada has given C$13.5 million in development and humanitarian aid to Cuba since February.[^1][^2] Ottawa repeated its advice to avoid all non-essential travel to Cuba; Canadians there are told to stay alert, follow local media and authorities, and sign up with the Registration of Canadians Abroad service.[^1][^3] This matters to many families, since Cuba is a common winter holiday destination for Canadians.",
-    "Trade: there is still no Canada-US deal, and no formal US order, ahead of President Trump's threat to raise tariffs on Canadian cars, trucks and parts to 50% on January 1.[^4] Prime Minister Mark Carney said in a December 18 Radio-Canada interview, \"We're almost there, but we're not there yet,\" and that talks could run into 2027.[^4] US Ambassador Pete Hoekstra has said the deadline could move if talks progress, but warned Ottawa not to dismiss the threat.[^4] My read: for an Ontario student, the next four days on autos still matter more than anything else on this list, since Ontario is the centre of Canada's car industry.",
-    "Otherwise it was a quiet holiday weekend, with Parliament on its winter break."
+    "Cuba: Prime Minister Mark Carney said Canada is \"deeply concerned\" by the US strikes and called for \"restraint, dialogue, and de-escalation\", citing the UN Charter's rule against the use of force, and urged the US and Cuba to begin \"meaningful discussions\".[^1] He did not call the strike a breach of international law; NDP Leader Avi Lewis urged him to, while Conservative Leader Pierre Poilievre asked Ottawa to make sure Canadians in Cuba get the information and help they need.[^1] Global Affairs Canada told Canadians in Cuba to shelter in place until further notice and to avoid non-essential travel there. It had no reports of Canadians hurt, and embassy staff and their families are safe.[^1] Several US and European airlines halted flights after the strike; Air Canada and WestJet had already suspended their Cuba flights earlier this year because of the island's jet fuel shortage.[^2]",
+    "Trade: three days before President Trump's threatened rise in tariffs on Canadian cars, trucks and parts from 25% to 50% on January 1, there is still no US order saying how it would work or whether parts that meet the CUSMA trade deal's rules would stay exempt.[^3] US Ambassador Pete Hoekstra has said the date could slip if talks progress, and Carney says a deal may come only in the new year.[^3] Honda's Jennifer Thomas said a 50% tariff \"really would be catastrophic\" for the industry.[^3] US demand supported about 27,000 Canadian auto assembly jobs in 2024.[^4] My read: the wording of any order this week, especially on parts, matters more than the headline number.",
+    "Otherwise it was a quiet holiday week, with Parliament on its winter break."
   ],
-  "differences": "Ottawa's statement asks all sides, including the US, to respect sovereignty, while also criticising Cuba's government on human rights.[^1] On trade, Carney says a deal is close; the US side has kept the January 1 threat in place while saying the date could move.[^4]",
+  "differences": "Carney calls for restraint and talks without calling the strike illegal; the NDP wants Ottawa to condemn it as a violation of international law.[^1] On trade, Ottawa says a deal is close, while the US keeps the January 1 threat in place.[^3]",
   "reads": [
     {
-      "title": "Statement by the Minister of Foreign Affairs on the Situation in Cuba",
-      "outlet": "Global Affairs Canada",
-      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html",
+      "title": "Trump's threatened 50% tariff on Canadian cars is days away with no order to enforce it",
+      "outlet": "Quartz",
+      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826",
       "kind": "news",
-      "summary": "Canada's full official statement on Cuba: what Ottawa asks of both governments, its aid to Cubans, and its advice for Canadians on the island."
+      "summary": "A short explainer on where the January 1 auto tariff threat stands, what is still unclear about it, and what carmakers are warning."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Global Affairs Canada",
-      "title": "Statement by the Minister of Foreign Affairs on the Situation in Cuba",
-      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/statement-by-the-minister-of-foreign-affairs-on-the-situation-in-cuba.html",
-      "date": "2026-12-27",
+      "outlet": "CTV News / CP24",
+      "title": "PM Carney speaks out on U.S. strikes on Cuba",
+      "url": "https://www.cp24.com/news/canada/2026/12/29/pm-carney-speaks-out-on-us-strikes-on-cuba/",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Global News",
-      "title": "Anand says international law must be respected amid U.S., Cuba tensions",
-      "url": "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/",
-      "date": "2026-12-27",
+      "outlet": "Al Jazeera",
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Business Recorder (AFP)",
-      "title": "Canada FM calls on US and Cuba to 'respect' sovereignty",
-      "url": "https://www.brecorder.com/news/40455630/canada-fm-calls-on-us-and-cuba-to-respect-sovereignty",
+      "outlet": "Quartz",
+      "title": "Trump's threatened 50% tariff on Canadian cars is days away with no order to enforce it",
+      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826",
       "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Philippine Canadian Inquirer",
-      "title": "Carney says Canada nearing U.S. trade deal as Trump's 50% auto tariff threat looms",
-      "url": "https://canadianinquirer.net/2026/12/28/carney-says-canada-nearing-u-s-trade-deal-as-trumps-50-auto-tariff-threat-looms/",
-      "date": "2026-12-27",
+      "outlet": "Money.ca",
+      "title": "50% auto tariffs loom for Canada Jan. 1",
+      "url": "https://money.ca/news/economy/canada-auto-tariffs-hoekstra-trade-deal-2027",
+      "date": "2026-12-22",
       "singleSource": true
     }
   ]

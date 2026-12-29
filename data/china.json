@@ -1,52 +1,45 @@
 {
-  "date": "2026-12-28",
-  "summary": "A US chip law is going ahead without Trump's signature as Beijing promises countermeasures, and new data show AI-driven electronics profits doubling while furniture and car makers slump.",
+  "date": "2026-12-29",
+  "summary": "Beijing condemns the US strike on Cuba, the industry ministry puts industrial AI, humanoid robots and 6G on its 2027 to-do list, and AI-made short dramas boom while most creators lose money.",
   "body": [
-    "Chips: Trump says he will let the Export Controls Modernization Act become law without signing it, calling it \"misguided\" and harmful to US-China relations (see World).[^1] The law blocks sales of Nvidia's most advanced chips to Chinese companies and limits access through cloud services.[^2] China's commerce ministry has said it will take countermeasures if the US goes ahead, calling the rules an overreach, but has not said what they would be.[^3] My read: the law matters less for what it adds, since most of these limits already existed as rules, than because a future president cannot quietly reverse them.",
-    "Economy and daily life: official data released on December 27 show profits at larger Chinese industrial firms rose 14.8% in the first 11 months of 2026, but only 4.9% in November, down from 20.1% in October, Reuters reports.[^4] The split is sharp. Makers of computers, phones and other electronics more than doubled their profits on demand linked to AI, which the statistics bureau credits to computing chips. Furniture makers' profits fell 41.7% and carmakers' 28.5%, pointing to weak spending at home.[^4] Policymakers have promised to boost domestic demand and seek \"more balanced trade\".[^4] For ordinary families, that gap between a booming tech sector and slower spending on homes, furniture and cars is a big part of how the economy feels."
+    "Cuba: Foreign Minister Wang Yi said in a year-end speech that China opposes \"the arbitrary use of force by the United States against Cuba\" and will support Cuba in defending its sovereignty.[^1] A foreign ministry statement called the strike \"a grave violation of international law\" and asked Washington to stop military action and end its sanctions and blockade, AFP reports.[^1] China and Russia also asked for Tuesday's UN Security Council meeting (see World).",
+    "Technology plans: at its yearly work conference on December 25 and 26, the Ministry of Industry and Information Technology set out its 2027 priorities, TechNode reports.[^2] They include spreading AI through factories using better shared industrial data, calling for proposals on humanoid robots and other \"embodied AI\", developing 6G mobile networks, building large AI computing clusters and managing over-capacity in solar panels and lithium batteries.[^2] The plan names no funding figures or dates.[^2]",
+    "Daily life: Sixth Tone looks back on 2026 as the year of AI-made short dramas, the vertical mini-series watched on phones.[^3] ByteDance's Hongguo short-drama app reached 168 million daily users by July, more than iQiyi, Tencent Video, Youku and Mango TV combined.[^3] Yet of nearly 222,000 new AI dramas and animated series on Douyin in the first half of the year, only 1.3% reached the roughly 50 million views needed to break even; one creator spent about 1,715 yuan and earned under 20.[^3] The broadcasting regulator now plans mandatory human review of every series before release.[^3] My read: cheap AI tools have opened the door to many creators, but the money is still flowing to a few platforms and studios."
   ],
-  "differences": "Trump says the chip law hurts US-China relations and US farmers; Congress passed it with no votes against; Beijing calls it an overreach.[^1][^2][^3]",
+  "differences": null,
   "reads": [
     {
-      "title": "China's 2026 in Buzzwords: The Year AI Got a Word In",
+      "title": "2026 Was the Year of AI Short Dramas. But Will Viewers Keep Watching?",
       "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019346/china%E2%80%99s-2026-in-buzzwords%3A-the-year-ai-got-a-word-in",
-      "kind": "news",
-      "summary": "The year's top Chinese buzzwords, from 'token' to 'hand-rubbed' (made without AI) and 'big result' (small daily wins), and what they say about work and young people."
+      "url": "https://www.sixthtone.com/news/1019441",
+      "kind": "analysis",
+      "summary": "How AI-made mini-dramas exploded on Chinese phones this year, who is making money from them, who is not, and what the regulator is changing."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "South China Morning Post",
-      "title": "In U-turn, Trump says he won't sign 'misguided' China chip bill but will let it become law",
-      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
-      "date": "2026-12-28",
+      "outlet": "Free Malaysia Today (AFP)",
+      "title": "China condemns US strike on Cuba as 'arbitrary' use of force",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/china-condemns-us-strike-on-cuba-as-arbitrary-use-of-force",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "ABC News",
-      "title": "Trump says he won't sign chip export control bill but will let it become law",
-      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
-      "date": "2026-12-27",
-      "singleSource": false
+      "outlet": "TechNode Global",
+      "title": "China puts industrial AI, robotics and 6G on its 2027 agenda",
+      "url": "https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g/",
+      "date": "2026-12-28",
+      "singleSource": true
     },
     {
       "id": 3,
-      "outlet": "Quartz",
-      "title": "China threatens countermeasures after Congress passes AI chip export bill",
-      "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226",
-      "date": "2026-12-22",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "Free Malaysia Today (Reuters)",
-      "title": "China's industrial profit growth slows to 3-month low in November",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
-      "date": "2026-12-27",
-      "singleSource": false
+      "outlet": "Sixth Tone",
+      "title": "2026 Was the Year of AI Short Dramas. But Will Viewers Keep Watching?",
+      "url": "https://www.sixthtone.com/news/1019441",
+      "date": "2026-12-28",
+      "singleSource": true
     }
   ]
 }

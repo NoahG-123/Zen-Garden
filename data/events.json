@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "events": [
     {
       "id": "iran-war",
@@ -282,7 +282,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russian strikes killed at least 13 people on Dec 26-27 and cut power in Kyiv and five regions.[^599] Zelenskyy says Ukraine hit an Iskander-parts plant in Russia's Bryansk region using only Ukrainian-made missiles, a first; this is unverified.[^600] Finland shot down a likely Russian cruise missile on Dec 23.[^587] The next 48-hour pause starts late on Dec 30.[^586]",
+      "standing": "Putin admitted the cruise missile Finland shot down on Dec 23 was a Russian Kh-101 that strayed because of a \"technical malfunction\"; Finland's President Stubb called it dangerous and said Russia is responsible.[^606] Russian strikes killed at least 13 people on Dec 26-27 and cut power in Kyiv and five regions.[^599] Zelenskyy says Ukraine hit a Russian missile-parts plant with Ukrainian-made missiles alone.[^600] The next pause starts late on Dec 30.[^586]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -519,7 +519,8 @@
         586,
         587,
         599,
-        600
+        600,
+        606
       ]
     },
     {
@@ -528,7 +529,7 @@
       "status": "stalled",
       "added": "2026-10-15",
       "whyHere": "A year after the October 2025 ceasefire, the shooting has slowed but the big questions are open: who governs and secures Gaza, whether Hamas disarms, who pays to rebuild, and whether Palestinians get a state. Israel votes on October 27, and the answers shape the whole region.",
-      "standing": "Netanyahu led another rally against PM Eisenkot's minority government on Dec 26; 29 were arrested and about 31 police hurt, and Eisenkot called a security meeting on incitement.[^589] Gaza officials say Israeli attacks killed at least four on Dec 26 and 1,833 since the Oct 2025 ceasefire; Israel says it shot people crossing the \"yellow line\".[^590] Trump said he would back renewed fighting if Hamas does not disarm.[^561]",
+      "standing": "Gaza's health ministry says the war's death toll reached 75,000 on Dec 28, including 1,850 since the Oct 2025 ceasefire and at least 85 since PM Eisenkot took office; Israel says it targets militants and answers ceasefire violations.[^607][^608] Netanyahu led another rally against Eisenkot's government on Dec 26.[^589] Trump said he would back renewed fighting if Hamas does not disarm.[^561]",
       "heading": {
         "likely": "My read: the uneasy truce continues, with regular deadly incidents, while the US-backed Board of Peace waits for a new Israeli government before pushing the next phase.",
         "possible": "A partial deal: Hamas begins handing weapons to the Palestinian committee, foreign troops start arriving and more aid and building materials enter, opening the way to a phased Israeli pullback.",
@@ -740,7 +741,9 @@
         561,
         565,
         589,
-        590
+        590,
+        607,
+        608
       ]
     },
     {
@@ -749,7 +752,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump says US jets struck a military shipyard in Havana on Dec 28 to destroy Cuban attack drones, the first direct US attack on Cuba since 1961; Cuba had not confirmed it and officials say no more strikes are planned unless Cuba retaliates.[^595][^596] Democrats, who take Congress on Jan 3, call it illegal without a vote.[^596] There is still no order for the Jan 1 rise to 50% tariffs on Canadian cars.[^568]",
+      "standing": "Cuba cut diplomatic ties with the US after the Dec 28 strike on a Havana shipyard, which it says injured one person; it denies having offensive weapons.[^603] Trump says \"we aren't finished\" without \"the right answers\".[^604] The UN chief calls the strike illegal and the Security Council meets Dec 29.[^605] Democrats take Congress on Jan 3. No order yet for the Jan 1 rise to 50% tariffs on Canadian cars.[^568]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs, Cuba or the Iran war; or the Cuba strike grows into a longer campaign if Havana retaliates.",
@@ -758,7 +761,7 @@
       "watch": [
         {
           "date": "2027-01-15",
-          "what": "Whether Cuba retaliates, the US strikes again, or Congress moves to limit action on Cuba"
+          "what": "Whether the US strikes Cuba again, Cuba retaliates, or Congress moves to limit action"
         },
         {
           "date": "2027-01-01",
@@ -857,7 +860,8 @@
           "period": "Dec 2026-now",
           "paragraphs": [
             "After a year of sanctions and a de facto oil embargo on Cuba, and days of visible build-up, with refuelling planes massing in Florida and a US warship off the island, Trump announced on Dec 28 that US forces had carried out a \"precision strike\" on a military facility and naval shipyard in Havana's port.[^595][^596] He and Defence Secretary Hegseth said it destroyed attack drones; Cuba had not confirmed the attack and no casualty figures were given.[^595][^596]",
-            "It was the most direct US attack on Cuba since the Bay of Pigs in 1961. Trump warned of a \"much more powerful\" attack if Cuba retaliates. Democrats, who take control of Congress on Jan 3, and some Republicans said military action needed Congress's approval, setting up an early test for the new Congress.[^595][^596]"
+            "It was the most direct US attack on Cuba since the Bay of Pigs in 1961. Trump warned of a \"much more powerful\" attack if Cuba retaliates. Democrats, who take control of Congress on Jan 3, and some Republicans said military action needed Congress's approval, setting up an early test for the new Congress.[^595][^596]",
+            "A day later Cuba cut diplomatic ties with Washington, said one person was injured and denied having any offensive weapons, while Trump warned \"we aren't finished\" if Havana did not give \"the right answers\".[^603][^604] UN Secretary-General Guterres called the strike a violation of international law, and Cuba, China and Russia asked for an emergency Security Council meeting.[^605]"
           ]
         }
       ],
@@ -969,7 +973,10 @@
         576,
         591,
         595,
-        596
+        596,
+        603,
+        604,
+        605
       ]
     },
     {
@@ -1252,6 +1259,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-29",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for Cuba cutting ties and the UN meeting (US politics, with a note in the current chapter), Putin's admission on the Finland missile (Ukraine) and Gaza's 75,000 toll (Gaza)."
+    },
     {
       "date": "2026-12-28",
       "text": "Daily review: no events added or removed, no status changes. New chapter for the US strike on Cuba (US politics). Updated standings for Trump's U-turn on the chip bill (AI race), Iran's mine claims (Iran war) and Ukraine's first all-domestic missile strike (Ukraine)."
@@ -5968,6 +5979,54 @@
       "title": "Iran says three tankers hit mines near Hormuz",
       "url": "https://www.iranintl.com/en/202612260274",
       "date": "2026-12-26",
+      "singleSource": false
+    },
+    {
+      "id": 603,
+      "outlet": "Al Jazeera",
+      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 604,
+      "outlet": "Yahoo News",
+      "title": "Trump says he ordered U.S. 'precision strike' on Cuba, but warns, 'We aren't finished': Live updates",
+      "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 605,
+      "outlet": "Security Council Report",
+      "title": "Emergency Meeting on US Military Strike in Cuba",
+      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 606,
+      "outlet": "ABC News (AP)",
+      "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+      "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 607,
+      "outlet": "TheJournal.ie (AFP)",
+      "title": "Death toll from Israel's war on Gaza rises to 75,000",
+      "url": "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 608,
+      "outlet": "South China Morning Post (AP)",
+      "title": "Gaza war death toll hits 75,000, health ministry says",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+      "date": "2026-12-29",
       "singleSource": false
     }
   ]
