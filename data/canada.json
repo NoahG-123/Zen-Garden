@@ -1,52 +1,36 @@
 {
-  "date": "2026-12-29",
-  "summary": "Carney says Canada is \"deeply concerned\" by the US strike on Cuba and Canadians there are told to shelter in place, while the January 1 auto tariff threat still has no formal order.",
+  "date": "2026-12-30",
+  "summary": "Two days before Trump's threatened 50% tariff on Canadian cars, there is still no order, and Ontario's trade minister plans a month of lobbying in the US.",
   "body": [
-    "Cuba: Prime Minister Mark Carney said Canada is \"deeply concerned\" by the US strikes and called for \"restraint, dialogue, and de-escalation\", citing the UN Charter's rule against the use of force, and urged the US and Cuba to begin \"meaningful discussions\".[^1] He did not call the strike a breach of international law; NDP Leader Avi Lewis urged him to, while Conservative Leader Pierre Poilievre asked Ottawa to make sure Canadians in Cuba get the information and help they need.[^1] Global Affairs Canada told Canadians in Cuba to shelter in place until further notice and to avoid non-essential travel there. It had no reports of Canadians hurt, and embassy staff and their families are safe.[^1] Several US and European airlines halted flights after the strike; Air Canada and WestJet had already suspended their Cuba flights earlier this year because of the island's jet fuel shortage.[^2]",
-    "Trade: three days before President Trump's threatened rise in tariffs on Canadian cars, trucks and parts from 25% to 50% on January 1, there is still no US order saying how it would work or whether parts that meet the CUSMA trade deal's rules would stay exempt.[^3] US Ambassador Pete Hoekstra has said the date could slip if talks progress, and Carney says a deal may come only in the new year.[^3] Honda's Jennifer Thomas said a 50% tariff \"really would be catastrophic\" for the industry.[^3] US demand supported about 27,000 Canadian auto assembly jobs in 2024.[^4] My read: the wording of any order this week, especially on parts, matters more than the headline number.",
+    "Trade: Trump has said on social media that tariffs on Canadian cars, trucks and auto parts will double to 50% on New Year's Day, but as of Tuesday evening he had not signed an order to make it happen.[^1] Ontario Trade Minister Vic Fedeli says he will spend most of January in several US states, meeting senators, members of Congress and new governors once the new Congress is sworn in on January 3. \"It could literally just stop everything,\" he said of the tariff, adding that Ontario has money set aside to respond.[^1] Federally, Trade Minister Dominic LeBlanc and US trade negotiator Jamieson Greer have held \"in-depth\" talks with more planned, and Prime Minister Carney says he will not rush into a bad deal.[^1] Political scientist David Tabachnick of Nipissing University says a deal is possible \"but probably not for January 1st\".[^1] My read: watch for the wording of any order this week, especially whether parts that meet the CUSMA trade deal's rules stay exempt.",
+    "Cuba: Canadians flying to other Caribbean destinations should expect longer trips because airlines are avoiding Cuban airspace after the US strike, The Canadian Press reports, though travel experts expect little wider disruption to the region.[^2] At the UN Security Council, several Western countries criticised the strike (see World).",
     "Otherwise it was a quiet holiday week, with Parliament on its winter break."
   ],
-  "differences": "Carney calls for restraint and talks without calling the strike illegal; the NDP wants Ottawa to condemn it as a violation of international law.[^1] On trade, Ottawa says a deal is close, while the US keeps the January 1 threat in place.[^3]",
+  "differences": "Ottawa and Ontario say a deal is possible but will not be rushed; Washington has kept the January 1 threat in place without yet issuing an order.[^1]",
   "reads": [
     {
-      "title": "Trump's threatened 50% tariff on Canadian cars is days away with no order to enforce it",
-      "outlet": "Quartz",
-      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826",
+      "title": "Ontario trade minister to spend most of January in U.S. for tariff talks",
+      "outlet": "CP24 (CTV News)",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
       "kind": "news",
-      "summary": "A short explainer on where the January 1 auto tariff threat stands, what is still unclear about it, and what carmakers are warning."
+      "summary": "Where the 50% auto tariff threat stands two days out, and how Ontario plans to lobby a new US Congress against it."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CTV News / CP24",
-      "title": "PM Carney speaks out on U.S. strikes on Cuba",
-      "url": "https://www.cp24.com/news/canada/2026/12/29/pm-carney-speaks-out-on-us-strikes-on-cuba/",
-      "date": "2026-12-28",
+      "outlet": "CP24 (CTV News)",
+      "title": "Ontario trade minister to spend most of January in U.S. for tariff talks",
+      "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Al Jazeera",
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
-      "date": "2026-12-28",
-      "singleSource": false
-    },
-    {
-      "id": 3,
-      "outlet": "Quartz",
-      "title": "Trump's threatened 50% tariff on Canadian cars is days away with no order to enforce it",
-      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826",
-      "date": "2026-12-28",
-      "singleSource": false
-    },
-    {
-      "id": 4,
-      "outlet": "Money.ca",
-      "title": "50% auto tariffs loom for Canada Jan. 1",
-      "url": "https://money.ca/news/economy/canada-auto-tariffs-hoekstra-trade-deal-2027",
-      "date": "2026-12-22",
+      "outlet": "CTV News (The Canadian Press)",
+      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
+      "url": "https://www.ctvnews.ca/canada/article/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba/",
+      "date": "2026-12-29",
       "singleSource": true
     }
   ]

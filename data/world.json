@@ -1,322 +1,329 @@
 {
-  "date": "2026-12-29",
-  "summary": "Cuba cuts ties with the US and the UN meets on the strike, Putin admits the missile over Finland was Russian, and Gaza's toll hits 75,000 by local count.",
+  "date": "2026-12-30",
+  "summary": "The UN hears wide criticism of the US strike on Cuba, Iran sets terms for talks as ships are hit, and Russia and Ukraine plan a 700-for-700 prisoner swap.",
   "topics": [
     {
-      "id": "cuba-cuts-ties-after-us-strike",
-      "heading": "Cuba cuts diplomatic ties with the US after the Havana strike; the UN meets today",
-      "date": "2026-12-28",
+      "id": "un-council-debates-cuba-strike",
+      "heading": "UN Security Council hears wide criticism of the US strike on Cuba; Trump touts talks",
+      "date": "2026-12-29",
       "status": "developing",
-      "summary": "Cuba says the US strike on a Havana shipyard injured one person, denies having any offensive weapons, and has cut diplomatic relations with Washington.[^1] Trump says \"we aren't finished\" if Cuba does not give \"the right answers\", and the UN Security Council holds an emergency meeting on Tuesday.[^4][^3]",
+      "summary": "At an emergency Security Council meeting, UN chief Antonio Guterres called for maximum restraint, the US defended its strike on Havana's port, and Cuba said it poses no threat.[^2][^1] Hours later Trump said talks with Cuba were \"extremely good\", without giving details.[^1]",
       "lead": {
-        "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-        "date": "2026-12-28"
+        "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+        "outlet": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+        "date": "2026-12-29"
       },
       "alsoReported": [
         {
-          "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks, calling strikes \"unjustified and unacceptable\"",
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
-        },
-        {
-          "title": "Trump says he ordered U.S. 'precision strike' on Cuba, but warns, 'We aren't finished': Live updates",
-          "outlet": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+          "title": "Security Council LIVE: US attack on Cuba",
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169085"
         }
       ],
       "eventId": "us-politics-economy",
       "article": [
-        "A day after US jets bombed a naval shipyard and military site in Havana's port, Cuba's foreign minister, Bruno Rodriguez, announced that Cuba was cutting diplomatic ties with the United States.[^1] AP reported that US diplomats were ordered to leave.[^4] President Miguel Diaz-Canel said one person was hurt in what he called a \"limited but completely unjustified\" attack, and that Cuba \"has neither acquired nor developed\" offensive weapons that could reach the US.[^1][^2]",
-        "The US account is different. Trump says the site built and tested attack drones that threatened Americans, and Defence Secretary Pete Hegseth said any Cuban retaliation would meet \"overwhelming force\".[^4] Trump said the approach would be \"very methodical, like we did with Venezuela\" and that \"we aren't finished\" without the right answers from Havana.[^4] The US has not shown public evidence for the drone claim.[^3]",
-        "Abroad, most reactions were critical. UN Secretary-General Antonio Guterres said the attack violated international law and urged both sides to avoid further military action. France said the same; Britain expressed concern and said it was not involved; China and Russia condemned it.[^3] Cuba asked for the Security Council meeting, which China and Russia also requested.[^3] US, Spanish and German airlines halted flights to Cuba or avoided its airspace, adding to an island already short of jet fuel.[^16]",
-        "In Washington, Senate Democratic leader Chuck Schumer said he was not told in advance; most Republicans backed the strike, while Senator Todd Young called for hearings.[^4] Democrats take control of Congress on January 3.",
-        "What to watch: whether the US strikes again, whether Cuba does anything beyond diplomacy, and what the new Congress does about war powers. My read: cutting ties is a serious step but also a non-military one, which leaves room for both sides to avoid a wider fight."
+        "On December 28, US F-35 jets struck four warehouses in Havana's port. The Trump administration says they held drones and torpedoes; Trump later said intelligence did not show an imminent attack.[^1] Cuba cut diplomatic ties the same day.",
+        "At Tuesday's emergency meeting in New York, Guterres said the \"force of law must prevail over the law of force\" and warned against miscalculation.[^2] US Ambassador Mike Waltz said Trump \"did his duty\" to protect the country.[^2][^1] Cuba's representative called the strike a \"grave violation of international law\" and said Cuba has built no weapons to attack the US.[^1] China and Russia condemned the strike, and China rejected US claims that it uses Cuba for intelligence work.[^2][^1] The meeting ended with no resolution or vote.[^2]",
+        "Outside the Council, Britain, France, Mexico and Brazil criticised the strike, while Argentina and Colombia supported it.[^1] Trump said Secretary of State Marco Rubio was in touch with Havana \"hourly\" and had been sent \"to deliver our terms\"; Rubio would not say what the terms are.[^1] Trump also said Cuba's government should fall and that US patience is \"not unlimited\".[^1]",
+        "Background: the Security Council is the UN body that can authorise force or sanctions, but any of its five permanent members, including the US, can veto a decision. That is why a meeting like this produces statements rather than action.",
+        "What to watch: Senate Democrats want the legal basis and intelligence for the strike by January 4, a day after they take control of Congress.[^1] My read: talk of \"terms\" suggests Washington wants concessions, not only a pause, which makes the next few days uncertain."
       ],
-      "differences": "The US says the target was a drone programme that threatened Americans.[^4] Cuba says there were no offensive weapons at the site and calls the strike illegal aggression.[^1][^2] The UN chief and France call it a breach of international law; Britain only expressed concern; Colombia is expected to welcome it.[^3]"
+      "differences": "The US says the warehouses held weapons that threatened Americans.[^1] Cuba denies having any offensive weapons and calls the strike illegal; Guterres also says it broke international law.[^1][^2] Argentina and Colombia back the US; Britain, France, Mexico and Brazil criticise it.[^1]"
     },
     {
-      "id": "putin-admits-missile-finland",
-      "heading": "Putin admits the missile Finland shot down was Russian and blames a malfunction",
-      "date": "2026-12-28",
-      "status": "confirmed",
-      "summary": "In a call that Finland says Putin started, the Russian president told Finnish President Alexander Stubb that a Russian Kh-101 cruise missile entered Finland last week because of a \"technical malfunction\".[^5][^6] Stubb called the incident dangerous and said Russia is responsible.[^5]",
+      "id": "iran-sets-terms-ships-hit",
+      "heading": "Iran rejects direct talks unless the US lifts its blockade; more ships hit near Hormuz",
+      "date": "2026-12-29",
+      "status": "developing",
+      "summary": "Iran's foreign ministry says it will not negotiate with the US unless sanctions are lifted, the naval blockade ends and fighting stops on all fronts.[^5] Meanwhile, several ships were hit near the Strait of Hormuz and off Iraq; nobody has said who attacked them.[^6]",
       "lead": {
-        "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
-        "outlet": "ABC News (AP)",
-        "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+        "outlet": "Al-Monitor (Reuters)",
+        "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
         "date": "2026-12-28"
       },
       "alsoReported": [
         {
-          "title": "Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident",
-          "outlet": "Gulf News (AP)",
-          "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "On December 23, Finnish fighter jets shot down a cruise missile over a forest in eastern Finland. Finland's air force commander said it was probably the first time Finland had fired on a hostile target inside its borders since the Second World War.[^5] On Monday, Vladimir Putin confirmed it was Russian. He said the missile strayed because of a technical fault, that Russia would investigate and try to prevent a repeat, and that \"we understand our responsibility\".[^5]",
-        "Putin said an order was given to shoot the missile down but the military did not have time.[^6] Stubb, writing on X, said his message was clear: the incident was dangerous and Russia was to blame. Finland will decide on any further steps on its own and with its EU and NATO partners.[^5] Putin also admitted a Russian cargo plane briefly entered Finnish airspace, but rejected claims that a Russian drone had entered Poland.[^5]",
-        "Background: the Kh-101 is a long-range, low-flying missile fired from bombers, and Russia uses it often against Ukrainian cities and power plants.[^5] Finland shares a 1,340 km border with Russia and joined NATO in 2023. Stray drones, including Ukrainian ones that Kyiv says were thrown off course by Russian jamming, have also entered NATO countries this year.[^5]",
-        "Why it matters: an admission and a promised investigation lower the temperature. They do not settle the bigger question for NATO's eastern members, which is how well their air defences cope when weapons aimed at Ukraine fly off course. My read: expect Finland and its neighbours to push for more air-defence spending rather than a sharp confrontation with Moscow."
-      ],
-      "differences": null
-    },
-    {
-      "id": "taiz-market-strike-yemen",
-      "heading": "Deadly strike on a market in Yemen's Taiz, with each side blaming the other",
-      "date": "2026-12-27",
-      "status": "disputed",
-      "summary": "At least 18 people were killed when a missile hit a market in Yemen's Taiz province, Reuters reports; another report put the toll at 12.[^8][^9] Yemen's government says a Houthi missile hit it; the Houthis blame a Saudi-led coalition strike.[^7][^8]",
-      "lead": {
-        "title": "Yemeni government says Houthi missile killed 18 people in Taiz market",
-        "outlet": "The National",
-        "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/",
-        "date": "2026-12-28"
-      },
-      "alsoReported": [
-        {
-          "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
-          "outlet": "Reuters (via NewsBreak)",
-          "url": "https://www.newsbreak.com/reuters-555486/5093703900392-houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+          "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
+          "outlet": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "On December 27, a strike hit the Mafraq Sharab market in Taiz province, in Yemen's southwest. Reuters, citing the government side, reported at least 18 dead; a shorter report the same day gave at least 12.[^8][^9] Nobody independent has said who fired.",
-        "The two sides tell opposite stories. A spokesman for the Saudi-backed government forces says a Houthi ballistic missile landed in the market, and says the Houthis fired 14 ballistic missiles and several drones toward Taiz in 24 hours.[^7] The Houthis' Al Masirah TV says it was a Saudi-led coalition strike. Saudi Arabia did not immediately comment.[^8]",
-        "Background: Yemen's war pits the Houthis, a movement backed by Iran that controls the capital Sanaa, against a government backed by Saudi Arabia. A UN-brokered truce in April 2022 brought years of relative calm, but fighting resumed in July 2026.[^7] The government holds the city of Taiz, which the Houthis are trying to take. The Houthis say they captured Mount al-Arous, which overlooks it; government forces say they retook positions there.[^7][^8]",
-        "The fighting has spilled across the border. Houthi missiles and drones have hit Saudi power stations, oil sites and a Jeddah port pier, and Saudi authorities say debris from an intercepted missile killed two women in Riyadh on Saturday. Saudi Arabia has answered with air strikes in Yemen.[^7] My read: Yemen is now a second front of the wider Gulf conflict, and civilians in contested cities like Taiz are paying much of the cost."
+        "On Monday, foreign ministry spokesman Esmaeil Baghaei said a US offer of direct talks was \"not diplomacy\" because Washington would not discuss sanctions or its naval blockade of Iranian ports.[^5] A security official on Iranian state TV listed seven conditions, including releasing frozen assets, and said the Strait of Hormuz would reopen if they were met.[^5] Axios had reported that the US offer came in a written message from Vice-President JD Vance and Treasury Secretary Scott Bessent; the White House did not comment.[^5]",
+        "Trump says the US has \"total control\" of the strait, that Iran is \"a shell of itself\" and wants to talk but breaks promises, and that \"if they're not smart, we'll end it very quickly\".[^6] He gave no deadline.",
+        "At sea, a drone attack on December 28 killed an Indian sailor aboard the tanker Ocean Freedom; India condemned it \"in the strongest terms\".[^6] Qatar's Nakilat says its gas carrier Bu Samra was hit by unidentified objects in the strait, with no injuries.[^6] The UK's maritime security agency, UKMTO, reported a tanker set on fire by a projectile in the strait and an explosion near another tanker off Iraq on December 29.[^6] The US military says it destroyed an Iranian sea drone it suspected of laying mines.[^6]",
+        "Background: the war began in late February with US and Israeli strikes on Iran. The US blockaded Iran's ports in April, lifted the blockade after a June deal, and reimposed it in July when the deal collapsed.[^5] My read: each side is waiting for the other to move first, and every new ship attack raises the risk that a single incident decides things instead."
       ],
-      "differences": "Yemen's government says a Houthi ballistic missile hit the market.[^7] The Houthis say a Saudi-led coalition strike did.[^8] Death tolls reported so far range from at least 12 to at least 18.[^8][^9]"
+      "differences": "Iran says talks require an end to sanctions and the blockade first; the US offer reportedly excluded both.[^5] Trump says Iran is desperate for a deal and breaks its promises.[^6] Attacks on ships have not been claimed, and UKMTO does not name an attacker.[^6]"
     },
     {
-      "id": "thai-court-suspends-25-senators",
-      "heading": "Thailand's Supreme Court suspends 25 senators over alleged vote-rigging",
-      "date": "2026-12-28",
-      "status": "confirmed",
-      "summary": "Thailand's Supreme Court accepted an Election Commission case against 77 people accused of rigging the 2024 Senate selection and suspended 25 sitting senators until it rules.[^10][^11] Investigators link the alleged network to the ruling Bhumjaithai Party; Prime Minister Anutin denies involvement.[^10]",
-      "lead": {
-        "title": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
-        "date": "2026-12-28"
-      },
-      "alsoReported": [
-        {
-          "title": "Thai Supreme Court suspends 25 senators in vote-rigging case",
-          "outlet": "Thaiger",
-          "url": "https://thethaiger.com/hot-news/politics/thai-supreme-court-suspends-25-senators-vote-rigging-case"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On December 28, a five-judge panel of the Supreme Court's election division suspended 25 senators with immediate effect. They cannot vote or attend sessions until a final verdict.[^10][^11] The Election Commission filed the case on December 24 with more than 100,000 pages of documents, naming 77 people.[^11]",
-        "Background: Thailand's 200 senators are not elected by the public. They are picked in a multi-stage process in which candidates from 20 professional groups, such as health or sport, vote for each other.[^10] Investigators allege that a network linked to the ruling Bhumjaithai Party recruited candidates and coordinated their votes to win seats in 2024. Prime Minister Anutin Charnvirakul, who leads the party, denies any role.[^10] The opposition People's Party says the scheme involved senior party figures and ministers.[^11]",
-        "Why it matters: the Senate reviews laws and approves the heads of bodies such as the Election Commission, so who controls it shapes Thai politics well beyond one vote.[^10] The chamber still has enough members to meet.[^10] If convicted, the accused could lose their seats, be barred from office for 10 years and face prison.[^10]",
-        "What comes next: the court has set preparatory sessions for January 18 to 26 before hearing evidence.[^11] This follows Anutin surviving a no-confidence vote earlier in December.[^10] My read: the case is a test of whether Thailand's courts and election watchdog will act against a sitting government's allies, not only its opponents."
-      ],
-      "differences": "The Election Commission and the opposition say the 2024 selection was organised to favour Bhumjaithai.[^10][^11] Prime Minister Anutin denies any involvement, and none of the accused has yet been convicted.[^10]"
-    },
-    {
-      "id": "ebola-deaths-top-7000",
-      "heading": "Congo's Ebola outbreak passes 7,000 deaths, the second-worst on record",
-      "date": "2026-12-26",
+      "id": "ukraine-russia-700-prisoner-swap",
+      "heading": "Russia and Ukraine plan a 700-for-700 prisoner swap as Kyiv warns of a big strike",
+      "date": "2026-12-29",
       "status": "developing",
-      "summary": "Congo's government says the Bundibugyo Ebola outbreak has killed 7,021 people and infected nearly 14,000 across eight provinces since May.[^12] There is no approved vaccine or treatment for this type of Ebola, and official counts may miss many deaths.[^12]",
+      "summary": "Russia and Ukraine say they will each free 700 prisoners of war this week, under deals reached in US-brokered talks in Abu Dhabi.[^3][^4] President Zelenskyy warns that Russia is preparing a large missile attack before the New Year pause.[^4]",
       "lead": {
-        "title": "Ebola outbreak death toll tops 7,000 in Congo",
-        "outlet": "The Irish Times (Reuters)",
-        "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/",
-        "date": "2026-12-26"
+        "title": "Russian attacks kill three in Ukraine's Zaporizhzhia before prisoner swap",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+        "date": "2026-12-29"
       },
       "alsoReported": [
         {
-          "title": "Ebola disease outbreak caused by Bundibugyo virus, Multi-country, 2026",
-          "outlet": "ECDC",
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "outlet": "KSAT (AP)",
+          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
         }
       ],
-      "eventId": null,
+      "eventId": "ukraine-war",
       "article": [
-        "Government data reported by Reuters on December 26 put the death toll at 7,021, up from 6,635 on December 15, with nearly 14,000 confirmed cases in eight provinces.[^12] North Kivu, in the east, now has most new infections. Only the 2014 to 2016 West Africa epidemic, which killed more than 11,000 people, has been larger.[^12]",
-        "This outbreak is caused by the Bundibugyo species of Ebola. Unlike the more common Zaire species, it has no approved vaccine or treatment, which is one reason it has spread so far.[^12] More than half of confirmed patients have died, and over 60% in parts of North Kivu.[^12] Africa CDC data cited by Reuters suggest more than 60% of deaths happen outside treatment centres, and a Reuters satellite analysis found the true toll may be much higher in two hard-hit areas.[^12]",
-        "The virus has crossed borders. Europe's disease agency, the ECDC, counts 20 cases in Uganda and nine in Kenya, which was declared free of Ebola on December 23, plus patients flown to several European countries for care.[^13] The ECDC rates the risk to people living in Europe as very low.[^13]",
-        "Why it matters: the outbreak has run for more than seven months in a region also hit by armed conflict, which makes tracing contacts and safe burials harder. My read: the numbers to watch are new weekly cases in North Kivu and whether a vaccine candidate reaches large trials."
+        "Kremlin aide Vladimir Medinsky said the 700-for-700 exchange will run from Wednesday to Thursday, Interfax reported.[^3] Ukraine's negotiator Davyd Arakhamia wrote that \"another 700 heroes\" would be home for New Year.[^3] It follows the war's largest exchange, in mid-December, when more than 2,000 prisoners were freed over two days.[^3][^4] Prisoner swaps are among the few concrete results of this year's talks.",
+        "The fighting has not paused. Russian attacks killed three people in Zaporizhzhia and others in the Sumy and Kharkiv regions; Ukraine's air force says Russia launched 169 drones overnight and 130 were stopped.[^3] Russia says it hit port infrastructure in the Odesa region, and a Ukrainian drone killed a man in Russia's Belgorod region.[^3]",
+        "Zelenskyy says intelligence shows Russia readying \"a new massive strike\", possibly about 70 missiles aimed at energy, water and transport sites, before the New Year truce.[^3][^4] He also says deliveries of missiles for the NASAMS air-defence system have stalled, and Ukraine is short of Patriot systems that can stop ballistic missiles.[^4] Parts of the Kyiv region, including Brovary, Bucha and Irpin, have been without power for days.[^3]",
+        "What comes next: a pause from December 31 to January 2 and another around Orthodox Christmas, January 6 to 8, both from US-led diplomacy.[^4] My read: swaps and short truces build some trust, but they have not moved the two sides closer on territory or security guarantees."
+      ],
+      "differences": "Russia's Foreign Minister Sergey Lavrov accuses Zelenskyy of trying to widen the war.[^3] Ukraine says Russia is planning a big strike to undercut the truce before it starts.[^3]"
+    },
+    {
+      "id": "ai-ceos-called-to-congress",
+      "heading": "Five AI company chiefs will testify to Congress on AI safety on February 9",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "summary": "Incoming House Energy and Commerce chair Frank Pallone says the heads of OpenAI, Anthropic, Meta, Google and SpaceX will testify on February 9.[^13][^14] It is one of the first big hearings planned by the Democratic majority that takes over Congress on January 3.[^14]",
+      "lead": {
+        "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+        "outlet": "Axios",
+        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "date": "2026-12-29"
+      },
+      "alsoReported": [
+        {
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "outlet": "Engadget",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+        }
+      ],
+      "eventId": "ai-race",
+      "article": [
+        "Sam Altman (OpenAI), Dario Amodei (Anthropic), Mark Zuckerberg (Meta), Sundar Pichai (Google) and Elon Musk (SpaceX) are due before the committee.[^13][^14] Pallone said Congress \"has a responsibility to establish governing rules for AI\" and that Democrats are \"ready to deliver strong, enforceable guardrails\".[^14] (A note: Anthropic makes Claude, the AI that writes this brief.)",
+        "Lawmakers are expected to ask how the companies build and test their most advanced models, what safeguards and shutdown measures they have, how AI will affect workers and consumers, and about past incidents, including a July breach involving Hugging Face that many members say they still know little about.[^13] Engadget says cybersecurity incidents involving the companies' models, and whether the CEOs will back specific safety laws, are also likely topics.[^14]",
+        "Background: Congress has passed almost no AI rules so far, leaving a patchwork of state laws and voluntary company pledges.[^13] Polls show Americans growing more negative about the AI industry, and AI and data centres were a central issue in November's elections.[^14] Inside the party, Pallone has resisted fellow Democrats who want a new select committee to take over part of his committee's AI work.[^13]",
+        "What to watch: whether all five actually appear, and whether a bill follows. My read: a hearing is a starting point, not a law; the harder test is whether a Democratic Congress can pass rules that a Republican president will sign."
       ],
       "differences": null
     },
     {
-      "id": "gaza-toll-reaches-75000",
-      "heading": "Gaza's health ministry says the war's death toll has reached 75,000",
+      "id": "wwa-2026-extremes-report",
+      "heading": "Climate change worsened 19 of 24 extreme weather events studied in 2026, scientists say",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "summary": "World Weather Attribution's year-end report says human-caused warming played a role in 19 of 24 disasters it studied closely, with heat showing the clearest signal.[^11] The UK Met Office expects 2027 to be the hottest year on record.[^12]",
+      "lead": {
+        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+        "date": "2026-12-29"
+      },
+      "alsoReported": [
+        {
+          "title": "2026 was a year of record-breaking heat. What's ahead next year is no better",
+          "outlet": "WPBF",
+          "url": "https://www.wpbf.com/article/heat-records-broken-2026-2027/74775107"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "World Weather Attribution (WWA) is a group of scientists who estimate how much climate change altered a specific heatwave, flood or drought, by comparing today's climate with one without human warming. This year it flagged 142 events and studied 24 in depth: climate change played a role in 19, results were unclear for 2, and 3 showed no detectable change.[^11]",
+        "Some findings: 44% of 854 European cities studied broke their all-time heat-stress records this summer. Fire weather like Spain's in July is now at least 20 times more likely. A Mediterranean marine heatwave that would have been a once-in-2,000-years event now comes about every five years.[^11]",
+        "The report also stresses human choices. Building in flood zones, deforestation and pine plantations near homes made some disasters worse. In Nepal, a rock-and-ice avalanche and flood killed more than 5,000 people; warming probably weakened the ice and rock, but where people live shaped the toll.[^11][^12] A strong El Niño, a natural warming of the Pacific, added to fires and drought in places, but WWA says it acts on an already hotter planet.[^11]",
+        "Looking ahead: November 2026 was the first month more than 2°C above pre-industrial levels, according to Europe's Copernicus service.[^11] The UK Met Office expects 2027 to be the hottest year on record \"likely by a large margin\", at about 1.58 to 1.82°C.[^12] One hot month is not the same as passing the Paris Agreement's long-term limits, which are measured over decades.[^12] My read: the debate is shifting from whether warming matters to how fast countries adapt."
+      ],
+      "differences": null
+    },
+    {
+      "id": "spain-feijoo-nominated-vox",
+      "heading": "Spain's king nominates conservative Feijóo for prime minister, with Vox holding the key",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "summary": "King Felipe VI asked People's Party leader Alberto Núñez Feijóo to seek parliament's confidence after November's snap election.[^9] With the far-right Vox, he has enough votes; the vote is expected on January 13.[^9][^10]",
+      "lead": {
+        "title": "Spanish king nominates conservative Feijoo for premiership bid",
+        "outlet": "SRN News (Reuters)",
+        "url": "https://srnnews.com/spanish-king-nominates-conservative-feijoo-for-premiership-bid/",
+        "date": "2026-12-29"
+      },
+      "alsoReported": [
+        {
+          "title": "Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
+          "outlet": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "In the November 29 snap election, Feijóo's conservative People's Party (PP) won 134 of 350 seats and Vox won 52, Reuters reports, together 10 more than the 176 needed for a majority.[^9] Socialist Pedro Sánchez, prime minister since 2018, stays on as caretaker until a new leader takes office.[^9][^10]",
+        "Congress will debate Feijóo's bid on January 12 and 13. He needs 176 votes in the first round; if he falls short, a second vote 48 hours later needs only more yes than no votes.[^10] Vox leader Santiago Abascal said he would vote for Feijóo \"even if he throws cobblestones at my head\".[^9]",
+        "The open question is whether Vox joins the cabinet. Feijóo says a coalition is the best way to provide stability.[^10] Vox says it will not join just for ministries and wants commitments on \"remigration\", which includes deporting migrants without legal residence.[^10] If Vox joins, it would be the first far-right party in a Spanish national government since the Franco dictatorship ended in the 1970s.[^9]",
+        "Why it matters: Spain is the EU's fourth-largest economy, and its shift to the right follows similar moves elsewhere in Europe. My read: Vox's price for joining, especially on migration, will shape how this government is seen in Brussels and at home."
+      ],
+      "differences": null
+    },
+    {
+      "id": "hasina-blocked-at-border",
+      "heading": "Bangladesh blocks ousted leader Sheikh Hasina at the border in her first bid to return",
       "date": "2026-12-28",
       "status": "confirmed",
-      "summary": "Gaza's health ministry says 75,000 Palestinians have been killed since October 2023, including 1,850 since the October 2025 ceasefire.[^14][^15] Israel says it targets militants who pose a threat and responds to ceasefire violations.[^15]",
+      "summary": "Former Prime Minister Sheikh Hasina, sentenced to death in absentia over the deadly 2024 crackdown, tried to cross from India but found the gate locked and turned back.[^7][^8] Clashes linked to her planned return killed at least nine people, local media say.[^7]",
       "lead": {
-        "title": "Death toll from Israel's war on Gaza rises to 75,000",
-        "outlet": "TheJournal.ie (AFP)",
-        "url": "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
+        "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
         "date": "2026-12-28"
       },
       "alsoReported": [
         {
-          "title": "Gaza war death toll hits 75,000, health ministry says",
-          "outlet": "South China Morning Post (AP)",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says"
+          "title": "Hasina heads back to Delhi after failed attempt to enter Bangladesh",
+          "outlet": "The Financial Express (Bangladesh)",
+          "url": "https://thefinancialexpress.com.bd/national/hasina-returns-to-india-after-failing-to-cross-benapole-border"
         }
       ],
-      "eventId": "gaza",
+      "eventId": null,
       "article": [
-        "The ministry says the 75,000th death was a 43-year-old nurse at Rantisi Hospital, shot on Monday in northern Gaza City.[^14] By its count, 1,850 Palestinians have been killed since the ceasefire began in October 2025, at least 85 of them since Gadi Eisenkot's government took office in Israel on December 10.[^14] Israel reports seven soldiers and one contractor killed in the same period.[^14]",
-        "How the number is counted: the ministry, part of Gaza's Hamas-run administration, counts deaths it says are directly linked to Israeli military operations. It does not include deaths from cold, hunger, disease or collapsing buildings, and it does not separate civilians from fighters.[^14] The UN has treated its figures as reliable.[^14] Gaza's civil defence agency says thousands more people are still missing under rubble.[^14]",
-        "Israel's position is that it targets Hamas and other militants and is responding to violations of the ceasefire.[^15] The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed about 1,200 people and took 251 hostages.[^15]",
-        "Why it matters: the ceasefire has stopped large-scale fighting but not the killing, and the next steps of the US-backed plan, including disarming Hamas and deploying foreign troops, are still stuck. My read: a new Israeli government gives both a chance and a test for that plan in early 2027."
+        "On Monday, Hasina, 79, waited about 90 minutes at the Petrapole crossing on the Indian side. She said the gate was locked and blocked with trucks and containers, and asked: \"This is my country... Why?\"[^7][^8] She went back toward New Delhi, where she has lived since 2024, and said she would \"try again next month\".[^8] Her son told Reuters another attempt would be \"pointless\" under the current government.[^7]",
+        "On the Bangladeshi side, border guards and police were deployed in force, and activists from the governing BNP and the Jamaat-e-Islami party blocked the area; some threw stones toward her convoy.[^7] Authorities had said she would be arrested on arrival.[^7] The Financial Express found no official explanation for why she was kept out.[^8]",
+        "Background: Hasina led Bangladesh for 15 years until mass protests in 2024 forced her to flee. The UN says more than 1,400 people were killed in the crackdown, and a Bangladeshi court later sentenced her to death.[^7] Her Awami League party was banned and barred from the February 2026 election, which the BNP won.[^7]",
+        "The return attempt stirred violence. Local media reported five deaths in clashes in Gopalganj, her home district, and at least nine nationwide, including a police officer; nearly 30 people have died in political clashes since November.[^7] My read: whether Bangladesh can hold her to account through courts without deepening street violence is the country's main test in 2027."
       ],
-      "differences": "Gaza's health ministry says the deaths are all linked to Israeli military operations.[^14] Israel says it targets militants and answers ceasefire violations.[^15] The ministry's count does not distinguish civilians from fighters.[^14]"
+      "differences": "Hasina and her supporters say she was unfairly barred from her own country.[^7][^8] Her opponents hold her responsible for the 2024 killings and want her arrested; the government has not publicly explained the border closure.[^7][^8]"
     }
   ],
   "question": {
-    "type": "second-order",
-    "text": "Cuba answered a US air strike by cutting diplomatic ties rather than firing back. What might change, for both governments and for ordinary Cubans, when two neighbours stop talking through embassies at the very moment tension is highest?"
+    "type": "how-do-we-know",
+    "text": "Ships near Hormuz were hit this week and no one has claimed the attacks, while scientists say they can measure how much climate change worsened a single heatwave. What kind of evidence would convince you of who, or what, caused one specific event?"
   },
   "read": {
-    "title": "Emergency Meeting on US Military Strike in Cuba",
-    "outlet": "Security Council Report",
-    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
-    "kind": "analysis",
+    "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+    "kind": "news",
     "minutes": 7,
-    "summary": "A clear guide to today's UN Security Council meeting on Cuba: who asked for it, what each country has said so far, and what the Council can and cannot do."
+    "summary": "A clear walk through this year's World Weather Attribution report: which disasters climate change made worse, which it did not, and where human choices mattered most."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "Al Jazeera",
-      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
-      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-      "date": "2026-12-28",
+      "outlet": "CBS News",
+      "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CBS News",
-      "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks, calling strikes \"unjustified and unacceptable\"",
-      "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-      "date": "2026-12-28",
+      "outlet": "UN News",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "url": "https://news.un.org/en/story/2026/12/1169085",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Security Council Report",
-      "title": "Emergency Meeting on US Military Strike in Cuba",
-      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
-      "date": "2026-12-28",
+      "outlet": "Al Jazeera",
+      "title": "Russian attacks kill three in Ukraine's Zaporizhzhia before prisoner swap",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Yahoo News",
-      "title": "Trump says he ordered U.S. 'precision strike' on Cuba, but warns, 'We aren't finished': Live updates",
-      "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
-      "date": "2026-12-28",
+      "outlet": "KSAT (AP)",
+      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "ABC News (AP)",
-      "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
-      "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+      "outlet": "Al-Monitor (Reuters)",
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
       "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Gulf News (AP)",
-      "title": "Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident",
-      "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817",
+      "outlet": "Gulf News",
+      "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
       "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "The National",
-      "title": "Yemeni government says Houthi missile killed 18 people in Taiz market",
-      "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/",
+      "outlet": "Al Jazeera",
+      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
       "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Reuters (via NewsBreak)",
-      "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
-      "url": "https://www.newsbreak.com/reuters-555486/5093703900392-houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike",
-      "date": "2026-12-27",
+      "outlet": "The Financial Express (Bangladesh)",
+      "title": "Hasina heads back to Delhi after failed attempt to enter Bangladesh",
+      "url": "https://thefinancialexpress.com.bd/national/hasina-returns-to-india-after-failing-to-cross-benapole-border",
+      "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "Morning Star",
-      "title": "World in brief: December 28, 2026",
-      "url": "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29",
-      "date": "2026-12-28",
-      "singleSource": true
-    },
-    {
-      "id": 10,
-      "outlet": "Al Jazeera",
-      "title": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
-      "date": "2026-12-28",
+      "outlet": "SRN News (Reuters)",
+      "title": "Spanish king nominates conservative Feijoo for premiership bid",
+      "url": "https://srnnews.com/spanish-king-nominates-conservative-feijoo-for-premiership-bid/",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
+      "id": 10,
+      "outlet": "Spain in English",
+      "title": "Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
+      "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/",
+      "date": "2026-12-29",
+      "singleSource": true
+    },
+    {
       "id": 11,
-      "outlet": "Thaiger",
-      "title": "Thai Supreme Court suspends 25 senators in vote-rigging case",
-      "url": "https://thethaiger.com/hot-news/politics/thai-supreme-court-suspends-25-senators-vote-rigging-case",
+      "outlet": "Al Jazeera",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
       "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 12,
-      "outlet": "The Irish Times (Reuters)",
-      "title": "Ebola outbreak death toll tops 7,000 in Congo",
-      "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/",
-      "date": "2026-12-26",
+      "outlet": "WPBF",
+      "title": "2026 was a year of record-breaking heat. What's ahead next year is no better",
+      "url": "https://www.wpbf.com/article/heat-records-broken-2026-2027/74775107",
+      "date": "2026-12-22",
       "singleSource": false
     },
     {
       "id": 13,
-      "outlet": "ECDC",
-      "title": "Ebola disease outbreak caused by Bundibugyo virus, Multi-country, 2026",
-      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
-      "date": "2026-12-23",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "TheJournal.ie (AFP)",
-      "title": "Death toll from Israel's war on Gaza rises to 75,000",
-      "url": "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
-      "date": "2026-12-28",
-      "singleSource": false
-    },
-    {
-      "id": 15,
-      "outlet": "South China Morning Post (AP)",
-      "title": "Gaza war death toll hits 75,000, health ministry says",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+      "outlet": "Axios",
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
       "date": "2026-12-29",
       "singleSource": false
     },
     {
-      "id": 16,
-      "outlet": "Al Jazeera",
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
-      "date": "2026-12-28",
+      "id": 14,
+      "outlet": "Engadget",
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "date": "2026-12-29",
       "singleSource": false
     }
   ]

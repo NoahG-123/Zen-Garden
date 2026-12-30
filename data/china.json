@@ -1,44 +1,59 @@
 {
-  "date": "2026-12-29",
-  "summary": "Beijing condemns the US strike on Cuba, the industry ministry puts industrial AI, humanoid robots and 6G on its 2027 to-do list, and AI-made short dramas boom while most creators lose money.",
+  "date": "2026-12-30",
+  "summary": "China's first national AI law gets its first reading, Beijing pushes back at the UN over Cuba, and a lecturer asks what AI means for liberal arts students.",
   "body": [
-    "Cuba: Foreign Minister Wang Yi said in a year-end speech that China opposes \"the arbitrary use of force by the United States against Cuba\" and will support Cuba in defending its sovereignty.[^1] A foreign ministry statement called the strike \"a grave violation of international law\" and asked Washington to stop military action and end its sanctions and blockade, AFP reports.[^1] China and Russia also asked for Tuesday's UN Security Council meeting (see World).",
-    "Technology plans: at its yearly work conference on December 25 and 26, the Ministry of Industry and Information Technology set out its 2027 priorities, TechNode reports.[^2] They include spreading AI through factories using better shared industrial data, calling for proposals on humanoid robots and other \"embodied AI\", developing 6G mobile networks, building large AI computing clusters and managing over-capacity in solar panels and lithium batteries.[^2] The plan names no funding figures or dates.[^2]",
-    "Daily life: Sixth Tone looks back on 2026 as the year of AI-made short dramas, the vertical mini-series watched on phones.[^3] ByteDance's Hongguo short-drama app reached 168 million daily users by July, more than iQiyi, Tencent Video, Youku and Mango TV combined.[^3] Yet of nearly 222,000 new AI dramas and animated series on Douyin in the first half of the year, only 1.3% reached the roughly 50 million views needed to break even; one creator spent about 1,715 yuan and earned under 20.[^3] The broadcasting regulator now plans mandatory human review of every series before release.[^3] My read: cheap AI tools have opened the door to many creators, but the money is still flowing to a few platforms and studios."
+    "AI law: An 81-article draft of China's first national AI law went to the standing committee of the National People's Congress, China's top legislature, for a first reading on December 28, Chinese state media Xinhua says, as reported by The Next Web.[^1] Xinhua's summary lists a national body to coordinate AI policy, safety checks across a product's life, support for research, risk-based oversight, international cooperation and legal liability for safety failures. The draft has special rules for \"key AI\", which the summary does not define, and the full text is not yet public.[^1] China already has binding rules on recommendation algorithms, deepfakes, chatbots and generative AI; the law would give them a firmer base. Laws usually need three readings, and NPC Observer, an independent tracker, expects passage by the end of 2027.[^1]",
+    "US and Cuba: at the UN Security Council meeting on the US strike on Cuba, China's representative condemned the strike and rejected US claims that China uses Cuba for intelligence work.[^2] On chips, the commerce ministry has threatened countermeasures over the new US chip-export law; analysts told The Straits Times Beijing may time its response, with the US-China trade truce due to expire on January 10.[^3]",
+    "Daily life: in a Sixth Tone opinion piece, university lecturer Huang Yanning describes how liberal arts graduates jokingly call themselves fenling, \"pink-collar\", as AI threatens jobs like translation, and many universities bring back closed-book exams because students use AI to write essays.[^4] In her survey of 376 students, 87% said their studies made them more understanding of others.[^4] My read: China's students face the same AI-and-jobs question as students in Ontario."
   ],
   "differences": null,
   "reads": [
     {
-      "title": "2026 Was the Year of AI Short Dramas. But Will Viewers Keep Watching?",
-      "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019441",
+      "title": "China's first AI law reaches lawmakers with special rules for 'key AI'",
+      "outlet": "The Next Web",
+      "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
       "kind": "analysis",
-      "summary": "How AI-made mini-dramas exploded on Chinese phones this year, who is making money from them, who is not, and what the regulator is changing."
+      "summary": "What is known about China's draft AI law, what is still unclear, and how it compares with the EU, UK and US approaches."
+    },
+    {
+      "title": "What Future Awaits China's Liberal Arts Students in the Age of AI?",
+      "outlet": "Sixth Tone",
+      "url": "https://www.sixthtone.com/news/1019435",
+      "kind": "analysis",
+      "summary": "A Chinese lecturer argues for more, not less, humanities education as AI unsettles students' job hopes."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Free Malaysia Today (AFP)",
-      "title": "China condemns US strike on Cuba as 'arbitrary' use of force",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/china-condemns-us-strike-on-cuba-as-arbitrary-use-of-force",
-      "date": "2026-12-29",
-      "singleSource": false
-    },
-    {
-      "id": 2,
-      "outlet": "TechNode Global",
-      "title": "China puts industrial AI, robotics and 6G on its 2027 agenda",
-      "url": "https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g/",
+      "outlet": "The Next Web",
+      "title": "China's first AI law reaches lawmakers with special rules for 'key AI'",
+      "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
       "date": "2026-12-28",
       "singleSource": true
     },
     {
+      "id": 2,
+      "outlet": "CBS News",
+      "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "date": "2026-12-29",
+      "singleSource": false
+    },
+    {
       "id": 3,
+      "outlet": "Asia News Network (The Straits Times)",
+      "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
+      "url": "https://asianews.network/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time/",
+      "date": "2026-12-23",
+      "singleSource": false
+    },
+    {
+      "id": 4,
       "outlet": "Sixth Tone",
-      "title": "2026 Was the Year of AI Short Dramas. But Will Viewers Keep Watching?",
-      "url": "https://www.sixthtone.com/news/1019441",
-      "date": "2026-12-28",
+      "title": "What Future Awaits China's Liberal Arts Students in the Age of AI?",
+      "url": "https://www.sixthtone.com/news/1019435",
+      "date": "2026-12-25",
       "singleSource": true
     }
   ]
