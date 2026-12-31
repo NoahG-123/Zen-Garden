@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "Iran says it will not negotiate unless the US lifts sanctions and its naval blockade, calling a US offer of direct talks \"not diplomacy\".[^609] Trump says the US has \"total control\" of Hormuz.[^610] A drone attack killed an Indian sailor on a tanker on Dec 28, and a Qatari gas carrier and other tankers were hit near Hormuz and off Iraq; no one has claimed the attacks.[^610]",
+      "standing": "The Houthis, aligned with Iran, say they struck Saudi energy sites and told ships to leave seven Saudi Red Sea ports; a tanker was hit at Saudi Arabia's Jazan refinery on Dec 30.[^619] Iran's navy and Guards claim more tankers hit mines near Hormuz; the US calls such claims lies.[^620] Iran demands an end to sanctions and the blockade before talks.[^609] Reports say Trump is weighing new strikes.[^621]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -275,7 +275,10 @@
         601,
         602,
         609,
-        610
+        610,
+        619,
+        620,
+        621
       ]
     },
     {
@@ -284,7 +287,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russia and Ukraine plan a 700-for-700 prisoner swap on Dec 30-31 under deals from US-brokered talks in Abu Dhabi.[^611][^612] Zelenskyy warns Russia is preparing a large missile strike before the New Year pause and says NASAMS missile deliveries have stalled.[^612] Russian attacks killed several civilians in Zaporizhzhia, Sumy and Kharkiv regions.[^611] Putin admitted the missile Finland shot down on Dec 23 was Russian.[^606]",
+      "standing": "A 48-hour New Year truce began on Dec 30, the second of three US-brokered pauses, after Zelenskyy says Russia fired about 55 missiles and 350 drones at power and water sites.[^618][^617] About 350 prisoners from each side were swapped on Dec 30, with the rest of a 700-for-700 exchange due Dec 31.[^617] Russia says a Ukrainian strike killed 10 in Kursk region.[^617] Putin admitted the missile Finland shot down on Dec 23 was Russian.[^606]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -524,7 +527,9 @@
         600,
         606,
         611,
-        612
+        612,
+        618,
+        617
       ]
     },
     {
@@ -756,7 +761,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "At an emergency UN Security Council meeting, Guterres urged restraint and the US defended its Dec 28 strike on Havana's port; there was no vote.[^614][^613] Trump says talks with Cuba are \"extremely good\" and Rubio has delivered US terms; Senate Democrats want the legal basis by Jan 4.[^613] Democrats take Congress on Jan 3. No order yet for the Jan 1 rise to 50% tariffs on Canadian cars.[^568]",
+      "standing": "Trump says Rubio has delivered US terms to Cuba after the Dec 28 strike on Havana's port; Cuba says there have been no talks.[^622] Senate Democrats want the legal basis by Jan 4, and Democrats take Congress on Jan 3.[^613] On Dec 30 there was still no signed order for the Jan 1 rise to 50% tariffs on Canadian cars and parts.[^623]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs, Cuba or the Iran war; or the Cuba strike grows into a longer campaign if Havana retaliates.",
@@ -982,7 +987,9 @@
         604,
         605,
         613,
-        614
+        614,
+        622,
+        623
       ]
     },
     {
@@ -991,7 +998,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Five AI chiefs, from OpenAI, Anthropic, Meta, Google and SpaceX, will testify to the House on AI safety on Feb 9, called by incoming Democratic chair Frank Pallone.[^615] China's first national AI law had its first reading on Dec 28, Chinese state media says.[^616] Trump will let the chip export bill become law unsigned; Beijing promises countermeasures.[^597][^584] OpenAI says an employee switched off safety monitoring on EIM-1.[^592]",
+      "standing": "Google says a hacker stole code from two Gemini 4 models on Dec 24-25 through a flaw involving an employee login, the first disclosed theft of AI technology from a major US lab, experts say.[^625][^624] Five AI chiefs will testify to the House on AI safety on Feb 9.[^615] China's first national AI law had its first reading on Dec 28, Chinese state media says.[^616] Trump will let the chip export bill become law unsigned.[^597]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or China answers the new chip-export law with limits on rare earths, testing the trade truce and pulling in allies such as the Netherlands.",
@@ -999,8 +1006,8 @@
       },
       "watch": [
         {
-          "date": "2026-12-31",
-          "what": "How long Nvidia's pause on China chip shipments lasts, and whether Washington explains it"
+          "date": "2027-01-31",
+          "what": "Who stole Google's Gemini code, and whether model weights were taken"
         },
         {
           "date": "2027-01-10",
@@ -1262,11 +1269,17 @@
         597,
         598,
         615,
-        616
+        616,
+        625,
+        624
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-31",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for Houthi threats to Saudi ports and new mine claims (Iran war), the New Year truce and prisoner swap (Ukraine), Cuba's denial of talks and the auto tariff deadline (US politics), and the Gemini code theft (AI race)."
+    },
     {
       "date": "2026-12-30",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for Iran's terms for talks and new ship attacks (Iran war), the 700-for-700 prisoner swap (Ukraine), the UN meeting on Cuba (US politics) and the Feb 9 AI hearing and China's draft AI law (AI race)."
@@ -6104,6 +6117,78 @@
       "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
       "date": "2026-12-28",
       "singleSource": true
+    },
+    {
+      "id": 617,
+      "outlet": "CBS News",
+      "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 618,
+      "outlet": "Al Jazeera",
+      "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 619,
+      "outlet": "The Defense Post",
+      "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
+      "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 620,
+      "outlet": "The Defense Post",
+      "title": "Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
+      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+      "date": "2026-12-30",
+      "singleSource": true
+    },
+    {
+      "id": 621,
+      "outlet": "Gulf News",
+      "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 622,
+      "outlet": "Latin Times",
+      "title": "Trump Promises a Free Cuba as Rubio Delivers U.S. Terms Havana Says It Never Discussed",
+      "url": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 623,
+      "outlet": "CP24 (CTV News)",
+      "title": "Canada's auto industry cautiously optimistic as Trump's tariff increase looms",
+      "url": "https://www.cp24.com/news/canada/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+      "date": "2026-12-31",
+      "singleSource": true
+    },
+    {
+      "id": 624,
+      "outlet": "South China Morning Post (Reuters)",
+      "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 625,
+      "outlet": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+      "date": "2026-12-29",
+      "singleSource": false
     }
   ]
 }

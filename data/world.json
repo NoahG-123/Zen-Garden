@@ -1,328 +1,237 @@
 {
-  "date": "2026-12-30",
-  "summary": "The UN hears wide criticism of the US strike on Cuba, Iran sets terms for talks as ships are hit, and Russia and Ukraine plan a 700-for-700 prisoner swap.",
+  "date": "2026-12-31",
+  "summary": "A two-day truce begins in Ukraine after a prisoner swap, threats spread to Saudi Red Sea ports, Cuba denies US talks, and Sudan accuses Ethiopia of aiding an attack.",
   "topics": [
     {
-      "id": "un-council-debates-cuba-strike",
-      "heading": "UN Security Council hears wide criticism of the US strike on Cuba; Trump touts talks",
-      "date": "2026-12-29",
+      "id": "ukraine-swap-new-year-truce",
+      "heading": "Russia and Ukraine swap prisoners and start a two-day New Year truce after heavy strikes",
+      "date": "2026-12-30",
       "status": "developing",
-      "summary": "At an emergency Security Council meeting, UN chief Antonio Guterres called for maximum restraint, the US defended its strike on Havana's port, and Cuba said it poses no threat.[^2][^1] Hours later Trump said talks with Cuba were \"extremely good\", without giving details.[^1]",
+      "summary": "About 350 prisoners from each side were exchanged on Wednesday, with the rest of a 700-for-700 swap due Thursday.[^1] A 48-hour truce began that evening, hours after Russia fired about 55 missiles and 350 drones at Ukraine's power and water systems, Zelenskyy says.[^2][^1]",
       "lead": {
-        "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+        "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
         "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-        "date": "2026-12-29"
+        "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+        "date": "2026-12-30"
       },
       "alsoReported": [
         {
-          "title": "Security Council LIVE: US attack on Cuba",
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169085"
-        }
-      ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "On December 28, US F-35 jets struck four warehouses in Havana's port. The Trump administration says they held drones and torpedoes; Trump later said intelligence did not show an imminent attack.[^1] Cuba cut diplomatic ties the same day.",
-        "At Tuesday's emergency meeting in New York, Guterres said the \"force of law must prevail over the law of force\" and warned against miscalculation.[^2] US Ambassador Mike Waltz said Trump \"did his duty\" to protect the country.[^2][^1] Cuba's representative called the strike a \"grave violation of international law\" and said Cuba has built no weapons to attack the US.[^1] China and Russia condemned the strike, and China rejected US claims that it uses Cuba for intelligence work.[^2][^1] The meeting ended with no resolution or vote.[^2]",
-        "Outside the Council, Britain, France, Mexico and Brazil criticised the strike, while Argentina and Colombia supported it.[^1] Trump said Secretary of State Marco Rubio was in touch with Havana \"hourly\" and had been sent \"to deliver our terms\"; Rubio would not say what the terms are.[^1] Trump also said Cuba's government should fall and that US patience is \"not unlimited\".[^1]",
-        "Background: the Security Council is the UN body that can authorise force or sanctions, but any of its five permanent members, including the US, can veto a decision. That is why a meeting like this produces statements rather than action.",
-        "What to watch: Senate Democrats want the legal basis and intelligence for the strike by January 4, a day after they take control of Congress.[^1] My read: talk of \"terms\" suggests Washington wants concessions, not only a pause, which makes the next few days uncertain."
-      ],
-      "differences": "The US says the warehouses held weapons that threatened Americans.[^1] Cuba denies having any offensive weapons and calls the strike illegal; Guterres also says it broke international law.[^1][^2] Argentina and Colombia back the US; Britain, France, Mexico and Brazil criticise it.[^1]"
-    },
-    {
-      "id": "iran-sets-terms-ships-hit",
-      "heading": "Iran rejects direct talks unless the US lifts its blockade; more ships hit near Hormuz",
-      "date": "2026-12-29",
-      "status": "developing",
-      "summary": "Iran's foreign ministry says it will not negotiate with the US unless sanctions are lifted, the naval blockade ends and fighting stops on all fronts.[^5] Meanwhile, several ships were hit near the Strait of Hormuz and off Iraq; nobody has said who attacked them.[^6]",
-      "lead": {
-        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-        "outlet": "Al-Monitor (Reuters)",
-        "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-        "date": "2026-12-28"
-      },
-      "alsoReported": [
-        {
-          "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
-          "outlet": "Gulf News",
-          "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
-        }
-      ],
-      "eventId": "iran-war",
-      "article": [
-        "On Monday, foreign ministry spokesman Esmaeil Baghaei said a US offer of direct talks was \"not diplomacy\" because Washington would not discuss sanctions or its naval blockade of Iranian ports.[^5] A security official on Iranian state TV listed seven conditions, including releasing frozen assets, and said the Strait of Hormuz would reopen if they were met.[^5] Axios had reported that the US offer came in a written message from Vice-President JD Vance and Treasury Secretary Scott Bessent; the White House did not comment.[^5]",
-        "Trump says the US has \"total control\" of the strait, that Iran is \"a shell of itself\" and wants to talk but breaks promises, and that \"if they're not smart, we'll end it very quickly\".[^6] He gave no deadline.",
-        "At sea, a drone attack on December 28 killed an Indian sailor aboard the tanker Ocean Freedom; India condemned it \"in the strongest terms\".[^6] Qatar's Nakilat says its gas carrier Bu Samra was hit by unidentified objects in the strait, with no injuries.[^6] The UK's maritime security agency, UKMTO, reported a tanker set on fire by a projectile in the strait and an explosion near another tanker off Iraq on December 29.[^6] The US military says it destroyed an Iranian sea drone it suspected of laying mines.[^6]",
-        "Background: the war began in late February with US and Israeli strikes on Iran. The US blockaded Iran's ports in April, lifted the blockade after a June deal, and reimposed it in July when the deal collapsed.[^5] My read: each side is waiting for the other to move first, and every new ship attack raises the risk that a single incident decides things instead."
-      ],
-      "differences": "Iran says talks require an end to sanctions and the blockade first; the US offer reportedly excluded both.[^5] Trump says Iran is desperate for a deal and breaks its promises.[^6] Attacks on ships have not been claimed, and UKMTO does not name an attacker.[^6]"
-    },
-    {
-      "id": "ukraine-russia-700-prisoner-swap",
-      "heading": "Russia and Ukraine plan a 700-for-700 prisoner swap as Kyiv warns of a big strike",
-      "date": "2026-12-29",
-      "status": "developing",
-      "summary": "Russia and Ukraine say they will each free 700 prisoners of war this week, under deals reached in US-brokered talks in Abu Dhabi.[^3][^4] President Zelenskyy warns that Russia is preparing a large missile attack before the New Year pause.[^4]",
-      "lead": {
-        "title": "Russian attacks kill three in Ukraine's Zaporizhzhia before prisoner swap",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-        "date": "2026-12-29"
-      },
-      "alsoReported": [
-        {
-          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-          "outlet": "KSAT (AP)",
-          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
+          "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "Kremlin aide Vladimir Medinsky said the 700-for-700 exchange will run from Wednesday to Thursday, Interfax reported.[^3] Ukraine's negotiator Davyd Arakhamia wrote that \"another 700 heroes\" would be home for New Year.[^3] It follows the war's largest exchange, in mid-December, when more than 2,000 prisoners were freed over two days.[^3][^4] Prisoner swaps are among the few concrete results of this year's talks.",
-        "The fighting has not paused. Russian attacks killed three people in Zaporizhzhia and others in the Sumy and Kharkiv regions; Ukraine's air force says Russia launched 169 drones overnight and 130 were stopped.[^3] Russia says it hit port infrastructure in the Odesa region, and a Ukrainian drone killed a man in Russia's Belgorod region.[^3]",
-        "Zelenskyy says intelligence shows Russia readying \"a new massive strike\", possibly about 70 missiles aimed at energy, water and transport sites, before the New Year truce.[^3][^4] He also says deliveries of missiles for the NASAMS air-defence system have stalled, and Ukraine is short of Patriot systems that can stop ballistic missiles.[^4] Parts of the Kyiv region, including Brovary, Bucha and Irpin, have been without power for days.[^3]",
-        "What comes next: a pause from December 31 to January 2 and another around Orthodox Christmas, January 6 to 8, both from US-led diplomacy.[^4] My read: swaps and short truces build some trust, but they have not moved the two sides closer on territory or security guarantees."
+        "On Wednesday, Russia and Ukraine began exchanging prisoners of war on the Ukraine-Belarus border. Belarusian and Russian state media say about 350 people from each side went home, and the rest of a 1,400-person swap is due on Thursday, which would make it the largest exchange of the war.[^1] Both swaps and the truces come from US-led talks in Abu Dhabi last month.[^2]",
+        "The night before, Zelenskyy says Russia launched about 55 missiles and nearly 350 drones at energy, heating and water sites, and more than 420,000 households lost power.[^1] He said such attacks deprive \"the results of diplomacy of any real meaning\".[^2] In Kryvyi Rih, 223 miners were trapped underground when the city lost power; officials say all were rescued.[^2][^1] One person was killed near Kyiv. Russia's defence ministry said it hit military and energy targets, which Ukrainian officials did not confirm.[^1]",
+        "In Russia's Kursk region, Governor Alexander Khinshtein says a Ukrainian air attack on the town of Lgov killed 10 people, eight of them at a grocery store.[^1]",
+        "The 48-hour truce began at 21:01 GMT on Wednesday. It is the second of three short pauses: a Christmas truce has already ended, and an Orthodox Christmas truce is planned for January 6 to 8.[^1][^2] Both sides accused each other of breaking the first one, and attacks resumed when it expired.[^1]",
+        "Why it matters: prisoner swaps and short truces are the main things US-led diplomacy has delivered so far; the big questions, such as borders and who would guarantee a peace deal, remain unsettled.[^1] My read: watch whether the truce holds for its full 48 hours, and whether the pattern of heavy strikes before and after each pause continues into January."
       ],
-      "differences": "Russia's Foreign Minister Sergey Lavrov accuses Zelenskyy of trying to widen the war.[^3] Ukraine says Russia is planning a big strike to undercut the truce before it starts.[^3]"
+      "differences": "Russia says its overnight strikes hit military and energy targets; Ukraine says they hit power, heat and water for civilians.[^1] Russia blames Ukraine for the 10 deaths in Lgov.[^1]"
     },
     {
-      "id": "ai-ceos-called-to-congress",
-      "heading": "Five AI company chiefs will testify to Congress on AI safety on February 9",
-      "date": "2026-12-29",
-      "status": "confirmed",
-      "summary": "Incoming House Energy and Commerce chair Frank Pallone says the heads of OpenAI, Anthropic, Meta, Google and SpaceX will testify on February 9.[^13][^14] It is one of the first big hearings planned by the Democratic majority that takes over Congress on January 3.[^14]",
+      "id": "houthis-threaten-saudi-ports",
+      "heading": "Houthis tell ships to leave Saudi Red Sea ports; tankers hit at Jazan and near Hormuz",
+      "date": "2026-12-30",
+      "status": "developing",
+      "summary": "Yemen's Houthis say they struck Saudi energy sites and warned all Saudi Red Sea ports to evacuate; hours later a tanker was hit at the Jazan refinery.[^3] Iran's navy and Revolutionary Guard claim more tankers hit mines near Hormuz, which the US has called lies.[^4]",
       "lead": {
-        "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-        "outlet": "Axios",
-        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-        "date": "2026-12-29"
+        "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
+        "outlet": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
+        "date": "2026-12-30"
       },
       "alsoReported": [
         {
-          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-          "outlet": "Engadget",
-          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+          "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+          "outlet": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+        }
+      ],
+      "eventId": "iran-war",
+      "article": [
+        "Late on Tuesday, Houthi military spokesman Yahya Saree said the group had attacked energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport in Saudi Arabia. The claims could not be independently verified, and Saudi authorities did not immediately confirm them.[^3] A Houthi-run centre told ships to leave seven Saudi Red Sea ports, including Jeddah, Yanbu, Jazan and NEOM, saying they would become \"a theater of military operations\".[^3]",
+        "Early on Wednesday, the UK's maritime security agency, UKMTO, said a tanker at Saudi Arabia's Jazan refinery was hit by an unknown projectile; the crew was safe.[^3][^5] The Saudi-led coalition says its jets destroyed Houthi workshops for missile and drone parts.[^3] The Houthis call their attacks retaliation for Saudi strikes in Yemen, including one on the port city of Mocha that the Houthi-run health ministry says killed 37 people; a Saudi-backed Yemeni official says the targets were armed fighters.[^3]",
+        "Near the Strait of Hormuz, Iran's regular navy says four tankers hit mines east of the strait overnight after ignoring its rules, and the Revolutionary Guard claims two more exploded.[^4] Neither named the ships. UKMTO reported one tanker hit by a projectile.[^4] The US has rejected earlier mine claims; Treasury Secretary Scott Bessent said last week the Guards were \"lying\".[^4]",
+        "Background: Saudi-led forces and the Houthis have fought in Yemen since 2015, and the Houthis have repeatedly claimed attacks on Saudi energy sites since fighting resumed in July.[^3] The Houthis are aligned with Iran, which has been at war with the US and Israel since February. Axios and The New York Times report that Trump is weighing new strikes on Iran, Gulf News says.[^5]",
+        "Why it matters: Saudi Red Sea ports such as Yanbu are where much Gulf oil goes to avoid Hormuz. My read: threats to both routes at once raise the risk to world fuel supplies, but so far the claims are largely unverified, so watch what shipping companies actually do in the coming days."
+      ],
+      "differences": "The Houthis say they hit four Saudi sites; Saudi Arabia has not confirmed this.[^3] Iran says tankers hit its mines after breaking its rules; the US says such claims are false, and no ships were named.[^4]"
+    },
+    {
+      "id": "cuba-denies-talks",
+      "heading": "Trump says Rubio has given Cuba US terms; Havana says there have been no talks",
+      "date": "2026-12-30",
+      "status": "disputed",
+      "summary": "Trump says Secretary of State Marco Rubio is speaking with Cuba \"hourly\" and has delivered US terms after the Dec 28 strike on Havana's port.[^6] Cuba's foreign minister and UN envoy say there has been no contact, and Germany says it has seen no evidence that justifies the strike.[^6][^7]",
+      "lead": {
+        "title": "Trump Promises a Free Cuba as Rubio Delivers U.S. Terms Havana Says It Never Discussed",
+        "outlet": "Latin Times",
+        "url": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673",
+        "date": "2026-12-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Germany says it lacks sufficient evidence to justify US strikes against Cuba",
+          "outlet": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/germany-says-it-lacks-sufficient-evidence-to-justify-us-strikes-against-cuba/4173581"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "Speaking at Mar-a-Lago on Tuesday, Trump said talks with Cuba were \"extremely good\" and that Rubio had been \"dispatched to deliver our terms\". He again said the US strike hit \"four warehouses\" with no Cuban casualties, and conceded some of the drones there \"were older technology\".[^6] Rubio did not say what the terms are. He said the US does not \"want dominion\" and that Cubans should choose their own leaders.[^6]",
+        "Havana tells a different story. Foreign Minister Bruno Rodríguez denies any talks happened before, during or after the attack, and Cuba's UN envoy says there has been no contact since the bombing and calls the US weapons claims \"false and slanderous\".[^6] The New York Times reported that Rubio spoke briefly on Dec 28 with a grandson of Raúl Castro; CBS has not confirmed this.[^6]",
+        "In Europe, Germany's government spokesman Stefan Kornelius said Berlin \"currently lacks sufficient evidence\" to justify the strike under international law, and asked Washington to explain it to allies. He also criticised the Cuban government's record of repression.[^7]",
+        "Background: Cuba cut diplomatic ties with the US after the strike and suspended flights returning Cuban migrants.[^6] International law allows force in self-defence against an imminent attack, which is why the evidence behind the strike matters so much.",
+        "What next: Democrats take control of Congress on January 3. My read: if Washington's terms become public, they will show whether the aim is a specific concession or a change of government, which Trump has said he wants."
+      ],
+      "differences": "The US says talks are under way and terms were delivered; Cuba says there have been no talks at all.[^6] The US says the strike hit a weapons programme; Cuba calls the claims false, and Germany says it has not seen enough evidence.[^6][^7]"
+    },
+    {
+      "id": "sudan-accuses-ethiopia",
+      "heading": "Sudan accuses Ethiopia of backing an RSF attack across their border; Ethiopia denies it",
+      "date": "2026-12-29",
+      "status": "disputed",
+      "summary": "Sudan's army says the paramilitary RSF attacked the border town of Gallabat from Ethiopian territory, and it has declared Ethiopia an \"aggressor state\".[^8] Ethiopia denies any role. Thousands of people have fled the fighting.[^8]",
+      "lead": {
+        "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+        "date": "2026-12-29"
+      },
+      "alsoReported": [],
+      "eventId": null,
+      "article": [
+        "Sudan has been at war since April 2023, when its army and a paramilitary group, the Rapid Support Forces (RSF), turned on each other. The war has killed tens of thousands of people and displaced millions.[^8]",
+        "Around December 26, fighting broke out at Gallabat in eastern Sudan's Gedaref state. Sudan's army and local residents say the RSF attacked from across the Ethiopian border; the army says it pushed the attackers back, while an RSF-aligned group claims it is advancing.[^8] The UN migration agency IOM says thousands have been displaced from the area this month.[^8]",
+        "Sudan's government declared Ethiopia an \"aggressor state\", closed the main border crossing and recalled its ambassador. It wrote to the UN Security Council describing drone incursions and a build-up of vehicles on the Ethiopian side.[^8] Ethiopia denies the attack came from its territory. An adviser to Prime Minister Abiy Ahmed says Addis Ababa told RSF fighters to leave when it learned they were there.[^8]",
+        "Background: Khartoum and independent analysts name the United Arab Emirates as the RSF's main backer, which the UAE denies.[^8] Researchers at Yale published satellite images they say support the account of incursions from Ethiopia; Al Jazeera could not verify them.[^8] Ethiopia, for its part, accuses Sudan's army of backing Tigrayan rebels, and Egypt, which supports the army, has long been at odds with Ethiopia over its Nile dam.[^8]",
+        "Why it matters: a direct Sudan-Ethiopia conflict would pull a terrible civil war into the wider Horn of Africa. The African Union has expressed \"grave concern\", but no one has offered to mediate.[^8] My read: the next signal is whether the UN Security Council holds a public meeting rather than a private one."
+      ],
+      "differences": "Sudan says it has evidence that Ethiopia supports the RSF; Ethiopia denies the attack came from its soil and says it ordered RSF fighters out.[^8] The RSF and the army each claim to be winning around Gallabat.[^8]"
+    },
+    {
+      "id": "gemini-code-stolen",
+      "heading": "Google says a hacker stole code from two of its newest Gemini AI models",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "summary": "Alphabet told US regulators that an intruder used a weakness involving an employee's login to reach a cloud test system and take code from Gemini 4 Hydrogen and Gemini 4 Carbon.[^10][^9] Experts called it the first disclosed theft of AI technology from a major Silicon Valley firm.[^9]",
+      "lead": {
+        "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+        "outlet": "South China Morning Post (Reuters)",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+        "date": "2026-12-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "outlet": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "Sam Altman (OpenAI), Dario Amodei (Anthropic), Mark Zuckerberg (Meta), Sundar Pichai (Google) and Elon Musk (SpaceX) are due before the committee.[^13][^14] Pallone said Congress \"has a responsibility to establish governing rules for AI\" and that Democrats are \"ready to deliver strong, enforceable guardrails\".[^14] (A note: Anthropic makes Claude, the AI that writes this brief.)",
-        "Lawmakers are expected to ask how the companies build and test their most advanced models, what safeguards and shutdown measures they have, how AI will affect workers and consumers, and about past incidents, including a July breach involving Hugging Face that many members say they still know little about.[^13] Engadget says cybersecurity incidents involving the companies' models, and whether the CEOs will back specific safety laws, are also likely topics.[^14]",
-        "Background: Congress has passed almost no AI rules so far, leaving a patchwork of state laws and voluntary company pledges.[^13] Polls show Americans growing more negative about the AI industry, and AI and data centres were a central issue in November's elections.[^14] Inside the party, Pallone has resisted fellow Democrats who want a new select committee to take over part of his committee's AI work.[^13]",
-        "What to watch: whether all five actually appear, and whether a bill follows. My read: a hearing is a starting point, not a law; the harder test is whether a Democratic Congress can pass rules that a Republican president will sign."
+        "In a filing with the US Securities and Exchange Commission on Tuesday, Alphabet said an attacker broke into a standalone cloud testing environment on December 24 and 25 and stole code from two recently released Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon.[^10] The way in was a vulnerability \"involving an employee credential\", which Google did not describe further.[^9][^10]",
+        "Google says its security teams cut off the attacker and it is working with law enforcement to identify them.[^10] Its filing says there are \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\", and no sign that other or unreleased models were reached.[^10] Google has not said how much code was taken, or whether the attacker used AI tools.[^10] Alphabet shares fell nearly 2% before recovering some ground.[^9]",
+        "Background: an AI model has several parts. The code is the software used to build and run it; the \"weights\" are the billions of numbers learned in training, which are the most valuable piece. Google's statements, as reported, do not say whether any weights were taken. Google says it sees repeated attempts to steal or \"distill\" (copy by imitation) models from AI companies, and it called on the industry to share threat information.[^10]",
+        "Why it matters: governments increasingly treat leading AI models as strategic assets, much like advanced chips. Experts quoted by Reuters called this the first disclosed theft of AI technology from a major Silicon Valley company.[^9] My read: the key unknowns are who did it and what exactly was taken; the answers will shape the debate in Washington about how tightly AI labs must be secured."
       ],
       "differences": null
-    },
-    {
-      "id": "wwa-2026-extremes-report",
-      "heading": "Climate change worsened 19 of 24 extreme weather events studied in 2026, scientists say",
-      "date": "2026-12-29",
-      "status": "confirmed",
-      "summary": "World Weather Attribution's year-end report says human-caused warming played a role in 19 of 24 disasters it studied closely, with heat showing the clearest signal.[^11] The UK Met Office expects 2027 to be the hottest year on record.[^12]",
-      "lead": {
-        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
-        "date": "2026-12-29"
-      },
-      "alsoReported": [
-        {
-          "title": "2026 was a year of record-breaking heat. What's ahead next year is no better",
-          "outlet": "WPBF",
-          "url": "https://www.wpbf.com/article/heat-records-broken-2026-2027/74775107"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "World Weather Attribution (WWA) is a group of scientists who estimate how much climate change altered a specific heatwave, flood or drought, by comparing today's climate with one without human warming. This year it flagged 142 events and studied 24 in depth: climate change played a role in 19, results were unclear for 2, and 3 showed no detectable change.[^11]",
-        "Some findings: 44% of 854 European cities studied broke their all-time heat-stress records this summer. Fire weather like Spain's in July is now at least 20 times more likely. A Mediterranean marine heatwave that would have been a once-in-2,000-years event now comes about every five years.[^11]",
-        "The report also stresses human choices. Building in flood zones, deforestation and pine plantations near homes made some disasters worse. In Nepal, a rock-and-ice avalanche and flood killed more than 5,000 people; warming probably weakened the ice and rock, but where people live shaped the toll.[^11][^12] A strong El Niño, a natural warming of the Pacific, added to fires and drought in places, but WWA says it acts on an already hotter planet.[^11]",
-        "Looking ahead: November 2026 was the first month more than 2°C above pre-industrial levels, according to Europe's Copernicus service.[^11] The UK Met Office expects 2027 to be the hottest year on record \"likely by a large margin\", at about 1.58 to 1.82°C.[^12] One hot month is not the same as passing the Paris Agreement's long-term limits, which are measured over decades.[^12] My read: the debate is shifting from whether warming matters to how fast countries adapt."
-      ],
-      "differences": null
-    },
-    {
-      "id": "spain-feijoo-nominated-vox",
-      "heading": "Spain's king nominates conservative Feijóo for prime minister, with Vox holding the key",
-      "date": "2026-12-29",
-      "status": "confirmed",
-      "summary": "King Felipe VI asked People's Party leader Alberto Núñez Feijóo to seek parliament's confidence after November's snap election.[^9] With the far-right Vox, he has enough votes; the vote is expected on January 13.[^9][^10]",
-      "lead": {
-        "title": "Spanish king nominates conservative Feijoo for premiership bid",
-        "outlet": "SRN News (Reuters)",
-        "url": "https://srnnews.com/spanish-king-nominates-conservative-feijoo-for-premiership-bid/",
-        "date": "2026-12-29"
-      },
-      "alsoReported": [
-        {
-          "title": "Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
-          "outlet": "Spain in English",
-          "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "In the November 29 snap election, Feijóo's conservative People's Party (PP) won 134 of 350 seats and Vox won 52, Reuters reports, together 10 more than the 176 needed for a majority.[^9] Socialist Pedro Sánchez, prime minister since 2018, stays on as caretaker until a new leader takes office.[^9][^10]",
-        "Congress will debate Feijóo's bid on January 12 and 13. He needs 176 votes in the first round; if he falls short, a second vote 48 hours later needs only more yes than no votes.[^10] Vox leader Santiago Abascal said he would vote for Feijóo \"even if he throws cobblestones at my head\".[^9]",
-        "The open question is whether Vox joins the cabinet. Feijóo says a coalition is the best way to provide stability.[^10] Vox says it will not join just for ministries and wants commitments on \"remigration\", which includes deporting migrants without legal residence.[^10] If Vox joins, it would be the first far-right party in a Spanish national government since the Franco dictatorship ended in the 1970s.[^9]",
-        "Why it matters: Spain is the EU's fourth-largest economy, and its shift to the right follows similar moves elsewhere in Europe. My read: Vox's price for joining, especially on migration, will shape how this government is seen in Brussels and at home."
-      ],
-      "differences": null
-    },
-    {
-      "id": "hasina-blocked-at-border",
-      "heading": "Bangladesh blocks ousted leader Sheikh Hasina at the border in her first bid to return",
-      "date": "2026-12-28",
-      "status": "confirmed",
-      "summary": "Former Prime Minister Sheikh Hasina, sentenced to death in absentia over the deadly 2024 crackdown, tried to cross from India but found the gate locked and turned back.[^7][^8] Clashes linked to her planned return killed at least nine people, local media say.[^7]",
-      "lead": {
-        "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
-        "date": "2026-12-28"
-      },
-      "alsoReported": [
-        {
-          "title": "Hasina heads back to Delhi after failed attempt to enter Bangladesh",
-          "outlet": "The Financial Express (Bangladesh)",
-          "url": "https://thefinancialexpress.com.bd/national/hasina-returns-to-india-after-failing-to-cross-benapole-border"
-        }
-      ],
-      "eventId": null,
-      "article": [
-        "On Monday, Hasina, 79, waited about 90 minutes at the Petrapole crossing on the Indian side. She said the gate was locked and blocked with trucks and containers, and asked: \"This is my country... Why?\"[^7][^8] She went back toward New Delhi, where she has lived since 2024, and said she would \"try again next month\".[^8] Her son told Reuters another attempt would be \"pointless\" under the current government.[^7]",
-        "On the Bangladeshi side, border guards and police were deployed in force, and activists from the governing BNP and the Jamaat-e-Islami party blocked the area; some threw stones toward her convoy.[^7] Authorities had said she would be arrested on arrival.[^7] The Financial Express found no official explanation for why she was kept out.[^8]",
-        "Background: Hasina led Bangladesh for 15 years until mass protests in 2024 forced her to flee. The UN says more than 1,400 people were killed in the crackdown, and a Bangladeshi court later sentenced her to death.[^7] Her Awami League party was banned and barred from the February 2026 election, which the BNP won.[^7]",
-        "The return attempt stirred violence. Local media reported five deaths in clashes in Gopalganj, her home district, and at least nine nationwide, including a police officer; nearly 30 people have died in political clashes since November.[^7] My read: whether Bangladesh can hold her to account through courts without deepening street violence is the country's main test in 2027."
-      ],
-      "differences": "Hasina and her supporters say she was unfairly barred from her own country.[^7][^8] Her opponents hold her responsible for the 2024 killings and want her arrested; the government has not publicly explained the border closure.[^7][^8]"
     }
   ],
   "question": {
-    "type": "how-do-we-know",
-    "text": "Ships near Hormuz were hit this week and no one has claimed the attacks, while scientists say they can measure how much climate change worsened a single heatwave. What kind of evidence would convince you of who, or what, caused one specific event?"
+    "type": "other-side",
+    "text": "Sudan says Ethiopia helped an attack across their border, and Ethiopia says it did not. If you were an adviser in Addis Ababa, what would you say are Ethiopia's own fears about Sudan, and how would that change how you read Khartoum's accusations?"
   },
   "read": {
-    "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+    "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
     "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
-    "kind": "news",
-    "minutes": 7,
-    "summary": "A clear walk through this year's World Weather Attribution report: which disasters climate change made worse, which it did not, and where human choices mattered most."
+    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+    "kind": "analysis",
+    "minutes": 8,
+    "summary": "A clear explainer on the new Sudan-Ethiopia border crisis: what each side claims, the UAE question, and why analysts fear a wider regional war."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
       "outlet": "CBS News",
-      "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-      "date": "2026-12-29",
+      "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "UN News",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "url": "https://news.un.org/en/story/2026/12/1169085",
-      "date": "2026-12-29",
+      "outlet": "Al Jazeera",
+      "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Al Jazeera",
-      "title": "Russian attacks kill three in Ukraine's Zaporizhzhia before prisoner swap",
-      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-      "date": "2026-12-29",
+      "outlet": "The Defense Post",
+      "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
+      "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "KSAT (AP)",
-      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-      "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
-      "date": "2026-12-29",
-      "singleSource": false
+      "outlet": "The Defense Post",
+      "title": "Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
+      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+      "date": "2026-12-30",
+      "singleSource": true
     },
     {
       "id": 5,
-      "outlet": "Al-Monitor (Reuters)",
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-      "date": "2026-12-28",
+      "outlet": "Gulf News",
+      "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Gulf News",
-      "title": "Trump claims 'total control' of Hormuz as two more tankers come under attack off Oman",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-      "date": "2026-12-29",
+      "outlet": "Latin Times",
+      "title": "Trump Promises a Free Cuba as Rubio Delivers U.S. Terms Havana Says It Never Discussed",
+      "url": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 7,
-      "outlet": "Al Jazeera",
-      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
+      "outlet": "Anadolu Agency",
+      "title": "Germany says it lacks sufficient evidence to justify US strikes against Cuba",
+      "url": "https://aa.com.tr/en/world/germany-says-it-lacks-sufficient-evidence-to-justify-us-strikes-against-cuba/4173581",
       "date": "2026-12-28",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "The Financial Express (Bangladesh)",
-      "title": "Hasina heads back to Delhi after failed attempt to enter Bangladesh",
-      "url": "https://thefinancialexpress.com.bd/national/hasina-returns-to-india-after-failing-to-cross-benapole-border",
-      "date": "2026-12-28",
+      "outlet": "Al Jazeera",
+      "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+      "date": "2026-12-29",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "SRN News (Reuters)",
-      "title": "Spanish king nominates conservative Feijoo for premiership bid",
-      "url": "https://srnnews.com/spanish-king-nominates-conservative-feijoo-for-premiership-bid/",
-      "date": "2026-12-29",
+      "outlet": "South China Morning Post (Reuters)",
+      "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Spain in English",
-      "title": "Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
-      "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/",
-      "date": "2026-12-29",
-      "singleSource": true
-    },
-    {
-      "id": 11,
-      "outlet": "Al Jazeera",
-      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
-      "date": "2026-12-29",
-      "singleSource": false
-    },
-    {
-      "id": 12,
-      "outlet": "WPBF",
-      "title": "2026 was a year of record-breaking heat. What's ahead next year is no better",
-      "url": "https://www.wpbf.com/article/heat-records-broken-2026-2027/74775107",
-      "date": "2026-12-22",
-      "singleSource": false
-    },
-    {
-      "id": 13,
-      "outlet": "Axios",
-      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-      "date": "2026-12-29",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "Engadget",
-      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "outlet": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
       "date": "2026-12-29",
       "singleSource": false
     }

@@ -1,36 +1,28 @@
 {
-  "date": "2026-12-30",
-  "summary": "Two days before Trump's threatened 50% tariff on Canadian cars, there is still no order, and Ontario's trade minister plans a month of lobbying in the US.",
+  "date": "2026-12-31",
+  "summary": "The day before Trump's threatened 50% tariff on Canadian cars and parts, there is still no signed order, and the industry is cautiously hopeful.",
   "body": [
-    "Trade: Trump has said on social media that tariffs on Canadian cars, trucks and auto parts will double to 50% on New Year's Day, but as of Tuesday evening he had not signed an order to make it happen.[^1] Ontario Trade Minister Vic Fedeli says he will spend most of January in several US states, meeting senators, members of Congress and new governors once the new Congress is sworn in on January 3. \"It could literally just stop everything,\" he said of the tariff, adding that Ontario has money set aside to respond.[^1] Federally, Trade Minister Dominic LeBlanc and US trade negotiator Jamieson Greer have held \"in-depth\" talks with more planned, and Prime Minister Carney says he will not rush into a bad deal.[^1] Political scientist David Tabachnick of Nipissing University says a deal is possible \"but probably not for January 1st\".[^1] My read: watch for the wording of any order this week, especially whether parts that meet the CUSMA trade deal's rules stay exempt.",
-    "Cuba: Canadians flying to other Caribbean destinations should expect longer trips because airlines are avoiding Cuban airspace after the US strike, The Canadian Press reports, though travel experts expect little wider disruption to the region.[^2] At the UN Security Council, several Western countries criticised the strike (see World).",
-    "Otherwise it was a quiet holiday week, with Parliament on its winter break."
+    "Trade: Trump threatened in August to raise US tariffs on Canadian vehicles and auto parts from 25% to 50% on January 1 if there is no trade deal. As of Wednesday no executive order or proclamation had been signed, and the White House did not answer questions.[^1] A spokesperson for Trade Minister Dominic LeBlanc said Canada is working for the best outcome and that any arrangement must lower tariffs, support workers and protect Canadian sovereignty.[^1] Ontario Premier Doug Ford said he had heard no update.[^1]",
+    "Flavio Volpe of the Automotive Parts Manufacturers' Association says about $100 million in parts cross the border every day, and that a 50% tariff would \"shut the industry down on both sides of the border within a week\", since a part can cross up to eight times before it ends up in a finished car.[^1] Trade lawyer John Boscariol calls the threat largely a negotiating tactic and expects a delay and more talks; US Ambassador Pete Hoekstra said earlier this month there is a \"high probability\" higher tariffs are coming, with an off-ramp if talks make enough progress.[^1]",
+    "My read: for an Ontario student, this matters because cars and parts are one of the province's biggest industries and employers. Watch for news on New Year's Day; no order means the threat stays in the air rather than taking effect. Otherwise, it was a quiet holiday day in Canadian politics."
   ],
-  "differences": "Ottawa and Ontario say a deal is possible but will not be rushed; Washington has kept the January 1 threat in place without yet issuing an order.[^1]",
+  "differences": "Industry voices and trade lawyers expect a delay; the US ambassador says higher tariffs are likely unless talks progress enough.[^1]",
   "reads": [
     {
-      "title": "Ontario trade minister to spend most of January in U.S. for tariff talks",
+      "title": "Canada's auto industry cautiously optimistic as Trump's tariff increase looms",
       "outlet": "CP24 (CTV News)",
-      "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
+      "url": "https://www.cp24.com/news/canada/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
       "kind": "news",
-      "summary": "Where the 50% auto tariff threat stands two days out, and how Ontario plans to lobby a new US Congress against it."
+      "summary": "Where the 50% auto tariff threat stands on its last day, and why parts makers say it would hurt both countries."
     }
   ],
   "sources": [
     {
       "id": 1,
       "outlet": "CP24 (CTV News)",
-      "title": "Ontario trade minister to spend most of January in U.S. for tariff talks",
-      "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
-      "date": "2026-12-29",
-      "singleSource": false
-    },
-    {
-      "id": 2,
-      "outlet": "CTV News (The Canadian Press)",
-      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
-      "url": "https://www.ctvnews.ca/canada/article/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba/",
-      "date": "2026-12-29",
+      "title": "Canada's auto industry cautiously optimistic as Trump's tariff increase looms",
+      "url": "https://www.cp24.com/news/canada/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+      "date": "2026-12-31",
       "singleSource": true
     }
   ]
