@@ -1,44 +1,52 @@
 {
-  "date": "2026-12-31",
-  "summary": "China brings back direct subsidies for electric car buyers and drops phones and petrol cars from its trade-in scheme, as Taiwan pushes back on Trump's remarks.",
+  "date": "2027-01-01",
+  "summary": "Xi Jinping's New Year speech takes a softer tone on Taiwan, while a US law barring top AI chip sales to China takes effect and Beijing weighs its answer.",
   "body": [
-    "Spending: China will keep its consumer trade-in subsidies through 2027, but with a narrower list, Reuters reports. Smartphones, tablets, TVs, fridges, computers and small petrol cars are out; electric vehicles, cleaning robots, water-saving toilets and gas kitchen appliances are in.[^1] Buyers of a new electric car or electric pickup will get 6% of the price, up to 13,000 yuan (about US$1,940), even without trading in an old car, the first national purchase subsidy since 2022; scrapping an old car earns up to 20,000 yuan.[^2] The reason is weak demand at home: retail sales grew only 0.5% in November, and domestic sales of new-energy vehicles have fallen for twelve months straight, even as their exports more than doubled.[^1][^2] My read: Beijing is using subsidies to steer what families buy toward its priority industries, not just to raise spending.",
-    "Taiwan: Taiwan's foreign ministry called Trump's recent suggestions that the island is part of China \"wrongful remarks\", after he wrote that almost all chips are made \"in China (Taiwan!)\". President Lai Ching-te said \"Taiwan is Taiwan\".[^3] The US State Department says its Taiwan policy has not changed, and called China's account of what Trump told Xi Jinping at a December dinner \"inaccurate\".[^3]"
+    "Xi's New Year address: In his televised speech on New Year's Eve, Xi Jinping urged more people in Taiwan to support \"reunification\", stressing shared culture and history, but gave no timeline.[^1] The tone was softer than last year's speech, when he called reunification \"unstoppable\".[^1] He praised the economy's resilience, put 2026 output at about 148 trillion yuan (about US$22 trillion), and noted that the Communist Party's 21st National Congress meets in 2027, where he is widely expected to win a fourth term.[^1] Taiwan's President Lai Ching-te said this week that \"Taiwan is Taiwan\", and a Taiwanese government survey in November found 86% of respondents agree that only Taiwan's people can decide its future.[^1]",
+    "Chips: A US law that bars sales of the most advanced AI chips to Chinese companies takes effect today, after Congress passed it unanimously and Trump let it become law without his signature.[^2] When that became clear, shares of SMIC, China's largest chipmaker, fell 5.6% in a day.[^3] Beijing warned of \"resolute countermeasures\", and Reuters reported China is considering wider limits on rare-earth exports.[^3] Advisers linked to the government told Bloomberg that China will likely start with small steps and keep bigger ones in reserve.[^4] My read: the law pushes China further toward building its own chips, which it is already doing, while a trade truce that runs to July limits how hard either side wants to hit back for now."
   ],
-  "differences": "Beijing says Trump told Xi the US does not support the views and actions of Taiwan's leader; the US State Department calls China's account inaccurate.[^3]",
+  "differences": "Beijing calls the US chip law grounds for countermeasures; US lawmakers of both parties say it is needed to keep advanced chips out of China.[^2][^3] Xi calls for reunification; Taiwan's president says Taiwan's future is for its people to decide.[^1]",
   "reads": [
     {
-      "title": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
-      "outlet": "CnEVPost",
-      "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/",
+      "title": "China's 2026 in Photos",
+      "outlet": "Sixth Tone",
+      "url": "https://www.sixthtone.com/news/1019289",
       "kind": "news",
-      "summary": "The details of China's new car subsidies, and the sales figures that explain why Beijing is acting."
+      "summary": "A photo look back at everyday life in China in 2026: small-town festivals, mushroom pickers, window washers, gaokao students and graduates looking for their first jobs."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "The Standard (Reuters)",
-      "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-      "url": "https://www.thestandard.com.hk/finance/article/352615/China-renews-consumer-goods-trade-in-scheme-but-leaves-out-smartphones-and-petrol-cars",
-      "date": "2026-12-29",
+      "outlet": "Al Jazeera (AP)",
+      "title": "China's Xi urges Taiwanese to support 'reunification' in New Year address",
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CnEVPost",
-      "title": "China steps up NEV purchase subsidies for 2027, adding direct buys and dropping gasoline cars",
-      "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/",
-      "date": "2026-12-29",
+      "outlet": "CBS News",
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "CP24 (The Associated Press)",
-      "title": "Taiwan pushes back against Trump's repeated suggestions the island is part of China",
-      "url": "https://www.cp24.com/news/world/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/",
-      "date": "2026-12-29",
+      "outlet": "Fortune",
+      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+      "date": "2026-12-28",
       "singleSource": false
+    },
+    {
+      "id": 4,
+      "outlet": "Quartz (Bloomberg)",
+      "title": "China is likely to start small in retaliation over U.S. chip curbs",
+      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+      "date": "2026-12-30",
+      "singleSource": true
     }
   ]
 }

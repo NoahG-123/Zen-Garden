@@ -1,29 +1,62 @@
 {
-  "date": "2026-12-31",
-  "summary": "The day before Trump's threatened 50% tariff on Canadian cars and parts, there is still no signed order, and the industry is cautiously hopeful.",
+  "date": "2027-01-01",
+  "summary": "Trump signed a proclamation raising US tariffs on Canadian cars and auto parts from 25% to 35%, below the 50% he had threatened; Carney calls it unjustified.",
   "body": [
-    "Trade: Trump threatened in August to raise US tariffs on Canadian vehicles and auto parts from 25% to 50% on January 1 if there is no trade deal. As of Wednesday no executive order or proclamation had been signed, and the White House did not answer questions.[^1] A spokesperson for Trade Minister Dominic LeBlanc said Canada is working for the best outcome and that any arrangement must lower tariffs, support workers and protect Canadian sovereignty.[^1] Ontario Premier Doug Ford said he had heard no update.[^1]",
-    "Flavio Volpe of the Automotive Parts Manufacturers' Association says about $100 million in parts cross the border every day, and that a 50% tariff would \"shut the industry down on both sides of the border within a week\", since a part can cross up to eight times before it ends up in a finished car.[^1] Trade lawyer John Boscariol calls the threat largely a negotiating tactic and expects a delay and more talks; US Ambassador Pete Hoekstra said earlier this month there is a \"high probability\" higher tariffs are coming, with an off-ramp if talks make enough progress.[^1]",
-    "My read: for an Ontario student, this matters because cars and parts are one of the province's biggest industries and employers. Watch for news on New Year's Day; no order means the threat stays in the air rather than taking effect. Otherwise, it was a quiet holiday day in Canadian politics."
+    "Trade: On New Year's Eve, Trump signed a proclamation raising US tariffs on Canadian passenger vehicles and auto parts from 25% to 35%.[^1][^2] That is less than the 50% he threatened in August for January 1. The higher rate starts within a week after the US Commerce Department publishes a formal notice, and no date had been set as of Thursday night.[^1] Cars and parts that qualify under the North American trade agreement (CUSMA) pay the tariff only on the parts of their value that are not American, a news report citing the White House says.[^3] Trump's proclamation accuses Canada of taking advantage of the US for years.[^1]",
+    "Reaction: Prime Minister Mark Carney called the increase unjustified, said it breaks US obligations under CUSMA and will hurt workers and families on both sides of the border, and said Canada will take steps to protect Canadian workers if it takes effect.[^1][^4] Ontario Premier Doug Ford said Canada \"needs to fight back\".[^2] Ottawa had announced no countermeasures by late Thursday.[^3]",
+    "Background: the 25% rate has applied to Canadian vehicles since April 2025 and to parts since May 2025, and Canada made up 45% of US exports of cars and light vehicles in the first half of 2026, which shows how tied together the two industries are.[^5] Incoming US Senate Majority Leader Chuck Schumer says tariffs are on Democrats' list for their first 100 days after they take control of Congress on January 3.[^5]",
+    "My read: for an Ontario student, this matters because car making is one of the province's biggest industries and employers. The rise is smaller than feared, but it keeps uncertainty over the industry. Watch for the date the new rate takes effect, and whether Ottawa answers with tariffs of its own."
   ],
-  "differences": "Industry voices and trade lawyers expect a delay; the US ambassador says higher tariffs are likely unless talks progress enough.[^1]",
+  "differences": "The White House says Canada has been treating the US unfairly on trade; Carney says the increase is unjustified and breaks the trade agreement.[^1][^4]",
   "reads": [
     {
-      "title": "Canada's auto industry cautiously optimistic as Trump's tariff increase looms",
-      "outlet": "CP24 (CTV News)",
-      "url": "https://www.cp24.com/news/canada/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "outlet": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
       "kind": "news",
-      "summary": "Where the 50% auto tariff threat stands on its last day, and why parts makers say it would hurt both countries."
+      "summary": "What Trump signed on December 31, when it takes effect, and how Carney responded."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "CP24 (CTV News)",
-      "title": "Canada's auto industry cautiously optimistic as Trump's tariff increase looms",
-      "url": "https://www.cp24.com/news/canada/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+      "outlet": "ABC News",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
       "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 2,
+      "outlet": "CTV News (The Canadian Press)",
+      "title": "Trump to hit Canada with 35 per cent tariff on vehicles, auto parts",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 3,
+      "outlet": "Storm Media",
+      "title": "Trump Hikes US Tariff on Canadian Cars to 35%, Short of 50% Threat",
+      "url": "https://world.storm.mg/articles/1196552",
+      "date": "2027-01-01",
       "singleSource": true
+    },
+    {
+      "id": 4,
+      "outlet": "Fox Business",
+      "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+      "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Spectrum News (with AP)",
+      "title": "U.S. tariffs on Canadian vehicles, auto parts could double to 50% Jan. 1",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/31/canadian-autos-and-auto-parts-tariffs-could-double-jan--1",
+      "date": "2026-12-31",
+      "singleSource": false
     }
   ]
 }

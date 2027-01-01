@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "events": [
     {
       "id": "iran-war",
@@ -7,7 +7,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "The Houthis, aligned with Iran, say they struck Saudi energy sites and told ships to leave seven Saudi Red Sea ports; a tanker was hit at Saudi Arabia's Jazan refinery on Dec 30.[^619] Iran's navy and Guards claim more tankers hit mines near Hormuz; the US calls such claims lies.[^620] Iran demands an end to sanctions and the blockade before talks.[^609] Reports say Trump is weighing new strikes.[^621]",
+      "standing": "The Saudi-led coalition says the Houthis began laying mines in the southern Red Sea, that it removed 26, and that it shot down a Houthi missile aimed at Riyadh on Dec 31.[^626][^627] Iran claims 13 tankers hit its mines near Hormuz in two nights; the US says it has helped over 4,500 ships through.[^626] US media report Trump is weighing new strikes, and oil rose about 5%.[^626] Iran demands an end to sanctions and the blockade before talks.[^609]",
       "heading": {
         "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
         "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
@@ -16,23 +16,19 @@
       "watch": [
         {
           "date": "2027-01-15",
-          "what": "Whether the attacks on ships near Hormuz and off Iraq are attributed, and whether they continue"
+          "what": "Whether Trump orders new strikes on Iran or renewed major combat"
         },
         {
-          "date": "2026-12-31",
-          "what": "Whether Iran's parliament votes on a Hormuz shipping corridor with Oman"
+          "date": "2027-01-15",
+          "what": "Whether Houthi mines and missiles disrupt shipping to Saudi Red Sea ports"
+        },
+        {
+          "date": "2027-01-15",
+          "what": "Whether the attacks on ships near Hormuz and off Iraq are attributed, and whether they continue"
         },
         {
           "date": "2027-01-31",
           "what": "Whether the new Democratic Congress revives limits on Iran war funding in the defence bill"
-        },
-        {
-          "date": "2026-12-31",
-          "what": "Whether Iran retaliates for the Dec 20-21 killings near Tehran and in Iraq"
-        },
-        {
-          "date": "2026-12-31",
-          "what": "Whether Iran-backed groups in Iraq attack US sites, or Baghdad confronts Kataib Hezbollah"
         }
       ],
       "connects": [
@@ -278,7 +274,9 @@
         610,
         619,
         620,
-        621
+        621,
+        626,
+        627
       ]
     },
     {
@@ -287,7 +285,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "A 48-hour New Year truce began on Dec 30, the second of three US-brokered pauses, after Zelenskyy says Russia fired about 55 missiles and 350 drones at power and water sites.[^618][^617] About 350 prisoners from each side were swapped on Dec 30, with the rest of a 700-for-700 exchange due Dec 31.[^617] Russia says a Ukrainian strike killed 10 in Kursk region.[^617] Putin admitted the missile Finland shot down on Dec 23 was Russian.[^606]",
+      "standing": "Russia and Ukraine each freed 350 more prisoners on Dec 31, completing the largest series of swaps of the war; another of about 500 each is planned for around Jan 7.[^628][^629] During the New Year truce the US says long-range strikes stopped, but Kyiv reports 3,940 Russian violations and Moscow 420 Ukrainian ones.[^629] A Kremlin adviser says US-mediated talks could resume in January.[^628]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -295,20 +293,16 @@
       },
       "watch": [
         {
-          "date": "2026-12-31",
-          "what": "Whether the 700-for-700 prisoner swap is completed"
-        },
-        {
-          "date": "2026-12-31",
-          "what": "Whether the EU formally opens the last accession clusters for Ukraine and Moldova"
-        },
-        {
-          "date": "2027-01-01",
-          "what": "Whether the New Year pause from 11:01 p.m. Kyiv time on Dec 30 takes hold"
+          "date": "2027-01-07",
+          "what": "A planned exchange of about 500 prisoners from each side"
         },
         {
           "date": "2027-01-08",
           "what": "Whether the Jan 6-8 Orthodox Christmas ceasefire holds"
+        },
+        {
+          "date": "2027-01-31",
+          "what": "Whether a new round of US-mediated talks begins"
         },
         {
           "date": "2027-01-31",
@@ -529,7 +523,9 @@
         611,
         612,
         618,
-        617
+        617,
+        628,
+        629
       ]
     },
     {
@@ -761,7 +757,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump says Rubio has delivered US terms to Cuba after the Dec 28 strike on Havana's port; Cuba says there have been no talks.[^622] Senate Democrats want the legal basis by Jan 4, and Democrats take Congress on Jan 3.[^613] On Dec 30 there was still no signed order for the Jan 1 rise to 50% tariffs on Canadian cars and parts.[^623]",
+      "standing": "Trump signed a proclamation on Dec 31 raising tariffs on Canadian cars and parts from 25% to 35%, below the threatened 50%; Carney calls it unjustified.[^630] Trump confirmed he was briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago; US agencies had not corroborated it.[^631] Democrats take control of Congress on Jan 3.[^613]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs, Cuba or the Iran war; or the Cuba strike grows into a longer campaign if Havana retaliates.",
@@ -773,8 +769,8 @@
           "what": "Whether the US strikes Cuba again, Cuba retaliates, or Congress moves to limit action"
         },
         {
-          "date": "2027-01-01",
-          "what": "Whether Trump raises tariffs on Canadian cars to 50% if there is no deal"
+          "date": "2027-01-08",
+          "what": "When the 35% tariff on Canadian cars takes effect, and whether Canada retaliates"
         },
         {
           "date": "2027-01-03",
@@ -989,7 +985,9 @@
         613,
         614,
         622,
-        623
+        623,
+        630,
+        631
       ]
     },
     {
@@ -998,7 +996,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "AI now shapes jobs, schools, energy use, stock markets and US-China rivalry at once. Huge sums ride on it, governments disagree on how to make it safe, and nobody yet knows whether the payoff will match the spending.",
-      "standing": "Google says a hacker stole code from two Gemini 4 models on Dec 24-25 through a flaw involving an employee login, the first disclosed theft of AI technology from a major US lab, experts say.[^625][^624] Five AI chiefs will testify to the House on AI safety on Feb 9.[^615] China's first national AI law had its first reading on Dec 28, Chinese state media says.[^616] Trump will let the chip export bill become law unsigned.[^597]",
+      "standing": "A law barring sales of the most advanced AI chips to China took effect on Jan 1 without Trump's signature.[^632] Advisers linked to Beijing say China will start with small countermeasures.[^633] Google says a hacker stole code from two Gemini 4 models on Dec 24-25.[^625][^624] Five AI chiefs testify to the House on Feb 9.[^615]",
       "heading": {
         "likely": "Spending keeps rising into 2027 while the US argues over one national rulebook versus state laws, and China keeps building its own chips. Each strong earnings report will be read as a test of the boom.",
         "possible": "AI stocks swing sharply as each new report tests the boom; or China answers the new chip-export law with limits on rare earths, testing the trade truce and pulling in allies such as the Netherlands.",
@@ -1010,8 +1008,8 @@
           "what": "Who stole Google's Gemini code, and whether model weights were taken"
         },
         {
-          "date": "2027-01-10",
-          "what": "When the chip bill becomes law without Trump's signature, and what countermeasures China takes"
+          "date": "2027-01-31",
+          "what": "What countermeasures China takes against the new US chip export law"
         },
         {
           "date": "2027-02-17",
@@ -1271,11 +1269,17 @@
         615,
         616,
         625,
-        624
+        624,
+        632,
+        633
       ]
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-01",
+      "text": "Daily review: no events added or removed, no status changes. Updated standings for Houthi mines and Trump weighing strikes (Iran war), the completed prisoner swap and truce (Ukraine), the 35% Canada auto tariff and Cuba drone intelligence (US politics), and the chip law taking effect (AI race)."
+    },
     {
       "date": "2026-12-31",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for Houthi threats to Saudi ports and new mine claims (Iran war), the New Year truce and prisoner swap (Ukraine), Cuba's denial of talks and the auto tariff deadline (US politics), and the Gemini code theft (AI race)."
@@ -6189,6 +6193,70 @@
       "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
       "date": "2026-12-29",
       "singleSource": false
+    },
+    {
+      "id": 626,
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 627,
+      "outlet": "Khaleej Times",
+      "title": "Saudi-led coalition removes 26 mines Houthis placed in Red Sea shipping routes",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 628,
+      "outlet": "Al Jazeera",
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 629,
+      "outlet": "RFE/RL",
+      "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 630,
+      "outlet": "ABC News",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 631,
+      "outlet": "Ynetnews",
+      "title": "Trump confirms Israeli intelligence warned that Cuban drones could target Mar-a-Lago",
+      "url": "https://www.ynetnews.com/article/h1c1pnvg7l",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 632,
+      "outlet": "CBS News",
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 633,
+      "outlet": "Quartz (Bloomberg)",
+      "title": "China is likely to start small in retaliation over U.S. chip curbs",
+      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+      "date": "2026-12-30",
+      "singleSource": true
     }
   ]
 }

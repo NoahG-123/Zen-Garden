@@ -1,238 +1,292 @@
 {
-  "date": "2026-12-31",
-  "summary": "A two-day truce begins in Ukraine after a prisoner swap, threats spread to Saudi Red Sea ports, Cuba denies US talks, and Sudan accuses Ethiopia of aiding an attack.",
+  "date": "2027-01-01",
+  "summary": "The year opens with a big prisoner swap in Ukraine, new mine threats in the Red Sea, a truce in eastern Congo, and a US law limiting AI chip sales to China.",
   "topics": [
     {
-      "id": "ukraine-swap-new-year-truce",
-      "heading": "Russia and Ukraine swap prisoners and start a two-day New Year truce after heavy strikes",
-      "date": "2026-12-30",
+      "id": "ukraine-700-swap-truce-breaches",
+      "heading": "Russia and Ukraine swap 700 more prisoners as each accuses the other of breaking the truce",
+      "date": "2026-12-31",
       "status": "developing",
-      "summary": "About 350 prisoners from each side were exchanged on Wednesday, with the rest of a 700-for-700 swap due Thursday.[^1] A 48-hour truce began that evening, hours after Russia fired about 55 missiles and 350 drones at Ukraine's power and water systems, Zelenskyy says.[^2][^1]",
+      "summary": "Each side freed 350 prisoners on Thursday, completing the largest set of exchanges of the war.[^1][^2] The 48-hour New Year truce largely stopped long-range strikes, the US says, but Kyiv and Moscow each report hundreds or thousands of violations at the front.[^2]",
       "lead": {
-        "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-        "date": "2026-12-30"
+        "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+        "date": "2026-12-31"
       },
       "alsoReported": [
         {
-          "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+          "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+          "outlet": "RFE/RL",
+          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+        },
+        {
+          "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+          "outlet": "ABC News Australia (Reuters)",
+          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
         }
       ],
       "eventId": "ukraine-war",
       "article": [
-        "On Wednesday, Russia and Ukraine began exchanging prisoners of war on the Ukraine-Belarus border. Belarusian and Russian state media say about 350 people from each side went home, and the rest of a 1,400-person swap is due on Thursday, which would make it the largest exchange of the war.[^1] Both swaps and the truces come from US-led talks in Abu Dhabi last month.[^2]",
-        "The night before, Zelenskyy says Russia launched about 55 missiles and nearly 350 drones at energy, heating and water sites, and more than 420,000 households lost power.[^1] He said such attacks deprive \"the results of diplomacy of any real meaning\".[^2] In Kryvyi Rih, 223 miners were trapped underground when the city lost power; officials say all were rescued.[^2][^1] One person was killed near Kyiv. Russia's defence ministry said it hit military and energy targets, which Ukrainian officials did not confirm.[^1]",
-        "In Russia's Kursk region, Governor Alexander Khinshtein says a Ukrainian air attack on the town of Lgov killed 10 people, eight of them at a grocery store.[^1]",
-        "The 48-hour truce began at 21:01 GMT on Wednesday. It is the second of three short pauses: a Christmas truce has already ended, and an Orthodox Christmas truce is planned for January 6 to 8.[^1][^2] Both sides accused each other of breaking the first one, and attacks resumed when it expired.[^1]",
-        "Why it matters: prisoner swaps and short truces are the main things US-led diplomacy has delivered so far; the big questions, such as borders and who would guarantee a peace deal, remain unsettled.[^1] My read: watch whether the truce holds for its full 48 hours, and whether the pattern of heavy strikes before and after each pause continues into January."
+        "On Thursday, Russia and Ukraine each handed over 350 prisoners of war in Belarus, finishing a 1,400-person exchange that began the day before. Russia's defence ministry says the US and the United Arab Emirates helped arrange it.[^1][^3] RFE/RL counts 1,702 prisoners returned by each side across the holiday swaps since December 15, and US negotiator Jared Kushner called it one of the largest wartime exchanges in modern history.[^2]",
+        "The truce is the second of three short pauses brokered by the US. It began late on December 30 and runs until late on January 1, Kyiv time.[^2][^3] Ukraine's General Staff says it recorded 3,940 Russian violations, mostly drone strikes, and that three people were killed.[^2][^3] Kharkiv's mayor says a Russian drone hit a car, killing a child.[^1] Russia's defence ministry says Ukraine broke the truce 420 times, while acknowledging that fighting was less intense.[^1] None of these figures could be independently checked.[^2]",
+        "US European Command said no long-range strikes were reported, though fighting along the front line continued.[^2] That is a change from last week, when Russia launched heavy strikes on Kyiv and other cities right after the Christmas pause ended.[^2] Many Ukrainian homes are still without reliable power, heat or water after those attacks.[^1]",
+        "What comes next: a third truce is planned for Orthodox Christmas, January 6 to 8, and Ukrainian officials say another exchange of about 500 prisoners each is planned for around January 7.[^1][^3] A Kremlin adviser says a new round of US-mediated talks could come as early as January.[^1]",
+        "Why it matters: swaps and pauses are the main results of US diplomacy so far, and mediators hope they build enough trust to restart talks on the hard issues, borders and security guarantees.[^1] My read: the test is what happens when this truce ends tonight. A return to heavy strikes would suggest the pauses are not changing the war's course."
       ],
-      "differences": "Russia says its overnight strikes hit military and energy targets; Ukraine says they hit power, heat and water for civilians.[^1] Russia blames Ukraine for the 10 deaths in Lgov.[^1]"
+      "differences": "Ukraine says Russia broke the truce 3,940 times; Russia says Ukraine broke it 420 times.[^2][^3] The US says long-range strikes stopped but front-line fighting went on.[^2]"
     },
     {
-      "id": "houthis-threaten-saudi-ports",
-      "heading": "Houthis tell ships to leave Saudi Red Sea ports; tankers hit at Jazan and near Hormuz",
-      "date": "2026-12-30",
+      "id": "houthi-mines-riyadh-missile",
+      "heading": "Saudi coalition says Houthis laid Red Sea mines; oil jumps as Trump weighs Iran strikes",
+      "date": "2026-12-31",
       "status": "developing",
-      "summary": "Yemen's Houthis say they struck Saudi energy sites and warned all Saudi Red Sea ports to evacuate; hours later a tanker was hit at the Jazan refinery.[^3] Iran's navy and Revolutionary Guard claim more tankers hit mines near Hormuz, which the US has called lies.[^4]",
+      "summary": "The Saudi-led coalition says it removed 26 mines the Houthis laid in the southern Red Sea and shot down a missile fired toward Riyadh.[^4][^5] Iran claims 13 tankers hit its mines near Hormuz in two nights, and US media report Trump is weighing new strikes; oil rose about 5%.[^4]",
       "lead": {
-        "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
-        "outlet": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
-        "date": "2026-12-30"
+        "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+        "outlet": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+        "date": "2026-12-31"
       },
       "alsoReported": [
         {
-          "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
-          "outlet": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+          "title": "Saudi-led coalition removes 26 mines Houthis placed in Red Sea shipping routes",
+          "outlet": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "Late on Tuesday, Houthi military spokesman Yahya Saree said the group had attacked energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport in Saudi Arabia. The claims could not be independently verified, and Saudi authorities did not immediately confirm them.[^3] A Houthi-run centre told ships to leave seven Saudi Red Sea ports, including Jeddah, Yanbu, Jazan and NEOM, saying they would become \"a theater of military operations\".[^3]",
-        "Early on Wednesday, the UK's maritime security agency, UKMTO, said a tanker at Saudi Arabia's Jazan refinery was hit by an unknown projectile; the crew was safe.[^3][^5] The Saudi-led coalition says its jets destroyed Houthi workshops for missile and drone parts.[^3] The Houthis call their attacks retaliation for Saudi strikes in Yemen, including one on the port city of Mocha that the Houthi-run health ministry says killed 37 people; a Saudi-backed Yemeni official says the targets were armed fighters.[^3]",
-        "Near the Strait of Hormuz, Iran's regular navy says four tankers hit mines east of the strait overnight after ignoring its rules, and the Revolutionary Guard claims two more exploded.[^4] Neither named the ships. UKMTO reported one tanker hit by a projectile.[^4] The US has rejected earlier mine claims; Treasury Secretary Scott Bessent said last week the Guards were \"lying\".[^4]",
-        "Background: Saudi-led forces and the Houthis have fought in Yemen since 2015, and the Houthis have repeatedly claimed attacks on Saudi energy sites since fighting resumed in July.[^3] The Houthis are aligned with Iran, which has been at war with the US and Israel since February. Axios and The New York Times report that Trump is weighing new strikes on Iran, Gulf News says.[^5]",
-        "Why it matters: Saudi Red Sea ports such as Yanbu are where much Gulf oil goes to avoid Hormuz. My read: threats to both routes at once raise the risk to world fuel supplies, but so far the claims are largely unverified, so watch what shipping companies actually do in the coming days."
+        "On Thursday, the spokesperson for the Saudi-led coalition fighting in Yemen, Turki Al Maliki, said Yemen's Houthis had begun laying floating mines in the southern Red Sea, and that coalition forces had removed 26 of them.[^4][^5] Early the same day, an AFP journalist heard an explosion in Riyadh after a brief air-threat warning near a tower the Houthis had threatened. Saudi state media says air defences intercepted a Houthi ballistic missile aimed at the Riyadh area.[^4]",
+        "Near the Strait of Hormuz, Iran's navy says seven tankers hit its mines overnight east of the strait, bringing the total to 13 over two nights, because they entered a zone it bans without its permission.[^4] No ships were named. The US military's Central Command, by contrast, says US aircraft have helped more than 4,500 commercial ships pass through the strait.[^4] India says three people are missing after a ship was hit by a projectile there.[^5]",
+        "In Washington, Axios and The New York Times report that Trump met his national security team at Mar-a-Lago and is weighing new strikes or renewed major combat, frustrated by the attacks on shipping and by Tehran's silence on talks.[^4] Iran's foreign minister said its forces were ready for any new attack.[^4] Brent crude, a global benchmark, rose 5.4% to about $89 a barrel.[^4] Separately, Iran says two scientists were killed in a car bombing near Tehran on December 20 and blames Israel and the US; Israel has not commented.[^6]",
+        "Background: the US and Israel have been at war with Iran since February, and the Houthis, who are aligned with Iran, resumed attacks on Saudi Arabia earlier this year. Saudi Red Sea ports are the main route Gulf oil uses to avoid Hormuz, so mines there would threaten both exits at once.",
+        "My read: many of these claims remain unverified, and the largest uncertainty is a US decision on strikes. Watch whether shipping companies start avoiding the southern Red Sea, and whether Qatar and Oman, whose foreign ministers spoke on Thursday, try to open a channel for talks.[^5]"
       ],
-      "differences": "The Houthis say they hit four Saudi sites; Saudi Arabia has not confirmed this.[^3] Iran says tankers hit its mines after breaking its rules; the US says such claims are false, and no ships were named.[^4]"
+      "differences": "Iran says 13 tankers hit its mines; no ships were named, and the US says thousands of ships have passed safely with its protection.[^4] Iran blames Israel and the US for the killing of two scientists; Israel has not claimed responsibility.[^6]"
     },
     {
-      "id": "cuba-denies-talks",
-      "heading": "Trump says Rubio has given Cuba US terms; Havana says there have been no talks",
-      "date": "2026-12-30",
-      "status": "disputed",
-      "summary": "Trump says Secretary of State Marco Rubio is speaking with Cuba \"hourly\" and has delivered US terms after the Dec 28 strike on Havana's port.[^6] Cuba's foreign minister and UN envoy say there has been no contact, and Germany says it has seen no evidence that justifies the strike.[^6][^7]",
+      "id": "congo-humanitarian-pause",
+      "heading": "DR Congo and a rebel alliance including M23 agree to a one-month humanitarian pause",
+      "date": "2026-12-31",
+      "status": "confirmed",
+      "summary": "After talks in Qatar, Congo's government and a rebel alliance that includes the Rwanda-backed M23 agreed to stop fighting on active fronts in the east for a month so aid can get through.[^7][^8] At least six earlier truces since March 2025 did not hold.[^8]",
       "lead": {
-        "title": "Trump Promises a Free Cuba as Rubio Delivers U.S. Terms Havana Says It Never Discussed",
-        "outlet": "Latin Times",
-        "url": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673",
-        "date": "2026-12-30"
+        "title": "DR Congo, rebel alliance announce 'humanitarian pause' in fighting",
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+        "date": "2026-12-31"
       },
       "alsoReported": [
         {
-          "title": "Germany says it lacks sufficient evidence to justify US strikes against Cuba",
-          "outlet": "Anadolu Agency",
-          "url": "https://aa.com.tr/en/world/germany-says-it-lacks-sufficient-evidence-to-justify-us-strikes-against-cuba/4173581"
+          "title": "Congo government, rebels agree to month-long humanitarian ceasefire",
+          "outlet": "Yahoo News (dpa)",
+          "url": "https://www.yahoo.com/news/world/articles/congo-government-rebels-agree-month-200319124.html"
         }
       ],
-      "eventId": "us-politics-economy",
-      "article": [
-        "Speaking at Mar-a-Lago on Tuesday, Trump said talks with Cuba were \"extremely good\" and that Rubio had been \"dispatched to deliver our terms\". He again said the US strike hit \"four warehouses\" with no Cuban casualties, and conceded some of the drones there \"were older technology\".[^6] Rubio did not say what the terms are. He said the US does not \"want dominion\" and that Cubans should choose their own leaders.[^6]",
-        "Havana tells a different story. Foreign Minister Bruno Rodríguez denies any talks happened before, during or after the attack, and Cuba's UN envoy says there has been no contact since the bombing and calls the US weapons claims \"false and slanderous\".[^6] The New York Times reported that Rubio spoke briefly on Dec 28 with a grandson of Raúl Castro; CBS has not confirmed this.[^6]",
-        "In Europe, Germany's government spokesman Stefan Kornelius said Berlin \"currently lacks sufficient evidence\" to justify the strike under international law, and asked Washington to explain it to allies. He also criticised the Cuban government's record of repression.[^7]",
-        "Background: Cuba cut diplomatic ties with the US after the strike and suspended flights returning Cuban migrants.[^6] International law allows force in self-defence against an imminent attack, which is why the evidence behind the strike matters so much.",
-        "What next: Democrats take control of Congress on January 3. My read: if Washington's terms become public, they will show whether the aim is a specific concession or a change of government, which Trump has said he wants."
-      ],
-      "differences": "The US says talks are under way and terms were delivered; Cuba says there have been no talks at all.[^6] The US says the strike hit a weapons programme; Cuba calls the claims false, and Germany says it has not seen enough evidence.[^6][^7]"
-    },
-    {
-      "id": "sudan-accuses-ethiopia",
-      "heading": "Sudan accuses Ethiopia of backing an RSF attack across their border; Ethiopia denies it",
-      "date": "2026-12-29",
-      "status": "disputed",
-      "summary": "Sudan's army says the paramilitary RSF attacked the border town of Gallabat from Ethiopian territory, and it has declared Ethiopia an \"aggressor state\".[^8] Ethiopia denies any role. Thousands of people have fled the fighting.[^8]",
-      "lead": {
-        "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
-        "date": "2026-12-29"
-      },
-      "alsoReported": [],
       "eventId": null,
       "article": [
-        "Sudan has been at war since April 2023, when its army and a paramilitary group, the Rapid Support Forces (RSF), turned on each other. The war has killed tens of thousands of people and displaced millions.[^8]",
-        "Around December 26, fighting broke out at Gallabat in eastern Sudan's Gedaref state. Sudan's army and local residents say the RSF attacked from across the Ethiopian border; the army says it pushed the attackers back, while an RSF-aligned group claims it is advancing.[^8] The UN migration agency IOM says thousands have been displaced from the area this month.[^8]",
-        "Sudan's government declared Ethiopia an \"aggressor state\", closed the main border crossing and recalled its ambassador. It wrote to the UN Security Council describing drone incursions and a build-up of vehicles on the Ethiopian side.[^8] Ethiopia denies the attack came from its territory. An adviser to Prime Minister Abiy Ahmed says Addis Ababa told RSF fighters to leave when it learned they were there.[^8]",
-        "Background: Khartoum and independent analysts name the United Arab Emirates as the RSF's main backer, which the UAE denies.[^8] Researchers at Yale published satellite images they say support the account of incursions from Ethiopia; Al Jazeera could not verify them.[^8] Ethiopia, for its part, accuses Sudan's army of backing Tigrayan rebels, and Egypt, which supports the army, has long been at odds with Ethiopia over its Nile dam.[^8]",
-        "Why it matters: a direct Sudan-Ethiopia conflict would pull a terrible civil war into the wider Horn of Africa. The African Union has expressed \"grave concern\", but no one has offered to mediate.[^8] My read: the next signal is whether the UN Security Council holds a public meeting rather than a private one."
+        "On Wednesday, the government of the Democratic Republic of the Congo and a rebel alliance called the Front for the Refoundation of the Nation (FRN) announced a monthlong \"humanitarian pause\" on all active front lines in eastern Congo, starting at 10 p.m. local time.[^7][^8] The FRN was formed in October under former president Joseph Kabila and includes M23, the strongest rebel group in the east.[^7][^8]",
+        "The two sides say they will allow aid and the free movement of people and goods, especially in North and South Kivu provinces, and the pause can be extended by agreement.[^7] It does not cover Ituri province, which has the most cases of an Ebola outbreak that began in May. Congo's health ministry counts more than 14,000 confirmed cases and over 7,000 deaths, making it the country's fastest-growing Ebola outbreak on record.[^7]",
+        "The need is large. The UN's humanitarian chief says more than 665,000 people have fled fighting in South Kivu since November, and the Red Cross says most hospitals in the two Kivu provinces are short of medical supplies.[^7] The talks were backed by Qatar, the US, Togo for the African Union, Switzerland and the UN.[^7][^8]",
+        "Background: M23 says it fights for the rights of Congo's Tutsi minority. It took the major cities of Goma and Bukavu in early 2025 and has since set up its own administrations in the areas it holds.[^7][^8] The US and UN accuse Rwanda of backing M23; Rwanda denies it.[^7]",
+        "Why it matters: this is one of the world's largest humanitarian crises, and fighting is making it harder to stop Ebola. My read: given the record of broken truces, the first signs to watch are whether aid convoys actually reach Ebola and hunger zones in the coming weeks, and whether the pause is extended."
       ],
-      "differences": "Sudan says it has evidence that Ethiopia supports the RSF; Ethiopia denies the attack came from its soil and says it ordered RSF fighters out.[^8] The RSF and the army each claim to be winning around Gallabat.[^8]"
+      "differences": "The US and UN say Rwanda backs M23; Rwanda denies this.[^7]"
     },
     {
-      "id": "gemini-code-stolen",
-      "heading": "Google says a hacker stole code from two of its newest Gemini AI models",
-      "date": "2026-12-29",
+      "id": "us-chip-export-law",
+      "heading": "A US law barring sales of the most advanced AI chips to China takes effect today",
+      "date": "2027-01-01",
       "status": "confirmed",
-      "summary": "Alphabet told US regulators that an intruder used a weakness involving an employee's login to reach a cloud test system and take code from Gemini 4 Hydrogen and Gemini 4 Carbon.[^10][^9] Experts called it the first disclosed theft of AI technology from a major Silicon Valley firm.[^9]",
+      "summary": "The Export Controls Modernization Act, passed unanimously by Congress, becomes law on January 1 without Trump's signature.[^9] It writes a ban on top AI chip sales to China into law; Beijing has promised countermeasures, but advisers expect it to start small.[^10][^11]",
       "lead": {
-        "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
-        "outlet": "South China Morning Post (Reuters)",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+        "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+        "outlet": "CBS News",
+        "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
         "date": "2026-12-30"
       },
       "alsoReported": [
         {
-          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-          "outlet": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+          "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+        },
+        {
+          "title": "China is likely to start small in retaliation over U.S. chip curbs",
+          "outlet": "Quartz (Bloomberg)",
+          "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
         }
       ],
       "eventId": "ai-race",
       "article": [
-        "In a filing with the US Securities and Exchange Commission on Tuesday, Alphabet said an attacker broke into a standalone cloud testing environment on December 24 and 25 and stole code from two recently released Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon.[^10] The way in was a vulnerability \"involving an employee credential\", which Google did not describe further.[^9][^10]",
-        "Google says its security teams cut off the attacker and it is working with law enforcement to identify them.[^10] Its filing says there are \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\", and no sign that other or unreleased models were reached.[^10] Google has not said how much code was taken, or whether the attacker used AI tools.[^10] Alphabet shares fell nearly 2% before recovering some ground.[^9]",
-        "Background: an AI model has several parts. The code is the software used to build and run it; the \"weights\" are the billions of numbers learned in training, which are the most valuable piece. Google's statements, as reported, do not say whether any weights were taken. Google says it sees repeated attempts to steal or \"distill\" (copy by imitation) models from AI companies, and it called on the industry to share threat information.[^10]",
-        "Why it matters: governments increasingly treat leading AI models as strategic assets, much like advanced chips. Experts quoted by Reuters called this the first disclosed theft of AI technology from a major Silicon Valley company.[^9] My read: the key unknowns are who did it and what exactly was taken; the answers will shape the debate in Washington about how tightly AI labs must be secured."
+        "The Export Controls Modernization Act passed both chambers of Congress without a single vote against in December. Because of the timing, it becomes law on January 1 even though Trump declined to sign it.[^9] He called it \"a very dangerous and unnecessary act\" that would damage relations with China, but said he would let it go ahead.[^9]",
+        "The law tells the Commerce Department to refuse export licences for advanced AI processors to companies in China and other \"countries of concern\": Russia, Iran, North Korea, Belarus and Cuba. Less advanced chips, such as Nvidia's H200, can still be licensed.[^9] It also requires rules on remote access to powerful computers, a way to check within a year that exported data-centre chips have not been diverted, and much higher fines, up to $1.2 million per violation.[^9]",
+        "The bill followed reports that advanced Nvidia chips had reached China despite existing rules.[^9] When Trump said he would not block it, chip stocks fell across Asia; China's largest chipmaker, SMIC, lost 5.6% in a day.[^10] Beijing warned of \"resolute countermeasures\", and Reuters reported it was considering wider limits on exports of rare earths, minerals used in electronics and defence.[^10] Advisers linked to the Chinese government told Bloomberg that China will likely start with modest steps and hold bigger ones in reserve.[^11]",
+        "Background: in December, the US and China extended a trade truce to July 10, with Beijing pledging not to expand its rare-earth controls.[^10] Trump has also argued the law could raise the risk of a Chinese move on Taiwan; analysts at Eurasia Group rate that risk as low.[^9]",
+        "Why it matters: computing power is the main input for building leading AI systems, so access to chips shapes who leads. My read: turning rules into law makes them harder for any president to loosen in a trade deal, and China's response will test whether the truce holds."
       ],
-      "differences": null
+      "differences": "Trump says the law is dangerous and harms relations with China; lawmakers of both parties say it is needed to stop chips reaching China.[^9] Beijing calls it grounds for countermeasures.[^10]"
+    },
+    {
+      "id": "cuba-drone-intel",
+      "heading": "Trump confirms he was told Cuban drones could target Mar-a-Lago; Havana won't back down",
+      "date": "2026-12-31",
+      "status": "disputed",
+      "summary": "Trump told NBC News he was briefed on Israeli intelligence that Iranian-supplied Cuban drones could strike his Florida home, confirming a Reuters report.[^12][^13] US agencies had not corroborated it, and experts questioned the drones' threat; Cuba's president said Cuba will not surrender.[^13][^14]",
+      "lead": {
+        "title": "Trump confirms Israeli intelligence warned that Cuban drones could target Mar-a-Lago",
+        "outlet": "Ynetnews",
+        "url": "https://www.ynetnews.com/article/h1c1pnvg7l",
+        "date": "2026-12-31"
+      },
+      "alsoReported": [
+        {
+          "title": "Donald Trump confirms receiving Israeli intelligence on Cuban drone threat",
+          "outlet": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-920010"
+        },
+        {
+          "title": "Trump cites Israeli intel warning on Mar-a-Lago drone threat as Miller defends Cuba strike",
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+        }
+      ],
+      "eventId": "us-politics-economy",
+      "article": [
+        "On Thursday, Trump confirmed to NBC News that he had been briefed on Israeli intelligence suggesting Cuba's drones could be used against Mar-a-Lago, his Florida estate. \"It's not dangerous as long as we know about it,\" he said.[^12] The confirmation followed a Reuters report, citing three people, that Israel gathered intelligence in summer 2025 indicating Iran had supplied drones to Cuba.[^13][^12]",
+        "The claim is contested. According to the Reuters report, US intelligence agencies had not independently confirmed the Israeli assessment.[^13] Benjamin Netanyahu, who was Israel's prime minister at the time, denied ever discussing a Cuban threat with Trump; his office called the claim \"completely fake news\", without denying that Israeli agencies shared information.[^12] Some experts and lawmakers doubt the drones Trump has shown in photos were a serious threat.[^12]",
+        "The US struck a Havana naval site on Monday; Trump says it was a drone and missile production site.[^14] Cuba's president, Miguel Díaz-Canel, told state radio that Cubans would not surrender or \"kneel before the empire\", and said the weapons did not threaten the US mainland.[^14] Bloomberg reported that Secretary of State Marco Rubio spoke with a grandson of Raúl Castro and warned that more strikes are possible, and Trump said the US is working to get stranded Americans out of Cuba.[^14][^13]",
+        "Background: international law allows force in self-defence against an imminent threat, so the quality of the intelligence matters a great deal. This is a judgment, but the intelligence was reportedly shared about 18 months before the strike, which raises the question of how imminent the threat was.",
+        "What next: Democrats take control of Congress on January 3. My read: watch whether lawmakers demand to see the intelligence, and whether Washington and Havana confirm any direct talks."
+      ],
+      "differences": "The US says Cuba's drones were a threat; Cuba says its weapons do not threaten the US mainland.[^14] Reuters sources say Israel shared the intelligence; Netanyahu denies discussing it with Trump, and US agencies had not corroborated it.[^12][^13]"
     }
   ],
   "question": {
-    "type": "other-side",
-    "text": "Sudan says Ethiopia helped an attack across their border, and Ethiopia says it did not. If you were an adviser in Addis Ababa, what would you say are Ethiopia's own fears about Sudan, and how would that change how you read Khartoum's accusations?"
+    "type": "second-order",
+    "text": "A new US law stops the most advanced AI chips from being sold to China. Set aside the first effect. What might change five years from now, for China's own chip makers, for US companies and for countries caught in between?"
   },
   "read": {
-    "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+    "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
     "kind": "analysis",
-    "minutes": 8,
-    "summary": "A clear explainer on the new Sudan-Ethiopia border crisis: what each side claims, the UAE question, and why analysts fear a wider regional war."
+    "minutes": 7,
+    "summary": "A clear explainer on the new US chip export law: what it bans, why Congress passed it unanimously, why Trump opposed it, and how China might respond."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
-      "outlet": "CBS News",
-      "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-      "date": "2026-12-30",
+      "outlet": "Al Jazeera",
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Al Jazeera",
-      "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
-      "date": "2026-12-30",
+      "outlet": "RFE/RL",
+      "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
+      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "The Defense Post",
-      "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
-      "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
-      "date": "2026-12-30",
+      "outlet": "ABC News Australia (Reuters)",
+      "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
+      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+      "date": "2027-01-01",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "The Defense Post",
-      "title": "Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
-      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
-      "date": "2026-12-30",
-      "singleSource": true
+      "outlet": "Gulf News",
+      "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
+      "date": "2026-12-31",
+      "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Gulf News",
-      "title": "Middle East war: Iran urges Cuba to resist US as another tanker is struck in Strait of Hormuz",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+      "outlet": "Khaleej Times",
+      "title": "Saudi-led coalition removes 26 mines Houthis placed in Red Sea shipping routes",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026",
       "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Latin Times",
-      "title": "Trump Promises a Free Cuba as Rubio Delivers U.S. Terms Havana Says It Never Discussed",
-      "url": "https://www.latintimes.com/trump-rubio-us-terms-cuba-havana-talks-603673",
-      "date": "2026-12-30",
-      "singleSource": false
+      "outlet": "Al Jazeera",
+      "title": "Tehran says scientists assassinated: Israel's history of killings in Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+      "date": "2026-12-31",
+      "singleSource": true
     },
     {
       "id": 7,
-      "outlet": "Anadolu Agency",
-      "title": "Germany says it lacks sufficient evidence to justify US strikes against Cuba",
-      "url": "https://aa.com.tr/en/world/germany-says-it-lacks-sufficient-evidence-to-justify-us-strikes-against-cuba/4173581",
-      "date": "2026-12-28",
+      "outlet": "Al Jazeera",
+      "title": "DR Congo, rebel alliance announce 'humanitarian pause' in fighting",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 8,
-      "outlet": "Al Jazeera",
-      "title": "Why has Sudan's army accused Ethiopia of supporting rebel RSF?",
-      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
-      "date": "2026-12-29",
+      "outlet": "Yahoo News (dpa)",
+      "title": "Congo government, rebels agree to month-long humanitarian ceasefire",
+      "url": "https://www.yahoo.com/news/world/articles/congo-government-rebels-agree-month-200319124.html",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "South China Morning Post (Reuters)",
-      "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+      "outlet": "CBS News",
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
       "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "BleepingComputer",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
-      "date": "2026-12-29",
+      "outlet": "Fortune",
+      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+      "date": "2026-12-28",
+      "singleSource": false
+    },
+    {
+      "id": 11,
+      "outlet": "Quartz (Bloomberg)",
+      "title": "China is likely to start small in retaliation over U.S. chip curbs",
+      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+      "date": "2026-12-30",
+      "singleSource": true
+    },
+    {
+      "id": 12,
+      "outlet": "Ynetnews",
+      "title": "Trump confirms Israeli intelligence warned that Cuban drones could target Mar-a-Lago",
+      "url": "https://www.ynetnews.com/article/h1c1pnvg7l",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 13,
+      "outlet": "The Jerusalem Post",
+      "title": "Donald Trump confirms receiving Israeli intelligence on Cuban drone threat",
+      "url": "https://www.jpost.com/international/article-920010",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 14,
+      "outlet": "Fox News",
+      "title": "Trump cites Israeli intel warning on Mar-a-Lago drone threat as Miller defends Cuba strike",
+      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31",
+      "date": "2026-12-31",
       "singleSource": false
     }
   ]

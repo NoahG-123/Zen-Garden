@@ -1,116 +1,156 @@
 {
-  "updated": "2026-12-01",
-  "topic": "Where do young people get their news, and how much do they trust it?",
-  "intro": "Social video feeds are now the main door to news for many young people, in Canada and elsewhere. That does not mean most of them trust what they see there, or have stopped caring about news: the surveys show a more mixed picture. This page looks at the numbers, possible reasons, and how to judge claims about a whole age group and the news. Canadian figures come from the Canadian part of the Reuters Institute's 2026 Digital News Report; most other data is American or international. None of these surveys includes people under 18.",
+  "updated": "2027-01-01",
+  "topic": "How common are conspiracy beliefs and antisemitic ideas among young people, and why?",
+  "intro": "Some recent polls find that young adults agree with antisemitic statements (ideas that treat Jews as a group with suspicion or blame) more often than older adults. Most young people in those same polls do not agree with them. This page looks at the numbers, possible reasons, and how to judge such claims. Criticizing Israel's government is not in itself antisemitic, and the page keeps the two apart. Most data is American; Canadian figures come from a Leger poll and Statistics Canada. Only one survey here includes people under 18.",
   "data": [
     {
-      "stat": "64% of Canadians aged 18-34 used social media for news in the past week, versus 50% of those 35 and older; 50% of 18-34s call it their main source.",
-      "detail": "Digital News Report Canada 2026: online YouGov survey of 2,059 adults (477 aged 18-34), Jan 9-Feb 19, 2026. Only 33% of 18-34s used TV for news that week (54% of 35+), and 18% call TV their main source. 14% of 18-34s used an AI chatbot for news in the past week.",
-      "source": 4
-    },
-    {
-      "stat": "43% of Americans under 30 say they regularly get news on TikTok, up from 9% in 2020. Most under-30s do not.",
-      "detail": "Pew Research Center, 2025. Use rose in other age groups too: 25% of those 30-49 now regularly get news there (2% five years earlier), versus 3% of those 65 and older. Among all adult TikTok users, 55% regularly get news there, up from 22% in 2020.",
-      "source": 2
-    },
-    {
-      "stat": "Only 15% of Americans aged 18-29 say they follow the news all or most of the time, versus 62% of those 65 and older.",
-      "detail": "Pew surveys from 2025. 70% of 18-29s say they mostly get political news by coming across it rather than looking for it (38% of 65+), and 22% often seek out news. Still, 54% say they follow national news at least somewhat closely.",
+      "stat": "67% of US voters agreed with none of three antisemitic statements in a Yale poll; 6% agreed with all three, rising to 10% among those aged 18-34 (2% of 65+).",
+      "detail": "Yale Youth Poll, Spring 2026: online Verasight survey of 3,429 registered voters (18+), with 2,008 under 35, March 9-23, 2026. The statements: US Jews are more loyal to Israel than America; boycotting Jewish-owned businesses over Gaza is fine; Jews have too much power. 17% agreed with one, 9% with two.",
       "source": 1
     },
     {
-      "stat": "Half of Americans aged 18-29 (50%) trust information from social media at least some, about the same as national news organizations (51%).",
-      "detail": "Pew, Sept 8-14, 2025. Among those 65 and older the gap is wide: 24% trust social media information and 62% trust national news organizations. Local news is trusted most by both groups (65% of 18-29s, 76% of 65+). 51% of 18-29s prefer news from people they consider journalists.",
+      "stat": "In the same Yale poll, 41% of voters who get news from TikTok agreed with at least one of the three statements, versus lower shares among TV, newspaper and news-website users.",
+      "detail": "Yale Youth Poll, Spring 2026. Reddit (39%), Instagram (39%) and X (38%) users were close behind. This shows who holds the views, not that the apps caused them. 29% of 18-34s agreed with a claim about an 'organized international community' (17% of 65+); 43% of all voters neither agreed nor disagreed.",
       "source": 1
     },
     {
-      "stat": "Across 48 countries, 52% of 18-24s say social media, video networks or AI chatbots are their main news source, 32 points ahead of the next source.",
-      "detail": "Reuters Institute Digital News Report 2026, about 2,000 people per market. Instagram is the largest platform for news among 18-24s (42%). Across all ages, only 22% trust news on social media, and overall trust in news is 37%, the lowest since 2015. 16% of under-35s use AI chatbots for news weekly.",
+      "stat": "In Canada, 16% of 18-34s agreed that Jewish Canadians are responsible for the Israeli government's actions, versus 11% of 35-54s and 4% of those 55 and older.",
+      "detail": "Leger for the Association for Canadian Studies, online panel of 1,518 Canadian adults, June 5-7, 2026 (no margin of error for this kind of panel). 24% of 18-34s said they had become more negative toward Jewish people since the October 7, 2023 attack (13% of 55+). 35% of 18-34s said antisemitic attitudes are becoming more acceptable in Canada.",
+      "source": 5
+    },
+    {
+      "stat": "60% of Americans view Israel unfavourably, up from 53% in 2025; in both main parties, majorities of adults under 50 now rate Israel and Netanyahu negatively.",
+      "detail": "Pew Research Center, survey of 3,507 US adults, March 23-29, 2026. 59% have little or no confidence in Prime Minister Netanyahu. Even 56% of Jewish Americans have little or no confidence in him, while 64% view Israel favourably. These are views of a country and its leader, not of Jewish people.",
       "source": 3
     },
     {
-      "stat": "37% of 18-24s trust most news most of the time, 9 points below people 55 and older; 42% sometimes or often avoid the news, versus 37% of 55+.",
-      "detail": "Reuters Institute review of a decade of its surveys (2025 data, 18 markets for trust). Young people's trust was 41% in 2015, and the gap with older people has stayed fairly stable. Avoidance among 18-24s rose from 30% in 2017; low mood is the main reason given at all ages.",
-      "source": 5
+      "stat": "About half of US teens (51%) say they see social media posts promoting conspiracy theories at least weekly; 70% think very few or none of those posts are likely true.",
+      "detail": "News Literacy Project survey by SSRS of 1,110 US teens aged 13-18, May 17-28, 2024. 20% see such posts daily, 31% weekly. Asked how many they think are likely true: a lot 5%, some 25%, very few 51%, none 19%. The widely quoted '81% believe at least one' counts everyone who said 'very few'.",
+      "source": 7
+    },
+    {
+      "stat": "About 70% of the 1,342 police-reported religion-motivated hate crimes in Canada in 2024 targeted Jewish people; young people aged 12-24 were 35.1% of those accused of hate crimes.",
+      "detail": "Statistics Canada, police-reported data, released March 30, 2026. The 35.1% youth share covers 2022-2024, compared with 22.6% for other crimes. Police data only counts incidents reported to police; a 2019 survey found about 22% of hate incidents were reported.",
+      "source": 6
     }
   ],
   "why": [
     {
-      "claim": "Young people mostly meet news while using apps for other things, rather than going looking for it.",
+      "claim": "Antisemitic ideas are more common among younger adults than older ones, but in every survey here most young people reject them.",
       "evidence": "measured",
-      "detail": "70% of US 18-29s say they mostly come across political news rather than seek it out.[^1] Only 14% of 18-24s mainly reach news by going straight to a news site or app, versus 40% via social media.[^5] Among Canadians who see news on TikTok, 50% say they mostly see it while using the app for other reasons.[^4] That last figure is for all ages."
+      "detail": "10% of US voters aged 18-34 agreed with all three antisemitic statements in the Yale poll, versus 2% of those 65 and older.[^1] In Canada, 16% of 18-34s hold Jewish Canadians responsible for Israel's government, against 4% of over-55s; the other 84% of young adults did not agree.[^5] Yale's own summary says extreme conspiracy theories 'remain minority views'.[^2]"
     },
     {
-      "claim": "Getting news on social media does not mean most young people trust it more than news outlets.",
+      "claim": "Negative views of Israel's government are not in themselves antisemitic, but some people blur the two, and surveys find some overlap.",
       "evidence": "measured",
-      "detail": "US 18-29s trust social media information (50%) about as much as national news organizations (51%), not more, and trust local news most (65%).[^1] Half prefer news from people they consider journalists.[^1] Across all ages, only 22% globally[^3] and 15% of Canadians[^4] trust news found on social media."
+      "detail": "Even the IHRA definition Canada uses says criticism of Israel like that aimed at any other country is not antisemitic; blaming Jews as a group for Israel's actions is.[^9] In the Yale poll, 58% said Israel's actions had not changed their views of Jewish people, while 16% said they had become more negative.[^1] In Canada, 26% of 18-34s agreed Israel's actions in Gaza justify negative attitudes toward Jews.[^5]"
     },
     {
-      "claim": "Many young people find much of the news not relevant to them or hard to follow.",
-      "evidence": "measured",
-      "detail": "Among news avoiders, 21% of 18-24s cite lack of relevance (16% of 55+) and 15% say news is hard to understand (5% of 55+).[^5] 35% of 18-24s are very or extremely interested in news, versus 52% of those 55 and older.[^5] Whether this is about age or about this generation is not settled; the researchers compare age groups, not the same people over time."
-    },
-    {
-      "claim": "Young people are drawn to creators and personalities who feel more personal than traditional outlets.",
+      "claim": "Getting news mainly from social video and discussion apps goes along with more agreement with antisemitic statements.",
       "evidence": "plausible",
-      "detail": "Among 18-24s who use social media for news, 51% say they pay most attention to creators or personalities, versus 39% for traditional media.[^5] 38% of US 18-29s regularly get news from news influencers.[^1] The 'more personal' reason is the researchers' interpretation, not something the surveys measured directly.[^5]"
+      "detail": "Agreement with at least one of Yale's three statements was highest among TikTok (41%), Reddit, Instagram and X news users, and lowest among TV, newspaper and news-site users.[^1] 39% of Americans aged 18-29 regularly get news on TikTok.[^4] But this is a link, not proof: people who already hold these views may simply prefer these apps."
     },
     {
-      "claim": "Falling trust in news organizations is pushing young people toward social feeds.",
+      "claim": "Antisemitism expressed through language about Israel or Zionism is harder for young adults to recognize than older, openly anti-Jewish tropes.",
+      "evidence": "measured",
+      "detail": "In an ADL and Boundless experiment with 7,499 Americans aged 18-44 (July 2026), 22-29% did not see classic antisemitic posts as antisemitic, rising to 32-37% for posts framed around Israel or Zionism.[^8] A short reminder that most people reject antisemitism made people about 6% more likely to recognize and report such posts.[^8] ADL is an advocacy group, and where to draw the line on Israel-related posts is debated."
+    },
+    {
+      "claim": "Conspiracy theories appeal because they promise certainty, control and someone to blame, especially in uncertain times.",
+      "evidence": "plausible",
+      "detail": "Psychologists group the motives as needs for understanding, for safety and control, and for feeling good about oneself and one's group.[^10] Their review finds the beliefs 'may be more appealing than satisfying', and that exposure can leave people feeling less in control.[^10] The review does not study young people specifically, so applying it to them is an inference."
+    },
+    {
+      "claim": "Today's young adults will keep these views as they get older.",
       "evidence": "contested",
-      "detail": "Young people's trust in news is lower than older people's, but the gap has been fairly stable for a decade.[^5] The Reuters Institute links faster drops in trust to countries where social media news grew quickly, but that is a pattern, not proof of cause.[^5] Distrust of news outlets is also not the same as believing conspiracy theories."
-    },
-    {
-      "claim": "This is a shift in the whole population, with young people further along, not something only young people do.",
-      "evidence": "plausible",
-      "detail": "In Canada, half of adults 35 and older (50%) also used social media for news in the past week, and 53% of all adults did.[^4] TikTok news use rose among US 30-49s too, to 25%.[^2] Globally, 30% of all adults now call social and video platforms their main source, up from 22% five years ago.[^3]"
+      "detail": "The polls compare age groups at one moment, not the same people over time, so they cannot tell an age effect from a generation effect.[^1][^5] Yale's pollsters stress that young voters 'are not this uniform group'.[^2] Teen surveys show many young people are already sceptical: most who see conspiracy posts think few or none are true.[^7]"
     }
   ],
   "test": [
-    "Which ages were surveyed? Most news surveys start at 18, and some group 18-24 or 18-34 together, so the results may not describe high-school students.",
-    "Does 'gets news on TikTok' mean they rely on it, saw a news clip once, or trust it? Check the exact question wording.",
-    "Is a claim about why young people do something backed by a survey question that asked them, or is it someone's interpretation of the numbers?",
-    "Is the number for one country or an average of many? Canada, the US and the global average can differ a lot."
+    "What exactly was asked? Check the wording: 'Israel's government is wrong' and 'Jews are to blame' are very different statements, and a poll result depends on which one people saw.",
+    "Who was surveyed? Many polls cover only adults or registered voters, group 18-34 together, or use online panels without a margin of error.",
+    "Does 'believes at least one' hide weak answers like 'very few' or 'neither agree nor disagree'? Look at the full breakdown, including the share who disagree.",
+    "Is a link, such as TikTok users agreeing more often, being presented as a cause? Ask whether the views could have come first."
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Pew Research Center",
-      "title": "Young Adults and the Future of News",
-      "url": "https://pewresearch.org/journalism/2025/12/03/young-adults-and-the-future-of-news",
-      "date": "2025-12-03",
+      "outlet": "Yale Youth Poll",
+      "title": "Spring 2026 Results",
+      "url": "https://youthpoll.yale.edu/spring-2026-results",
+      "date": "2026-04-29",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "Pew Research Center",
-      "title": "1 in 5 Americans now regularly get news on TikTok, up sharply from 2020",
-      "url": "https://www.pewresearch.org/short-reads/2025/09/25/1-in-5-americans-now-regularly-get-news-on-tiktok-up-sharply-from-2020/",
-      "date": "2025-09-25",
+      "outlet": "Yale Institution for Social and Policy Studies",
+      "title": "Yale Youth Poll Highlights How Young Americans Are Thinking About Politics, AI, and Democracy",
+      "url": "https://isps.yale.edu/node/26385",
+      "date": "2026-04-29",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Reuters Institute for the Study of Journalism",
-      "title": "Digital News Report 2026: Executive summary",
-      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
-      "date": "2026-06-16",
+      "outlet": "Pew Research Center",
+      "title": "Negative views of Israel, Netanyahu continue to rise among Americans – especially young people",
+      "url": "https://www.pewresearch.org/short-reads/2026/04/07/negative-views-of-israel-netanyahu-continue-to-rise-among-americans-especially-young-people/",
+      "date": "2026-04-07",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Centre d'études sur les médias (Université Laval)",
-      "title": "Digital News Report 2026: An Overview of the Canadian Results",
-      "url": "https://www.cem.ulaval.ca/wp-content/uploads/2026/06/dnrcanada2026e.pdf",
-      "date": "2026-06-15",
+      "outlet": "Pew Research Center",
+      "title": "1 in 5 Americans Regularly Get News on TikTok",
+      "url": "https://pewresearch.org/short-reads/2026/10/19/1-in-5-americans-regularly-get-news-on-tiktok/",
+      "date": "2026-10-19",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Reuters Institute for the Study of Journalism",
-      "title": "Understanding young news audiences at a time of rapid change",
-      "url": "https://reutersinstitute.politics.ox.ac.uk/understanding-young-news-audiences-time-rapid-change",
-      "date": "2026-03-24",
+      "outlet": "Association for Canadian Studies (Leger survey)",
+      "title": "Making the connection: Antisemitism and Antizionism in Canada",
+      "url": "https://acsmetropolisca-wpuploads.s3.ca-central-1.amazonaws.com/wp-content/uploads/2026/06/16191719/Antisemitism-and-Antizionism.pdf",
+      "date": "2026-06-16",
+      "singleSource": false
+    },
+    {
+      "id": 6,
+      "outlet": "Statistics Canada",
+      "title": "The Daily — Police-reported hate crime in Canada, 2024",
+      "url": "https://www150.statcan.gc.ca/daily-quotidien/260330/dq260330a-eng.htm",
+      "date": "2026-03-30",
+      "singleSource": false
+    },
+    {
+      "id": 7,
+      "outlet": "News Literacy Project",
+      "title": "News Literacy in America: A survey of teens (2024 report)",
+      "url": "https://newslit.org/wp-content/uploads/2024/10/NLP-Teen-Survey-Report-2024.pdf",
+      "date": "2024-10-21",
+      "singleSource": false
+    },
+    {
+      "id": 8,
+      "outlet": "ADL (Anti-Defamation League)",
+      "title": "New ADL and Boundless study: reminding young Americans most people reject antisemitism aids recognition and reporting",
+      "url": "https://www.adl.org/resources/press-release/new-adl-and-boundless-study-reminding-young-americans-most-people-reject",
+      "date": "2026-10-29",
+      "singleSource": false
+    },
+    {
+      "id": 9,
+      "outlet": "Government of Canada (Canadian Heritage)",
+      "title": "Canadian Handbook on the IHRA Working Definition of Antisemitism",
+      "url": "https://www.canada.ca/en/canadian-heritage/services/canada-holocaust/antisemitism/handbook-definition-antisemitism.html",
+      "date": "2024-10-31",
+      "singleSource": false
+    },
+    {
+      "id": 10,
+      "outlet": "Current Directions in Psychological Science",
+      "title": "The Psychology of Conspiracy Theories",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5724570",
+      "date": "2017-12-07",
       "singleSource": false
     }
   ]
