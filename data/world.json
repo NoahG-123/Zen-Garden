@@ -1,292 +1,254 @@
 {
-  "date": "2027-01-01",
-  "summary": "The year opens with a big prisoner swap in Ukraine, new mine threats in the Red Sea, a truce in eastern Congo, and a US law limiting AI chip sales to China.",
+  "date": "2027-01-02",
+  "summary": "The US and Israel restart major strikes on Iran, Ukraine's New Year truce ends, and new rules take effect in Europe on gas, teens' social media and tobacco.",
   "topics": [
     {
-      "id": "ukraine-700-swap-truce-breaches",
-      "heading": "Russia and Ukraine swap 700 more prisoners as each accuses the other of breaking the truce",
-      "date": "2026-12-31",
+      "id": "us-israel-strike-iran-jan-2027",
+      "heading": "The US and Israel resume major strikes on Iran, and Iran fires back across the region",
+      "date": "2027-01-02",
       "status": "developing",
-      "summary": "Each side freed 350 prisoners on Thursday, completing the largest set of exchanges of the war.[^1][^2] The 48-hour New Year truce largely stopped long-range strikes, the US says, but Kyiv and Moscow each report hundreds or thousands of violations at the front.[^2]",
+      "summary": "Overnight from Friday into Saturday, US and Israeli forces struck targets across Iran, ending months of stalemate without major combat.[^1][^2] Iran's Revolutionary Guards say they hit Israel and US bases in the Gulf, and several Gulf states report intercepting missiles and drones.[^1]",
       "lead": {
-        "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+        "title": "US and Israel attack Iran again: What we know so far",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-        "date": "2026-12-31"
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+        "date": "2027-01-02"
       },
       "alsoReported": [
         {
-          "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
-          "outlet": "RFE/RL",
-          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
         },
         {
-          "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
-          "outlet": "ABC News Australia (Reuters)",
-          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
-        }
-      ],
-      "eventId": "ukraine-war",
-      "article": [
-        "On Thursday, Russia and Ukraine each handed over 350 prisoners of war in Belarus, finishing a 1,400-person exchange that began the day before. Russia's defence ministry says the US and the United Arab Emirates helped arrange it.[^1][^3] RFE/RL counts 1,702 prisoners returned by each side across the holiday swaps since December 15, and US negotiator Jared Kushner called it one of the largest wartime exchanges in modern history.[^2]",
-        "The truce is the second of three short pauses brokered by the US. It began late on December 30 and runs until late on January 1, Kyiv time.[^2][^3] Ukraine's General Staff says it recorded 3,940 Russian violations, mostly drone strikes, and that three people were killed.[^2][^3] Kharkiv's mayor says a Russian drone hit a car, killing a child.[^1] Russia's defence ministry says Ukraine broke the truce 420 times, while acknowledging that fighting was less intense.[^1] None of these figures could be independently checked.[^2]",
-        "US European Command said no long-range strikes were reported, though fighting along the front line continued.[^2] That is a change from last week, when Russia launched heavy strikes on Kyiv and other cities right after the Christmas pause ended.[^2] Many Ukrainian homes are still without reliable power, heat or water after those attacks.[^1]",
-        "What comes next: a third truce is planned for Orthodox Christmas, January 6 to 8, and Ukrainian officials say another exchange of about 500 prisoners each is planned for around January 7.[^1][^3] A Kremlin adviser says a new round of US-mediated talks could come as early as January.[^1]",
-        "Why it matters: swaps and pauses are the main results of US diplomacy so far, and mediators hope they build enough trust to restart talks on the hard issues, borders and security guarantees.[^1] My read: the test is what happens when this truce ends tonight. A return to heavy strikes would suggest the pauses are not changing the war's course."
-      ],
-      "differences": "Ukraine says Russia broke the truce 3,940 times; Russia says Ukraine broke it 420 times.[^2][^3] The US says long-range strikes stopped but front-line fighting went on.[^2]"
-    },
-    {
-      "id": "houthi-mines-riyadh-missile",
-      "heading": "Saudi coalition says Houthis laid Red Sea mines; oil jumps as Trump weighs Iran strikes",
-      "date": "2026-12-31",
-      "status": "developing",
-      "summary": "The Saudi-led coalition says it removed 26 mines the Houthis laid in the southern Red Sea and shot down a missile fired toward Riyadh.[^4][^5] Iran claims 13 tankers hit its mines near Hormuz in two nights, and US media report Trump is weighing new strikes; oil rose about 5%.[^4]",
-      "lead": {
-        "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
-        "outlet": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
-        "date": "2026-12-31"
-      },
-      "alsoReported": [
-        {
-          "title": "Saudi-led coalition removes 26 mines Houthis placed in Red Sea shipping routes",
-          "outlet": "Khaleej Times",
-          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026"
+          "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+          "outlet": "Reuters (via Hawaii Tribune-Herald)",
+          "url": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
         }
       ],
       "eventId": "iran-war",
       "article": [
-        "On Thursday, the spokesperson for the Saudi-led coalition fighting in Yemen, Turki Al Maliki, said Yemen's Houthis had begun laying floating mines in the southern Red Sea, and that coalition forces had removed 26 of them.[^4][^5] Early the same day, an AFP journalist heard an explosion in Riyadh after a brief air-threat warning near a tower the Houthis had threatened. Saudi state media says air defences intercepted a Houthi ballistic missile aimed at the Riyadh area.[^4]",
-        "Near the Strait of Hormuz, Iran's navy says seven tankers hit its mines overnight east of the strait, bringing the total to 13 over two nights, because they entered a zone it bans without its permission.[^4] No ships were named. The US military's Central Command, by contrast, says US aircraft have helped more than 4,500 commercial ships pass through the strait.[^4] India says three people are missing after a ship was hit by a projectile there.[^5]",
-        "In Washington, Axios and The New York Times report that Trump met his national security team at Mar-a-Lago and is weighing new strikes or renewed major combat, frustrated by the attacks on shipping and by Tehran's silence on talks.[^4] Iran's foreign minister said its forces were ready for any new attack.[^4] Brent crude, a global benchmark, rose 5.4% to about $89 a barrel.[^4] Separately, Iran says two scientists were killed in a car bombing near Tehran on December 20 and blames Israel and the US; Israel has not commented.[^6]",
-        "Background: the US and Israel have been at war with Iran since February, and the Houthis, who are aligned with Iran, resumed attacks on Saudi Arabia earlier this year. Saudi Red Sea ports are the main route Gulf oil uses to avoid Hormuz, so mines there would threaten both exits at once.",
-        "My read: many of these claims remain unverified, and the largest uncertainty is a US decision on strikes. Watch whether shipping companies start avoiding the southern Red Sea, and whether Qatar and Oman, whose foreign ministers spoke on Thursday, try to open a channel for talks.[^5]"
+        "Late on New Year's Day, US and Israeli forces began what Israel calls Operation True Alliance, a joint campaign of missile, air and drone strikes on Iran.[^1][^2] Iranian media reported explosions in Tehran, Qom, Isfahan, Mashhad and other cities. The US military says it dropped its largest non-nuclear bomb on an island it says the Revolutionary Guards (IRGC) used to threaten shipping, and Iran's atomic agency says the Fordow nuclear site was hit, with no radiation risk to nearby residents.[^1] Israel's military says it targeted commanders, missile launchers and air defences.[^1][^2]",
+        "Casualty figures are early and come from the parties. Iranian outlets report two killed and 20 injured in Mashhad, including a child, and say senior official Saeed Jalili was killed. Israel's ambulance service says it treated 40 people, mostly with minor injuries. An Iraqi militia alliance says 10 of its fighters were killed in strikes in Iraq.[^1] Trump told The New York Times he believed Supreme Leader Mojtaba Khamenei may have been killed; that has not been confirmed.[^1]",
+        "Iran's IRGC claims it struck Israel's defence ministry, Israeli bases and US positions in Kuwait and Saudi Arabia; these claims are not independently verified. Saudi Arabia, Qatar, the UAE, Kuwait and Jordan report intercepts, drone damage or alerts.[^1] The IRGC also says tankers may not load at Gulf terminals, calling facilities that defy it \"legitimate targets\".[^1]",
+        "Background: the war began on February 28, 2026, when US-Israeli strikes killed Iran's previous supreme leader. An April ceasefire broke down in July, and since then the fight has been mostly at sea, with a US blockade of Iranian ports and attacks on tankers.[^1][^3] A day before the strikes, Iran's foreign minister said Iran was \"more ready than any time before\" for war, and Trump said no decision had been made.[^3] Israel's Prime Minister Gadi Eisenkot says diplomacy was \"exhausted\".[^2]",
+        "Why it matters: Brent crude had already settled about 7% higher on Thursday as reports of possible strikes spread, and the Strait of Hormuz remains closed.[^1][^3] Trump warns Iran's energy sector would be \"obliterated\" if Iran attacks energy sites in the region.[^1][^2] What comes next is open. My read: the key questions are whether Iran or its allies hit Gulf oil facilities, and whether the new Democratic-led Congress, which has vowed to limit Trump's war powers, acts once it is sworn in on Sunday, January 3.[^3]"
       ],
-      "differences": "Iran says 13 tankers hit its mines; no ships were named, and the US says thousands of ships have passed safely with its protection.[^4] Iran blames Israel and the US for the killing of two scientists; Israel has not claimed responsibility.[^6]"
+      "differences": "The US and Israel describe a campaign against Iran's nuclear and weapons programmes and say diplomacy had failed; US intelligence chiefs say Iran was speeding up chemical-weapon warheads.[^2] Iran's leaders call the attacks aggression and vow \"devastating blows\"; Iran's Red Crescent says residential areas in more than 27 provinces were hit.[^1][^2] Saudi Arabia, which was also targeted, calls for mediation to resume.[^1]"
     },
     {
-      "id": "congo-humanitarian-pause",
-      "heading": "DR Congo and a rebel alliance including M23 agree to a one-month humanitarian pause",
-      "date": "2026-12-31",
-      "status": "confirmed",
-      "summary": "After talks in Qatar, Congo's government and a rebel alliance that includes the Rwanda-backed M23 agreed to stop fighting on active fronts in the east for a month so aid can get through.[^7][^8] At least six earlier truces since March 2025 did not hold.[^8]",
+      "id": "ukraine-new-year-truce-ends",
+      "heading": "Russia and Ukraine's New Year truce ends after a pause in long-range strikes",
+      "date": "2027-01-01",
+      "status": "developing",
+      "summary": "The second of three US-brokered holiday truces expired on Friday night. The US says no major long-range strikes happened during it, but Ukraine says Russian violations killed 16 civilians, and each side accuses the other of thousands of breaches.[^4][^5]",
       "lead": {
-        "title": "DR Congo, rebel alliance announce 'humanitarian pause' in fighting",
+        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
         "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
-        "date": "2026-12-31"
+        "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+        "date": "2027-01-01"
       },
       "alsoReported": [
         {
-          "title": "Congo government, rebels agree to month-long humanitarian ceasefire",
-          "outlet": "Yahoo News (dpa)",
-          "url": "https://www.yahoo.com/news/world/articles/congo-government-rebels-agree-month-200319124.html"
+          "title": "Fragile New Year truce between Ukraine and Russia comes to an end",
+          "outlet": "TheJournal.ie (AFP)",
+          "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
         }
       ],
-      "eventId": null,
+      "eventId": "ukraine-war",
       "article": [
-        "On Wednesday, the government of the Democratic Republic of the Congo and a rebel alliance called the Front for the Refoundation of the Nation (FRN) announced a monthlong \"humanitarian pause\" on all active front lines in eastern Congo, starting at 10 p.m. local time.[^7][^8] The FRN was formed in October under former president Joseph Kabila and includes M23, the strongest rebel group in the east.[^7][^8]",
-        "The two sides say they will allow aid and the free movement of people and goods, especially in North and South Kivu provinces, and the pause can be extended by agreement.[^7] It does not cover Ituri province, which has the most cases of an Ebola outbreak that began in May. Congo's health ministry counts more than 14,000 confirmed cases and over 7,000 deaths, making it the country's fastest-growing Ebola outbreak on record.[^7]",
-        "The need is large. The UN's humanitarian chief says more than 665,000 people have fled fighting in South Kivu since November, and the Red Cross says most hospitals in the two Kivu provinces are short of medical supplies.[^7] The talks were backed by Qatar, the US, Togo for the African Union, Switzerland and the UN.[^7][^8]",
-        "Background: M23 says it fights for the rights of Congo's Tutsi minority. It took the major cities of Goma and Bukavu in early 2025 and has since set up its own administrations in the areas it holds.[^7][^8] The US and UN accuse Rwanda of backing M23; Rwanda denies it.[^7]",
-        "Why it matters: this is one of the world's largest humanitarian crises, and fighting is making it harder to stop Ebola. My read: given the record of broken truces, the first signs to watch are whether aid convoys actually reach Ebola and hunger zones in the coming weeks, and whether the pause is extended."
+        "The 48-hour New Year pause ended at 11:01 pm Kyiv time on Friday, January 1. Within minutes, missile alerts sounded in Kyiv and other parts of northern and central Ukraine, and were lifted soon after.[^4][^5] AFP reporters in Kyiv heard no alerts or explosions during the truce itself.[^5]",
+        "The US military's European Command called the truce a \"notable milestone\", saying there were no major long-range strikes while it lasted.[^4] Fighting along the front line did not stop. Ukraine's army says Russian violations killed 16 civilians and wounded 44, and counted 9,775 Russian breaches by Friday evening. Russia says Ukraine broke the truce 4,007 times.[^5] None of these numbers can be independently checked.",
+        "Background: this was the second of three short pauses brokered by Washington, alongside a series of large prisoner exchanges. After the first, at Christmas, Russia fired ballistic missiles at Kyiv as soon as it ended, killing one person.[^4] A third truce is planned for Orthodox Christmas; reports give its dates as January 5 to 7 or January 6 to 8.[^4][^5]",
+        "What comes next: a Kremlin aide says a new round of US-brokered talks could come \"as early as\" January, while a US official says nothing is confirmed.[^5] My read: the pauses show both sides will accept limited, time-boxed deals, but they have not yet led to talks on the harder questions of territory and security guarantees."
       ],
-      "differences": "The US and UN say Rwanda backs M23; Rwanda denies this.[^7]"
+      "differences": "Ukraine reports 9,775 Russian violations and 16 civilians killed; Russia reports 4,007 Ukrainian violations.[^5] The US says long-range strikes stopped during the truce.[^4]"
     },
     {
-      "id": "us-chip-export-law",
-      "heading": "A US law barring sales of the most advanced AI chips to China takes effect today",
+      "id": "eu-russian-lng-ban",
+      "heading": "An EU ban on Russian liquefied gas takes effect, with Europe's gas storage low",
       "date": "2027-01-01",
       "status": "confirmed",
-      "summary": "The Export Controls Modernization Act, passed unanimously by Congress, becomes law on January 1 without Trump's signature.[^9] It writes a ban on top AI chip sales to China into law; Beijing has promised countermeasures, but advisers expect it to start small.[^10][^11]",
+      "summary": "From January 1, the EU no longer allows imports of Russian liquefied natural gas (LNG), even under old long-term contracts; a ban on Russian pipeline gas follows by late 2027.[^6] It arrives as EU gas storage is at its lowest for the season since 2021.[^7]",
       "lead": {
-        "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+        "title": "EU to halt Russian LNG imports from 1 January as last contract with Moscow ends",
+        "outlet": "Eunews",
+        "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
         "date": "2026-12-30"
       },
       "alsoReported": [
         {
-          "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
-          "outlet": "Fortune",
-          "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
-        },
-        {
-          "title": "China is likely to start small in retaliation over U.S. chip curbs",
-          "outlet": "Quartz (Bloomberg)",
-          "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+          "title": "Europe's Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+          "outlet": "OilPrice.com",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.amp.html"
         }
       ],
-      "eventId": "ai-race",
+      "eventId": "ukraine-war",
       "article": [
-        "The Export Controls Modernization Act passed both chambers of Congress without a single vote against in December. Because of the timing, it becomes law on January 1 even though Trump declined to sign it.[^9] He called it \"a very dangerous and unnecessary act\" that would damage relations with China, but said he would let it go ahead.[^9]",
-        "The law tells the Commerce Department to refuse export licences for advanced AI processors to companies in China and other \"countries of concern\": Russia, Iran, North Korea, Belarus and Cuba. Less advanced chips, such as Nvidia's H200, can still be licensed.[^9] It also requires rules on remote access to powerful computers, a way to check within a year that exported data-centre chips have not been diverted, and much higher fines, up to $1.2 million per violation.[^9]",
-        "The bill followed reports that advanced Nvidia chips had reached China despite existing rules.[^9] When Trump said he would not block it, chip stocks fell across Asia; China's largest chipmaker, SMIC, lost 5.6% in a day.[^10] Beijing warned of \"resolute countermeasures\", and Reuters reported it was considering wider limits on exports of rare earths, minerals used in electronics and defence.[^10] Advisers linked to the Chinese government told Bloomberg that China will likely start with modest steps and hold bigger ones in reserve.[^11]",
-        "Background: in December, the US and China extended a trade truce to July 10, with Beijing pledging not to expand its rare-earth controls.[^10] Trump has also argued the law could raise the risk of a Chinese move on Taiwan; analysts at Eurasia Group rate that risk as low.[^9]",
-        "Why it matters: computing power is the main input for building leading AI systems, so access to chips shapes who leads. My read: turning rules into law makes them harder for any president to loosen in a trade deal, and China's response will test whether the truce holds."
+        "LNG is natural gas cooled into a liquid so it can travel by ship. Under an EU regulation adopted in January 2026, imports of Russian LNG are banned from January 1, 2027, including under long-term contracts signed before June 2025. Short-term contracts were already banned from April 2026, and Russian pipeline gas must stop by September 30, 2027, or November 1 in some cases.[^6]",
+        "Russia's share of EU gas imports fell from 45% in 2021 to 13% in 2026, according to European Commission figures, but about 35 billion cubic metres a year were still arriving, worth roughly €10 billion.[^6] Buying rose before the deadline: the research group CREA says EU imports of Russian gas jumped 84% in November from October.[^6] The last cargoes from Russia's Yamal LNG plant were due to arrive by December 31.[^7]",
+        "Enforcement falls on importers, who must prove their gas is not Russian, with fines of at least €40 million or 3.5% of global turnover. The Commission can pause the ban for up to four weeks if a member state declares a supply emergency.[^6]",
+        "Why it matters: the EU is giving up a source of gas in the middle of winter, when its storage stood at about 55% in late December and benchmark gas prices were about 130% higher than a year earlier, according to one industry report.[^7] The US is now Europe's largest LNG supplier, and Norway, its largest pipeline supplier, is near its limits.[^7] My read: the ban cuts off a major source of money for Russia's war, but European energy bills will stay sensitive to any trouble in world gas markets, including the renewed fighting around Iran."
       ],
-      "differences": "Trump says the law is dangerous and harms relations with China; lawmakers of both parties say it is needed to stop chips reaching China.[^9] Beijing calls it grounds for countermeasures.[^10]"
+      "differences": null
     },
     {
-      "id": "cuba-drone-intel",
-      "heading": "Trump confirms he was told Cuban drones could target Mar-a-Lago; Havana won't back down",
-      "date": "2026-12-31",
-      "status": "disputed",
-      "summary": "Trump told NBC News he was briefed on Israeli intelligence that Iranian-supplied Cuban drones could strike his Florida home, confirming a Reuters report.[^12][^13] US agencies had not corroborated it, and experts questioned the drones' threat; Cuba's president said Cuba will not surrender.[^13][^14]",
+      "id": "greece-under-15-social-media-ban",
+      "heading": "Greece becomes the first EU country to ban social media for children under 15",
+      "date": "2027-01-01",
+      "status": "confirmed",
+      "summary": "From January 1, platforms such as TikTok, Instagram and Facebook must verify that users in Greece are at least 15, or face fines of up to 6% of global revenue.[^8][^9] The government says the duty lies with platforms; a psychiatrist warns teens may simply hide their use.[^8]",
       "lead": {
-        "title": "Trump confirms Israeli intelligence warned that Cuban drones could target Mar-a-Lago",
-        "outlet": "Ynetnews",
-        "url": "https://www.ynetnews.com/article/h1c1pnvg7l",
+        "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+        "outlet": "CP24 (AP)",
+        "url": "https://www.cp24.com/news/world/2026/12/30/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day/",
+        "date": "2026-12-30"
+      },
+      "alsoReported": [
+        {
+          "title": "Greece's Social Media Ban for Under-15s: What Changes for Everyone in 2027",
+          "outlet": "Greek Reporter",
+          "url": "https://greekreporter.com/2026/12/27/greece-social-media-ban/"
+        }
+      ],
+      "eventId": null,
+      "article": [
+        "Greece's parliament passed the law in October, and it took effect on New Year's Day. Platforms that let users create profiles and share content must check that account holders are at least 15, or turn 15 during the calendar year, and close accounts that do not qualify. Companies that fail to comply can be fined up to 6% of their global revenue.[^8][^9] Messaging apps are not covered for now, and parental consent does not create an exception.[^9]",
+        "To check ages, the government offers an app called Kids Wallet, which it says confirms age without handing personal information to the platform.[^8] Digital Governance Minister Dimitris Papastergiou told AP that it is the platforms' job to keep under-15s off their services, while admitting it is \"not the perfect law\".[^8] Digital rights groups worry that age checks could end anonymous use for adults too.[^9] Meta and TikTok did not respond to AP's requests for comment.[^8]",
+        "Greece follows Australia, which banned social media for under-16s in December 2025; the Australian government has acknowledged many children got around its age checks.[^8] The UK aims to ban under-16s from May, France's under-15 ban is held up by a legal challenge, and the European Commission president has proposed an EU-wide ban for under-13s.[^8] Greece's law would stop applying if the EU adopts a single rule.[^9]",
+        "Why it matters: governments are moving from asking parents to set limits to putting legal duties on tech companies. Child psychiatrist Athanasios Kanellopoulos calls a ban \"the easy answer to a difficult question\".[^8] My read: whether it works will depend less on the law than on whether age checks are both hard to dodge and trusted by adults."
+      ],
+      "differences": "The Greek government says platforms, not parents, must keep children off; some experts say bans push teens to hide their use, and digital rights groups worry about age checks for everyone.[^8][^9]"
+    },
+    {
+      "id": "uk-generational-smoking-ban",
+      "heading": "The UK's lifetime tobacco ban for anyone born in 2009 or later takes effect",
+      "date": "2027-01-01",
+      "status": "confirmed",
+      "summary": "Shops in the UK may no longer sell tobacco to anyone born on or after January 1, 2009, and that rule follows them for life.[^10][^11] Vapes are not covered by the sales ban.[^11]",
+      "lead": {
+        "title": "UK's landmark 'smoke-free generation' tobacco ban takes effect on Jan 1",
+        "outlet": "Free Malaysia Today (Bernama/Anadolu)",
+        "url": "https://freemalaysiatoday.com/category/world/2026/12/31/uk-s-landmark-smoke-free-generation-tobacco-ban-takes-effect-on-jan-1",
         "date": "2026-12-31"
       },
       "alsoReported": [
         {
-          "title": "Donald Trump confirms receiving Israeli intelligence on Cuban drone threat",
-          "outlet": "The Jerusalem Post",
-          "url": "https://www.jpost.com/international/article-920010"
-        },
-        {
-          "title": "Trump cites Israeli intel warning on Mar-a-Lago drone threat as Miller defends Cuba strike",
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31"
+          "title": "New smoking ban from 1 January 2027: who can't buy cigarettes, and does it cover vapes?",
+          "outlet": "PinkNews",
+          "url": "https://www.thepinknews.com/2026/12/28/smoking-ban-uk-january-2027/"
         }
       ],
-      "eventId": "us-politics-economy",
+      "eventId": null,
       "article": [
-        "On Thursday, Trump confirmed to NBC News that he had been briefed on Israeli intelligence suggesting Cuba's drones could be used against Mar-a-Lago, his Florida estate. \"It's not dangerous as long as we know about it,\" he said.[^12] The confirmation followed a Reuters report, citing three people, that Israel gathered intelligence in summer 2025 indicating Iran had supplied drones to Cuba.[^13][^12]",
-        "The claim is contested. According to the Reuters report, US intelligence agencies had not independently confirmed the Israeli assessment.[^13] Benjamin Netanyahu, who was Israel's prime minister at the time, denied ever discussing a Cuban threat with Trump; his office called the claim \"completely fake news\", without denying that Israeli agencies shared information.[^12] Some experts and lawmakers doubt the drones Trump has shown in photos were a serious threat.[^12]",
-        "The US struck a Havana naval site on Monday; Trump says it was a drone and missile production site.[^14] Cuba's president, Miguel Díaz-Canel, told state radio that Cubans would not surrender or \"kneel before the empire\", and said the weapons did not threaten the US mainland.[^14] Bloomberg reported that Secretary of State Marco Rubio spoke with a grandson of Raúl Castro and warned that more strikes are possible, and Trump said the US is working to get stranded Americans out of Cuba.[^14][^13]",
-        "Background: international law allows force in self-defence against an imminent threat, so the quality of the intelligence matters a great deal. This is a judgment, but the intelligence was reportedly shared about 18 months before the strike, which raises the question of how imminent the threat was.",
-        "What next: Democrats take control of Congress on January 3. My read: watch whether lawmakers demand to see the intelligence, and whether Washington and Havana confirm any direct talks."
+        "Under the Tobacco and Vapes Act 2026, retailers in shops and online may not sell cigarettes, rolling tobacco, cigars, shisha, heated tobacco or cigarette papers to people born on or after January 1, 2009. Unlike an ordinary age limit, the line never moves: someone born in 2009 will never be able to buy tobacco legally in the UK.[^10][^11]",
+        "The law targets sellers and buyers for others, not smokers. Retailers who sell illegally face £200 fixed penalties or prosecution, and adults who buy tobacco for someone covered can be fined from £200 on the spot up to £2,500 in England and Wales, or £5,000 in Scotland and Northern Ireland. Possessing or smoking tobacco is not a crime.[^10]",
+        "Vapes are treated separately. Over-18s can still buy reusable vapes, refills and nicotine pouches, and the government plans to ban vape advertising and sponsorship from June 2027.[^11] The NHS estimates smoking kills about 75,000 people a year in the UK, and says 83% of smokers start in their teens.[^11]",
+        "Why it matters: this is described as the first generational tobacco sales ban enforced in Europe, and other countries will watch whether it cuts youth smoking or mostly shifts sales to illicit markets.[^10] My read: it is a useful test of a wider question that also runs through Greece's social media law, which is how far governments should go in limiting choices to protect young people's health."
       ],
-      "differences": "The US says Cuba's drones were a threat; Cuba says its weapons do not threaten the US mainland.[^14] Reuters sources say Israel shared the intelligence; Netanyahu denies discussing it with Trump, and US agencies had not corroborated it.[^12][^13]"
+      "differences": null
     }
   ],
   "question": {
-    "type": "second-order",
-    "text": "A new US law stops the most advanced AI chips from being sold to China. Set aside the first effect. What might change five years from now, for China's own chip makers, for US companies and for countries caught in between?"
+    "type": "how-do-we-know",
+    "text": "In the first hours of a war, governments, armed forces and state media all make claims: who was killed, what was hit, how many were hurt. Which of today's claims would you trust first, and what would have to happen before you believed the rest?"
   },
   "read": {
-    "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-    "outlet": "CBS News",
-    "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-    "kind": "analysis",
-    "minutes": 7,
-    "summary": "A clear explainer on the new US chip export law: what it bans, why Congress passed it unanimously, why Trump opposed it, and how China might respond."
+    "title": "US and Israel attack Iran again: What we know so far",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "kind": "news",
+    "minutes": 8,
+    "summary": "A clear roundup of the renewed strikes: what each side says it hit, early casualty claims by source, regional reactions and what it means for oil, with unverified claims flagged."
   },
   "weeklyRead": null,
   "sources": [
     {
       "id": 1,
       "outlet": "Al Jazeera",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-      "date": "2026-12-31",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+      "date": "2027-01-02",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "RFE/RL",
-      "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
-      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
-      "date": "2026-12-31",
+      "outlet": "Axios",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "date": "2027-01-01",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "ABC News Australia (Reuters)",
-      "title": "Russia, Ukraine trade accusations of breaking new year truce as 700 POWs exchanged",
-      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+      "outlet": "Reuters (via Hawaii Tribune-Herald)",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+      "url": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
       "date": "2027-01-01",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Gulf News",
-      "title": "Middle East war: Trump weighs new Iran strikes; blast heard in Riyadh after aerial threat alert",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
-      "date": "2026-12-31",
+      "outlet": "Al Jazeera",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+      "date": "2027-01-01",
       "singleSource": false
     },
     {
       "id": 5,
-      "outlet": "Khaleej Times",
-      "title": "Saudi-led coalition removes 26 mines Houthis placed in Red Sea shipping routes",
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-31-2026",
-      "date": "2026-12-31",
+      "outlet": "TheJournal.ie (AFP)",
+      "title": "Fragile New Year truce between Ukraine and Russia comes to an end",
+      "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/",
+      "date": "2027-01-02",
       "singleSource": false
     },
     {
       "id": 6,
-      "outlet": "Al Jazeera",
-      "title": "Tehran says scientists assassinated: Israel's history of killings in Iran",
-      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
-      "date": "2026-12-31",
-      "singleSource": true
-    },
-    {
-      "id": 7,
-      "outlet": "Al Jazeera",
-      "title": "DR Congo, rebel alliance announce 'humanitarian pause' in fighting",
-      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
-      "date": "2026-12-31",
+      "outlet": "Eunews",
+      "title": "EU to halt Russian LNG imports from 1 January as last contract with Moscow ends",
+      "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
+      "id": 7,
+      "outlet": "OilPrice.com",
+      "title": "Europe's Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.amp.html",
+      "date": "2026-12-28",
+      "singleSource": true
+    },
+    {
       "id": 8,
-      "outlet": "Yahoo News (dpa)",
-      "title": "Congo government, rebels agree to month-long humanitarian ceasefire",
-      "url": "https://www.yahoo.com/news/world/articles/congo-government-rebels-agree-month-200319124.html",
-      "date": "2026-12-31",
+      "outlet": "CP24 (AP)",
+      "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+      "url": "https://www.cp24.com/news/world/2026/12/30/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day/",
+      "date": "2026-12-30",
       "singleSource": false
     },
     {
       "id": 9,
-      "outlet": "CBS News",
-      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-      "date": "2026-12-30",
+      "outlet": "Greek Reporter",
+      "title": "Greece's Social Media Ban for Under-15s: What Changes for Everyone in 2027",
+      "url": "https://greekreporter.com/2026/12/27/greece-social-media-ban/",
+      "date": "2026-12-27",
       "singleSource": false
     },
     {
       "id": 10,
-      "outlet": "Fortune",
-      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
-      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
-      "date": "2026-12-28",
+      "outlet": "Free Malaysia Today (Bernama/Anadolu)",
+      "title": "UK's landmark 'smoke-free generation' tobacco ban takes effect on Jan 1",
+      "url": "https://freemalaysiatoday.com/category/world/2026/12/31/uk-s-landmark-smoke-free-generation-tobacco-ban-takes-effect-on-jan-1",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 11,
-      "outlet": "Quartz (Bloomberg)",
-      "title": "China is likely to start small in retaliation over U.S. chip curbs",
-      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
-      "date": "2026-12-30",
-      "singleSource": true
-    },
-    {
-      "id": 12,
-      "outlet": "Ynetnews",
-      "title": "Trump confirms Israeli intelligence warned that Cuban drones could target Mar-a-Lago",
-      "url": "https://www.ynetnews.com/article/h1c1pnvg7l",
-      "date": "2026-12-31",
-      "singleSource": false
-    },
-    {
-      "id": 13,
-      "outlet": "The Jerusalem Post",
-      "title": "Donald Trump confirms receiving Israeli intelligence on Cuban drone threat",
-      "url": "https://www.jpost.com/international/article-920010",
-      "date": "2026-12-31",
-      "singleSource": false
-    },
-    {
-      "id": 14,
-      "outlet": "Fox News",
-      "title": "Trump cites Israeli intel warning on Mar-a-Lago drone threat as Miller defends Cuba strike",
-      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31",
-      "date": "2026-12-31",
+      "outlet": "PinkNews",
+      "title": "New smoking ban from 1 January 2027: who can't buy cigarettes, and does it cover vapes?",
+      "url": "https://www.thepinknews.com/2026/12/28/smoking-ban-uk-january-2027/",
+      "date": "2026-12-28",
       "singleSource": false
     }
   ]

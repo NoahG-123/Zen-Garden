@@ -1,51 +1,60 @@
 {
-  "date": "2027-01-01",
-  "summary": "Xi Jinping's New Year speech takes a softer tone on Taiwan, while a US law barring top AI chip sales to China takes effect and Beijing weighs its answer.",
+  "date": "2027-01-02",
+  "summary": "Beijing condemns the renewed US-Israeli strikes on Iran, whose oil exports it buys most of, as December data show factories shrinking but high-tech makers growing.",
   "body": [
-    "Xi's New Year address: In his televised speech on New Year's Eve, Xi Jinping urged more people in Taiwan to support \"reunification\", stressing shared culture and history, but gave no timeline.[^1] The tone was softer than last year's speech, when he called reunification \"unstoppable\".[^1] He praised the economy's resilience, put 2026 output at about 148 trillion yuan (about US$22 trillion), and noted that the Communist Party's 21st National Congress meets in 2027, where he is widely expected to win a fourth term.[^1] Taiwan's President Lai Ching-te said this week that \"Taiwan is Taiwan\", and a Taiwanese government survey in November found 86% of respondents agree that only Taiwan's people can decide its future.[^1]",
-    "Chips: A US law that bars sales of the most advanced AI chips to Chinese companies takes effect today, after Congress passed it unanimously and Trump let it become law without his signature.[^2] When that became clear, shares of SMIC, China's largest chipmaker, fell 5.6% in a day.[^3] Beijing warned of \"resolute countermeasures\", and Reuters reported China is considering wider limits on rare-earth exports.[^3] Advisers linked to the government told Bloomberg that China will likely start with small steps and keep bigger ones in reserve.[^4] My read: the law pushes China further toward building its own chips, which it is already doing, while a trade truce that runs to July limits how hard either side wants to hit back for now."
+    "Iran: China condemned the joint US-Israeli strikes on Iran and called on all sides to stop military operations immediately and avoid widening the conflict, according to a report citing Beijing's response.[^1] China has a lot at stake. It buys about 90% of Iran's reduced oil exports, and nearly half of China's imported oil passed through the Strait of Hormuz before the war, according to an Alhurra review of the year.[^2] Through 2026, Beijing criticised the US and Israel in words, but stayed on the sidelines: it vetoed a UN resolution to open Hormuz by force, cut its crude imports by about a third and drew on a stockpile of nearly 1.4 billion barrels.[^2] My read: China will push for a ceasefire in public, but is unlikely to take sides militarily.",
+    "Economy: China's official factory index rose slightly to 49.5 in December, still below the 50 line that separates growth from shrinking, making it the third month of contraction in a row. New orders and export orders fell faster.[^3] The picture is mixed, though: the index for high-tech manufacturing stood at 50.4, and services returned to growth for the first time in three months, led by telecoms and finance, while retail, restaurants and real estate kept shrinking.[^3][^4] Xi Jinping says China will meet its 2026 growth target of 4.5% to 5%, and many economists expect a lower goal for 2027.[^3]",
+    "Daily life: China's New Year holiday runs from January 1 to 3. Chinese state media says railways around Shanghai expected more than 16.5 million trips over the holiday, and cites booking data showing outbound flights up about 15% from a year earlier.[^5] My read: together with the December data, in which services grew while retail shrank, this suggests people are still spending on trips and experiences while staying careful with goods.[^3][^5]"
   ],
-  "differences": "Beijing calls the US chip law grounds for countermeasures; US lawmakers of both parties say it is needed to keep advanced chips out of China.[^2][^3] Xi calls for reunification; Taiwan's president says Taiwan's future is for its people to decide.[^1]",
+  "differences": "Beijing condemns the strikes on Iran; Washington and Israel say they target Iran's nuclear and weapons programmes (see World).[^1] Some US analysts say Chinese purchases of Iranian oil help pay for Iran's weapons and security forces.[^2]",
   "reads": [
     {
-      "title": "China's 2026 in Photos",
-      "outlet": "Sixth Tone",
-      "url": "https://www.sixthtone.com/news/1019289",
-      "kind": "news",
-      "summary": "A photo look back at everyday life in China in 2026: small-town festivals, mushroom pickers, window washers, gaokao students and graduates looking for their first jobs."
+      "title": "2026 in Review: China Backed Iran in Words, Keeps Buying Its Oil",
+      "outlet": "Alhurra",
+      "url": "https://alhurra.com/en/63247",
+      "kind": "analysis",
+      "summary": "How China balanced support for Iran, its need for Gulf oil and its relationship with Washington during a year of war, and why it stayed on the sidelines."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "Al Jazeera (AP)",
-      "title": "China's Xi urges Taiwanese to support 'reunification' in New Year address",
-      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
-      "date": "2026-12-31",
-      "singleSource": false
+      "outlet": "APA (Azerbaijan)",
+      "title": "China condemns US and Israeli strikes on Iran",
+      "url": "https://en.apa.az/asia/china-condemns-us-and-israeli-strikes-on-iran-545818",
+      "date": "2027-01-02",
+      "singleSource": true
     },
     {
       "id": 2,
-      "outlet": "CBS News",
-      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-      "date": "2026-12-30",
+      "outlet": "Alhurra",
+      "title": "2026 in Review: China Backed Iran in Words, Keeps Buying Its Oil",
+      "url": "https://alhurra.com/en/63247",
+      "date": "2026-12-22",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Fortune",
-      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
-      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
-      "date": "2026-12-28",
+      "outlet": "Free Malaysia Today (Bloomberg)",
+      "title": "China's factory activity ends 2026 with third monthly drop",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/china-s-factory-activity-ends-2026-with-third-monthly-drop",
+      "date": "2026-12-31",
       "singleSource": false
     },
     {
       "id": 4,
-      "outlet": "Quartz (Bloomberg)",
-      "title": "China is likely to start small in retaliation over U.S. chip curbs",
-      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
-      "date": "2026-12-30",
+      "outlet": "investingLive",
+      "title": "China's factories shrink for a third month, but high-tech makers are still growing",
+      "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
+      "date": "2026-12-31",
+      "singleSource": false
+    },
+    {
+      "id": 5,
+      "outlet": "Global Times",
+      "title": "New Year holiday travel boom highlights China's consumption upgrade, service-driven growth: expert",
+      "url": "https://www.globaltimes.cn/page/202612/1376898.shtml",
+      "date": "2026-12-25",
       "singleSource": true
     }
   ]

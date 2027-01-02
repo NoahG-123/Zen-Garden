@@ -1,62 +1,46 @@
 {
-  "date": "2027-01-01",
-  "summary": "Trump signed a proclamation raising US tariffs on Canadian cars and auto parts from 25% to 35%, below the 50% he had threatened; Carney calls it unjustified.",
+  "date": "2027-01-02",
+  "summary": "A quiet holiday day in Ottawa: the 35% US tariff on Canadian cars still awaits its start date, and Carney marks 80 years of Canadian citizenship.",
   "body": [
-    "Trade: On New Year's Eve, Trump signed a proclamation raising US tariffs on Canadian passenger vehicles and auto parts from 25% to 35%.[^1][^2] That is less than the 50% he threatened in August for January 1. The higher rate starts within a week after the US Commerce Department publishes a formal notice, and no date had been set as of Thursday night.[^1] Cars and parts that qualify under the North American trade agreement (CUSMA) pay the tariff only on the parts of their value that are not American, a news report citing the White House says.[^3] Trump's proclamation accuses Canada of taking advantage of the US for years.[^1]",
-    "Reaction: Prime Minister Mark Carney called the increase unjustified, said it breaks US obligations under CUSMA and will hurt workers and families on both sides of the border, and said Canada will take steps to protect Canadian workers if it takes effect.[^1][^4] Ontario Premier Doug Ford said Canada \"needs to fight back\".[^2] Ottawa had announced no countermeasures by late Thursday.[^3]",
-    "Background: the 25% rate has applied to Canadian vehicles since April 2025 and to parts since May 2025, and Canada made up 45% of US exports of cars and light vehicles in the first half of 2026, which shows how tied together the two industries are.[^5] Incoming US Senate Majority Leader Chuck Schumer says tariffs are on Democrats' list for their first 100 days after they take control of Congress on January 3.[^5]",
-    "My read: for an Ontario student, this matters because car making is one of the province's biggest industries and employers. The rise is smaller than feared, but it keeps uncertainty over the industry. Watch for the date the new rate takes effect, and whether Ottawa answers with tariffs of its own."
+    "Trade: The US tariff increase on Canadian cars and auto parts, from 25% to 35%, has not started yet. It takes effect within a week of the US Commerce Department publishing details in its official notices, which had not happened as of Saturday.[^1][^2] Reuters reports that Toyota and Honda, which build SUVs in Ontario for the US market, are the most exposed.[^1] Prime Minister Mark Carney called the tariffs \"entirely unjustified\", disputed the White House's trade figures by saying the US runs a CA$56 billion surplus with Canada in manufactured goods, and said the industry employs 125,000 people in Canada.[^2] Ontario Premier Doug Ford wants Canada to answer with a matching 35% tariff on US vehicles; Ottawa has announced no response yet.[^2]",
+    "In Washington, some Democrats who take control of Congress on January 3 are pushing back. Michigan Representative Debbie Dingell said the tariffs put good-paying jobs at risk, and Senator Ron Wyden, the incoming chair of the Senate finance committee, said he would work to limit the president's power to set tariffs.[^1][^2] My read: Congress can make tariffs harder, but Trump can veto, so any real change would likely take months.",
+    "Citizenship: January 1 was the 80th anniversary of the Canadian Citizenship Act of 1947, which made Canada the first Commonwealth country with its own citizenship; before that, Canadians were legally British subjects. In a statement, Carney called citizenship both a privilege and a responsibility.[^3]",
+    "Otherwise it was a quiet day for Canadian politics. Watch for whether Ottawa comments on the renewed US and Israeli strikes on Iran, covered in the World tab, and for the date the auto tariff takes effect."
   ],
-  "differences": "The White House says Canada has been treating the US unfairly on trade; Carney says the increase is unjustified and breaks the trade agreement.[^1][^4]",
+  "differences": "The White House says the tariff answers Canadian actions that undermine the US auto industry; Carney says it is unjustified and breaks the CUSMA trade agreement.[^1][^2]",
   "reads": [
     {
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-      "outlet": "ABC News",
-      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+      "title": "US raises tariff on Canadian cars, intensifying trade war",
+      "outlet": "TimesLIVE (Reuters)",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-us-raises-tariff-on-canadian-cars-intensifying-trade-war/",
       "kind": "news",
-      "summary": "What Trump signed on December 31, when it takes effect, and how Carney responded."
+      "summary": "Reuters on what the 35% rate covers, which carmakers are most exposed, and the pushback from the incoming Democratic Congress."
     }
   ],
   "sources": [
     {
       "id": 1,
-      "outlet": "ABC News",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
-      "date": "2026-12-31",
+      "outlet": "TimesLIVE (Reuters)",
+      "title": "US raises tariff on Canadian cars, intensifying trade war",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-us-raises-tariff-on-canadian-cars-intensifying-trade-war/",
+      "date": "2027-01-02",
       "singleSource": false
     },
     {
       "id": 2,
-      "outlet": "CTV News (The Canadian Press)",
-      "title": "Trump to hit Canada with 35 per cent tariff on vehicles, auto parts",
-      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/",
-      "date": "2026-12-31",
+      "outlet": "Yahoo News Canada",
+      "title": "Mark Carney, U.S. Democrats slam Trump's New Year's Eve auto tariff hike on Canada amid warnings it could put 'good-paying jobs at risk'",
+      "url": "https://ca.news.yahoo.com/mark-carney-us-democrats-slam-trumps-new-years-eve-auto-tariff-hike-on-canada-amid-warnings-it-could-put-good-paying-jobs-at-risk-004037306.html",
+      "date": "2027-01-01",
       "singleSource": false
     },
     {
       "id": 3,
-      "outlet": "Storm Media",
-      "title": "Trump Hikes US Tariff on Canadian Cars to 35%, Short of 50% Threat",
-      "url": "https://world.storm.mg/articles/1196552",
+      "outlet": "Prime Minister of Canada",
+      "title": "Statement by Prime Minister Carney on the 80th anniversary of Canadian citizenship",
+      "url": "https://www.pm.gc.ca/en/news/statements/2027/01/01/statement-prime-minister-carney-80th-anniversary-canadian-citizenship",
       "date": "2027-01-01",
       "singleSource": true
-    },
-    {
-      "id": 4,
-      "outlet": "Fox Business",
-      "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
-      "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
-      "date": "2026-12-31",
-      "singleSource": false
-    },
-    {
-      "id": 5,
-      "outlet": "Spectrum News (with AP)",
-      "title": "U.S. tariffs on Canadian vehicles, auto parts could double to 50% Jan. 1",
-      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/31/canadian-autos-and-auto-parts-tariffs-could-double-jan--1",
-      "date": "2026-12-31",
-      "singleSource": false
     }
   ]
 }

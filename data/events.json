@@ -1,5 +1,5 @@
 {
-  "reviewed": "2027-01-01",
+  "reviewed": "2027-01-02",
   "events": [
     {
       "id": "iran-war",
@@ -7,28 +7,28 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "A war between the US, Israel and Iran that began in February 2026 has squeezed the Strait of Hormuz, a narrow sea lane that carried about a fifth of the world's oil and gas. It shapes fuel prices, inflation and security from the Gulf to Canada.",
-      "standing": "The Saudi-led coalition says the Houthis began laying mines in the southern Red Sea, that it removed 26, and that it shot down a Houthi missile aimed at Riyadh on Dec 31.[^626][^627] Iran claims 13 tankers hit its mines near Hormuz in two nights; the US says it has helped over 4,500 ships through.[^626] US media report Trump is weighing new strikes, and oil rose about 5%.[^626] Iran demands an end to sanctions and the blockade before talks.[^609]",
+      "standing": "The US and Israel resumed major strikes on Iran overnight Jan 1-2 (Israel calls it Operation True Alliance), hitting cities, the Fordow nuclear site and an IRGC island.[^634][^635] Iran's IRGC claims strikes on Israel and US bases in Kuwait and Saudi Arabia and bans tankers from Gulf terminals.[^634] Trump says Mojtaba Khamenei may have been killed; unconfirmed.[^634]",
       "heading": {
-        "likely": "My read: a slow standoff, with the blockade and mines keeping shipping slow and oil volatile, while Washington says it no longer needs a deal and indirect talks stall.",
-        "possible": "Talks restart through Qatar, perhaps on the trade the UN chief floated (shipping freedom for recognised civilian enrichment), and the blockade eases; or a new incident at sea triggers major US strikes.[^447]",
-        "unlikely": "A quick, complete peace that fully restores pre-war shipping and settles Iran's nuclear programme within weeks. Every deal so far has broken down over the strait and the details."
+        "likely": "My read: days to weeks of heavy strikes and Iranian missile and drone fire across the Gulf, with oil prices high and shipping through Hormuz still shut.",
+        "possible": "Iran or its allies hit Gulf oil facilities and Trump strikes Iran's energy sector as he has threatened; or mediators such as Qatar and Pakistan broker a new pause after a short campaign.[^634]",
+        "unlikely": "A quick, complete peace that reopens Hormuz and settles Iran's nuclear programme within weeks. Every deal so far has broken down over the strait and the details."
       },
       "watch": [
         {
-          "date": "2027-01-15",
-          "what": "Whether Trump orders new strikes on Iran or renewed major combat"
+          "date": "2027-01-10",
+          "what": "Whether Iran or its allies strike Gulf oil facilities, and whether the US hits Iran's energy sector"
+        },
+        {
+          "date": "2027-01-10",
+          "what": "Confirmation of who in Iran's leadership was killed, including Mojtaba Khamenei"
         },
         {
           "date": "2027-01-15",
-          "what": "Whether Houthi mines and missiles disrupt shipping to Saudi Red Sea ports"
-        },
-        {
-          "date": "2027-01-15",
-          "what": "Whether the attacks on ships near Hormuz and off Iraq are attributed, and whether they continue"
+          "what": "Whether tankers defy the IRGC ban on loading at Gulf terminals"
         },
         {
           "date": "2027-01-31",
-          "what": "Whether the new Democratic Congress revives limits on Iran war funding in the defence bill"
+          "what": "Whether the new Democratic Congress moves to limit the war, through war powers or funding"
         }
       ],
       "connects": [
@@ -88,10 +88,18 @@
         },
         {
           "heading": "Attacks on shipping surge",
-          "period": "Sep 2026-now",
+          "period": "Sep-Dec 2026",
           "paragraphs": [
             "Since late September, attacks on ships near Hormuz have climbed sharply; an Iranian official told Reuters Tehran changed its tactics, partly with the US midterms in mind [^1]. Iran says its actions are self-defence and that the strait will stay closed until the US meets its seven conditions [^1]. The US military says it and its partners control the strait and are escorting Gulf oil exports [^1].",
             "On October 13 the Singapore-flagged container ship GFS Pride sank after being struck; its 21 crew were rescued. The UN shipping agency (IMO) has recorded more than 100 incidents and at least 24 seafarer deaths since the war began [^3]. Houthi attacks on Saudi Arabia have widened, and Israel and Iran have not exchanged fire since June [^2]. US officials have reportedly drawn up plans for renewed strikes on Iran if Trump orders them."
+          ]
+        },
+        {
+          "heading": "The war resumes: Operation True Alliance",
+          "period": "Jan 2027-now",
+          "paragraphs": [
+            "On New Year's Eve, Iran's foreign minister said Iran was ready for renewed war, and Trump said no decision had been made, as oil rose on reports of possible strikes [^636]. A US official says Trump decided on Thursday evening, December 31, to resume fighting [^635]. Late on January 1, US and Israeli forces began joint missile, air and drone strikes across Iran; B-1 bombers flew from the US, and Israel's military said it targeted the nuclear programme, commanders, missile launchers and air defences [^635][^634].",
+            "The US says it dropped its largest non-nuclear bomb on an island used by the IRGC to threaten shipping, and Iran says Fordow was hit [^634]. Iran's IRGC claimed strikes on Israel and on US positions in Kuwait and Saudi Arabia, and Gulf states reported intercepts [^634]. Israel's Prime Minister Gadi Eisenkot said diplomacy was exhausted, while Trump warned Iran's energy sector would be obliterated if it attacked regional energy sites [^635][^634]."
           ]
         }
       ],
@@ -276,7 +284,10 @@
         620,
         621,
         626,
-        627
+        627,
+        634,
+        635,
+        636
       ]
     },
     {
@@ -285,7 +296,7 @@
       "status": "escalating",
       "added": "2026-10-15",
       "whyHere": "The largest war in Europe since 1945 shapes energy and food prices, defence spending and NATO's future. It is also testing whether the US and Europe still act together, and how wars like this one end.",
-      "standing": "Russia and Ukraine each freed 350 more prisoners on Dec 31, completing the largest series of swaps of the war; another of about 500 each is planned for around Jan 7.[^628][^629] During the New Year truce the US says long-range strikes stopped, but Kyiv reports 3,940 Russian violations and Moscow 420 Ukrainian ones.[^629] A Kremlin adviser says US-mediated talks could resume in January.[^628]",
+      "standing": "The New Year truce ended on Jan 1; the US says it stopped long-range strikes, but Ukraine says Russian violations killed 16 civilians, and each side alleges thousands of breaches.[^637][^638] An EU ban on Russian LNG took effect on Jan 1.[^639] A third truce is planned for Orthodox Christmas, and a Kremlin aide says US-brokered talks could resume in January.[^638]",
       "heading": {
         "likely": "My read: strikes on energy sites continue into winter on both sides, with more US pressure on Kyiv and Europe carrying more of the cost of supporting Ukraine.",
         "possible": "A new US-brokered round produces a limited deal, such as a real energy truce, a prisoner swap, or a short ceasefire that Zelenskyy says could allow elections.",
@@ -298,7 +309,7 @@
         },
         {
           "date": "2027-01-08",
-          "what": "Whether the Jan 6-8 Orthodox Christmas ceasefire holds"
+          "what": "Whether the Orthodox Christmas ceasefire (reported as Jan 5-7 or Jan 6-8) holds"
         },
         {
           "date": "2027-01-31",
@@ -525,7 +536,10 @@
         618,
         617,
         628,
-        629
+        629,
+        637,
+        638,
+        639
       ]
     },
     {
@@ -542,20 +556,20 @@
       },
       "watch": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-31",
           "what": "Who the Supreme Court president names to the Oct 7 state commission"
         },
         {
-          "date": "2026-12-31",
+          "date": "2027-01-31",
           "what": "The Eisenkot government's first steps on the Gaza plan"
         },
         {
-          "date": "2026-12-31",
+          "date": "2027-01-31",
           "what": "Whether the first ISF troops enter Gaza; the commander says up to 500 within 60 days"
         },
         {
-          "date": "2026-12-31",
-          "what": "End of the window in which the IPC hunger monitor projects about 1.4 million Gazans face hunger"
+          "date": "2027-01-31",
+          "what": "Whether the renewed Iran war draws in Hezbollah or disrupts Gaza aid and the truce"
         },
         {
           "date": "2027-12-31",
@@ -757,7 +771,7 @@
       "status": "shifting",
       "added": "2026-10-15",
       "whyHere": "The US is Canada's biggest trading partner and sets the tone for global interest rates and trade rules. US tariffs, inflation, Fed decisions and the November midterms affect prices, jobs and borrowing costs well beyond American borders.",
-      "standing": "Trump signed a proclamation on Dec 31 raising tariffs on Canadian cars and parts from 25% to 35%, below the threatened 50%; Carney calls it unjustified.[^630] Trump confirmed he was briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago; US agencies had not corroborated it.[^631] Democrats take control of Congress on Jan 3.[^613]",
+      "standing": "Trump ordered renewed major strikes on Iran with Israel on Jan 1, after Democrats vowed to limit his war powers.[^634][^636] The 35% tariff on Canadian cars starts within a week of a Commerce notice; incoming Senate finance chair Ron Wyden vows to limit tariff powers.[^640] Democrats take control of Congress on Jan 3.[^613]",
       "heading": {
         "likely": "My read: two years of divided government, with fewer new laws, House investigations from January, vetoes, and fights over budgets, tariffs and the Iran war, while inflation stays above 2%.",
         "possible": "Congress uses its power over money and trade to push Trump on tariffs, Cuba or the Iran war; or the Cuba strike grows into a longer campaign if Havana retaliates.",
@@ -769,7 +783,7 @@
           "what": "Whether the US strikes Cuba again, Cuba retaliates, or Congress moves to limit action"
         },
         {
-          "date": "2027-01-08",
+          "date": "2027-01-10",
           "what": "When the 35% tariff on Canadian cars takes effect, and whether Canada retaliates"
         },
         {
@@ -987,7 +1001,10 @@
         622,
         623,
         630,
-        631
+        631,
+        634,
+        636,
+        640
       ]
     },
     {
@@ -1276,6 +1293,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-02",
+      "text": "Daily review: no events added or removed, no status changes. New chapter for the Iran war: the US and Israel resumed major strikes on Jan 1-2. Updated standings for the end of the Ukraine truce and the EU LNG ban, and Iran and tariffs (US politics); moved past Gaza watch dates."
+    },
     {
       "date": "2027-01-01",
       "text": "Daily review: no events added or removed, no status changes. Updated standings for Houthi mines and Trump weighing strikes (Iran war), the completed prisoner swap and truce (Ukraine), the 35% Canada auto tariff and Cuba drone intelligence (US politics), and the chip law taking effect (AI race)."
@@ -6257,6 +6278,62 @@
       "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
       "date": "2026-12-30",
       "singleSource": true
+    },
+    {
+      "id": 634,
+      "outlet": "Al Jazeera",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+      "date": "2027-01-02",
+      "singleSource": false
+    },
+    {
+      "id": 635,
+      "outlet": "Axios",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "date": "2027-01-01",
+      "singleSource": false
+    },
+    {
+      "id": 636,
+      "outlet": "Reuters (via Hawaii Tribune-Herald)",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+      "url": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
+      "date": "2027-01-01",
+      "singleSource": false
+    },
+    {
+      "id": 637,
+      "outlet": "Al Jazeera",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+      "date": "2027-01-01",
+      "singleSource": false
+    },
+    {
+      "id": 638,
+      "outlet": "TheJournal.ie (AFP)",
+      "title": "Fragile New Year truce between Ukraine and Russia comes to an end",
+      "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/",
+      "date": "2027-01-02",
+      "singleSource": false
+    },
+    {
+      "id": 639,
+      "outlet": "Eunews",
+      "title": "EU to halt Russian LNG imports from 1 January as last contract with Moscow ends",
+      "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+      "date": "2026-12-30",
+      "singleSource": false
+    },
+    {
+      "id": 640,
+      "outlet": "TimesLIVE (Reuters)",
+      "title": "US raises tariff on Canadian cars, intensifying trade war",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-us-raises-tariff-on-canadian-cars-intensifying-trade-war/",
+      "date": "2027-01-02",
+      "singleSource": false
     }
   ]
 }
